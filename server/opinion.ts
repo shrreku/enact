@@ -144,6 +144,19 @@ function block(text: string, tag: string): string | null {
   return m ? m[1].trim() : null;
 }
 
+/** Models occasionally XML-escape operators (`&&`, `<`, `>`) inside `<code>...</code>` blocks. */
+function unescapeCode(code: string): string {
+  return code
+    .replace(/^```[a-z]*\n?/i, '')
+    .replace(/```\s*$/, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .trim();
+}
+
 /** Runs model-written predict(p, before, after) inside a fresh V8 context with timeouts. */
 export function makePredictor(code: string): {
   predict: (p: unknown, before: SlimOutcome, after: SlimOutcome) => OpinionPrediction;
@@ -350,7 +363,7 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
     stats = saved.stats;
     actualModel = saved.model || model;
     cached = true;
-    const replayCode = (block(raw, 'code') ?? raw).replace(/^```[a-z]*\n?/i, '').replace(/```\s*$/, '').trim();
+    const replayCode = unescapeCode(block(raw, 'code') ?? raw);
     const step = Math.max(1, Math.ceil(replayCode.length / 26));
     for (let i = 0; i < replayCode.length; i += step) {
       emit({ type: 'delta', text: replayCode.slice(i, i + step) });
@@ -375,8 +388,7 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
   }
 
   const rationale = block(raw, 'rationale') ?? '';
-  let code = block(raw, 'code') ?? '';
-  code = code.replace(/^```[a-z]*\n?/i, '').replace(/```\s*$/, '').trim();
+  const code = unescapeCode(block(raw, 'code') ?? '');
 
   const predictor = makePredictor(code);
   const named: OpinionModel['named'] = {};

@@ -134,7 +134,11 @@ function buildDef(saved: Saved): { def: ScenarioDef; errors: number; firstError?
   const { raw, req, id } = saved;
   let spec: { title?: string; blurb?: string; versionLabels?: Record<string, string>; flagLabels?: Record<string, string>; amountLabels?: Record<string, string>; money?: StudioMoney | null };
   try { spec = JSON.parse(block(raw, 'spec') ?? ''); } catch (e) { throw new Error(`the model's <spec> block is not valid JSON: ${(e as Error).message}`); }
-  const schemaDoc = block(raw, 'schema'), outcomeDoc = block(raw, 'outcome'), generatorCode = block(raw, 'generator');
+  const schemaDoc = block(raw, 'schema'), outcomeDoc = block(raw, 'outcome');
+  const rawGen = block(raw, 'generator');
+  const generatorCode = rawGen
+    ? rawGen.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+    : null;
   if (!schemaDoc || !outcomeDoc || !generatorCode) throw new Error('the model left out the schema, outcome or generator block');
   const base = basePeople(req.place);
   const named = populate(generatorCode, base.personas, 's', 20261215);

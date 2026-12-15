@@ -151,7 +151,15 @@ function build(s: ScenarioDef, raw: string, versions: VersionText[], setKey: str
   let parseError: string | undefined;
   try { rules = JSON.parse(block(raw, 'rules') ?? '[]'); } catch (e) { parseError = `rules JSON: ${(e as Error).message}`; }
   let code = block(raw, 'code') ?? '';
-  code = code.replace(/^```[a-z]*\n?/i, '').replace(/```\s*$/, '').trim();
+  code = code
+    .replace(/^```[a-z]*\n?/i, '')
+    .replace(/```\s*$/, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .trim();
   if (!code) parseError = (parseError ? parseError + '; ' : '') + 'no <code> block';
 
   const docs = Object.fromEntries(versions.map((v) => [v.id, norm(v.text)]));
