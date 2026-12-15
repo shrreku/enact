@@ -830,7 +830,7 @@ async function execute(base: string, target: string): Promise<void> {
   if (S.info?.id !== sid) return;
   S.revealed = null;
   paintScene(); render();
-  if (!dismissed) await sleep(2400); // leave the finished run on screen long enough to read
+  if (!dismissed) await sleep(1200); // leave the finished run on screen long enough to read
   if (!S.execRun) { host.className = ''; host.innerHTML = ''; }
 }
 
@@ -868,7 +868,7 @@ async function executeOpinion(): Promise<void> {
   if (S.info?.id !== sid) return;
   S.revealed = null;
   paintScene(); render();
-  if (!dismissed) await sleep(2200);
+  if (!dismissed) await sleep(1100);
   if (!S.execRun) { host.className = ''; host.innerHTML = ''; }
 }
 
@@ -896,7 +896,7 @@ async function runAll() {
   if (!(S.compiled.A && S.compiled.B)) {
     await compileBoth(false);
     if (!S.compiled.B) return;
-    await sleep(1200);
+    await sleep(450);
   }
   if (!S.swarm.result) await runSwarm(false);
 }
@@ -1005,7 +1005,7 @@ async function runSwarm(fresh: boolean) {
   S.busy.swarm = false;
   consoleDone('Swarm finished.');
   render();
-  if (S.swarm.result) { await sleep(900); await runOpinion(false); }
+  if (S.swarm.result) { await sleep(400); await runOpinion(false); }
 }
 
 interface StudioSample { slug: string; title: string; place: 'delhi' | 'india'; before: string; after: string; source: string }

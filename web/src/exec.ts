@@ -297,7 +297,7 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
   let activeBarIdx = -1;
   let targetScrollTop: number | null = null;
 
-  const pace = typeof opts.paceMs === 'number' && opts.paceMs >= 0 ? opts.paceMs : 6500;
+  const pace = typeof opts.paceMs === 'number' && opts.paceMs >= 0 ? opts.paceMs : 4400;
   const sampleIntervalMs = Math.min(105, Math.max(45, Math.round(pace / 65)));
 
   function setupRules(list: RunRule[]) {
@@ -594,7 +594,7 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
             settled = true;
             cleanup();
             resolve(finalResult!);
-          }, 2000);
+          }, 1200);
         }
       },
       controller.signal,
@@ -676,7 +676,7 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
   const stances = opinion.crowd.stance;
   const complies = opinion.crowd.comply;
   const works = opinion.crowd.workaround ?? '';
-  const paceMs = typeof opts.paceMs === 'number' && opts.paceMs >= 0 ? opts.paceMs : 5200;
+  const paceMs = typeof opts.paceMs === 'number' && opts.paceMs >= 0 ? opts.paceMs : 3800;
 
   let cancelled = false;
   let rafId = 0;
@@ -863,7 +863,7 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
           settled = true;
           cleanup();
           resolve();
-        }, 1800);
+        }, 1200);
         return;
       }
 

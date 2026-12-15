@@ -95,28 +95,37 @@ function basePeople(place: 'delhi' | 'india'): { personas: Persona[]; crowd: Per
 function populate(code: string, people: Persona[], prefix: string, seed: number): { out: Persona[]; errors: number; firstError?: string } {
   const context = vm.createContext({});
   new vm.Script(`${code}\n;globalThis.__make = makeResident;`).runInContext(context, { timeout: 1000 });
-  const r = rng(seed);
-  context.__r = r;
-  const run = new vm.Script(`JSON.stringify(__make(__r, JSON.parse(__place)))`);
-  const out: Persona[] = [];
-  let errors = 0;
-  let firstError: string | undefined;
-  people.forEach((b, i) => {
-    const residesIn = String((b as Record<string, unknown>).residesIn ?? (b as Record<string, unknown>).state ?? b.group);
-    let f: Record<string, unknown> = {};
-    try {
-      context.__place = JSON.stringify({ locality: b.locality, group: b.group, residesIn });
-      f = JSON.parse(run.runInContext(context, { timeout: 200 }) as string) ?? {};
-    } catch (e) { errors++; firstError ??= String((e as Error).message).slice(0, 200); }
+  const places = people.map((b) => ({
+    locality: b.locality,
+    group: b.group,
+    residesIn: String((b as Record<string, unknown>).residesIn ?? (b as Record<string, unknown>).state ?? b.group),
+  }));
+  context.__placesJson = JSON.stringify(places);
+  context.__seed = seed >>> 0;
+  const runAll = new vm.Script(`(() => {
+    let a = __seed >>> 0;
+    const r = () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const pl = JSON.parse(__placesJson);
+    const out = new Array(pl.length);
+    let errors = 0, firstError;
+    for (let i = 0; i < pl.length; i++) {
+      try { out[i] = __make(r, pl[i]) || {}; }
+      catch (e) { errors++; if (!firstError) firstError = String(e && e.message || e).slice(0, 200); out[i] = {}; }
+    }
+    return JSON.stringify({ out, errors, firstError });
+  })()`);
+  const res = JSON.parse(runAll.runInContext(context, { timeout: 10000 }) as string) as { out: Record<string, unknown>[]; errors: number; firstError?: string };
+  const out: Persona[] = people.map((b, i) => {
+    const f = res.out[i] ?? {};
     const occupation = typeof f.occupation === 'string' ? f.occupation : 'Resident';
-    out.push({
+    return {
       ...f,
-      id: `${prefix}${i}`, name: b.name, locality: b.locality, group: b.group, residesIn, lon: b.lon, lat: b.lat,
+      id: `${prefix}${i}`, name: b.name, locality: b.locality, group: b.group, residesIn: places[i].residesIn, lon: b.lon, lat: b.lat,
       age: Number.isFinite(Number(f.age)) ? Number(f.age) : 35, occupation, archetype: typeof f.archetype === 'string' ? f.archetype : occupation,
       monthlyIncomeINR: Number.isFinite(Number(f.monthlyIncomeINR)) ? Number(f.monthlyIncomeINR) : 0,
-    });
+    };
   });
-  return { out, errors, firstError };
+  return { out, errors: res.errors, firstError: res.firstError };
 }
 
 interface Saved { id: string; req: StudioRequest; raw: string; model: string; createdAt: string }

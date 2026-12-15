@@ -1,8 +1,9 @@
+import vm from 'node:vm';
 import { performance } from 'node:perf_hooks';
 import { scenarioById } from '../shared/scenarios/index';
-import type { Outcome, OutcomeStatus, Persona } from '../shared/types';
+import type { OutcomeStatus, Persona } from '../shared/types';
 import type { RunEvent, RunRule, Sample } from '../shared/run-types';
-import { getCompiled, makeEvaluator } from './compile';
+import { getCompiled } from './compile';
 
 interface EvalRow {
   before: OutcomeStatus;
@@ -120,14 +121,6 @@ function formatFacts(p: Persona): string {
   return parts.join(' · ');
 }
 
-function differs(a: Outcome, b: Outcome): boolean {
-  return (
-    a.status !== b.status ||
-    JSON.stringify(a.flags) !== JSON.stringify(b.flags) ||
-    JSON.stringify(a.amounts) !== JSON.stringify(b.amounts)
-  );
-}
-
 function pickSamples(
   indices: number[],
   crowd: Persona[],
@@ -204,7 +197,7 @@ export async function handleRun(body: any, emit: (e: RunEvent) => void): Promise
   const paceMs =
     typeof body?.paceMs === 'number' && Number.isFinite(body.paceMs) && body.paceMs >= 0
       ? body.paceMs
-      : 6500;
+      : 4200;
 
   const scenario = scenarioById(scenarioId);
   const base = getCompiled(baseKey);
@@ -214,7 +207,6 @@ export async function handleRun(body: any, emit: (e: RunEvent) => void): Promise
     return;
   }
 
-  const ev = makeEvaluator(target.code);
   const crowd = scenario.crowd;
   const n = crowd.length;
 
@@ -226,30 +218,48 @@ export async function handleRun(body: any, emit: (e: RunEvent) => void): Promise
   const ruleIdx = new Map<string, number>();
   rules.forEach((r, i) => ruleIdx.set(r.id, i));
 
-  // 1. Execute for real, unpaced, on every resident in scenario.crowd.
-  const rows = new Array<EvalRow>(n);
-  const t0 = performance.now();
-  for (let i = 0; i < n; i++) {
-    const p = crowd[i];
-    const ob = ev(p, ctx, base.versionId);
-    const ot = ev(p, ctx, target.versionId);
-    const changed = differs(ob, ot);
-    const seen = new Set<string>();
-    const ruleIds: string[] = [];
-    for (const eff of ot.effects) {
-      if (eff && typeof eff.ruleId === 'string' && !seen.has(eff.ruleId)) {
-        seen.add(eff.ruleId);
-        ruleIds.push(eff.ruleId);
-      }
-    }
-    rows[i] = {
-      before: ob.status,
-      after: ot.status,
-      changed,
-      ruleIds,
-      text: ot.effects[0]?.text ?? '',
-    };
+  // 1. Execute for real, unpaced, on every resident inside one V8 sandbox call (no per-resident JSON crossings).
+  const context = vm.createContext({});
+  new vm.Script(`${target.code}\n;globalThis.__evalT = evaluate;`).runInContext(context, { timeout: 1000 });
+  if (base.code === target.code) {
+    new vm.Script(`globalThis.__evalB = __evalT;`).runInContext(context, { timeout: 500 });
+  } else {
+    new vm.Script(`${base.code}\n;globalThis.__evalB = evaluate;`).runInContext(context, { timeout: 1000 });
   }
+  context.__crowdJson = JSON.stringify(crowd);
+  context.__ctxJson = JSON.stringify(ctx);
+  context.__vB = base.versionId;
+  context.__vT = target.versionId;
+  new vm.Script(`globalThis.__crowd = JSON.parse(__crowdJson); globalThis.__ctx = JSON.parse(__ctxJson); delete globalThis.__crowdJson; delete globalThis.__ctxJson;`).runInContext(context, { timeout: 5000 });
+
+  const batchScript = new vm.Script(`(() => {
+    const cr = __crowd, c = __ctx, vB = __vB, vT = __vT;
+    const out = new Array(cr.length);
+    const sameObj = (a, b) => {
+      const ka = Object.keys(a || {}), kb = Object.keys(b || {});
+      if (ka.length !== kb.length) return false;
+      for (let j = 0; j < ka.length; j++) if (a[ka[j]] !== b[ka[j]]) return false;
+      return true;
+    };
+    for (let i = 0; i < cr.length; i++) {
+      let ob, ot;
+      try { ob = __evalB(cr[i], c, vB) || {}; } catch { ob = {}; }
+      try { ot = __evalT(cr[i], c, vT) || {}; } catch { ot = {}; }
+      const bSt = ob.status || 'unaffected', tSt = ot.status || 'unaffected';
+      const changed = bSt !== tSt || !sameObj(ob.flags, ot.flags) || !sameObj(ob.amounts, ot.amounts);
+      const effs = Array.isArray(ot.effects) ? ot.effects : [];
+      const rids = [];
+      for (let j = 0; j < effs.length; j++) {
+        const rid = effs[j] && effs[j].ruleId;
+        if (typeof rid === 'string' && rids.indexOf(rid) === -1) rids.push(rid);
+      }
+      out[i] = { before: bSt, after: tSt, changed, ruleIds: rids, text: (effs[0] && effs[0].text) || '' };
+    }
+    return JSON.stringify(out);
+  })()`);
+
+  const t0 = performance.now();
+  const rows = JSON.parse(batchScript.runInContext(context, { timeout: 10000 }) as string) as EvalRow[];
   const rawExecMs = performance.now() - t0;
   const execMs = Math.max(1, Math.round(rawExecMs));
   const microsPerResident = n > 0 ? Math.max(1, Math.round((rawExecMs * 1000) / n)) : 0;

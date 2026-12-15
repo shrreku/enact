@@ -101,6 +101,49 @@ export function makeEvaluator(code: string): (p: unknown, ctx: unknown, version:
   };
 }
 
+/**
+ * Batched V8 sandbox evaluator: parses the resident array once inside the sandbox and runs every
+ * (version, ctx) combo in-process inside V8, avoiding tens of thousands of JSON boundary crossings.
+ */
+function makeBatchCrowdRunner(code: string, crowd: unknown[], flagKeys: string[], amountKeys: string[]) {
+  const context = vm.createContext({});
+  new vm.Script(`${code}\n;globalThis.__eval = evaluate;`).runInContext(context, { timeout: 1000 });
+  context.__crowdJson = JSON.stringify(crowd);
+  context.__flagKeys = flagKeys;
+  context.__amountKeys = amountKeys;
+  new vm.Script(`globalThis.__crowd = JSON.parse(__crowdJson); delete globalThis.__crowdJson;`).runInContext(context, { timeout: 5000 });
+  const runBatch = new vm.Script(`(() => {
+    const c = JSON.parse(__ctxJson);
+    const v = __ver;
+    const fks = __flagKeys;
+    const aks = __amountKeys;
+    const n = __crowd.length;
+    const st = new Array(n);
+    const fl = {};
+    for (let j = 0; j < fks.length; j++) fl[fks[j]] = new Array(n);
+    const am = {};
+    for (let j = 0; j < aks.length; j++) am[aks[j]] = new Array(n);
+    let errs = 0;
+    for (let i = 0; i < n; i++) {
+      let o;
+      try { o = __eval(__crowd[i], c, v) || {}; } catch { errs++; o = {}; }
+      st[i] = (o.status || 'u')[0];
+      const ofl = o.flags || {};
+      for (let j = 0; j < fks.length; j++) fl[fks[j]][i] = ofl[fks[j]] ? '1' : '0';
+      const oam = o.amounts || {};
+      for (let j = 0; j < aks.length; j++) am[aks[j]][i] = Math.round(Number(oam[aks[j]]) || 0);
+    }
+    const flags = {};
+    for (let j = 0; j < fks.length; j++) flags[fks[j]] = fl[fks[j]].join('');
+    return JSON.stringify({ status: st.join(''), flags, amounts: am, runtimeErrors: errs });
+  })()`);
+  return (ctx: unknown, version: string): { status: string; flags: Record<string, string>; amounts: Record<string, number[]>; runtimeErrors: number } => {
+    context.__ctxJson = JSON.stringify(ctx);
+    context.__ver = version;
+    return JSON.parse(runBatch.runInContext(context, { timeout: 10000 }) as string);
+  };
+}
+
 type Stats = { ms: number; inputTokens: number; outputTokens: number };
 
 function build(s: ScenarioDef, raw: string, versions: VersionText[], setKey: string, model: string, stats: Stats): Record<string, Compiled> {
@@ -119,7 +162,15 @@ function build(s: ScenarioDef, raw: string, versions: VersionText[], setKey: str
   }
 
   let ev: ReturnType<typeof makeEvaluator> | null = null;
-  try { ev = makeEvaluator(code); } catch (e) { parseError = (parseError ? parseError + '; ' : '') + `code did not load: ${(e as Error).message}`; }
+  let crowdRunner: ReturnType<typeof makeBatchCrowdRunner> | null = null;
+  const flagKeys = Object.keys(s.flagLabels);
+  const amountKeys = Object.keys(s.amountLabels);
+  try {
+    ev = makeEvaluator(code);
+    crowdRunner = makeBatchCrowdRunner(code, s.crowd, flagKeys, amountKeys);
+  } catch (e) {
+    parseError = (parseError ? parseError + '; ' : '') + `code did not load: ${(e as Error).message}`;
+  }
 
   const out: Record<string, Compiled> = {};
   for (const v of versions) {
@@ -137,17 +188,18 @@ function build(s: ScenarioDef, raw: string, versions: VersionText[], setKey: str
     }
     const crowd: NonNullable<Compiled['crowd']> = {};
     for (const ctx of combos(s.controls)) {
-      let status = '';
-      const flags: Record<string, string> = Object.fromEntries(Object.keys(s.flagLabels).map((f) => [f, '']));
-      const amounts: Record<string, number[]> = Object.fromEntries(Object.keys(s.amountLabels).map((f) => [f, []]));
-      for (const p of s.crowd) {
-        const o: Outcome = ev ? ev(p, ctx, v.id) : { status: 'unaffected', flags: {}, amounts: {}, effects: [] };
-        if (o.error) runtimeErrors++;
-        status += (o.status ?? 'u')[0];
-        for (const f in flags) flags[f] += o.flags[f] ? '1' : '0';
-        for (const f in amounts) amounts[f].push(Math.round(Number(o.amounts[f]) || 0));
+      if (crowdRunner) {
+        const res = crowdRunner(ctx, v.id);
+        runtimeErrors += res.runtimeErrors;
+        crowd[keyOf(s.controls, ctx)] = { status: res.status, flags: res.flags, amounts: res.amounts };
+      } else {
+        const zeros = '0'.repeat(s.crowd.length);
+        crowd[keyOf(s.controls, ctx)] = {
+          status: 'u'.repeat(s.crowd.length),
+          flags: Object.fromEntries(flagKeys.map((f) => [f, zeros])),
+          amounts: Object.fromEntries(amountKeys.map((f) => [f, new Array<number>(s.crowd.length).fill(0)])),
+        };
       }
-      crowd[keyOf(s.controls, ctx)] = { status, flags, amounts };
     }
     let golden: Compiled['golden'];
     const cases = s.golden.filter((g) => g.version === v.id);

@@ -75,7 +75,7 @@ export async function runSwarm(opts: { scenario: ScenarioDef; a: Compiled; b: Co
     // replay with a little pacing so the orchestration is visible
     for (const x of batches) emit({ type: 'worker_start', group: x.group });
     for (const x of batches) {
-      await new Promise((r) => setTimeout(r, 180));
+      await new Promise((r) => setTimeout(r, 95));
       emit({ type: 'worker_done', group: x.group, reactions: x.personas.map((p) => saved.reactions[p.id]).filter(Boolean), ms: 0 });
     }
     emit({ type: 'lead_start' });

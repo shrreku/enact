@@ -32,6 +32,7 @@ export const BASELINES = [FABLE, 'claude-sonnet-4-6', 'claude-haiku-4-5'].filter
 
 /** OpenAI model used for live website calls when OPENAI_API_KEY is configured (saved Claude runs still replay from cache). */
 export const OPENAI_MODEL = process.env.OPENAI_LIVE_MODEL ?? 'gpt-6.2-sol';
+export const OPENAI_EFFORT = (process.env.OPENAI_EFFORT as 'low' | 'medium' | 'high' | undefined) ?? 'low';
 export const USE_OPENAI_LIVE = Boolean(process.env.OPENAI_API_KEY) && process.env.LIVE_PROVIDER !== 'anthropic';
 export const LIVE_MODEL = USE_OPENAI_LIVE ? OPENAI_MODEL : LEAD;
 
@@ -84,7 +85,8 @@ async function callOpenAI(c: TextCall, model: string): Promise<{ text: string; i
     max_output_tokens: Math.min(c.maxTokens ?? 32000, 32000),
     stream: true,
   };
-  if (c.effort) body.reasoning = { effort: c.effort };
+  const eff = OPENAI_EFFORT || c.effort;
+  if (eff) body.reasoning = { effort: eff };
 
   if (c.format && typeof c.format === 'object') {
     const fmt = c.format as { type?: string; schema?: unknown; name?: string };

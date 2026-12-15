@@ -68,9 +68,9 @@ app.post('/api/compile', async (req, res) => {
     // A saved run returns at once; replay the program the model wrote at reading speed so the audience can see it.
     const first = Object.values(compiled)[0];
     if (first?.cached && first.code) {
-      const step = Math.ceil(first.code.length / 70);
+      const step = Math.ceil(first.code.length / 34);
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      for (let i = 0; i < first.code.length; i += step) { emit({ type: 'delta', text: first.code.slice(i, i + step), replay: true } as any); await new Promise((r) => setTimeout(r, 75)); }
+      for (let i = 0; i < first.code.length; i += step) { emit({ type: 'delta', text: first.code.slice(i, i + step), replay: true } as any); await new Promise((r) => setTimeout(r, 60)); }
     }
     emit({ type: 'done', compiled });
   } catch (e) {

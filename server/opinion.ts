@@ -400,25 +400,65 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
     named[row.persona.id] = { predicted: pred.stance, actual: row.reaction.stance, heldOut: true };
   }
 
-  const evB = makeEvaluator(b.code);
-  const evA = a.code === b.code ? evB : makeEvaluator(a.code);
-  const stanceChars = new Array<string>(scenario.crowd.length);
-  const complyChars = new Array<string>(scenario.crowd.length);
-  const workChars = new Array<string>(scenario.crowd.length);
-  const counts = { support: 0, mixed: 0, oppose: 0, wontComply: 0 };
+  // Batch-execute evaluate(A), evaluate(B), and predict() inside one V8 sandbox call over the entire crowd.
+  const batchCtx = vm.createContext({});
+  new vm.Script(`${b.code}\n;globalThis.__evalB = evaluate;`).runInContext(batchCtx, { timeout: 1000 });
+  if (a.code === b.code) {
+    new vm.Script(`globalThis.__evalA = __evalB;`).runInContext(batchCtx, { timeout: 500 });
+  } else {
+    new vm.Script(`${a.code}\n;globalThis.__evalA = evaluate;`).runInContext(batchCtx, { timeout: 1000 });
+  }
+  let predLoaded = true;
+  try {
+    new vm.Script(`${code}\n;globalThis.__predict = predict;`).runInContext(batchCtx, { timeout: 1000 });
+  } catch {
+    predLoaded = false;
+  }
+  batchCtx.__crowdJson = JSON.stringify(scenario.crowd);
+  batchCtx.__ctxJson = JSON.stringify(ctx);
+  batchCtx.__vA = a.versionId;
+  batchCtx.__vB = b.versionId;
+  batchCtx.__ok = predLoaded;
+  new vm.Script(`globalThis.__crowd = JSON.parse(__crowdJson); globalThis.__ctx = JSON.parse(__ctxJson); delete globalThis.__crowdJson; delete globalThis.__ctxJson;`).runInContext(batchCtx, { timeout: 5000 });
+
+  const batchScript = new vm.Script(`(() => {
+    const cr = __crowd, c = __ctx, vA = __vA, vB = __vB, ok = __ok;
+    const n = cr.length;
+    const st = new Array(n), cp = new Array(n), wk = new Array(n);
+    const counts = { support: 0, mixed: 0, oppose: 0, wontComply: 0 };
+    let errs = 0;
+    const slim = (o) => ({ status: (o && o.status) || 'unaffected', flags: (o && o.flags) || {}, amounts: (o && o.amounts) || {} });
+    const wChar = (w) => w === 'compliance' ? 'c' : w === 'substitution' ? 's' : w === 'evasion' ? 'e' : w === 'protest' ? 'p' : 'n';
+    for (let i = 0; i < n; i++) {
+      let pred = { stance: 'mixed', willComply: true, workaround: 'none' };
+      if (!ok) { errs++; }
+      else {
+        try {
+          const bf = __evalA(cr[i], c, vA);
+          const af = __evalB(cr[i], c, vB);
+          const o = __predict(cr[i], slim(bf), slim(af));
+          if (o && (o.stance === 'support' || o.stance === 'mixed' || o.stance === 'oppose')) {
+            pred = { stance: o.stance, willComply: typeof o.willComply === 'boolean' ? o.willComply : true, workaround: typeof o.workaround === 'string' ? o.workaround : 'none' };
+          } else { errs++; }
+        } catch { errs++; }
+      }
+      st[i] = pred.stance === 'support' ? 's' : pred.stance === 'oppose' ? 'o' : 'm';
+      cp[i] = pred.willComply ? '1' : '0';
+      wk[i] = wChar(pred.workaround);
+      counts[pred.stance]++;
+      if (!pred.willComply) counts.wontComply++;
+    }
+    return JSON.stringify({ stance: st.join(''), comply: cp.join(''), workaround: wk.join(''), counts, errs });
+  })()`);
 
   const execT0 = performance.now();
-  for (let i = 0; i < scenario.crowd.length; i++) {
-    const p = scenario.crowd[i];
-    const before = evA(p, ctx, a.versionId);
-    const after = evB(p, ctx, b.versionId);
-    const pred = predictor.predict(p, slimOutcome(before), slimOutcome(after));
-    stanceChars[i] = stanceLetter(pred.stance);
-    complyChars[i] = pred.willComply ? '1' : '0';
-    workChars[i] = workaroundLetter(pred.workaround);
-    counts[pred.stance]++;
-    if (!pred.willComply) counts.wontComply++;
-  }
+  const batchRes = JSON.parse(batchScript.runInContext(batchCtx, { timeout: 10000 }) as string) as {
+    stance: string;
+    comply: string;
+    workaround: string;
+    counts: { support: number; mixed: number; oppose: number; wontComply: number };
+    errs: number;
+  };
   const execMs = Math.max(1, Math.round(performance.now() - execT0));
 
   const elapsedMs = useMock ? Date.now() - t0 : stats.ms;
@@ -432,13 +472,13 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
     baseline: { stance: baseStance, correct: baselineCorrect },
     named,
     crowd: {
-      stance: stanceChars.join(''),
-      comply: complyChars.join(''),
-      workaround: workChars.join(''),
-      counts,
+      stance: batchRes.stance,
+      comply: batchRes.comply,
+      workaround: batchRes.workaround,
+      counts: batchRes.counts,
     },
     execMs,
-    runtimeErrors: predictor.getErrors(),
+    runtimeErrors: predictor.getErrors() + batchRes.errs,
     ms: elapsedMs,
     inputTokens: stats.inputTokens,
     outputTokens: stats.outputTokens,

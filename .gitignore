@@ -4,6 +4,7 @@ dist
 .env
 .env.*
 shots/
+demo/
 *.pdf
 data/policies/studio-samples/raw/
 data/usage.jsonl
