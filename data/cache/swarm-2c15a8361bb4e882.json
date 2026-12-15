@@ -1,0 +1,1331 @@
+{
+ "key": "2c15a8361bb4e882",
+ "reactions": {
+  "t109": {
+   "id": "t109",
+   "bubble": "Finally, zero tax on my salary!",
+   "stance": "support",
+   "quote": "Pehle mujhe ₹32,760 dena padta tha, ab rebate ke baad mera tax zero ho gaya hai. Teacher ki salary mein ye bahut badi rahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t110": {
+   "id": "t110",
+   "bubble": "Thoda kam hua, phir bhi tax",
+   "stance": "mixed",
+   "quote": "Tax ₹1,09,200 se ghat kar ₹81,900 ho gaya, ye theek hai. Par meri income ₹12 lakh se upar hai to rebate ka koi fayda nahi mila, dukaan ka kharcha waise hi bhaari hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t111": {
+   "id": "t111",
+   "bubble": "Ab tax zero, badi raahat",
+   "stance": "support",
+   "quote": "Pehle ₹26,000 tax banta tha, ab rebate se zero ho gaya. Ye paisa ghar ke kharche mein kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t112": {
+   "id": "t112",
+   "bubble": "Income tax zero, rent TDS baaki",
+   "stance": "mixed",
+   "quote": "My income tax goes from ₹46,800 to nil thanks to the rebate, which is a real relief. But I still have to deduct 2% TDS on my ₹66,000 rent, so that paperwork doesn't go away.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t077": {
+   "id": "t077",
+   "bubble": "Thoda relief, par tax still heavy",
+   "stance": "mixed",
+   "quote": "Tax about ₹1.5 lakh kam hua, that's something, but I still pay nearly ₹17.9 lakh. Rent pe 2% TDS wala kaam bhi mujhe karte rehna hai, woh nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t078": {
+   "id": "t078",
+   "bubble": "Zero tax! Finally some breathing room",
+   "stance": "support",
+   "quote": "Pehle mujhe lagbhag ₹60,000 tax dena padta tha, ab rebate se zero ho gaya. Honestly, ye mere liye bada relief hai, ghar ka budget thoda khulega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t079": {
+   "id": "t079",
+   "bubble": "Saving ₹1.2 lakh, still big bill",
+   "stance": "mixed",
+   "quote": "My tax drops by about ₹1.25 lakh, which is welcome, but I'm still paying ₹14.5 lakh with surcharge and cess. Good for the middle class, I just wish founders saw more relief.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t080": {
+   "id": "t080",
+   "bubble": "Mera toh pehle bhi zero tha",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi zero tha aur ab bhi zero hai, toh mujhe koi farak nahi pada. Rent aur mehngai jaisi hai waisi hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t013": {
+   "id": "t013",
+   "bubble": "Thoda relief mila, phir bhi tax",
+   "stance": "mixed",
+   "quote": "Tax 97,760 se 72,800 ho gaya, ye theek hai. But 12 lakh se thoda upar hoon, rebate poora nahi mila, bas marginal relief mein kaam chala.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t014": {
+   "id": "t014",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "oppose",
+   "quote": "Old regime mein hoon with my 80C, HRA and home loan, and the Budget changes nothing for me. Still paying Rs 4.52 lakh, so the relief headlines feel like they're meant for someone else.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t015": {
+   "id": "t015",
+   "bubble": "Pehle bhi zero, ab bhi zero",
+   "stance": "support",
+   "quote": "Mera tax pehle bhi zero tha aur ab bhi zero hai, so no change for me directly. Achha hai ki limit 12 lakh ho gayi, middle class ko fayda hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t016": {
+   "id": "t016",
+   "bubble": "Kuch raahat, phir bhi bhaari tax",
+   "stance": "mixed",
+   "quote": "Tax about Rs 5.12 lakh se Rs 3.98 lakh aa gaya, that's real relief. But at my income there's no rebate, so still a big bill every year.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t121": {
+   "id": "t121",
+   "bubble": "Thoda relief, par tax abhi bhi heavy",
+   "stance": "mixed",
+   "quote": "Slabs wide hone se tax Rs 9.58 lakh se ghat kar Rs 8.44 lakh ho gaya, that's about Rs 1.14 lakh saved, which I'll take. But at my income the rebate doesn't touch me, and I'm still paying a lot.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t122": {
+   "id": "t122",
+   "bubble": "Mere liye toh kuch nahi badla",
+   "stance": "oppose",
+   "quote": "I'm in the old regime with my 80C and 80D, and my tax stays at Rs 6.97 lakh exactly as before. All the Budget cheer is for the new regime, and I get nothing from it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t123": {
+   "id": "t123",
+   "bubble": "Old regime mein, koi farak nahi",
+   "stance": "mixed",
+   "quote": "My tax is the same Rs 65,000 under the old regime with my 80C, 80D and HRA claims. I keep hearing about the Rs 12 lakh rebate, so I'll sit down and work out whether the new regime would be better for me, but nothing changes for me by default.",
+   "willComply": true,
+   "workaround": "Compare her old-regime tax against the new regime's slabs and rebate before choosing a regime for next year.",
+   "workaroundType": "compliance"
+  },
+  "t124": {
+   "id": "t124",
+   "bubble": "Slabs se bachat, surcharge phir bhi",
+   "stance": "mixed",
+   "quote": "Wider slabs bring my tax down from about Rs 41.97 lakh to Rs 40.65 lakh, so that's a saving of roughly Rs 1.3 lakh. But with the 15% surcharge on top, it still hurts a lot.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t085": {
+   "id": "t085",
+   "bubble": "Pehle bhi zero tax, ab bhi",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi zero tha aur ab bhi zero hi hai, toh mere liye koi farak nahi padta. Bas achha hai ki limit badh gayi, aage salary badhegi toh tension nahi hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t086": {
+   "id": "t086",
+   "bubble": "Thoda relief mila, achha hai",
+   "stance": "support",
+   "quote": "My tax comes down to about Rs 1.37 lakh with the new slabs, which is a decent saving of around Rs 11,000 on what I would have paid. Not dramatic, but I will take it and keep my advance tax instalments in order.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t087": {
+   "id": "t087",
+   "bubble": "Relief hai, par bill still bhaari",
+   "stance": "mixed",
+   "quote": "I save roughly Rs 1.4 lakh compared to before, which is welcome, but I still pay nearly Rs 17 lakh including surcharge and cess. At my income the wider slabs barely dent the bill.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t088": {
+   "id": "t088",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I am on the old regime with my 80C, 80D and HRA claims, so my tax stays exactly the same. The budget gains are all on the new-regime side, so I will just keep my investment proofs ready.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t089": {
+   "id": "t089",
+   "bubble": "Old regime mein hi tikna padega",
+   "stance": "mixed",
+   "quote": "My tax is unchanged because I'm in the old regime, with the Rs 3.5 lakh in deductions still counting. The new slabs and rebate don't change anything for me, and I'll still deduct 2% TDS on the Rs 56,000 rent I pay.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t090": {
+   "id": "t090",
+   "bubble": "Mere liye toh kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Budget mein badi baatein hui, but my old-regime tax is the same Rs 2.2 lakh or so as before. The bank is deducting TDS on my Rs 1.5 lakh interest, which is above the senior citizen threshold, so I'll keep claiming it in my return.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t091": {
+   "id": "t091",
+   "bubble": "Pehle bhi zero tha, ab bhi",
+   "stance": "support",
+   "quote": "Mera tax pehle bhi zero tha aur ab bhi zero hai, bas limit badh gayi hai to tension kam hai. Kamai badhi to bhi 12 lakh tak chinta nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t092": {
+   "id": "t092",
+   "bubble": "Thoda tax kam hua, theek hai",
+   "stance": "support",
+   "quote": "The wider slabs bring my tax down to about Rs 1.29 lakh from Rs 1.83 lakh, which is a real relief for a government salary. I'm above Rs 12 lakh so no rebate, but I'll take it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t133": {
+   "id": "t133",
+   "bubble": "TDS on my FD interest, again",
+   "stance": "mixed",
+   "quote": "My tax is still Rs 38,480 under the old regime, nothing has changed for me, but now the bank will deduct TDS on my Rs 2.7 lakh interest. I'll keep my 80C and 80D papers ready and see what comes back at filing time.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t134": {
+   "id": "t134",
+   "bubble": "Some relief, but still heavy",
+   "stance": "support",
+   "quote": "The new slabs bring my tax down by roughly Rs 1.26 lakh, which is welcome, but at my income the surcharge and cess still take a big chunk. The rebate and wider slabs mostly help people lower down.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t135": {
+   "id": "t135",
+   "bubble": "Budget ne pensioners ko kuch nahi diya",
+   "stance": "oppose",
+   "quote": "I'm in the old regime, so my tax stays Rs 2.11 lakh and the new slabs do nothing for me. Bank will deduct TDS on my Rs 1.4 lakh interest, so I'll claim it back in my return.",
+   "willComply": true,
+   "workaround": "Keep Form 16A and bank TDS certificates ready and claim credit for the TDS when filing the return.",
+   "workaroundType": "compliance"
+  },
+  "t136": {
+   "id": "t136",
+   "bubble": "Tax toh pehle bhi zero tha",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi zero tha aur ab bhi zero hai, toh mujhe koi farak nahi dikhta. Bas bank interest pe TDS nahi kat raha, wahi theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t081": {
+   "id": "t081",
+   "bubble": "Mera toh tax zero hi hai",
+   "stance": "mixed",
+   "quote": "Bhai, meri income pe pehle bhi tax nahi tha, ab bhi nahi hai, toh mujhe kuch farak nahi padta. Budget ki badi baatein mere liye nahi hain, main bas 80C aur health insurance wali saving chalu rakhunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t082": {
+   "id": "t082",
+   "bubble": "Thoda relief, but still heavy",
+   "stance": "support",
+   "quote": "The new slabs bring my tax down from about 2.1 lakh to roughly 1.47 lakh, which is a genuine relief. Still, at my income level there is no rebate, so I'll keep filing in the new regime as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t083": {
+   "id": "t083",
+   "bubble": "Humein toh tax lagta hi nahi",
+   "stance": "mixed",
+   "quote": "Hamari kamai pe pehle bhi koi tax nahi tha, ab bhi nahi hai, toh hum kya kahein. Kheti aur dukaan ka hisaab waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t084": {
+   "id": "t084",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm in the old regime with HRA and 80C, and my tax is the same Rs 39,000 as before, so this budget does nothing for me. The new regime's wider slabs are tempting, but I'll keep my deductions and stay where I am.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t117": {
+   "id": "t117",
+   "bubble": "Finally, zero tax this year!",
+   "stance": "support",
+   "quote": "Pehle ₹83,200 tax jaata tha, ab rebate se bilkul zero ho gaya. Itna bada relief mujhe expect nahi tha, family ke saath thoda bachat plan karunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t118": {
+   "id": "t118",
+   "bubble": "Mujhe toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi zero tha, ab bhi zero hai, toh khaas fark nahi pada. Khet aur dukaan ka kaam waise hi chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t119": {
+   "id": "t119",
+   "bubble": "Tax pehle bhi nil, theek hai",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi rebate se zero tha aur ab bhi zero hai, toh meri jeb mein koi change nahi. Bade salary waalon ko zyada fayda hoga, humein bas itna sukoon hai ki koi naya bojh nahi aaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t120": {
+   "id": "t120",
+   "bubble": "Naya regime mujhe kuch nahi diya",
+   "stance": "oppose",
+   "quote": "I'm still paying about ₹1.34 lakh under the old regime, and this Budget did nothing for people like me who use 80C, 80D and home-loan deductions. Dekhna padega whether switching to the new regime makes sense now, but for now I'll file as before.",
+   "willComply": true,
+   "workaround": "Sit with her CA to compare old versus new regime tax before filing, and stay old regime if the deductions still win.",
+   "workaroundType": "compliance"
+  },
+  "t105": {
+   "id": "t105",
+   "bubble": "Pehle bhi zero tha, theek hai",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi zero tha aur ab bhi zero hai, toh mere liye kuch badla nahi. Bas achha hai ki limit badhi, par meri salary mein isse koi farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t106": {
+   "id": "t106",
+   "bubble": "Thoda bacha, chalo achha hai",
+   "stance": "support",
+   "quote": "Tax ₹97,760 se ₹72,800 ho gaya, that's roughly ₹25,000 saved, which I'll happily take. I'm just above the ₹12 lakh mark, so marginal relief is doing the work for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t107": {
+   "id": "t107",
+   "bubble": "Ab tax zero, badi raahat",
+   "stance": "support",
+   "quote": "Pehle mujhe ₹32,000 se upar tax dena padta tha, ab pension pe zero ho gaya, bahut badi raahat hai. Bas FD interest pe TDS kat raha hai, toh uska hisaab dekhna padega.",
+   "willComply": true,
+   "workaround": "Will file the return and claim back the TDS deducted on his ₹1.6 lakh FD interest, since his final tax is nil.",
+   "workaroundType": "compliance"
+  },
+  "t108": {
+   "id": "t108",
+   "bubble": "Tax kam hua, TDS ka dhyan",
+   "stance": "support",
+   "quote": "My tax comes down from about ₹91,500 to ₹41,600, which is a decent relief at my age. Since I'm just over ₹12 lakh, I wish the limit were a bit higher, but I'll take it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t101": {
+   "id": "t101",
+   "bubble": "Ab tax zero, badi rahat mili",
+   "stance": "support",
+   "quote": "Pehle ₹23,920 tax lagta tha, ab rebate ki wajah se ek paisa nahi dena. Ye bachat ghar ke kharche aur bachchon ki fees mein kaam aayegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t102": {
+   "id": "t102",
+   "bubble": "Chalo, tax ka bojh hat gaya",
+   "stance": "support",
+   "quote": "Meri income ₹7.8 lakh taxable thi aur pehle ₹29,120 dena padta tha, ab rebate se zero ho gaya. Bank ka interest bhi limit ke andar hai, to TDS ka jhanjhat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t103": {
+   "id": "t103",
+   "bubble": "Thoda kam hua, par bojh bada",
+   "stance": "mixed",
+   "quote": "Tax ₹8.25 lakh se ghat kar ₹7.11 lakh hua, ye theek hai, par business income pe abhi bhi bhaari tax hai. Rent pe 2% TDS kaatna aur jama karna bhi mere zimme hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t104": {
+   "id": "t104",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm on the old regime with my HRA and 80C claims, so the new slabs and rebate don't touch me at all. Same ₹4.3 lakh tax as before, though I'll recheck whether switching regimes makes sense.",
+   "willComply": true,
+   "workaround": "Recalculate tax under both regimes with his deductions before the next filing and switch only if the new regime comes out cheaper.",
+   "workaroundType": "compliance"
+  },
+  "t129": {
+   "id": "t129",
+   "bubble": "Thoda relief, but still heavy",
+   "stance": "mixed",
+   "quote": "My tax comes down from about 4.67 lakh to 3.53 lakh, which is a real saving, I won't pretend otherwise. But at my income there's no rebate, so I'm still paying a big chunk every year.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t130": {
+   "id": "t130",
+   "bubble": "Pehle bhi zero, ab bhi zero",
+   "stance": "support",
+   "quote": "Mera tax pehle bhi nil tha aur ab bhi nil hai, toh mujhe koi farak nahi pada. Achha hai ki limit 12 lakh tak chali gayi, baaki logon ko fayda hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t131": {
+   "id": "t131",
+   "bubble": "Good cut, saves around 24k",
+   "stance": "support",
+   "quote": "My liability drops from roughly 2.89 lakh to 2.0 lakh, so I'm clearly better off. I'll just adjust my advance tax instalments accordingly.",
+   "willComply": true,
+   "workaround": "Recompute and lower my quarterly advance tax instalments to match the new slabs.",
+   "workaroundType": "compliance"
+  },
+  "t132": {
+   "id": "t132",
+   "bubble": "Saving something, still taxed heavily",
+   "stance": "mixed",
+   "quote": "I save about 1.3 lakh, but at this income I'm still paying nearly 18.6 lakh with the surcharge and cess. The relief is mostly aimed at the middle bracket, not at me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t113": {
+   "id": "t113",
+   "bubble": "Finally, zero tax! Big relief.",
+   "stance": "support",
+   "quote": "Pehle mujhe lagbhag 55,000 tax dena padta tha, ab ek paisa nahi lagega — that's a real relief for a junior engineer like me. Now I can finally put that money into my savings.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t114": {
+   "id": "t114",
+   "bubble": "Some relief, still a huge bill.",
+   "stance": "mixed",
+   "quote": "My tax comes down by about 1.7 lakh, which is welcome, but I'm still paying over 20 lakh on my income. The relief is nice, but it doesn't change much for founders like us.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t115": {
+   "id": "t115",
+   "bubble": "Pehle bhi zero tha, theek hai.",
+   "stance": "support",
+   "quote": "Mera tax pehle bhi zero tha aur ab bhi zero hai, so mujhe koi farak nahi pada. Good that the limit went up for others, though.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t116": {
+   "id": "t116",
+   "bubble": "Thoda kam hua, phir bhi bhaari.",
+   "stance": "mixed",
+   "quote": "My tax drops by roughly 27,000, which helps, but I still pay about 80,000 a year. Rent pe bhi paisa jaata hai, so the cut feels modest.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t033": {
+   "id": "t033",
+   "bubble": "Zero tax! Finally, some relief",
+   "stance": "support",
+   "quote": "Pehle almost 79,000 jaata tha tax mein, ab income ₹12 lakh se thoda neeche hai toh zero. Honestly, that rebate is a big relief for a salaried guy like me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t034": {
+   "id": "t034",
+   "bubble": "Some relief, still paying heavily",
+   "stance": "mixed",
+   "quote": "My tax drops by around ₹1.7 lakh, which is nice, but I'm still paying over ₹20 lakh. The rebate is for the middle class, not for founders like us.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t035": {
+   "id": "t035",
+   "bubble": "Mera tax toh waise bhi zero",
+   "stance": "mixed",
+   "quote": "Mere liye kuch nahi badla, tax pehle bhi zero tha. Haan, rent pe TDS ka jhanjhat abhi bhi hai, 2% kaatna padta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "compliance"
+  },
+  "t036": {
+   "id": "t036",
+   "bubble": "Thoda saving, but still heavy",
+   "stance": "mixed",
+   "quote": "Around ₹14,000 less tax is welcome, no complaints. But at my income there's no rebate, so I still pay ₹1.68 lakh.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t037": {
+   "id": "t037",
+   "bubble": "Old regime mein kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm in the old regime, so my tax stays the same ₹70,200. All the benefit went to the new regime people; I'll keep my 80C, 80D and HRA claims.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t038": {
+   "id": "t038",
+   "bubble": "Mera toh pehle bhi zero tha",
+   "stance": "mixed",
+   "quote": "Mera tax toh pehle bhi nahi lagta tha, toh farak nahi padta. Rent pe TDS ka hisaab alag se dekhna padta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "compliance"
+  },
+  "t039": {
+   "id": "t039",
+   "bubble": "Ab bilkul tension nahi, zero tax",
+   "stance": "support",
+   "quote": "Pehle bhi rebate mil jaata tha, ab ₹12 lakh tak ka cushion hai toh aur befikar hoon. Teacher ki salary mein yeh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t040": {
+   "id": "t040",
+   "bubble": "₹71,500 bacha, dukaan ke liye achha",
+   "stance": "support",
+   "quote": "Pehle ₹71,500 tax dena padta tha, ab zero. Dukaan ka stock bharne mein yeh paisa kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t125": {
+   "id": "t125",
+   "bubble": "Bank TDS ab mere interest pe",
+   "stance": "mixed",
+   "quote": "My pension tax stays the same under the old regime, but now the bank will deduct TDS on my Rs 2.3 lakh interest since it crosses the Rs 1 lakh limit. I'll just file my return and claim whatever is adjustable.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t126": {
+   "id": "t126",
+   "bubble": "Tax zero hi tha, zero hi hai",
+   "stance": "support",
+   "quote": "Bhai, mera tax pehle bhi zero tha aur ab bhi zero hai, kuch farak nahi padta. Bas kamai thodi aur badhe to achha ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t127": {
+   "id": "t127",
+   "bubble": "Old regime waale ko kuch nahi",
+   "stance": "oppose",
+   "quote": "All the relief this year is for the new regime, and I'm in the old regime with my 80C and HRA, so my tax of about Rs 3.6 lakh stays exactly where it was. I'll keep my numbers as they are and not rush to switch.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t128": {
+   "id": "t128",
+   "bubble": "Mera tax pehle bhi nil tha",
+   "stance": "mixed",
+   "quote": "Mera tax toh pehle bhi nil tha, ab bhi nil hai, toh mujhe isse kuch lena-dena nahi. Khet aur dukaan chalti rahe, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t025": {
+   "id": "t025",
+   "bubble": "Already zero tax, nothing changes",
+   "stance": "mixed",
+   "quote": "My tax was zero before and it is zero now, so honestly nothing changes for me. Good for others, but my salary is the same only.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t026": {
+   "id": "t026",
+   "bubble": "Finally, zero tax on 12 lakh!",
+   "stance": "support",
+   "quote": "Earlier I was paying around 83,000 with cess, now it is zero on my 12 lakh income. That is a real relief, I can put more into my savings and SIP.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t027": {
+   "id": "t027",
+   "bubble": "Tax free, but bank TDS irritates",
+   "stance": "mixed",
+   "quote": "My income tax is nil under the new rebate, that is good. But the bank will still cut TDS on my 1.2 lakh FD interest, so I will have to claim it back when I file.",
+   "willComply": true,
+   "workaround": "Submit Form 15H to the bank so TDS is not deducted, and file the return to claim any refund.",
+   "workaroundType": "compliance"
+  },
+  "t028": {
+   "id": "t028",
+   "bubble": "Nothing for old regime folks",
+   "stance": "oppose",
+   "quote": "I am in the old regime, so this Budget gives me nothing, still paying about 47,000. They talk of relief but my slabs did not move at all.",
+   "willComply": true,
+   "workaround": "Check with my CA whether switching to the new regime would be cheaper for my income, and submit Form 15H for the FD interest TDS.",
+   "workaroundType": "compliance"
+  },
+  "t029": {
+   "id": "t029",
+   "bubble": "Teacher's salary, now zero tax",
+   "stance": "support",
+   "quote": "I was paying about 31,000 and now nothing on my 8 lakh salary. Madam at home is very happy, we can fix the house roof now.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t030": {
+   "id": "t030",
+   "bubble": "Dukaan ke liye badi rahat",
+   "stance": "support",
+   "quote": "Pehle 31,000 ke around tax tha, ab zero ho gaya. Shop mein stock aur badhaunga, thoda saans milegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t031": {
+   "id": "t031",
+   "bubble": "Zero tax, supervisor ko raahat",
+   "stance": "support",
+   "quote": "Pehle 28,000 se zyada tax kat raha tha, ab kuch nahi dena. Ghar ke kharche mein kaafi madad hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t032": {
+   "id": "t032",
+   "bubble": "42,000 saved, very happy",
+   "stance": "support",
+   "quote": "I used to pay about 42,000 and now it is nil, that is a big saving for a clerk like me. I will use it for my daughter's college fees.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t053": {
+   "id": "t053",
+   "bubble": "Old regime, same tax, TDS continues",
+   "stance": "mixed",
+   "quote": "My tax is still around Rs 39,520 and nothing has changed for old-regime people like me. The bank will keep cutting TDS on my FD interest, so I will just claim it back when I file.",
+   "willComply": true,
+   "workaround": "File the return and claim refund of excess TDS on FD interest",
+   "workaroundType": "compliance"
+  },
+  "t054": {
+   "id": "t054",
+   "bubble": "Good relief, but still paying lakhs",
+   "stance": "support",
+   "quote": "The wider slabs bring my tax down to about Rs 3.09 lakh from Rs 4.23 lakh, which definitely helps. Still, at my income the 30% slab hits hard, so I will keep looking at what else I can plan.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t055": {
+   "id": "t055",
+   "bubble": "Budget ne humein kuch nahi diya",
+   "stance": "oppose",
+   "quote": "Mera old regime ka tax wahi Rs 92,560 hai, kuch bhi change nahi hua. Upar se bank FD pe TDS kat raha hai aur rent pe bhi 2% kaatna padta hai, paperwork wahi ka wahi.",
+   "willComply": true,
+   "workaround": "Keep filing 15G/15H-type declarations where eligible and claim TDS credit while filing return",
+   "workaroundType": "compliance"
+  },
+  "t056": {
+   "id": "t056",
+   "bubble": "Pehle bhi zero tha, ab bhi",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi zero tha aur ab bhi zero hai, to mujhe koi fark nahi pada. Bas rent pe TDS wala jhanjhat wahi hai, jo mujhe dekhna padta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t057": {
+   "id": "t057",
+   "bubble": "Zero tax tha, ab aur bada cushion",
+   "stance": "support",
+   "quote": "My tax was nil before and it's nil now, but the rebate going up to 12 lakh gives me a lot more room for any raise. Good for people like me on a bank salary.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t058": {
+   "id": "t058",
+   "bubble": "Old regime waalon ke liye kuch nahi",
+   "stance": "oppose",
+   "quote": "Mera tax Rs 1.40 lakh hi hai, jo pehle tha. Sab relief new regime walon ko mila hai, hum 80C aur home loan wale ko kuch nahi.",
+   "willComply": true,
+   "workaround": "Work out whether switching to the new regime would now be cheaper than keeping the 80C and home-loan deductions",
+   "workaroundType": "compliance"
+  },
+  "t059": {
+   "id": "t059",
+   "bubble": "Thoda relief, rent TDS ka kaam wahi",
+   "stance": "support",
+   "quote": "My tax drops to about Rs 3.37 lakh from Rs 4.51 lakh, so that's a decent saving. I still have to deduct TDS on the Rs 68,000 rent, no change there.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t060": {
+   "id": "t060",
+   "bubble": "Ab mera tax seedha zero ho gaya",
+   "stance": "support",
+   "quote": "Pehle mujhe lagbhag Rs 20,800 dena tha, ab rebate se zero ho gaya. Nurse ki salary mein ye bahut badi rahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t017": {
+   "id": "t017",
+   "bubble": "Pension pe tax zero, thank God",
+   "stance": "support",
+   "quote": "My pension used to attract about Rs 32,760 in tax, and now it comes to nothing. Still, the bank will keep deducting TDS on my Rs 2 lakh interest, so I will have to file a return to claim it back.",
+   "willComply": true,
+   "workaround": "File the return and claim a refund of the TDS the bank deducts on her FD interest.",
+   "workaroundType": "compliance"
+  },
+  "t018": {
+   "id": "t018",
+   "bubble": "Already zero tax, only TDS hassle",
+   "stance": "mixed",
+   "quote": "My tax was nil before and it is nil now, so the slabs change nothing for me. What does bother me is that the bank will now cut TDS on my Rs 2.8 lakh interest, and I still have to deduct 2% on the Rs 59,000 rent I pay.",
+   "willComply": true,
+   "workaround": "Keep deducting the 2% TDS on rent and file the return to get the interest TDS refunded.",
+   "workaroundType": "compliance"
+  },
+  "t019": {
+   "id": "t019",
+   "bubble": "Some relief, but still heavy",
+   "stance": "mixed",
+   "quote": "I save around Rs 59,000 a year at my level, which is welcome, but I still pay over Rs 7 lakh in tax. The real relief went to people below Rs 12 lakh, not to us.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t020": {
+   "id": "t020",
+   "bubble": "Thoda relief, TDS phir bhi kategi",
+   "stance": "mixed",
+   "quote": "My tax falls by about Rs 31,000 to Rs 94,380, which is good, but I am above Rs 12 lakh so I get no rebate. The bank will still cut TDS on my Rs 2.7 lakh interest, and I will have to sort that out at filing time.",
+   "willComply": true,
+   "workaround": "Claim credit for the bank's TDS when filing the return.",
+   "workaroundType": "compliance"
+  },
+  "t021": {
+   "id": "t021",
+   "bubble": "Old regime mein pehle se zero",
+   "stance": "mixed",
+   "quote": "My tax was already zero in the old regime thanks to 80C, HRA and the home loan, so nothing changes for me. The new regime's higher limit is tempting, but I will not switch since I would lose my deductions.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t022": {
+   "id": "t022",
+   "bubble": "Bank clerk ko bhi zero tax!",
+   "stance": "support",
+   "quote": "Pehle mujhe lagbhag Rs 51,000 tax dena padta tha, ab zero hai kyunki income 12 lakh ke andar hai. Bachat se ghar ka kharcha thoda aaram se chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t023": {
+   "id": "t023",
+   "bubble": "Thoda kam tax, phir bhi bhari",
+   "stance": "mixed",
+   "quote": "Tax Rs 8.44 lakh se ghat kar Rs 7.30 lakh hua, to thoda fayda hai. Par business income pe 37 lakh ka bojh abhi bhi bahut hai, rebate to humein milta hi nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t024": {
+   "id": "t024",
+   "bubble": "Thoda bachat, par rebate nahi",
+   "stance": "mixed",
+   "quote": "My tax drops from about Rs 1.42 lakh to Rs 1.07 lakh, which helps. But at Rs 14.85 lakh taxable I miss the rebate completely, so the big benefit is for those under 12 lakh.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t093": {
+   "id": "t093",
+   "bubble": "Old regime mein koi farak nahi",
+   "stance": "mixed",
+   "quote": "Mere liye toh kuch nahi badla, old regime mein hi hoon aur Rs 10 lakh se upar ka tax abhi bhi lag raha hai. Budget ki khushkhabri dusron ke liye thi, apna hisaab wahi purana hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t094": {
+   "id": "t094",
+   "bubble": "Thoda tax bacha, chalo theek hai",
+   "stance": "support",
+   "quote": "The wider slabs bring my tax down by a few thousand rupees, which is welcome. But I still pay tax at 12 lakh plus, so it's not a big relief for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t095": {
+   "id": "t095",
+   "bubble": "Ab zero tax, bahut badhiya!",
+   "stance": "support",
+   "quote": "Meri income ab 12 lakh ke neeche hai toh rebate se tax zero ho gaya, bahut rahat mili. Kiraya dene pe TDS kaatna padta hai wo toh karna hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t096": {
+   "id": "t096",
+   "bubble": "Slabs better, par rent TDS wahi",
+   "stance": "support",
+   "quote": "The revised slabs cut my tax meaningfully, so I'm happy with that. I'll keep deducting 2% TDS on the Rs 60,000 office rent and file the returns on time.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t097": {
+   "id": "t097",
+   "bubble": "Pehle bhi zero, ab bhi zero",
+   "stance": "support",
+   "quote": "Mera tax pehle bhi nahi tha aur ab bhi nahi hai, toh mujhe koi dikkat nahi. Bank interest 1 lakh se neeche hai toh TDS bhi nahi kat raha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t098": {
+   "id": "t098",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm in the old regime, so the budget changes mostly pass me by. My FD interest is above the Rs 1 lakh limit, so the bank will keep cutting TDS, and I'll claim it back in my return.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t099": {
+   "id": "t099",
+   "bubble": "Thoda bachat, par bhaari tax abhi bhi",
+   "stance": "mixed",
+   "quote": "I save around Rs 10,000 under the new slabs, which is fine, but I still pay a heavy tax on this income. The real relief went to people below 12 lakh.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t100": {
+   "id": "t100",
+   "bubble": "Ab tax nahi, badi rahat mili",
+   "stance": "support",
+   "quote": "Pension pe ab koi tax nahi dena padega, kyunki income 12 lakh ke andar hai. Bank interest pe TDS kat raha hai toh return mein refund claim kar lungi.",
+   "willComply": true,
+   "workaround": "File the income-tax return and claim a refund of the TDS deducted on bank interest.",
+   "workaroundType": "compliance"
+  },
+  "t061": {
+   "id": "t061",
+   "bubble": "Thoda relief mila, bas itna hi",
+   "stance": "mixed",
+   "quote": "Tax thoda kam hua, around Rs 62,000 saal ka bachega, but at 17 lakh I'm still paying Rs 1.45 lakh. Rebate ka koi fayda mujhe nahi mila.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t062": {
+   "id": "t062",
+   "bubble": "Mujhe toh pehle bhi zero tha",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi nil tha aur ab bhi nil hai, toh mujhe koi farak nahi pada. Bank interest Rs 70,000 hai aur TDS ki limit ab 1 lakh hai, to wahan koi katauti nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t063": {
+   "id": "t063",
+   "bubble": "Ab tax zero, badi rahat mili",
+   "stance": "support",
+   "quote": "Pehle mujhe lagbhag Rs 76,000 tax dena padta tha, ab rebate se zero ho gaya. Bank FD interest pe TDS toh kat hi raha hai, uska return mein adjust karunga.",
+   "willComply": true,
+   "workaround": "File the return and claim credit for the TDS deducted on FD interest",
+   "workaroundType": "compliance"
+  },
+  "t064": {
+   "id": "t064",
+   "bubble": "Thodi bachat, par bhaari tax phir bhi",
+   "stance": "mixed",
+   "quote": "Roughly Rs 1 lakh ka saving hua hai, which is welcome, but I'm still paying over Rs 10 lakh in tax. The relief is mostly for the middle class, not for people at my level.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t065": {
+   "id": "t065",
+   "bubble": "Waah, ab dukaan pe tax nahi",
+   "stance": "support",
+   "quote": "Pehle Rs 34,000 ke around tax lagta tha, ab rebate ke baad zero. Ye paisa dukaan ke stock mein laga dunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t066": {
+   "id": "t066",
+   "bubble": "Tax zero, ghar ka budget sudhra",
+   "stance": "support",
+   "quote": "Pehle Rs 39,000 dena padta tha, ab kuch nahi. Ye paisa bachchon ki fees mein kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t067": {
+   "id": "t067",
+   "bubble": "Mera toh pehle bhi zero tha",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi rebate se zero tha, ab bhi zero hai, toh mujhe seedha koi fayda nahi. Achha hai ki limit badhi, par mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t068": {
+   "id": "t068",
+   "bubble": "Old regime walon ko kuch nahi mila",
+   "stance": "oppose",
+   "quote": "Mera tax wahi Rs 7 lakh ke upar hai, kuch nahi badla. Ye budget naye regime walon ke liye hai, mujhe toh dobara hisaab lagana padega ki new regime mein jaana sahi hai ya nahi.",
+   "willComply": true,
+   "workaround": "Recompute tax under both regimes with a CA before choosing for the next year",
+   "workaroundType": "compliance"
+  },
+  "t041": {
+   "id": "t041",
+   "bubble": "Thoda relief, still heavy tax",
+   "stance": "mixed",
+   "quote": "Tax goes from about 6.54 lakh to 5.40 lakh, so it's a decent saving, but at 31 lakh income I'm still paying a big chunk. And I still have to deduct 2% TDS on the 69,000 rent every month.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t042": {
+   "id": "t042",
+   "bubble": "Saving helps, tax still huge",
+   "stance": "mixed",
+   "quote": "I save around 1.2 lakh on a 15 lakh bill, which is fine, but the 10% surcharge still bites at my income. No real planning trick in the new regime, so I just pay.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t043": {
+   "id": "t043",
+   "bubble": "Zero tax! Finally, bahut badhiya",
+   "stance": "support",
+   "quote": "My 37,000 tax is now zero because of the 12 lakh rebate. Ye toh seedha mere paise bachte hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t044": {
+   "id": "t044",
+   "bubble": "Some relief, surcharge still stings",
+   "stance": "mixed",
+   "quote": "About 1.1 lakh less tax is welcome, but at 57 lakh the rebate does nothing for me. The surcharge is still there and it hurts.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t045": {
+   "id": "t045",
+   "bubble": "Pension pe ab koi tax nahi",
+   "stance": "support",
+   "quote": "Meri pension pe ab tax zero ho gaya, pehle 63,700 dena padta tha. Bank interest pe bhi TDS nahi katega, ye achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t046": {
+   "id": "t046",
+   "bubble": "Mujhe toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Meri kamai pe pehle bhi tax nahi tha, ab bhi nahi hai. Mere liye kuch badla nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t047": {
+   "id": "t047",
+   "bubble": "Old regime, same tax as before",
+   "stance": "mixed",
+   "quote": "I'm in the old regime with 80C and 80D, and my tax stays at 3.59 lakh. The new slabs don't help me, so no change.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t048": {
+   "id": "t048",
+   "bubble": "Humein kuch nahi lagta, same hai",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi zero tha, ab bhi zero. Khet aur dukaan ka kaam waisa hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t049": {
+   "id": "t049",
+   "bubble": "Thoda bacha, lekin tax lagta hai",
+   "stance": "mixed",
+   "quote": "My tax drops from about 1.37 lakh to 1.03 lakh, which is nice. But I'm above 12 lakh so the rebate doesn't touch me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t050": {
+   "id": "t050",
+   "bubble": "Tax zero, bahut badi rahat",
+   "stance": "support",
+   "quote": "Mera 24,000 ka tax ab zero ho gaya, nurse ki salary mein ye badi baat hai. Ghar ka kharcha thoda aasaan hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t051": {
+   "id": "t051",
+   "bubble": "Old regime, nothing changes for me",
+   "stance": "mixed",
+   "quote": "I stay on the old regime for my 80C, 80D and home loan interest, so my 1.95 lakh tax is unchanged. Maybe I should recompute, but the new regime still doesn't beat my deductions.",
+   "willComply": true,
+   "workaround": "Recompute tax under both regimes to check whether switching to new would save anything.",
+   "workaroundType": "compliance"
+  },
+  "t052": {
+   "id": "t052",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm on the old regime and my 17.5 lakh tax stays exactly the same. The new slabs mean nothing at my income.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t001": {
+   "id": "t001",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Bhai, meri kamai pehle bhi tax ke niche thi aur ab bhi hai, toh mujhe koi fark nahi pada. Bas petrol aur EMI ka kharcha kam ho jaye toh kuch baat bane.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t002": {
+   "id": "t002",
+   "bubble": "Thoda relief, par bahut nahi",
+   "stance": "mixed",
+   "quote": "My tax drops by about ₹26,000, which is welcome, but at ₹13.75 lakh I'm still paying ₹78,780 with no rebate. The big relief went to people under 12 lakh.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t003": {
+   "id": "t003",
+   "bubble": "Humein toh pehle bhi zero tha",
+   "stance": "mixed",
+   "quote": "Mera tax pehle bhi nil tha, toh is badlav se mujhe kuch nahi mila. Khet aur dukaan ka kharcha hi badi chinta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t004": {
+   "id": "t004",
+   "bubble": "Ab tax zero, badi rahat!",
+   "stance": "support",
+   "quote": "Pehle mujhe ₹32,760 dena padta tha, ab rebate se mera tax zero ho gaya. Teacher ki salary mein yeh bahut badi rahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t005": {
+   "id": "t005",
+   "bubble": "Tax zero tha, zero hi hai",
+   "stance": "support",
+   "quote": "My tax was already nil through the rebate, so nothing changes in my pocket, though the wider slabs are reassuring. I'll keep deducting 2% TDS on the ₹70,000 rent as before.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t006": {
+   "id": "t006",
+   "bubble": "Old regime waalon ko kuch nahi",
+   "stance": "oppose",
+   "quote": "I'm in the old regime and pay ₹11.1 lakh exactly as before, so this Budget gave me nothing. The relief is all on the new-regime side.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t007": {
+   "id": "t007",
+   "bubble": "Kuch bachat, par tax bhaari",
+   "stance": "mixed",
+   "quote": "I save roughly ₹97,000 under the new slabs, which helps, but I still pay about ₹10.5 lakh. At my income the 30% bracket is what really bites.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t008": {
+   "id": "t008",
+   "bubble": "Wah, ab zero tax! Mast",
+   "stance": "support",
+   "quote": "Last year I'd have paid about ₹56,680; now the rebate takes my tax to zero. That money goes straight into my SIP.",
+   "willComply": true,
+   "workaround": "Redirect the roughly ₹56,000 saved into a monthly SIP",
+   "workaroundType": "substitution"
+  },
+  "t009": {
+   "id": "t009",
+   "bubble": "Thoda kam, par abhi bhi bhaari",
+   "stance": "mixed",
+   "quote": "I save about ₹10,000 a month in tax compared to before, but I still pay ₹6.55 lakh. It's relief, not a game-changer, for someone at my level.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t010": {
+   "id": "t010",
+   "bubble": "Mere liye toh kuch nahi badla",
+   "stance": "oppose",
+   "quote": "Main old regime mein hoon, toh mera ₹92,560 ka tax jyon ka tyon hai. Upar se ₹3 lakh ke interest par bank TDS bhi kaat leta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t011": {
+   "id": "t011",
+   "bubble": "Zero tha, zero hi rahega",
+   "stance": "mixed",
+   "quote": "Bhai mera tax pehle bhi nahi lagta tha, ab bhi nahi lagta. Bas kamai badhe toh baat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t012": {
+   "id": "t012",
+   "bubble": "Achha hua, ab tax nahi lagega",
+   "stance": "support",
+   "quote": "Pehle mujhe ₹52,780 dena padta tha, ab rebate ki wajah se zero. Government job mein yeh bachat family ke kaam aayegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t069": {
+   "id": "t069",
+   "bubble": "Thoda relief, but still huge tax",
+   "stance": "mixed",
+   "quote": "My tax drops by about ₹1.1 lakh, fine, but I still pay roughly ₹35 lakh and the 12 lakh rebate does nothing for founders like me. I'll keep running payroll and advance tax through my CA as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t070": {
+   "id": "t070",
+   "bubble": "Zero tax before, zero tax now",
+   "stance": "support",
+   "quote": "Mere liye toh kuch badla nahi, tax pehle bhi zero tha aur ab bhi zero hai. Good that the limit is higher, but I'll just file my return normally.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t071": {
+   "id": "t071",
+   "bubble": "Saved some money, not bad",
+   "stance": "support",
+   "quote": "The new slabs bring my tax down by around ₹10,700 a year, which is welcome. Still no rebate for me at this income, but I'll take it and file as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t072": {
+   "id": "t072",
+   "bubble": "Mera tax toh zero hi hai",
+   "stance": "mixed",
+   "quote": "Pension pe mera tax pehle bhi nil tha, 80C aur 80D ki wajah se, aur abhi bhi nil hai. Bank interest ka TDS limit badhna thoda aaram dega, but nothing big for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t073": {
+   "id": "t073",
+   "bubble": "Mujhe koi farak nahi padta",
+   "stance": "mixed",
+   "quote": "Meri taxable income itni kam hai ki pehle bhi tax nahi tha, ab bhi nahi. Bank wala TDS bhi nahi kategaa, so mere liye sab same hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t074": {
+   "id": "t074",
+   "bubble": "Old regime mein koi badlav nahi",
+   "stance": "oppose",
+   "quote": "Sab naye regime ki baat kar rahe hain, par mera old regime wala tax ₹23,400 hi hai, bilkul same. Mere 80C aur HRA ka fayda hai, toh main yahin rahunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t075": {
+   "id": "t075",
+   "bubble": "Ab tax nahi dena, badhiya!",
+   "stance": "support",
+   "quote": "Pehle ₹78,000 se zyada tax lagta tha, ab 12 lakh tak rebate mil gaya toh zero ho gaya. Dukaan ke liye bahut badi rahat hai, main apna return time pe bharunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "t076": {
+   "id": "t076",
+   "bubble": "Mere liye same, rent TDS bhi",
+   "stance": "mixed",
+   "quote": "My own tax is nil in the old regime, with HRA and home loan, so this Budget changes nothing for me. I still have to deduct 2% TDS on the ₹65,000 rent I pay, and I'll keep doing that.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "Version B makes tax nil for new-regime earners up to Rs 12 lakh and trims bills above it, but leaves old-regime taxpayers unchanged, keeps a steep step just above Rs 12 lakh, and still has TDS deducted from residents who owe no tax; no resident reported evasion, so the gaps below are pressure points in the wording rather than observed abuse.",
+  "loopholes": [
+   {
+    "title": "Rs 12 lakh cliff invites income bunching",
+    "mechanism": "Just above Rs 12 lakh, marginal relief takes every extra rupee as tax, and cess on top makes it about 104%. A resident at Rs 12.7 lakh pays Rs 72,800 and one at Rs 12.4 lakh pays Rs 41,600, against nil at Rs 12 lakh. Anyone who controls their own billing, such as a trader or an FD holder choosing maturity dates, gains by deferring or understating income to stay at or under the line.",
+    "personaIds": [
+     "t013",
+     "t106",
+     "t108"
+    ],
+    "clauseGap": "R12 (Version B, Annexure (i) item 2) read with R11 and R14: the cap of no more than the excess over Rs 12 lakh sets a 100% rate on that band, and cess is then added to it.",
+    "severity": "high",
+    "patch": "Cap the income-tax payable just above Rs 12 lakh at fifty per cent of the excess over Rs 12 lakh, so that earning more always leaves the taxpayer better off."
+   },
+   {
+    "title": "Annual regime shopping by old-regime holdouts",
+    "mechanism": "Old-regime taxpayers got nothing from Version B and now plan to recompute both regimes each year with a CA and file under whichever is cheaper. Traders with business income are among them, so the deduction-free new regime becomes an option to toggle rather than a settled default.",
+    "personaIds": [
+     "t028",
+     "t051",
+     "t058",
+     "t068",
+     "t104",
+     "t120",
+     "t123"
+    ],
+    "clauseGap": "R8 (Version A, Speech para 136) read with R2 and R3: the text fixes two parallel schedules but says nothing about how often, or by whom, the choice between them may be reversed.",
+    "severity": "medium",
+    "patch": "Provide that an individual with business or professional income who opts out of the new regime may re-enter it only once, while salaried individuals and pensioners keep the yearly choice."
+   },
+   {
+    "title": "Interest TDS deducted from seniors who owe nil tax",
+    "mechanism": "The rebate takes pensioners' tax to zero, yet banks still deduct TDS once interest crosses Rs 1 lakh. These seniors must file only to get the money back, or lodge Form 15H self-declarations that the rules do not tie to the new Rs 12 lakh nil-tax line. The result is a refund churn, plus an incentive to keep interest under the threshold.",
+    "personaIds": [
+     "t017",
+     "t018",
+     "t027",
+     "t063",
+     "t100",
+     "t107"
+    ],
+    "clauseGap": "R16 (Version B, Part 4, Section 194A para 3): the threshold is a flat Rs 1,00,000 of interest with no link to the R11 rebate that makes total income up to Rs 12 lakh tax-free.",
+    "severity": "medium",
+    "patch": "Bar deduction under section 194A where a resident individual declares that tax on estimated total income, after the section 87A rebate, will be nil."
+   },
+   {
+    "title": "Rent TDS limit left unindexed, catching nil-tax tenants",
+    "mechanism": "Version B raised the interest thresholds but left the Rs 50,000 monthly rent trigger untouched. Nurses, clerks, a call-centre executive and a delivery partner with nil tax of their own must deduct and deposit 2% on rent. No one reported doing so, but the wording invites splitting rent across co-tenants or agreements to fall below the limit.",
+    "personaIds": [
+     "t005",
+     "t018",
+     "t035",
+     "t038",
+     "t056",
+     "t076",
+     "t095",
+     "t112"
+    ],
+    "clauseGap": "R15 (Version A, Part 4, Section 194-IB paras 1-3; not changed by B): the trigger is rent above Rs 50,000 a month paid by an individual, with no aggregation per premises and no easing for small deductors.",
+    "severity": "low",
+    "patch": "Reckon the Rs 50,000 limit on aggregate rent for the same premises across all tenants and agreements, and let individual deductors deposit the tax through one annual statement."
+   }
+  ],
+  "amendmentText": "Amendments to Part 3 and Part 4.\n1. In Part 3, IV para 4 and Annexure (i) item 2, for a resident individual in the new regime whose total income exceeds Rs 12,00,000, the income-tax payable shall not exceed fifty per cent of the amount by which total income exceeds Rs 12,00,000.\n2. In Part 4, Section 194A, no deduction shall be made where a resident individual furnishes a declaration that tax on estimated total income, after rebate under section 87A, will be nil.\n3. In Part 3, III.A, an individual having income from business or profession who opts out of the new regime may re-enter it only once; salaried individuals and pensioners may choose each year.\n4. In Part 4, Section 194-IB, the limit of Rs 50,000 for a month shall be reckoned on aggregate rent for the same premises under all agreements and by all tenants; the tax deducted may be deposited through a single annual statement.\n5. These amendments take effect from 1 April 2025.",
+  "townhall": {
+   "group": "Maharashtra",
+   "lines": [
+    {
+     "personaId": "t004",
+     "text": "Pehle mujhe ₹32,760 dena padta tha, ab rebate se zero. Teacher ki salary mein isse badi rahat kya hogi?"
+    },
+    {
+     "personaId": "t006",
+     "text": "Good for you, but I'm in the old regime and pay ₹11.1 lakh exactly as before. This Budget gave me nothing."
+    },
+    {
+     "personaId": "t010",
+     "text": "Mera bhi ₹92,560 jyon ka tyon hai. Upar se ₹3 lakh ke interest par bank TDS kaat leta hai."
+    },
+    {
+     "personaId": "t004",
+     "text": "Toh aap dono new regime mein aa jaiye na? Wahan slabs chaude hain, 12 lakh tak tax zero hai."
+    },
+    {
+     "personaId": "t006",
+     "text": "The relief is all on the new-regime side and the old slabs didn't move a rupee. That's a nudge, not relief."
+    },
+    {
+     "personaId": "t010",
+     "text": "Pension wale ko har saal hisaab aur TDS ka paperwork wahi hai. Rahat sirf naye regime walon ko mili."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 32495,
+  "workers": 23,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-fable-5-2",
+  "tokens": 211753
+ }
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enact · Live Execution Demo</title>
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <style>
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        height: 100%;
+        background: #dfe7f1;
+        color: #0f172a;
+        font: 13px/1.5 Inter, system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .bar {
+        position: fixed;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.84);
+        border: 1px solid rgba(255, 255, 255, 0.95);
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+        backdrop-filter: blur(16px);
+        white-space: nowrap;
+        z-index: 10;
+      }
+      .brand {
+        font: 700 14px 'Space Grotesk', Inter, sans-serif;
+        letter-spacing: -0.3px;
+        padding: 0 6px;
+        white-space: nowrap;
+      }
+      .bar button {
+        font: 500 12.5px Inter, system-ui, sans-serif;
+        border: 1px solid rgba(15, 23, 42, 0.14);
+        background: #fff;
+        color: #334155;
+        border-radius: 999px;
+        padding: 6px 13px;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background 0.15s, color 0.15s;
+      }
+      .bar button:hover {
+        background: #f1f5f9;
+        color: #0f172a;
+      }
+      .bar button.on {
+        background: #0f172a;
+        border-color: #0f172a;
+        color: #fff;
+        font-weight: 600;
+      }
+      .bar button.cta {
+        background: #0f766e;
+        border-color: #0f766e;
+        color: #fff;
+        font-weight: 600;
+      }
+      .bar button.cta:hover {
+        background: #0d665f;
+      }
+      .bar button:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+      #status {
+        font: 500 11.5px 'JetBrains Mono', ui-monospace, monospace;
+        color: #475569;
+        padding: 0 6px;
+        white-space: nowrap;
+      }
+      #exec-host {
+        position: fixed;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 32px;
+        z-index: 5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <span class="brand">Enact · Exec</span>
+      <button id="scn-delhi" data-scn="delhi-grap">Delhi · GRAP (Stage IV)</button>
+      <button id="scn-budget" data-scn="india-budget">India · Union Budget</button>
+      <button id="run-again" class="cta">Run again</button>
+      <span id="status">Loading…</span>
+    </div>
+    <div id="exec-host"></div>
+    <script type="module" src="/src/exec-demo.ts"></script>
+  </body>
+</html>

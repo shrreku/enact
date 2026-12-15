@@ -1,0 +1,1616 @@
+{
+ "key": "51066065c1804be6",
+ "reactions": {
+  "p077": {
+   "id": "p077",
+   "bubble": "Parking mehngi, timings wahi staggered",
+   "stance": "mixed",
+   "quote": "Staggered hours to ab routine ban gaye hain, usse zyada farak nahi padta. Bas scooter ki parking ka extra fee chubhta hai, par 18 km ke liye aur option bhi kya hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p129": {
+   "id": "p129",
+   "bubble": "Parking ka extra paisa, kamai wahi",
+   "stance": "oppose",
+   "quote": "Bhai, parking ka fees aur badh gaya, aur din ki kamai 600-700 se upar nahi jaati. Bike to chalegi, mujhe koi ban nahi hai, bas jeb halki ho rahi hai.",
+   "willComply": true,
+   "workaround": "Will park a little away from Connaught Place and walk the last stretch to avoid the higher paid-parking rates.",
+   "workaroundType": "substitution"
+  },
+  "p131": {
+   "id": "p131",
+   "bubble": "Hospital duty hai, parking fee bhar denge",
+   "stance": "mixed",
+   "quote": "Hospital ki shift nahi ruk sakti, so I'll just pay the higher parking and adjust to the staggered timings. My BS6 diesel is fine, but it's an added cost for people who have no choice but to drive in.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p136": {
+   "id": "p136",
+   "bubble": "Ghar mein hi rahungi, mask zaroor",
+   "stance": "support",
+   "quote": "Meri saans ki takleef mein ye advisory theek hi hai, main waise bhi bahar kam jaati hoon. Bas chahti hoon ki hawa jaldi saaf ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p002": {
+   "id": "p002",
+   "bubble": "Parking ka kharcha, bachche ki class",
+   "stance": "mixed",
+   "quote": "Mera auto CNG hai toh chalne mein dikkat nahi, bas parking ka paisa aur badh gaya. Bachche ki Class 6 hybrid hai, dekhte hain online karwana padega ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p008": {
+   "id": "p008",
+   "bubble": "E-rickshaw chalega, parking thodi mehngi",
+   "stance": "mixed",
+   "quote": "Meri e-rickshaw pe koi rok nahi hai, ye theek hai. Bas parking fee badhi hai, 16000 mein ye bhi bhaari lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p048": {
+   "id": "p048",
+   "bubble": "Kaam band, dihadi bhi band",
+   "stance": "oppose",
+   "quote": "Site pe dust wala kaam band hai toh meri dihadi band, bhaiya ghar kaise chalega? Rozana kamane wale ko koi muavza nahi milta.",
+   "willComply": true,
+   "workaround": "Look for painting-free or less-polluting odd jobs, or loading work, at nearby sites in Seelampur until the stage drops.",
+   "workaroundType": "substitution"
+  },
+  "p080": {
+   "id": "p080",
+   "bubble": "Timing badli, par kaam chal jayega",
+   "stance": "mixed",
+   "quote": "Staggered hours and possible WFH are manageable for me at the Jal Board, honestly. Parking fee hike is annoying, and Class 7 going hybrid means I have to plan around my son's schedule.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p104": {
+   "id": "p104",
+   "bubble": "Stall chalana hai, bachche ghar pe",
+   "stance": "mixed",
+   "quote": "Mere stall pe seedha koi rok nahi hai, par agar commercial activity band karwa di toh bahut dikkat hogi. Chhote bachche ki class hybrid hai, ghar mein kaun dekhega?",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p135": {
+   "id": "p135",
+   "bubble": "Gaadi band, hospital kaise pahunchoon?",
+   "stance": "oppose",
+   "quote": "My 14-year-old diesel car can't ply at all, and I'm an on-call doctor who needs to reach the hospital on time. Essential service ke liye koi chhoot nahi, yeh samajh nahi aata.",
+   "willComply": true,
+   "workaround": "Switch to Metro plus cab or auto for the 24 km commute to the hospital, and seek a hospital-arranged ride on night duty.",
+   "workaroundType": "substitution"
+  },
+  "p142": {
+   "id": "p142",
+   "bubble": "Kaam jaata rahe, bachche ki class",
+   "stance": "mixed",
+   "quote": "Mere liye seedha koi nayi rok nahi hai, main paidal kaam par jaati hoon. Bas Class 2 wali bachchi ki hybrid class ka dhyaan rakhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p020": {
+   "id": "p020",
+   "bubble": "Parking aur mehngi, bas yehi",
+   "stance": "mixed",
+   "quote": "Meri CNG BS6 gaadi hai, toh ban ka dar nahi, bas parking ka kharcha wahi purana chal raha hai. Naye rules se mujhe kuch alag nahi padta, par odd-even aaya toh dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p042": {
+   "id": "p042",
+   "bubble": "Mera CNG truck chalta rahega",
+   "stance": "mixed",
+   "quote": "Mera truck CNG BS6 hai aur Delhi registration hai, toh Stage IV mein bhi mujhe rokne wala rule nahi lagta. Bas parking ka extra paisa dena padega, baaki sab pehle jaisa.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p065": {
+   "id": "p065",
+   "bubble": "Gaadi pehle se hi band hai",
+   "stance": "mixed",
+   "quote": "My 13-year-old diesel was already off the road under the overage rule, so the new BS3 clause changes nothing for me. I'll keep working from home when the office allows and let Class 2 go online on bad days.",
+   "willComply": true,
+   "workaround": "Use metro or cab for essential trips and work from home on severe days.",
+   "workaroundType": "substitution"
+  },
+  "p072": {
+   "id": "p072",
+   "bubble": "WFH ho jaye toh theek",
+   "stance": "support",
+   "quote": "I take the metro anyway, so none of this hits me directly. If the office goes 50% attendance, I'm happy to work from home.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p091": {
+   "id": "p091",
+   "bubble": "Bacche ki sehat pehle, gaadi baad mein",
+   "stance": "mixed",
+   "quote": "My 10-year-old diesel can't ply anyway, and with my child's asthma I'd rather keep her home. Nothing new for me in this revision, but I wish the overage cutoff considered BS6 cars like mine.",
+   "willComply": true,
+   "workaround": "Choose online classes for my daughter, work from home, and book cabs for essential errands.",
+   "workaroundType": "substitution"
+  },
+  "p122": {
+   "id": "p122",
+   "bubble": "Bacche ki class online, dikkat",
+   "stance": "mixed",
+   "quote": "Bachche ki class hybrid ho jayegi, par ghar mein phone ek hi hai. Meri dihadi pe seedha asar nahi, bus se factory jaata hoon, bas kaam chalta rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p138": {
+   "id": "p138",
+   "bubble": "Ghar mein hi rehna theek",
+   "stance": "support",
+   "quote": "Meri saans ki taklif mein andar rehna aur mask lagana hi sahi hai, ye salah maan lunga. Mujhe koi rok nahi hai, bas hawa kam ganda ho jaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p157": {
+   "id": "p157",
+   "bubble": "Dawai-anaaj wali gaadi bhi roki!",
+   "stance": "oppose",
+   "quote": "Pehle mere jaise essential supply waalon ko chhoot thi, ab BS3 MGV ko Delhi mein ghusne hi nahi denge, to meri roji-roti gayi. Foodgrain aur dawai ke liye bhi chhoot hatana galat hai.",
+   "willComply": false,
+   "workaround": "Try to hire or borrow a BS6 or CNG vehicle to carry the load, or hand over the Delhi run to another driver.",
+   "workaroundType": "substitution"
+  },
+  "p021": {
+   "id": "p021",
+   "bubble": "Parking mehngi, CNG hai toh chalega",
+   "stance": "mixed",
+   "quote": "Meri CNG BS6 gaadi chal rahi hai, bas parking ka kharcha badh gaya hai. Odd-even ya commercial band ho gaya toh roz ki kamai pe seedha asar padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p037": {
+   "id": "p037",
+   "bubble": "Ab toh sabzi-doodh bhi nahi jaane denge",
+   "stance": "oppose",
+   "quote": "Pehle kam se kam essential maal ke naam pe gaadi andar aa jaati thi, ab woh chhoot bhi hat gayi. Meri gaadi 11 saal purani hai aur UP ki hai, bhai main kamaun kaise?",
+   "willComply": false,
+   "workaround": "Will try to hand the milk and vegetable loads to a driver with a newer BS-VI or CNG vehicle and take a commission, or unload at the Delhi border for smaller vehicles to carry in.",
+   "workaroundType": "substitution"
+  },
+  "p062": {
+   "id": "p062",
+   "bubble": "Diesel car band, WFH hi sahi",
+   "stance": "mixed",
+   "quote": "My BS4 diesel car is off the road at this stage anyway, so I'll lean on WFH if the office allows it. Class 8 hybrid is manageable, I'll let my kids attend online.",
+   "willComply": true,
+   "workaround": "Take the metro or a cab for the days I have to go to the office, and ask my manager for work from home.",
+   "workaroundType": "compliance"
+  },
+  "p075": {
+   "id": "p075",
+   "bubble": "Metro se jaati hoon, farak nahi",
+   "stance": "support",
+   "quote": "I take the metro, so the rules don't change much for me. If my office goes 50% WFH, I'm fine with that.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p097": {
+   "id": "p097",
+   "bubble": "College band hua toh padhai ruk jayegi",
+   "stance": "mixed",
+   "quote": "Main paidal hi jaati hoon, toh gaadi wali pabandiyon se mujhe seedha farak nahi. Bas college band ya online hone ka darr rehta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p105": {
+   "id": "p105",
+   "bubble": "Generator ke bina stall kaise chalega",
+   "stance": "oppose",
+   "quote": "Mera generator ab Stage I se hi regulated hai, aur stall pe bijli ke bina kaam mushkil hai. Bachche ki class hybrid hai toh unko ghar pe online padha lunga.",
+   "willComply": true,
+   "workaround": "Switch to an LPG or induction setup for the stall and run the generator only when power actually goes off.",
+   "workaroundType": "substitution"
+  },
+  "p113": {
+   "id": "p113",
+   "bubble": "Gaadi bhi band, generator bhi bandh",
+   "stance": "oppose",
+   "quote": "My 10-year-old diesel car is banned under the overage rule and now the DG-set norms apply from Stage I too, which hurts the factory. Production can't stop just because the rules changed.",
+   "willComply": true,
+   "workaround": "Use a cab or my staff's vehicle for commuting, and look into getting an emission-compliant dual-fuel DG set for the unit.",
+   "workaroundType": "compliance"
+  },
+  "p128": {
+   "id": "p128",
+   "bubble": "Electric hai, bas parking ka bojh",
+   "stance": "mixed",
+   "quote": "Meri scooter electric hai toh gaadi ban nahi hui, bas parking ka kharcha badha hai. Commercial activity band hui toh orders kam ho jayenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p141": {
+   "id": "p141",
+   "bubble": "Bachche ghar pe padh lenge online",
+   "stance": "mixed",
+   "quote": "Bachche ki class hybrid ho gayi hai, main online hi rakhungi kyunki hawa kharab hai. Mujhe kaam pe toh jaana hi padta hai, chhutti nahi milti.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p013": {
+   "id": "p013",
+   "bubble": "Parking mehngi, kaam chal raha hai",
+   "stance": "mixed",
+   "quote": "Meri BS6 gaadi hai, to ban nahi hai, bas parking ka kharcha badh gaya. Odd-even aa gaya to dikkat hogi, abhi tak kuch nahi aaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p017": {
+   "id": "p017",
+   "bubble": "Bacchon ka school hybrid, parking bhari",
+   "stance": "mixed",
+   "quote": "Gaadi BS6 hai to Delhi mein chal sakti hai, bas parking ka paisa zyada lag raha hai. Bacche ka school hybrid hai, ghar pe online rakh lunga jab mujhe bahar jaana ho.",
+   "willComply": true,
+   "workaround": "Keep the Class 1 child on online mode on days he is out driving the cab.",
+   "workaroundType": "compliance"
+  },
+  "p028": {
+   "id": "p028",
+   "bubble": "Sirf parking ka kharcha badha",
+   "stance": "mixed",
+   "quote": "Mera tempo BS6 hai, rok nahi hai, bas parking mehngi pad rahi hai. Roz ki kamai mein se ye extra kaatna khalta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p038": {
+   "id": "p038",
+   "bubble": "Truck Delhi nahi ja sakta, nuksaan",
+   "stance": "oppose",
+   "quote": "Mera BS4 diesel truck Stage IV mein Delhi mein ghus hi nahi sakta, aur ab zaroori saaman ka bhi chhoot nahi. Din ka kaam band, ghar kaise chalega.",
+   "willComply": true,
+   "workaround": "Take loads only to points outside Delhi and hand over Delhi-bound cargo to a CNG or BS-VI truck operator.",
+   "workaroundType": "substitution"
+  },
+  "p045": {
+   "id": "p045",
+   "bubble": "CNG truck hai, chalne do",
+   "stance": "mixed",
+   "quote": "Mera truck CNG hai to Delhi mein entry mil rahi hai, shukar hai. Bas parking ka bill badha hai, baaki kaam chal raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p155": {
+   "id": "p155",
+   "bubble": "BS6 hai, bas parking ka dard",
+   "stance": "mixed",
+   "quote": "Mera MGV BS6 hai, to rok nahi lagi, parking hi mehngi hui hai. Naye rule se BS4 wale doosre driver fas gaye, main bach gaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p160": {
+   "id": "p160",
+   "bubble": "Meri diesel gaadi ab band ho gayi",
+   "stance": "oppose",
+   "quote": "Meri 10 saal purani diesel gaadi pehle se hi overaged thi, ab BS4 wala rule bhi lag gaya. Property dikhane ke liye kaise jaaun, ab cab ya kisi ki gaadi lagegi.",
+   "willComply": true,
+   "workaround": "Book app cabs or borrow a relative's newer petrol car for site visits, and leave her diesel parked.",
+   "workaroundType": "substitution"
+  },
+  "p163": {
+   "id": "p163",
+   "bubble": "School hybrid, parking thodi mehngi",
+   "stance": "mixed",
+   "quote": "Mera school wala kaam hai aur bacche ka Class 8 hybrid ho gaya, ye theek hai. Gaadi petrol hai, parking ka extra kharcha dena padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p166": {
+   "id": "p166",
+   "bubble": "15 saal purani gaadi, ab band",
+   "stance": "oppose",
+   "quote": "Meri BS3 petrol gaadi 15 saal ki hai, overaged hai aur ab bilkul nahi chalegi. Dealing ke liye ab cab ya bike se jaana padega.",
+   "willComply": true,
+   "workaround": "Use cabs and a friend's bike for client visits while he decides whether to scrap the old car and replace it.",
+   "workaroundType": "substitution"
+  },
+  "p003": {
+   "id": "p003",
+   "bubble": "Mere liye kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Mere liye toh kuch naya nahi hai, CNG auto hai phir bhi parking ka extra paisa lag raha hai. Bachche ki class hybrid hai, ghar pe online karwa dunga, par kamai wahi rahegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p024": {
+   "id": "p024",
+   "bubble": "Gaadi ruki, rozi bhi ruki",
+   "stance": "oppose",
+   "quote": "Meri gaadi 13 saal purani hai aur UP ki plate hai, pehle bhi Delhi mein nahi chal sakti thi, ab essential wala bahana bhi hata diya. Roz ki dihadi gayi, kya karun ab?",
+   "willComply": false,
+   "workaround": "Will try to get Delhi-side loading work with another driver's BS6 vehicle for a cut of the fare, and keep the tempo parked meanwhile.",
+   "workaroundType": "substitution"
+  },
+  "p052": {
+   "id": "p052",
+   "bubble": "Kaam band, ghar kaise chalega",
+   "stance": "oppose",
+   "quote": "Site pe plastering aur masonry ka kaam band hai, ek bhi din ki dihadi nahi mil rahi. Teen bachche hain, bas bus se jaake dekhta hoon koi chhota-mota kaam mile.",
+   "willComply": true,
+   "workaround": "Will look for indoor or less-dusty finishing jobs and take whatever casual labour is available nearby.",
+   "workaroundType": "substitution"
+  },
+  "p071": {
+   "id": "p071",
+   "bubble": "Metro hai, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "I take the metro, so none of this touches my commute or my job directly. Honestly it is the daily-wage folks who will bear the cost of Stage IV.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p081": {
+   "id": "p081",
+   "bubble": "Timing badli, scooter ka parking mehenga",
+   "stance": "mixed",
+   "quote": "Staggered hours aur parking charge toh jhelna hi hai, and my office may go 50% WFH at their discretion. Bachche ki hybrid class ka bhi arrangement karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p117": {
+   "id": "p117",
+   "bubble": "DG schedule ab jaldi lagu, tension",
+   "stance": "oppose",
+   "quote": "Generator rules ab Stage I se hi lag gaye, jabki pehle Stage II se the, mere press ke liye yeh dikkat hai. Hum regular power ke liye DG nahi chalayenge, par backup ka kharcha badhega.",
+   "willComply": true,
+   "workaround": "Will check whether the DG set meets the capacity and emission schedule and arrange grid backup or a cleaner set if it does not.",
+   "workaroundType": "compliance"
+  },
+  "p126": {
+   "id": "p126",
+   "bubble": "Parking ka extra bojh, bas",
+   "stance": "mixed",
+   "quote": "Meri bike BS6 hai, toh chal rahi hai, bas parking mehenga hai. Dar yeh hai ki sarkar commercial activity band ya odd-even na kar de.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p145": {
+   "id": "p145",
+   "bubble": "Bachche ki class online, theek hai",
+   "stance": "mixed",
+   "quote": "Bachche ki class hybrid hai, main usse ghar pe online padhne dungi ya school bhej dungi, jo theek ho. Mujhe toh kaam pe jaana hi hai, bus se.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p025": {
+   "id": "p025",
+   "bubble": "Ab essential ka bahana bhi nahi",
+   "stance": "oppose",
+   "quote": "Bhai pehle bhi UP number ki gaadi Delhi mein nahi ghus sakti thi, ab toh essential maal ka bhi chhoot khatam. Building material ka kaam ruk gaya, 26 hazaar ki kamai pe seedha asar hai.",
+   "willComply": true,
+   "workaround": "Delhi border pe maal utaarkar Delhi-registered ya BS-VI gaadi wale ko de dega, aur Delhi ke andar ki trips us se karwayega.",
+   "workaroundType": "substitution"
+  },
+  "p041": {
+   "id": "p041",
+   "bubble": "LNG gaadi hai, mujhe kya fark",
+   "stance": "mixed",
+   "quote": "Meri gaadi LNG hai, toh Stage IV mein bhi chalti rahegi, bas parking mehngi hui. Dusre BS-IV diesel wale ruk gaye toh kaam thoda badhega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p049": {
+   "id": "p049",
+   "bubble": "Kaam band, ghar ka kharcha kaise",
+   "stance": "oppose",
+   "quote": "Road ka kaam band hai toh dihadi gayi, do bachche hain school mein. Bachchon ko hybrid mein ghar rakhna padega, par roti toh kamani hi hai.",
+   "willComply": true,
+   "workaround": "Kisi private ghar ke painting ya chhote repair ka kaam dhundega jo ban nahi hai.",
+   "workaroundType": "substitution"
+  },
+  "p063": {
+   "id": "p063",
+   "bubble": "Gaadi gayi, laptop se kaam chalega",
+   "stance": "mixed",
+   "quote": "My 12-year-old diesel is overaged anyway, so I can't drive it. Thankfully I can work from home, so I'll manage with the metro or WFH.",
+   "willComply": true,
+   "workaround": "Will work from home and use the metro on days she must go to the office.",
+   "workaroundType": "compliance"
+  },
+  "p090": {
+   "id": "p090",
+   "bubble": "Bachche ki sehat, gaadi ka tension",
+   "stance": "mixed",
+   "quote": "My son has asthma, so hybrid classes and staying indoors suit me fine. But the BS4 diesel being off the road is a headache for the boutique, and I'd rather have it rationalised.",
+   "willComply": true,
+   "workaround": "Will keep the boutique running with a cab or metro, and keep the child at home on online classes.",
+   "workaroundType": "compliance"
+  },
+  "p114": {
+   "id": "p114",
+   "bubble": "DG ka schedule ab pehle se",
+   "stance": "oppose",
+   "quote": "DG ke rules ab Stage I se lag gaye, factory mein bijli ki dikkat aati hai toh production pe asar padta hai. Pickling unit ko rukna afford nahi.",
+   "willComply": true,
+   "workaround": "Will follow the DG schedule and run only for allowed emergency use, shifting heavy work to hours with grid power.",
+   "workaroundType": "compliance"
+  },
+  "p119": {
+   "id": "p119",
+   "bubble": "Bachche ghar, main kaam pe",
+   "stance": "mixed",
+   "quote": "Mere liye kuch nahi badla, main paidal kaam pe jaata hoon. Bachchon ki class hybrid hai, ghar pe hi padhenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p123": {
+   "id": "p123",
+   "bubble": "Bachche ki online class, theek hai",
+   "stance": "mixed",
+   "quote": "Beta ki Class 7 hybrid ho gayi, phone pe padh lega. Meri cycle se kaam chal raha hai, factory chal rahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p150": {
+   "id": "p150",
+   "bubble": "Adapted car ko chhoot mili, raahat",
+   "stance": "support",
+   "quote": "My car is adapted for my disability, so I'm allowed to keep using it, which is a big relief. I only pay the higher parking fee, which I can live with.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p011": {
+   "id": "p011",
+   "bubble": "Parking mehngi, baaki sab same",
+   "stance": "mixed",
+   "quote": "Mera e-rickshaw electric hai toh gaadi chalegi, bas parking ka kharcha badh gaya hai. Naye rules se mere liye kuch alag nahi hua, wahi purana bojh hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p016": {
+   "id": "p016",
+   "bubble": "Bacchon ka school aur parking, dono",
+   "stance": "mixed",
+   "quote": "Meri BS6 diesel cab chal sakti hai, ye theek hai. Par parking ka paisa badhega aur bacche ka hybrid school hai, toh ghar ka hisaab dekhna padega; odd-even aaya toh kamai pe asar padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p034": {
+   "id": "p034",
+   "bubble": "Gaadi BS6 hai, bas parking mehngi",
+   "stance": "mixed",
+   "quote": "Mera tempo BS6 hai toh mujhe rok nahi lagi, sabzi aur doodh ki supply chalti rahegi. Essential wali chhoot hat gayi hai toh darr tha, par meri gaadi pe asar nahi, sirf parking badhi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p056": {
+   "id": "p056",
+   "bubble": "Kaam band, generator bhi bandhan mein",
+   "stance": "oppose",
+   "quote": "Stage IV mein road ka project band hai, labour ko baithakar kya doon? Generator ke rules ab Stage I se hi lag gaye, site pe dikkat double ho gayi.",
+   "willComply": true,
+   "workaround": "Pause the linear project site, keep the diesel generator off except for listed emergency uses, and move his daughter/son's Class 9 to online while he renegotiates timelines with the department.",
+   "workaroundType": "compliance"
+  },
+  "p060": {
+   "id": "p060",
+   "bubble": "WFH ho jaaye toh theek",
+   "stance": "mixed",
+   "quote": "Mera office 50% attendance pe ja sakta hai, mujhe toh WFH se dikkat nahi. Parking mehngi hai par main kam hi gaadi nikalungi; bacchon ka school hybrid hai.",
+   "willComply": true,
+   "workaround": "Work from home on days the office allows it, and keep the kids on online classes.",
+   "workaroundType": "compliance"
+  },
+  "p076": {
+   "id": "p076",
+   "bubble": "Timing badli, scooter wahi chalegi",
+   "stance": "mixed",
+   "quote": "Office ke staggered timings se subah ka schedule badalna padega, par scooter ki koi rok nahi hai. Parking ka extra paisa chubhta hai, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p088": {
+   "id": "p088",
+   "bubble": "Gaadi band, bachche ki saans pehle",
+   "stance": "mixed",
+   "quote": "Meri BS4 diesel gaadi Stage III se nahi chalegi, ye pehle bhi tha, naye rules se kuch nahi badla. Bachche ko asthma hai toh hybrid mein ghar se online padhana chunungi aur main bhi WFH karungi.",
+   "willComply": true,
+   "workaround": "Keep the diesel car off the road, work from home and choose online classes for her child, use metro or cab for essential trips.",
+   "workaroundType": "substitution"
+  },
+  "p130": {
+   "id": "p130",
+   "bubble": "Electric hai, bas parking ka jhanjhat",
+   "stance": "mixed",
+   "quote": "Meri electric scooter pe koi rok nahi, delivery chalti rahegi. Parking ka kharcha badha hai aur dar hai ki commercial activity band na ho jaaye, to roz ki kamai gayi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p148": {
+   "id": "p148",
+   "bubble": "Bus electric hai, rok nahi lagi",
+   "stance": "support",
+   "quote": "Meri bus electric hai toh Delhi mein chalti rahegi, naye bus ban se mujhe dikkat nahi. Parking ka thoda extra dena padega, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p015": {
+   "id": "p015",
+   "bubble": "Pehle bhi band tha, ab bhi",
+   "stance": "oppose",
+   "quote": "Meri BS4 diesel cab Stage III se hi Delhi mein nahi chal sakti, naye rules se kuch badla nahi. Ghar ka kharcha ab bhi mere sar pe hai, aur upar se parking mehngi.",
+   "willComply": true,
+   "workaround": "Switch to driving a rented CNG cab on a daily-hire basis until the stage is lifted.",
+   "workaroundType": "substitution"
+  },
+  "p026": {
+   "id": "p026",
+   "bubble": "Gaadi 11 saal ki, ab kya",
+   "stance": "oppose",
+   "quote": "Meri gaadi 11 saal purani hai aur pehle se hi overaged thi, to naye rule se mujhe koi naya farak nahi. Delhi ka kaam to ruka hi hua hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p036": {
+   "id": "p036",
+   "bubble": "Doodh sabzi bhi ab rokenge?",
+   "stance": "oppose",
+   "quote": "Pehle sabzi aur doodh wali gaadi ko chhoot thi, ab wo bhi hata di. Roz ki kamai band ho gayi, aur Delhi ko sabzi kaun pahunchayega?",
+   "willComply": true,
+   "workaround": "Hand over the loads at the Ghazipur border to a Delhi-registered BS-VI or CNG vehicle owner and pay them a transfer cut.",
+   "workaroundType": "substitution"
+  },
+  "p040": {
+   "id": "p040",
+   "bubble": "BS6 hai, mujhe dikkat nahi",
+   "stance": "mixed",
+   "quote": "Mera truck BS6 hai to mujhe Delhi mein ghusne ki ijazat hai, mere liye kuch nahi badla. Bas parking ka bill badh gaya hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p055": {
+   "id": "p055",
+   "bubble": "Kaam band, bacchon ka kharcha?",
+   "stance": "oppose",
+   "quote": "Construction ka kaam ruka hai, aur rozana ki kamai se hi ghar chalta hai. Do bachche hain, unka kharcha kaise nikalega?",
+   "willComply": true,
+   "workaround": "Look for daily labour at a metro or railway site, where construction is still allowed, or take odd jobs nearby.",
+   "workaroundType": "substitution"
+  },
+  "p153": {
+   "id": "p153",
+   "bubble": "Dawai-anaaj wali gaadi bhi band",
+   "stance": "oppose",
+   "quote": "Pehle foodgrain aur dawai ki gaadi ko chhoot thi, ab wo bhi gayi. Meri MGV ruki to kamai bhi ruki.",
+   "willComply": true,
+   "workaround": "Rent a BS-VI or CNG medium goods vehicle to carry the foodgrain and medicine orders until the stage is lifted.",
+   "workaroundType": "substitution"
+  },
+  "p159": {
+   "id": "p159",
+   "bubble": "Roti ka kaam, ab roka gaya",
+   "stance": "oppose",
+   "quote": "Anaaj aur dawai le jaata tha, usme bhi chhoot hata di gayi. Gaadi khadi rahegi to EMI aur ghar kaise chalega?",
+   "willComply": true,
+   "workaround": "Take driving shifts for a transport company with BS-VI vehicles while my own MGV stays parked.",
+   "workaroundType": "substitution"
+  },
+  "p162": {
+   "id": "p162",
+   "bubble": "Gaadi pehle hi band thi",
+   "stance": "oppose",
+   "quote": "Meri gaadi 15 saal ki hai, overaged hone se pehle hi band thi, ab bhi band hai. Factory 12 km door hai, to ab kuch aur sochna padega.",
+   "willComply": true,
+   "workaround": "Use a factory shuttle or share an auto and a ride with a colleague for the 12 km commute.",
+   "workaroundType": "substitution"
+  },
+  "p165": {
+   "id": "p165",
+   "bubble": "Dukaan door nahi, gaadi band",
+   "stance": "oppose",
+   "quote": "Meri gaadi pehle se hi overaged thi, naye rule se koi farak nahi. Dukaan sirf 9 km hai, to auto ya scooter se kaam chalana padega.",
+   "willComply": true,
+   "workaround": "Take a shared auto or borrow a relative's petrol scooter for the 9 km trip to the shop.",
+   "workaroundType": "substitution"
+  },
+  "p012": {
+   "id": "p012",
+   "bubble": "Pehle jaisa hi, gaadi bandh",
+   "stance": "oppose",
+   "quote": "Rules mein kuch naya nahi mere liye, BS4 diesel gaadi Stage III se hi bandh hai aur parking ka paisa upar se. Ghar ki EMI aur kamai dono atak gayi hain.",
+   "willComply": true,
+   "workaround": "Gaadi khadi rakhkar Delhi ke bahar ya CNG cab pe kisi saathi ke saath shift mangta hoon, ya jab tak stage neeche na aaye koi chhota kaam dhundhta hoon.",
+   "workaroundType": "substitution"
+  },
+  "p027": {
+   "id": "p027",
+   "bubble": "Mere liye kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Mere tempo pe toh bas parking ka zyada paisa lagega, aur kuch nahi likha mere liye. Phir bhi darr hai ki agla badlav mujh tak na pahunch jaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p054": {
+   "id": "p054",
+   "bubble": "Kaam band, dihadi gayi phir se",
+   "stance": "oppose",
+   "quote": "Site pe kaam ruk gaya toh dihadi bhi gayi, ye pehle bhi hua tha aur ab bhi wahi hai. Ghar ka kharcha kaise chalega, koi nahi poochta.",
+   "willComply": true,
+   "workaround": "Metro ya sarkari project site pe jahan kaam chalu hai wahan thekedar se baat karke kaam maangungi.",
+   "workaroundType": "substitution"
+  },
+  "p058": {
+   "id": "p058",
+   "bubble": "Generator ki pabandi ab jaldi",
+   "stance": "oppose",
+   "quote": "Site band hai aur DG set ke rules ab Stage I se hi lag jayenge, kaam aur kharcha dono pe maar. Bachche ki Class 8 hybrid hai toh wo chalega, baaki sab pareshani hai.",
+   "willComply": true,
+   "workaround": "Generator ki jagah grid connection aur dual-fuel ya compliant set ka intezam karunga, aur bachche ko online option dekhunga.",
+   "workaroundType": "compliance"
+  },
+  "p061": {
+   "id": "p061",
+   "bubble": "EV hai, WFH bhi ho jayega",
+   "stance": "mixed",
+   "quote": "My car is electric so I'm not worried about the vehicle rules, just the higher parking fee. Class 7 hybrid and possible 50% office attendance I can manage with WFH.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p087": {
+   "id": "p087",
+   "bubble": "School hybrid, bas parking mehenga",
+   "stance": "mixed",
+   "quote": "As a teacher I'll just carry on, with the parking fee being the only extra cost on my two-wheeler. My own child's Class 7 going hybrid means arranging things at home, but it's manageable.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p089": {
+   "id": "p089",
+   "bubble": "Gaadi bandh, bachche ki fikr",
+   "stance": "oppose",
+   "quote": "My BS4 diesel car can't ply at Stage III, and with my child's asthma I'm anxious anyway, so I'll take the online option for her. Nothing has really changed in the new rules for me.",
+   "willComply": true,
+   "workaround": "I'll work from home, use Uber or Metro when I must go out, and keep my daughter in online classes with a mask outdoors.",
+   "workaroundType": "substitution"
+  },
+  "p134": {
+   "id": "p134",
+   "bubble": "Duty hai, gaadi ka kya karun",
+   "stance": "oppose",
+   "quote": "Hospital mein duty chhod nahi sakti, par meri 2 saal purani BS4 diesel gaadi ab nahi chal sakti. Staggered timing se bhi aana-jaana mushkil hoga.",
+   "willComply": true,
+   "workaround": "Metro aur e-rickshaw se hospital jaungi, aur timing ke hisaab se kisi colleague ke saath cab share karungi.",
+   "workaroundType": "substitution"
+  },
+  "p149": {
+   "id": "p149",
+   "bubble": "Meri gaadi ko chhoot mili hai",
+   "stance": "mixed",
+   "quote": "My adapted car is allowed to keep running, so my commute is fine, just the parking fee goes up. I'm relieved the exemption is there, since I really can't switch to other transport easily.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p005": {
+   "id": "p005",
+   "bubble": "Parking bhi mehngi, bacchon ka kya",
+   "stance": "oppose",
+   "quote": "Din bhar auto chalate hain, upar se parking ka paisa aur badh gaya. Bachche ki class hybrid hai to online le lenge, par ghar pe dekhne wala koi nahi.",
+   "willComply": true,
+   "workaround": "Parking fee bachane ke liye stand ke bajaye sawari ke paas road-side kam der ruk kar chalega, aur bachche ko online class ka option dekhega.",
+   "workaroundType": "substitution"
+  },
+  "p009": {
+   "id": "p009",
+   "bubble": "Parking ka extra kharcha kyun bhai",
+   "stance": "oppose",
+   "quote": "Mera e-rickshaw electric hai, phir bhi parking mehngi hui. Kamai pehle hi kam hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p033": {
+   "id": "p033",
+   "bubble": "Naye rule se mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi CNG hai aur Delhi ki hai, to sabzi-doodh ka kaam chalta rahega. Bas parking ka extra paisa chubhta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p078": {
+   "id": "p078",
+   "bubble": "Timing badli, parking bhi mehngi",
+   "stance": "mixed",
+   "quote": "Office staggered hours mein chalega, theek hai, adjust kar lenge. Parking ka badha hua fee aur bachche ki hybrid class ka intezaam dekhna padega.",
+   "willComply": true,
+   "workaround": "Office ki staggered timing ke hisaab se bacche ki online class ka schedule set karenge.",
+   "workaroundType": "compliance"
+  },
+  "p086": {
+   "id": "p086",
+   "bubble": "Mujhe to koi farak nahi",
+   "stance": "support",
+   "quote": "As a school principal I see the kids suffering in this air, so I'm fine with tough rules. Nothing in these changes touches me directly.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p101": {
+   "id": "p101",
+   "bubble": "Dukaan band na ho jaye bas",
+   "stance": "mixed",
+   "quote": "Mera stall paas mein hai, gaadi nahi hai, to seedha rule nahi lagta. Par agar sarkar commercial activity band kar de to roz ki kamai gayi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p103": {
+   "id": "p103",
+   "bubble": "Bachche ghar, kamai ka darr",
+   "stance": "oppose",
+   "quote": "Bachche ki class hybrid hui to ghar pe sambhalna padega, aur stall bhi chalana hai. Agar dukaan band karne ka order aaya to ghar kaise chalega.",
+   "willComply": true,
+   "workaround": "Bachche ko online class lagwa kar stall pe saath hi baitha lunga ya padosi se dekhne ko bolunga.",
+   "workaroundType": "substitution"
+  },
+  "p106": {
+   "id": "p106",
+   "bubble": "Chai ki kamai ka kya hoga",
+   "stance": "oppose",
+   "quote": "Teen bachche hain, ek ki class hybrid ho gayi to ghar pe phone chahiye hoga. Stall band hua to bahut dikkat hogi.",
+   "willComply": true,
+   "workaround": "Bachche ke online class ke liye padosi ka phone maangna padega, aur stall chalu rakhenge.",
+   "workaroundType": "substitution"
+  },
+  "p107": {
+   "id": "p107",
+   "bubble": "Generator ka rule Stage I se",
+   "stance": "oppose",
+   "quote": "Diesel generator ab Stage I se hi regular nahi chala sakte, dukaan mein dikkat hogi. Meri gaadi BS6 hai to wo to chalegi, par bijli ka backup soch na padega.",
+   "willComply": true,
+   "workaround": "Dual-fuel ya inverter backup ka intezaam karenge, aur generator sirf emergency mein chalayenge.",
+   "workaroundType": "substitution"
+  },
+  "p108": {
+   "id": "p108",
+   "bubble": "Mere liye kuch naya nahi hai",
+   "stance": "mixed",
+   "quote": "Mere liye naye rule mein kuch badla nahi, parking mehngi hai bas. Bachche ki Class 11 hybrid ho gayi, wo dekh lenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p019": {
+   "id": "p019",
+   "bubble": "Parking mehngi, bas kaam chalta rahe",
+   "stance": "mixed",
+   "quote": "Parking ka kharcha badh gaya hai, wahi dard hai. Meri CNG gaadi chalti rahegi, to rides leta rahunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p035": {
+   "id": "p035",
+   "bubble": "Sabzi-doodh rokoge to khaoge kya?",
+   "stance": "oppose",
+   "quote": "Bhai, ab essential goods ki chhoot hi hata di, mera BS4 LGV UP se Delhi mein ghus nahi sakta. Mandi mein sabzi aur doodh kaun layega, aur meri rozi kahan se chalegi?",
+   "willComply": true,
+   "workaround": "Rent a BS6/CNG pickup or tempo for the Azadpur Mandi runs, or hand over the loads to a Delhi-registered vehicle at the border and share the trip money.",
+   "workaroundType": "substitution"
+  },
+  "p044": {
+   "id": "p044",
+   "bubble": "Mera CNG truck, mujhe fark nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi BS6 CNG hai aur Delhi ki registration hai, to rok nahi lagi, bas parking ka kharcha badha. Par baaki diesel wale truck ruke to freight ka rate upar-neeche hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p057": {
+   "id": "p057",
+   "bubble": "DG bhi band, site bhi band, gaadi bhi",
+   "stance": "oppose",
+   "quote": "Site pe dust wala kaam ruka hai, diesel car bhi nahi chala sakta aur DG pe bhi pabandi hai. Naye rule mein DG ki pabandi pehle se lag gayi, labourers ko baithaye rakhna padega aur kharcha chadhta rahega.",
+   "willComply": true,
+   "workaround": "Shift the crew to permitted less-polluting work like interiors where possible, and use a taxi or my staff's petrol car for site visits until the stage drops.",
+   "workaroundType": "compliance"
+  },
+  "p083": {
+   "id": "p083",
+   "bubble": "Timing badli, bachche ka school hybrid",
+   "stance": "mixed",
+   "quote": "Staggered timing se school aur ghar ka schedule thoda adjust karna padega. Bachche ke liye hybrid ka option theek hai, main dekh lunga kya better rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p109": {
+   "id": "p109",
+   "bubble": "Mera LGV Delhi ka hai, chal jayega",
+   "stance": "mixed",
+   "quote": "Mera gaadi Delhi registered hai, to naye rule se mujhe koi naya jhatka nahi laga. Bas parking mehngi hai aur bachche ka hybrid class sambhalna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p116": {
+   "id": "p116",
+   "bubble": "Gaadi BS6 hai, chalo rahat hai",
+   "stance": "mixed",
+   "quote": "Meri diesel car BS6 hai, to chalti rahegi, bas parking ka bill badhega. Bachche ka hybrid class dekhna padega, press ka kaam to chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p121": {
+   "id": "p121",
+   "bubble": "Cycle se kaam, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Main cycle se factory jata hoon, mujhpe koi rok nahi lagi. Bas kaam chalta rahe, dihadi na kate.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p144": {
+   "id": "p144",
+   "bubble": "Bachche ka school hybrid, ghar sambhalna",
+   "stance": "mixed",
+   "quote": "Bachche ki class hybrid hai, to ghar pe online karwana padega ya school bhejna, dekhna padega. Kaam pe to mujhe jana hi hai, chhutti nahi milti.",
+   "willComply": true,
+   "workaround": "Send the child to school on days it is physically open and ask a neighbour to keep an eye on the child on online days.",
+   "workaroundType": "compliance"
+  },
+  "p158": {
+   "id": "p158",
+   "bubble": "Dawai-anaaj roko, ye kaisa niyam",
+   "stance": "oppose",
+   "quote": "Pehle foodgrain aur dawai wali gaadi ko chhoot thi, ab wo bhi hata di. Mera BS4 MGV Haryana ka hai aur Delhi nahi ja sakta, to Azadpur ka kaam ruk gaya.",
+   "willComply": true,
+   "workaround": "Unload at the Delhi border and give the load to a BS6 or CNG vehicle registered in Delhi, or take a rented compliant truck for the runs.",
+   "workaroundType": "substitution"
+  },
+  "p006": {
+   "id": "p006",
+   "bubble": "Parking mehngi, kaam toh chalega",
+   "stance": "mixed",
+   "quote": "Mera CNG auto hai, toh gaadi pe koi rok nahi, bas parking ka kharcha badh gaya. Bacche ki Class 9 hybrid hai, online ka option le lunga, ghar pe rahega toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p032": {
+   "id": "p032",
+   "bubble": "Doodh-sabzi ki gaadi bhi rok di",
+   "stance": "oppose",
+   "quote": "Meri gaadi 11 saal purani hai, ye toh pehle bhi nahi chal sakti thi, aur ab sabzi-doodh ki chhoot bhi nahi. Subah ka maal nahi pahuncha toh mandi wale mujhe hi bolenge.",
+   "willComply": true,
+   "workaround": "Kisi doosre driver ki newer BS6 gaadi kiraye pe dhoondhega ya Okhla mandi tak chhoti CNG gaadi se maal utha kar dega",
+   "workaroundType": "substitution"
+  },
+  "p053": {
+   "id": "p053",
+   "bubble": "Kaam band, dihadi gayi phir se",
+   "stance": "oppose",
+   "quote": "Chinai-plaster sab ruk gaya, ghar ka kharcha kaise chalega, do bacche hain. Pehle jaisa hi hai, par har saal ye hi jhel rahe hain.",
+   "willComply": true,
+   "workaround": "Less-polluting finishing ya kisi aise site par kaam dhoondhega jahan ruk nahi hai",
+   "workaroundType": "substitution"
+  },
+  "p073": {
+   "id": "p073",
+   "bubble": "Metro hai, mujhe farak nahi",
+   "stance": "support",
+   "quote": "I take the metro, so none of this touches my commute. If it actually brings the AQI down, I'm fine with it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p092": {
+   "id": "p092",
+   "bubble": "Bacche ki sehat pehle, rules baad mein",
+   "stance": "mixed",
+   "quote": "My car is BS6 so I can still drive, though parking will cost more. With my child's asthma, I'll take the online option for school and keep her indoors.",
+   "willComply": true,
+   "workaround": "Choose online classes for her and use air purifiers at home",
+   "workaroundType": "compliance"
+  },
+  "p102": {
+   "id": "p102",
+   "bubble": "Stall band hua toh kya khayenge",
+   "stance": "mixed",
+   "quote": "Bacche ki class hybrid hai, wo toh theek hai. Dar ye hai ki sarkar kabhi bhi dukaan band karne ko bol de, mera toh roz ka kamaai hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p111": {
+   "id": "p111",
+   "bubble": "Gaadi bhi band, DG bhi limited",
+   "stance": "oppose",
+   "quote": "Gaadi pehle hi overaged thi, ab DG ki bhi pabandi Stage I se hai, dukaan chalana mushkil hai. Mujhe naya inverter aur ek newer gaadi lena padega.",
+   "willComply": true,
+   "workaround": "Switch to inverter/battery backup for the shop and hire a BS6 or CNG tempo for deliveries",
+   "workaroundType": "substitution"
+  },
+  "p125": {
+   "id": "p125",
+   "bubble": "Bike chalegi, bas parking ka bojh",
+   "stance": "mixed",
+   "quote": "Meri petrol bike pe koi ban nahi hai, bas parking mehngi hai. Delivery chalti rahegi, bas dar hai ki odd-even ya dukaan band na ho jaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p139": {
+   "id": "p139",
+   "bubble": "Ghar mein hi rahunga, mask lagake",
+   "stance": "support",
+   "quote": "Mujhe saans ki dikkat hai, toh main waise bhi bahar kam jaata hoon. Pollution kam karne wale rules se mujhe toh fayda hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p154": {
+   "id": "p154",
+   "bubble": "Meri gaadi Delhi mein hi band",
+   "stance": "oppose",
+   "quote": "Meri BS3 MGV Delhi mein nahi chal sakti, mera poora kaam yahi hai. Freight ke bina kamai band, EMI kaise bharun.",
+   "willComply": true,
+   "workaround": "Kaam ke liye kisi dusre ki BS6 gaadi par driver ban kar chalaunga ya Delhi ke bahar ka freight lunga",
+   "workaroundType": "substitution"
+  },
+  "p014": {
+   "id": "p014",
+   "bubble": "Parking mehngi, kamai wahi purani",
+   "stance": "mixed",
+   "quote": "Meri gaadi BS6 hai toh ban nahi, par Delhi mein parking ka kharcha badh gaya aur daily wage wala hisaab hai. Odd-even ya commercial band ka darr alag se hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p023": {
+   "id": "p023",
+   "bubble": "CNG hoon, bas parking ka bojh",
+   "stance": "mixed",
+   "quote": "CNG gaadi hai toh rok-tok nahi, shukar hai. Par parking fees badhi hai aur state odd-even laga de toh kamai pe seedha asar padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p031": {
+   "id": "p031",
+   "bubble": "Dudh sabzi chal rahi hai, shukar",
+   "stance": "mixed",
+   "quote": "Meri gaadi Delhi registered hai aur sabzi-dudh le jaati hoon, mujhe gaadi pe rok nahi hai. Bas parking ka paisa extra dena pad raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p039": {
+   "id": "p039",
+   "bubble": "CNG truck hai, chalne do bhai",
+   "stance": "mixed",
+   "quote": "Mera truck CNG hai toh Delhi mein ghus sakta hoon, wahi raahat hai. Parking badhi hai, par kaam chal jayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p046": {
+   "id": "p046",
+   "bubble": "Truck ruka, EMI kaun bharega?",
+   "stance": "oppose",
+   "quote": "Mera diesel BS4 truck Delhi nahi ja sakta, roz ka kaam band aur mahine ka lagbhag 1200 ka nuksan. Daily wage pe jeene wale ko ye bahut bhaari padta hai.",
+   "willComply": true,
+   "workaround": "Delhi ke bahar ke depot tak maal le jaakar chhote CNG ya BS6 vehicle waale se Delhi delivery karwayega, uska hissa dekar.",
+   "workaroundType": "substitution"
+  },
+  "p067": {
+   "id": "p067",
+   "bubble": "Gaadi band, ab laptop se kaam",
+   "stance": "mixed",
+   "quote": "Meri BS4 diesel car Stage III mein nahi chal sakti, toh main WFH karunga aur bachche ki class bhi hybrid hai. Parking aur gaadi ka jhanjhat alag, par kaam chal jayega.",
+   "willComply": true,
+   "workaround": "Gaadi chhod kar Delhi jaana pade toh Metro lunga, warna ghar se kaam karunga.",
+   "workaroundType": "substitution"
+  },
+  "p156": {
+   "id": "p156",
+   "bubble": "Naye rule se rozi-roti band",
+   "stance": "oppose",
+   "quote": "Pehle mera BS3 MGV chal jaata tha, ab outside registration ki wajah se Delhi mein entry band, essential ka bahana bhi hata diya. Mahine ka hazaar-barah sau toh seedha gaya.",
+   "willComply": true,
+   "workaround": "Delhi ke border pe maal utaar kar chhote CNG ya BS6 tempo se last-mile delivery karwayega.",
+   "workaroundType": "substitution"
+  },
+  "p161": {
+   "id": "p161",
+   "bubble": "Gaadi purani, ab chalani hi nahi",
+   "stance": "mixed",
+   "quote": "Meri 14 saal purani diesel pehle se overaged thi, ab BS3 hone se bhi rok hai, toh gaadi nikaalna band. Kaam ke liye ab bus ya auto se jaana padega.",
+   "willComply": true,
+   "workaround": "Gaadi khadi rakh kar auto, bus ya kisi colleague ke saath lift lekar jaayega.",
+   "workaroundType": "compliance"
+  },
+  "p164": {
+   "id": "p164",
+   "bubble": "Meri petrol BS4 theek hai",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi pe koi rok nahi hai, bas parking ka kharcha badha. Dukaan ke liye odd-even ya band ka risk mann mein hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p167": {
+   "id": "p167",
+   "bubble": "Gaadi chal rahi, parking ka bojh",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi pe koi ban nahi, toh factory jaana ho jayega. Parking fees badhi hai aur bachche ka school hybrid ho sakta hai, uska tension hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p004": {
+   "id": "p004",
+   "bubble": "Mera kuch change nahi hua, bas parking",
+   "stance": "mixed",
+   "quote": "Mere liye naye rules mein kuch naya nahi hai, CNG auto hai toh chal raha hai. Bas parking ka kharcha aur bachche ki Class 7 hybrid wala jhanjhat pehle jaisa hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p029": {
+   "id": "p029",
+   "bubble": "Ab essential maal ka bahana bhi gaya",
+   "stance": "oppose",
+   "quote": "Pehle bhi UP wali BS4 diesel gaadi Delhi mein nahi aa sakti thi, ab toh essential samaan ki chhoot bhi hata di. Din ka kaam gaya, ghar kaise chalega?",
+   "willComply": true,
+   "workaround": "Delhi ke bahar hi loading-unloading karwa kar chhoti CNG ya electric gaadi wale tempo se maal bhijwaunga, uska kiraya kamaayi se katega.",
+   "workaroundType": "substitution"
+  },
+  "p047": {
+   "id": "p047",
+   "bubble": "Kaam band, dihadi bhi band",
+   "stance": "oppose",
+   "quote": "Stage IV mein site ka kaam ruk gaya, aur jis din kaam nahi us din paisa nahi. Naye rules se bhi koi raahat nahi, bachche ki Class 6 online ho ya school, kharcha toh wahi hai.",
+   "willComply": true,
+   "workaround": "Jab tak site band hai, kisi aisi jagah dihadi dhoondhunga jahan less-polluting kaam chal raha ho, jaise finishing ya sarkari metro site.",
+   "workaroundType": "substitution"
+  },
+  "p069": {
+   "id": "p069",
+   "bubble": "WFH mil jaye toh sahi hai",
+   "stance": "mixed",
+   "quote": "Mere liye rules same hain; office 50% attendance kare toh main ghar se kaam kar lungi. Parking fees badh gayi hai but I can manage, and I'd happily skip driving the 32 km.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p085": {
+   "id": "p085",
+   "bubble": "Mujhe toh koi farak nahi pada",
+   "stance": "support",
+   "quote": "Main metro se aati hoon, toh mujhpe in rules ka koi asar nahi. Bachchon ke liye pollution control achha hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p098": {
+   "id": "p098",
+   "bubble": "College band na ho, bas",
+   "stance": "mixed",
+   "quote": "Mujhe directly kuch nahi hota, par agar state college close kar de toh classes miss hongi. Walk karke jaati hoon, so I just hope air improves.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p110": {
+   "id": "p110",
+   "bubble": "DG ab Stage I se hi, dikkat",
+   "stance": "oppose",
+   "quote": "Ab DG ka schedule Stage I se hi lag gaya, jabki mandi mein bijli ka bharosa nahi hota. Gaadi BS6 hai toh chal jayegi, but generator pe restriction se dukaan ka kaam atakta hai.",
+   "willComply": true,
+   "workaround": "Apna DG Direction 76 ke hisaab se check karwaunga aur zarurat padi toh dual-fuel ya inverter battery backup lagwa lunga.",
+   "workaroundType": "compliance"
+  },
+  "p118": {
+   "id": "p118",
+   "bubble": "Bachche ki class hybrid, kaam jaari",
+   "stance": "mixed",
+   "quote": "Mere liye kuch nahi badla, chhota bachcha hybrid mode mein hai aur main cycle se factory jaati hoon. Dihadi pe hoon, so main chhutti nahi le sakti.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p132": {
+   "id": "p132",
+   "bubble": "Hospital duty toh karni hi hai",
+   "stance": "mixed",
+   "quote": "Hospital mein timing staggered hone se shift thodi adjust karni padegi, aur parking bhi mehngi hai. Meri BS4 petrol car chal sakti hai, so main duty pe pahunch jaungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p143": {
+   "id": "p143",
+   "bubble": "Mere liye wahi purana haal",
+   "stance": "mixed",
+   "quote": "Mujhe naye rules se koi naya farak nahi dikha. Bachche ki Class 6 hybrid hai, main bus se kaam pe jaati hoon aur kaam chalta rehta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p007": {
+   "id": "p007",
+   "bubble": "Mera kuch change nahi hua",
+   "stance": "mixed",
+   "quote": "Meri CNG auto pe koi nayi rok nahi aayi, bas parking mehngi hai jo pehle bhi thi. Bachche ki class hybrid hai, online chuno ya school bhejo, dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p030": {
+   "id": "p030",
+   "bubble": "Pehle bhi band, ab bhi band",
+   "stance": "oppose",
+   "quote": "Meri gaadi 10 saal purani hai, wo pehle se hi overaged thi, naye rule se kuch alag nahi hua. Sabzi doodh ka kaam ruka hua hai, ghar ka kharcha kaise chalega.",
+   "willComply": true,
+   "workaround": "Kisi aur ki newer BS6 gaadi par driver ka kaam ya kiraye par load dhona dhundhega",
+   "workaroundType": "substitution"
+  },
+  "p043": {
+   "id": "p043",
+   "bubble": "Ab essential wala bahana bhi gaya",
+   "stance": "oppose",
+   "quote": "Mera maal essential nahi hai, to mere liye to pehle bhi Stage IV mein gaadi band thi, naye rule se farak nahi. Bas kamayi ruki hui hai, EMI kaun bharega.",
+   "willComply": true,
+   "workaround": "Gaadi khadi rakhega aur kisi BS6 ya CNG truck wale ke saath trip share karke kaam lega",
+   "workaroundType": "substitution"
+  },
+  "p051": {
+   "id": "p051",
+   "bubble": "Kaam chalu hai, shukar hai",
+   "stance": "mixed",
+   "quote": "Hospital wali site hai to hamara kaam chalta rahega, ye acchi baat hai. Bachche ki class hybrid hai, hum ghar se online karwane ka sochenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p068": {
+   "id": "p068",
+   "bubble": "Meri diesel car ab band, yaar",
+   "stance": "oppose",
+   "quote": "Meri BS3 diesel car ab Stage III mein Delhi mein chal hi nahi sakti, ye naya rule seedha mujhe lagta hai. Mujhe Pitampura se office Metro ya cab se jana padega, extra kharcha aur time.",
+   "willComply": true,
+   "workaround": "Metro aur cab use karega jab tak car ki jagah petrol BS6 ya naya vehicle na le",
+   "workaroundType": "substitution"
+  },
+  "p094": {
+   "id": "p094",
+   "bubble": "Bachchi ki sehat pehle, shukar WFH",
+   "stance": "support",
+   "quote": "Mere liye kuch naya nahi badla, aur honestly bachchi ki asthma ke liye jitna kadak ho utna better. Boutique ka kaam main ghar se sambhal lungi, mask aur indoors rehna follow karenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p115": {
+   "id": "p115",
+   "bubble": "DG rule Stage I se, ab dikkat",
+   "stance": "mixed",
+   "quote": "Pollution ki problem real hai, but DG wali pabandi ab Stage I se hi lag gayi, press ka kaam bijli ke bina kaise chale. Generator sirf emergency mein chalega to hume schedule dekhna padega.",
+   "willComply": true,
+   "workaround": "Generator ko emission-control compliant karwane ka quote lega aur shifts bijli ke time ke hisaab se badlega",
+   "workaroundType": "compliance"
+  },
+  "p120": {
+   "id": "p120",
+   "bubble": "Beta ki class hybrid, theek hai",
+   "stance": "mixed",
+   "quote": "Mujhe to cycle se jana hai, gaadi ka koi chakkar nahi. Beta ki class hybrid hai to online ya school, ghar mein baith ke baat karenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p127": {
+   "id": "p127",
+   "bubble": "Meri bike pe koi rok nahi",
+   "stance": "mixed",
+   "quote": "Meri bike BS6 hai, to koi ban nahi laga, bas parking ka paisa bharna padta hai. Dar ye hai ki odd-even ya commercial band ho gaya to roz ki kamayi ruk jayegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p152": {
+   "id": "p152",
+   "bubble": "Ab dawa wale ko bhi nahi chhoot",
+   "stance": "oppose",
+   "quote": "Meri gaadi 12 saal purani hai, wo to pehle se hi overaged thi, par ab essential ki chhoot bhi hata di. Anaaj aur dawai ki supply mein mera hi kaam tha.",
+   "willComply": true,
+   "workaround": "Kisi BS6 ya CNG gaadi wale ke saath subcontract karke dawai aur anaaj ki delivery karega",
+   "workaroundType": "substitution"
+  },
+  "p001": {
+   "id": "p001",
+   "bubble": "Parking mehngi, bachche ghar pe",
+   "stance": "mixed",
+   "quote": "Meri CNG hai toh auto chalane se nahi rok rahe, shukr hai. Par parking ka paisa aur bachchon ka hybrid school, dono ka bojh mujh par hi aata hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p018": {
+   "id": "p018",
+   "bubble": "Gaadi band, kamai kaise hogi",
+   "stance": "oppose",
+   "quote": "Meri diesel BS4 cab ab Delhi mein chalane ko nahi mil rahi, roz ki kamai ruk gayi. Ek bachcha hai, EMI aur ghar ka kharcha kaun dega?",
+   "willComply": true,
+   "workaround": "Gaadi chhod kar kisi CNG ya electric cab owner ke saath kiraye par ya partner ke taur par gaadi chalayega, jab tak apni gaadi ka kuch na ho.",
+   "workaroundType": "substitution"
+  },
+  "p022": {
+   "id": "p022",
+   "bubble": "CNG hoon, par parking ka jhatka",
+   "stance": "mixed",
+   "quote": "Meri BS6 CNG cab chal rahi hai, toh kaam toh chalega. Bas parking fees badhi hai aur odd-even ka darr bana rehta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p059": {
+   "id": "p059",
+   "bubble": "Site band, generator bhi bandh",
+   "stance": "oppose",
+   "quote": "Mere private site ka dust wala kaam ruk gaya, mazdoor khali baithe hain aur generator ki bhi pabandi hai. Ab to sab kuch Stage I se hi kasna shuru ho gaya.",
+   "willComply": true,
+   "workaround": "Only less-polluting finishing work will be continued on site and the generator will be kept for listed emergency use only; he will ask clients for a timeline extension.",
+   "workaroundType": "compliance"
+  },
+  "p064": {
+   "id": "p064",
+   "bubble": "Diesel car gayi, ab WFH",
+   "stance": "oppose",
+   "quote": "My BS4 diesel car is only two years old and now I can't drive it in Delhi at all. I'll work from home where possible and use the metro when I have to go in.",
+   "willComply": true,
+   "workaround": "Work from home on most days and take metro or cabs for client meetings.",
+   "workaroundType": "substitution"
+  },
+  "p070": {
+   "id": "p070",
+   "bubble": "Office WFH ho sakta hai, theek",
+   "stance": "support",
+   "quote": "Metro se aati hoon, mujhe seedhi rok nahi hai. If the office goes 50% attendance, I'm fine working from home on my days.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p084": {
+   "id": "p084",
+   "bubble": "Timing badli, bachcha ghar pe",
+   "stance": "mixed",
+   "quote": "School ke timing stagger honge toh subah ka routine badal jayega, aur Class 7 ka bachcha online ya hybrid chunna padega. Chalo, pollution itna hai toh kuch to karna hi padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p093": {
+   "id": "p093",
+   "bubble": "Bimar bachcha, gaadi bhi band",
+   "stance": "mixed",
+   "quote": "My BS4 diesel car can't ply now, but office is only 7 km so I'll manage. With my child's asthma, I'd rather keep her home on online mode than send her out in this air.",
+   "willComply": true,
+   "workaround": "Switch to metro, e-rickshaw or an app cab for the 7 km commute and choose the online option for the child's school.",
+   "workaroundType": "substitution"
+  },
+  "p099": {
+   "id": "p099",
+   "bubble": "College band hua toh kya karun",
+   "stance": "mixed",
+   "quote": "Mujhe abhi koi seedhi rok nahi hai, metro se jaati hoon. Bas agar sarkar college band kar de toh padhai ka nuksan hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p124": {
+   "id": "p124",
+   "bubble": "Bike chal rahi, parking mehngi",
+   "stance": "mixed",
+   "quote": "Meri purani BS3 bike abhi bhi chalane ko mil rahi hai, bas parking ka kharcha badh gaya. Agar odd-even ya commercial band ho gaya toh delivery ka kaam hi chala jayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p140": {
+   "id": "p140",
+   "bubble": "Ghar mein hi rahungi, mask pehnungi",
+   "stance": "support",
+   "quote": "Mujhe sirf ghar mein rehne aur mask lagane ki salah hai, koi rok nahi. Saans ki bimari hai, isliye main khud hi bahar nahi niklungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p147": {
+   "id": "p147",
+   "bubble": "Bus electric hai, timing badlegi",
+   "stance": "mixed",
+   "quote": "My bus is electric, so it can still run. The stagger changes my hours and parking for my own vehicle will cost more.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p151": {
+   "id": "p151",
+   "bubble": "Adapted car chalegi, parking mehngi",
+   "stance": "mixed",
+   "quote": "I can keep using my adapted car, which matters a lot to me, though parking will cost more. If the office goes to 50% attendance, I'll gladly work from home.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p010": {
+   "id": "p010",
+   "bubble": "Parking mehngi, par gaadi chalegi",
+   "stance": "mixed",
+   "quote": "Meri e-rickshaw electric hai toh rok-tok nahi hai, bas parking ka kharcha badh gaya. Burari se 38 km roz chalana hai, thoda extra dena padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p050": {
+   "id": "p050",
+   "bubble": "Kaam band, dihadi kaun dega?",
+   "stance": "oppose",
+   "quote": "Site pe dust wala kaam ruk gaya, toh humari dihadi bhi gayi, mahine ka lagbhag 577 rupaye ka nuksaan. Bachche ki class 7 hybrid hai, par ghar pe phone ka net kahan se laaun?",
+   "willComply": true,
+   "workaround": "Look for cleaning or finishing work on other sites that is still allowed, and ask the contractor for any odd jobs.",
+   "workaroundType": "substitution"
+  },
+  "p074": {
+   "id": "p074",
+   "bubble": "WFH ho gaya toh theek hai",
+   "stance": "support",
+   "quote": "Mera office 50% attendance pe ja sakta hai, aur mujhe toh laptop pe kaam karna hi hai. Metro se aata hoon, to mujhe koi dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p079": {
+   "id": "p079",
+   "bubble": "Parking aur timing, dono pareshani",
+   "stance": "mixed",
+   "quote": "Office timing stagger hogi aur parking bhi mehngi, thoda hassle hai. Beta class 2 mein hai, hybrid ka option mil gaya to ghar pe sambhal lenge.",
+   "willComply": true,
+   "workaround": "Choose online classes for the child and adjust own office hours to the staggered schedule.",
+   "workaroundType": "compliance"
+  },
+  "p082": {
+   "id": "p082",
+   "bubble": "Do bachche, timing sab badal gaya",
+   "stance": "mixed",
+   "quote": "Parking fee badhi hai, par WFH ya staggered timing mil jaye toh commute kam hoga. Class 9 wale bachche ko hybrid mein ghar pe rakh sakti hoon.",
+   "willComply": true,
+   "workaround": "Keep the Class 9 child on online mode and use staggered hours or WFH if the office allows it.",
+   "workaroundType": "compliance"
+  },
+  "p095": {
+   "id": "p095",
+   "bubble": "College band na ho jaaye bas",
+   "stance": "mixed",
+   "quote": "Mujhe abhi koi seedha rule nahi lagta, but agar state college band kar de toh classes miss hongi. Main walk karke jaati hoon to travel ka tension nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p096": {
+   "id": "p096",
+   "bubble": "Bus se hi chalna hai, theek",
+   "stance": "mixed",
+   "quote": "Mujhpe direct rule nahi hai, bas college band hone ya odd-even ka darr hai. Bus se jaati hoon, so main toh chal jaungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p100": {
+   "id": "p100",
+   "bubble": "Metro hai na, koi dikkat nahi",
+   "stance": "mixed",
+   "quote": "Meri purani bike HR ki hai par main metro se hi college jaata hoon, to mujhe farak nahi padta. College band hua to alag baat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p112": {
+   "id": "p112",
+   "bubble": "Generator bhi gaya, parking bhi",
+   "stance": "oppose",
+   "quote": "Dukaan pe DG set regular nahi chala sakte, aur ab Stage I se hi schedule lag gaya. Meri LGV Delhi mein hi chal rahi hai, par parking aur generator dono ka kharcha badh gaya.",
+   "willComply": true,
+   "workaround": "Arrange an inverter or battery backup for the shop and run the DG only for listed emergency uses.",
+   "workaroundType": "substitution"
+  },
+  "p133": {
+   "id": "p133",
+   "bubble": "Gaadi band, hospital kaise jaaun?",
+   "stance": "oppose",
+   "quote": "Meri 10 saal puraani diesel gaadi ab chalne ki permission nahi hai, jabki main hospital duty pe hoon aur time pe pahunchna zaroori hai. Roz 23 km jaana hai, mushkil ho gaya.",
+   "willComply": true,
+   "workaround": "Take the metro or a cab to the hospital and look at replacing the old diesel car.",
+   "workaroundType": "substitution"
+  },
+  "p137": {
+   "id": "p137",
+   "bubble": "Ghar ke andar hi theek hoon",
+   "stance": "support",
+   "quote": "Saans ki dikkat hai, isliye advisory ke hisaab se ghar ke andar rehta hoon aur mask lagata hoon. Bahar jaana kam hi hota hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "p146": {
+   "id": "p146",
+   "bubble": "Bus electric hai, rok nahi",
+   "stance": "mixed",
+   "quote": "Meri bus electric hai to Delhi mein chalti rahegi, yeh rahat hai. Bas apni gaadi ki parking ka kharcha badh gaya aur timing stagger hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "At Stage IV the removal of the essential-goods exception parks older outside-Delhi goods vehicles. Freight, milk and medicine loads now move through ad-hoc border handovers to Delhi-registered vehicles. Construction wage-earners drift to vaguely defined 'less-polluting' work, and BS-III two-wheelers and outage-time DG sets keep running.",
+  "loopholes": [
+   {
+    "title": "Border transshipment into Delhi-registered BS-IV diesel LGVs",
+    "mechanism": "Barred outside-Delhi trucks, MGVs and LGVs unload at Ghazipur, Kapashera, Badarpur and Okhla and hand Delhi-bound loads to 'Delhi-registered' vehicles. Delhi-registered BS-IV-or-below diesel LGVs face no Stage III/IV restriction, so the same diesel fleet still does the last mile. Extra handling, idling and trips cluster at the borders.",
+    "personaIds": [
+     "p025",
+     "p029",
+     "p035",
+     "p036",
+     "p037",
+     "p038",
+     "p046",
+     "p156",
+     "p158",
+     "p112"
+    ],
+    "clauseGap": "R16b/R17c (Stage III cl. 5 and 7): cl. 5 covers only Delhi-registered MGVs and cl. 7 only outside-registered LGVs, so Delhi-registered BS-IV diesel LGVs fall outside both clauses.",
+    "severity": "high",
+    "patch": "Extend the Stage III restriction to Delhi-registered BS-IV-or-below diesel LGVs and require that goods transshipped at Delhi entry points be carried onward only in LNG/CNG/electric/BS-VI vehicles."
+   },
+   {
+    "title": "Essential supply driven into informal subcontracting and non-compliance",
+    "mechanism": "With the essential-goods exception gone and no alternative channel, milk, vegetable, foodgrain and medicine drivers say they will not comply or will informally sub-hire compliant vehicles. The result is unrecorded loads, fragmented small trips, and pressure to sneak older vehicles in.",
+    "personaIds": [
+     "p024",
+     "p037",
+     "p157",
+     "p152",
+     "p153",
+     "p030",
+     "p032"
+    ],
+    "clauseGap": "R16b/R17b/R22b/R23b (Stage III cl. 5–6, Stage IV cl. 1–2): the exception is deleted and nothing replaces it for essential supply.",
+    "severity": "high",
+    "patch": "Direct the Delhi Government and Transport Department to notify designated essential-supply transfer points with registered LNG/CNG/electric/BS-VI carrier vehicles before Stage III takes effect."
+   },
+   {
+    "title": "'Less-polluting work' used to keep finishing and painting running",
+    "mechanism": "Contractors and labourers shift crews to 'interiors', 'finishing' and private-house painting and repairs. Painting and material handling are on the stopped list, but 'less-polluting work' is undefined, so dust-generating work continues under that label.",
+    "personaIds": [
+     "p049",
+     "p057",
+     "p059",
+     "p048",
+     "p050",
+     "p052",
+     "p053"
+    ],
+    "clauseGap": "R10 (Stage III cl. 1(i)): 'less-polluting work may continue' has no closed list and no carve-out for small private repairs.",
+    "severity": "medium",
+    "patch": "Replace 'less-polluting work' with a closed list of permitted activities and state that the stopped activities apply to all premises regardless of size or ownership."
+   },
+   {
+    "title": "Old two-wheelers outside the vehicle restriction",
+    "mechanism": "BS-III petrol bikes under 15 years old keep plying daily for delivery work at Severe+, because the Stage III emission-norm restriction names only four-wheeler LMVs.",
+    "personaIds": [
+     "p124"
+    ],
+    "clauseGap": "R14b (Stage III cl. 4): limited to 'four-wheeler LMVs'.",
+    "severity": "medium",
+    "patch": "Extend Stage III cl. 4 to BS-III-or-below petrol two-wheelers used commercially, with a phase-in for delivery riders."
+   },
+   {
+    "title": "'Regular source of power' lets DG sets run whenever the grid fails",
+    "mechanism": "Shops, stalls and units without listed emergency status run DG sets 'only when power goes off'. Frequent outages turn backup into routine use without breaching the 'regular source' wording.",
+    "personaIds": [
+     "p105",
+     "p107",
+     "p110",
+     "p114",
+     "p115"
+    ],
+    "clauseGap": "R2/R3b (Stage I cl. 17–18): 'regular source of power' is undefined, and there is no hour cap or outage logging for non-listed users.",
+    "severity": "medium",
+    "patch": "Define permitted non-emergency DG use as grid-outage operation only, capped in hours per day and logged against DISCOM outage records."
+   }
+  ],
+  "amendmentText": "Amendment to GRAP (Revision 29.09.2026):\n1. In Stage III, after clause 7, insert: '7A. Strict restriction on plying of BS-IV or below diesel operated LGVs registered in Delhi, in Delhi.'\n2. In Stage III, after clause 7A, insert: '7B. Goods transshipped at entry points of Delhi shall be carried onward only in LNG/CNG/Electric/BS-VI diesel vehicles. Transport Department, GNCTD to notify designated essential-supply transfer points for milk, vegetables, foodgrain and medicines before Stage III is invoked.'\n3. In Stage III, clause 1(i), substitute 'less-polluting work' with 'only plumbing, electrical wiring, carpentry and interior work not involving cutting, grinding, sanding or painting', and add: 'The restriction applies to all premises irrespective of size or ownership.'\n4. In Stage III, clause 4, add: 'and BS-III or below petrol two-wheelers used for commercial delivery, from 01.10.2027.'\n5. In Stage I, clause 17, add the explanation: 'Operation of a DG set by a non-listed user beyond the period of a recorded grid outage, or beyond two hours per day, shall be deemed use as a regular source of power.'",
+  "townhall": {
+   "group": "NCR border",
+   "lines": [
+    {
+     "personaId": "p036",
+     "text": "Ghazipur pe roz subah doodh-sabzi utaarta hoon, ab chhoot khatam. Delhi waale ko cut dekar maal deta hoon, kamai aadhi ho gayi."
+    },
+    {
+     "personaId": "p155",
+     "text": "Bhai, maine BS6 MGV ke liye loan liya tha. Aaj meri gaadi chal rahi hai. BS4 rakhoge toh yahi hoga, rule toh saalon se aa raha tha."
+    },
+    {
+     "personaId": "p156",
+     "text": "Tera loan hua, mera nahi hua. Mera BS3 MGV Kapashera pe khada hai. Maal chhote tempo mein daal raha hoon, wahi dhuan andar ja raha hai."
+    },
+    {
+     "personaId": "p036",
+     "text": "Sahi bola. Jis Delhi waale ko main maal deta hoon, uska tempo bhi purana diesel hai. Bas number plate Delhi ki hai, hawa ko kya farak?"
+    },
+    {
+     "personaId": "p155",
+     "text": "Toh rule mein woh bhi pakdo. Delhi number ka BS4 tempo kyun bach raha hai? Mujhe bas border pe ghanto jam se chhutkara chahiye."
+    },
+    {
+     "personaId": "p156",
+     "text": "Border pe ek pakki jagah aur saaf gaadiyan de do, essential ke liye. Hum maal wahan de denge, khule mein chori-chupke nahi."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 62775,
+  "workers": 18,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 240500
+ }
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.*
+shots/
+*.pdf
+data/policies/studio-samples/raw/
+data/usage.jsonl

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>scene demo</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #efe7da; color: #cfe2ff; font: 12px/1.4 system-ui, sans-serif; overflow: hidden; }
+  #stage { position: fixed; inset: 0; }
+  #panel { position: fixed; top: 10px; left: 10px; display: flex; flex-wrap: wrap; gap: 6px; max-width: 620px; background: rgba(6,10,20,.7); padding: 8px; border-radius: 8px; }
+  button { background: #12203c; color: #cfe2ff; border: 1px solid #2b4a80; border-radius: 5px; padding: 4px 8px; cursor: pointer; }
+  #tip { position: fixed; pointer-events: none; background: rgba(6,10,20,.9); border: 1px solid #2b4a80; padding: 3px 7px; border-radius: 4px; display: none; transform: translate(12px, -28px); }
+  #log { position: fixed; bottom: 10px; left: 10px; white-space: pre; color: #16203a; }
+  #fps { position: fixed; bottom: 10px; right: 10px; color: #16203a; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="panel"></div>
+<div id="tip"></div>
+<div id="log"></div>
+<div id="fps"></div>
+<div style="position:fixed;bottom:10px;right:70px;color:#16203a;opacity:.7">© OpenStreetMap contributors</div>
+<script type="module" src="/src/scene-demo.ts"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+ "raw": "<rationale>\nStance depends mainly on the size of each person's tax saving. New-regime filers who drop to zero tax, or who save a large share of what they paid before, tend to support the change. Top earners, whose saving is small relative to their bill, mostly say mixed, as do people who already paid nothing.\n\nOld-regime filers get no change at all. Those paying substantial tax, roughly ₹39,000 or more and under age 60, tend to oppose it because they are left out. Old-regime seniors stay mixed, with the exception of the Jammu and Kashmir retired officer, who opposed.\n\nEveryone in the sample complies. A \"compliance\" workaround (such as a regime review) shows up among seniors with large interest income who now pay nothing. It also appears among some old-regime filers paying very large tax, which my threshold of over ₹400,000 only partly captures: the ₹70,200, ₹134,160 and ₹195,000 compliance cases fall below it.\n</rationale>\n<code>\nfunction predict(p, before, after) {\n  const bt = (before && before.amounts && before.amounts.annualTaxINR) || 0;\n  const at = (after && after.amounts && after.amounts.annualTaxINR) || 0;\n  const saving = bt - at;\n  const senior = !!p.isSeniorCitizen;\n  const interest = p.bankInterestIncomeINR || 0;\n  let stance = 'mixed', workaround = 'none';\n  if (p.taxRegime === 'old') {\n    if (bt >= 39000 && !senior) stance = 'oppose';\n    if (bt > 400000) workaround = 'compliance';\n    return { stance, willComply: true, workaround };\n  }\n  if (saving > 0) {\n    if (at === 0) stance = 'support';\n    else if (saving / bt >= 0.25 && bt < 800000) stance = 'support';\n    else stance = 'mixed';\n    if (senior && interest >= 100000 && at === 0) workaround = 'compliance';\n  }\n  return { stance, willComply: true, workaround };\n}\n</code>",
+ "stats": {
+  "ms": 6610,
+  "inputTokens": 31268,
+  "outputTokens": 689
+ },
+ "model": "claude-opus-5-5",
+ "scenarioId": "india-budget"
+}
