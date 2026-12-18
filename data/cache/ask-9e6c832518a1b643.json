@@ -1,0 +1,9 @@
+{
+ "answer": "Yaar, ab toh meri UP number wali BS4 diesel gaadi Delhi mein ghus hi nahi sakti, sabzi-doodh bhara ho tab bhi, toh kal se seedha Azadpur wala chakkar band. Seth aur aadhtiyon se baat karunga ki border pe maal kisi CNG ya allowed gaadi mein palti kar dein, ya kuch din kisi aur ki gaadi pe driving pakad loon, kyunki 29 hazaar ki kamai mein ek hafta bhi khaali nahi baith sakta. Upar se parking mehengi aur hisaab se hazaar-gyarah sau ka fatka alag, toh is mahine ghar bhejne wale paise kam hi honge.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "personaId": "p035",
+ "question": "What will you do differently now?",
+ "at": "2026-12-17T17:38:59.384Z"
+}

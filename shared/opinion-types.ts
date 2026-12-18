@@ -44,7 +44,7 @@ export interface OpinionModel {
 }
 
 export type OpinionEvent =
-  | { type: 'start'; model: string; train: number; test: number }
+  | { type: 'start'; model: string; train: number; test: number; saved?: boolean }
   | { type: 'delta'; text: string }
   | { type: 'done'; model: OpinionModel }
   | { type: 'error'; error: string };

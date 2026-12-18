@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-27596e3a76a6",
+ "ctxKey": "default",
+ "question": "Did you play money games online before the ban?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "yes",
+   "reason": "Haan, delivery ke beech kabhi kabhi ₹850 mahine ke deposit karke khelti thi."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Nahi, main bas simple social games khelti hoon, paisa laga ke nahi."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "no",
+   "reason": "Nahi, paise lagana nahi khelta, sirf social games khelti hoon thoda sa."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Nahi, main khud paisa lagakar nahi khelta, bas rummy app mein support karta hoon."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Nahi, main sirf free games khelti hoon, paisa laga ke kabhi nahi."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Nahi saab, online game mein paisa lagane ki aukaat nahi hai."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Nahi, main bas free game khelti hoon, paisa nahi lagati."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Nahi, mujhe online paisa wale games mein koi interest nahi."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "no",
+   "reason": "Nahi, kheti ka kaam hi bahut hai, online game nahi khelta."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Haan, thoda thoda deposit karke khelta tha, ab band ho gaya."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "no",
+   "reason": "Nahi, main khud nahi khelta, bas bank mein payments monitor karta hoon."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Nahi, main padhai karta hoon, sirf social games khelta hoon."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Nahi ji, main silai karti hoon, online paisa wale game kabhi nahi khele."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "no",
+   "reason": "No, I only play casual social games, never put real money."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Nahi, kheti se hi mushkil se chalta hai, online game mein paisa nahi lagaya."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Nahi saab, mere paas aisa kuch nahi, bas plantation mein kaam karta hoon."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Nahi, kapas ki kheti karti hoon, online paisa game kabhi nahi khela."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "No, I never played money games online, not my thing."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Nahi, ghar sambhalti hoon, online game mein paisa nahi lagaya kabhi."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Nahi, sirf free social games khelta hoon, paisa wale nahi."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Main khud nahi khelta, bas rummy app mein support ka kaam karta hoon."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Main buzurg kisan hoon, online game kabhi nahi khela."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Main khud money games nahi khelti, sirf payments ka kaam sambhalti hoon."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Main khelta nahi, bas UPI compliance dekhta hoon."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "no",
+   "reason": "Paise wale games nahi khelti, sirf ek social game khelti hoon."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Main sirf board director hoon, khud kabhi money game nahi khela."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Paise nahi hain, sirf e-sports khelta hoon, money games nahi."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "no",
+   "reason": "Mere paas itni kamai nahi, online game mein paisa nahi lagaya."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "Main company chalati hoon, khud khelti nahi."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Main ek buzurg hoon, mobile pe aisa kuch nahi khela."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "yes",
+   "reason": "Haan, kabhi kabhi thoda sa, lagbhag 250 rupaye deposit karta tha."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Main platform banata hoon, khud paise lagakar nahi khelta."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Nahi, paise lagake money games nahi khelta. Sirf e-sports khelta hoon."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Nahi bhai, auto chalata hoon, online paisa wala game nahi khelta."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Main khud money games nahi khelti, bas kaam mein ads banati hoon."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Nahi, main school student hoon, paise lagake online game nahi khela."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "Nahi, mere paas aise game ke liye paisa nahi, na phone mein khelta hoon."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Nahi, money games nahi khelta, sirf social games kabhi kabhi khelta hoon."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Nahi, kheti karti hoon, online paisa lagane wale game nahi khelti."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "no",
+   "reason": "Nahi, sirf free games khelta hoon, paisa lagake kabhi nahi."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Nahi, paise lagake game nahi khelta, bas free games khelta hoon."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "No, I never played money games online."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Nahi, kheti se hi fursat nahi, online paisa wala game nahi khela."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "no",
+   "reason": "I don't play them myself, I only promoted them in videos."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Nahi, main sirf free games khelti hoon."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "no",
+   "reason": "Nahi, paise lagane wale game kabhi nahi khele."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Nahi, pension mein ye sab nahi karta."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "No, I play recognised e-sports with only entry fee, no betting."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Nahi, main bachcha hoon, paise wale game nahi khelta."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "no",
+   "reason": "Nahi, mujhe online games ka koi shauk nahi."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Khud nahi khelta, bas rummy app mein support ka kaam karta hoon."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Nahi, paise lagake nahi khela, bas free games khelti hoon."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Main khud games nahi khelta, main toh platform chalata hoon, player nahi."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Nahi, main recharge dukaan chalata hoon, online paisa wala game nahi khelta."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "Nahi, main sirf free games khelta hoon, paise wale nahi."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Nahi bhai, dairy ke kaam se fursat nahi, paise wala game nahi khela."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "no",
+   "reason": "Nahi, maine kabhi online paise lagakar game nahi khela."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Nahi, main ghar sambhalti hoon, online game kabhi nahi khela."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "No, I only play free social games, never put money in."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "No, I only play free games, never deposited money on gaming apps."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Nahi, main khud paise lagake nahi khelti, bas payments ka kaam dekhti hoon."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "No, I never played money games, only free social games sometimes."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "no",
+   "reason": "Nahi, main online paise wale game nahi khelta."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "Nahi, kabhi paise lagake online game nahi khela."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "yes",
+   "reason": "Haan, har mahine do-ek hazaar deposit karke khelta tha, ab band ho gaya."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "No, I didn't play them myself, I only did the ads."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "no",
+   "reason": "Nahi, paise wale game nahi khele, bas free games khelta hoon."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Nahi bhai, mere paas itna paisa kahan, kabhi nahi khela."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Nahi, maine kabhi online paise wale games nahi khele."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Nahi, main sirf educational games banata hoon, paise lagakar khelta nahi."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Nahi, main ghar sambhalti hoon, online paisa laga kar game nahi khelti."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Main platform chalati hoon, khud deposit karke nahi khelti."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Nahi, main 17 saal ki hoon, paise wale games nahi khelti."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Nahi, sirf free games khelta hoon, paisa nahi lagata."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Haan, kabhi kabhi thoda paisa daal ke khelta tha, around 180 rupaye."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Nahi, main online games nahi khelta, kheti ka kaam tha."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Haan, mahine ke do hazaar ke aas-paas deposit karta tha."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Nahi, mere paas phone pe aise games ke liye paisa nahi hai."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Nahi, sirf free games khelti thi, paise wale nahi."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Nahi, main kheti karti hoon, online game kabhi nahi khela."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Nahi, kheti mein hi kamai kam hai, phone pe paisa lagake game nahi khelta."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Nahi, delivery se jo kamata hoon ghar mein lagta hai, game mein paisa nahi lagata."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Nahi, main online paise wale game nahi khelti, ghar sambhalti hoon."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Nahi, main sirf free games khelta hoon, paise lagake kabhi nahi khela."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Nahi, main ghar sambhalti hoon, online paisa wala game kabhi nahi khela."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Nahi, main registered e-sports khelti hoon, paise ka game ya satta nahi."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "no",
+   "reason": "Nahi ji, bas free games khelta hoon, paise lagake kabhi nahi."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "Main khelta nahi, company chalata hoon; khud paise lagake nahi khela."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Nahi ji, main dairy ka kaam karta hoon, online game kabhi nahi khela."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Nahi, MGNREGA mein kaam karti hoon, online paisa wala game nahi khelti."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Nahi beta, kheti karta hoon, mobile pe paisa lagake game nahi khela."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "Nahi, main ghar sambhalti hoon, online game mein paisa kabhi nahi lagaya."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Nahi, main ghar sambhalti hoon, online paisa wale games kabhi nahi khele."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Nahi ji, dukaan se fursat nahi, online paise wale game nahi khelta."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Nahi, main homemaker hoon, online money games kabhi nahi khele."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "Nahi, paise lagake nahi khelta; bas free social games khelta hoon."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "yes",
+   "reason": "Haan, thoda khelti thi, mahine ka ₹2,480 deposit karti thi."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Nahi, main rickshaw chalata hoon, online money games kabhi nahi khele."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "No, I only play e-sports with entry fee, no money games."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Nahi, main ghar sambhalti hoon, online game paise se kabhi nahi khela."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Nahi, main online paise wale games nahi khelti."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Nahi ji, maine kabhi online money games nahi khele."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Nahi, auto chalata hoon, in games ke liye paisa hi nahi hota."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Nahi beta, meri pension bahut kam hai, ye sab nahi khelti."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "no",
+   "reason": "Nahi, main online paisa wale game nahi khelti, tuition se hi kaam chalta hai."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "no",
+   "reason": "Nahi, truck chalane se fursat hi nahi, online money game kabhi nahi khela."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "No, I'm just 14. I only play free games on phone."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Nahi ji, kheti karta hoon, mobile pe paise wale game nahi khelta."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "No, I don't have money for that, only student pocket money."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Nahi, cab chalane mein time nahi, online game mein paisa nahi lagaya."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Nahi, mazdoori ki kamai kam hai, online game mein paisa nahi lagata."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Nahi, silai ka kaam karti hoon, online paise wale game nahi khelti."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "no",
+   "reason": "Nahi, main online paisa wale game nahi khelti, ghar sambhalti hoon."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Nahi, delivery se bas ghar chalta hai, online game mein paisa nahi lagaya."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Nahi ji, kheti karti hoon, online paise wala game kabhi nahi khela."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Nahi, sirf free wale game khelti hoon, paisa laga ke kabhi nahi."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Nahi, mere paas itna paisa kahan, MGNREGA ki kamai mein game nahi khelta."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Nahi, main delivery karta hoon, online paise wale game kabhi nahi khele."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "No, I never played money games online; student budget is already tight."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "no",
+   "reason": "No, I build casual games with no stakes; never played money games myself."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Nahi ji, main ghar sambhalti hoon, online game kabhi nahi khela."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Nahi, cab chalane se fursat nahi, paise lagake game nahi khelta."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Nahi, sarkari naukri hai, online paisa wala game kabhi nahi khela."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Khud nahi khela, bas kaam mein unke ads banata tha."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Nahi, main sirf delivery karti hoon, online paisa wale game kabhi nahi khele."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Nahi ji, school teacher hoon, online money games mein paisa nahi lagaya."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Nahi yaar, college student hoon, itna paisa hi nahi hota games pe lagane ko."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Nahi, post office ki naukri hai, online money games kabhi nahi khele."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Main toh bas 13 saal ki hoon, padhai karti hoon, paise wali game nahi khelti."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Truck chalata hoon, online paise wali game nahi khelta, time hi nahi milta."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Khet mein mazdoori karta hoon, online game pe paisa lagane ka sawaal hi nahi."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Main kheti karti hoon, online paise wali game kabhi nahi khelी."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Nahi, main money games nahi khelta. Meri dukaan se mujhe matlab nahi."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "yes",
+   "reason": "Haan, thoda thoda paisa lagakar khelti thi, mahine mein kuch hazaar tak."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "yes",
+   "reason": "Haan, mahine mein kuch paise deposit karke khelta tha, ab band hai."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Nahi, paise wale game nahi khela, bas free games khelti hoon."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 23619
+}

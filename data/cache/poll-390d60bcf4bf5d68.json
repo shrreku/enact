@@ -1,0 +1,689 @@
+{
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "question": "Will you switch to the new tax regime next year?",
+ "answers": {
+  "t017": {
+   "id": "t017",
+   "answer": "no",
+   "reason": "I'm already in new regime, and now my tax is zero."
+  },
+  "t018": {
+   "id": "t018",
+   "answer": "no",
+   "reason": "Already in new regime only, beta, and still no tax to pay."
+  },
+  "t019": {
+   "id": "t019",
+   "answer": "no",
+   "reason": "Already on new regime; I'll just stay and enjoy the lower tax."
+  },
+  "t020": {
+   "id": "t020",
+   "answer": "no",
+   "reason": "I'm already in the new regime; my tax only comes down there."
+  },
+  "t021": {
+   "id": "t021",
+   "answer": "no",
+   "reason": "Old regime mein mera tax zero hai, toh switch kyun karun?"
+  },
+  "t022": {
+   "id": "t022",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, ab toh tax bhi zero."
+  },
+  "t023": {
+   "id": "t023",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, bas wahi continue karungi, tax kam hua."
+  },
+  "t024": {
+   "id": "t024",
+   "answer": "no",
+   "reason": "I'm already in the new regime, so nothing to switch."
+  },
+  "t013": {
+   "id": "t013",
+   "answer": "no",
+   "reason": "Main toh already new regime mein hoon, switch karne ko kuch nahi."
+  },
+  "t014": {
+   "id": "t014",
+   "answer": "unsure",
+   "reason": "Old mein kuch nahi badla, CA se new regime ka hisaab karwaungi."
+  },
+  "t015": {
+   "id": "t015",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur tax zero hi hai."
+  },
+  "t016": {
+   "id": "t016",
+   "answer": "no",
+   "reason": "I'm already in the new regime, and my tax drops anyway."
+  },
+  "t033": {
+   "id": "t033",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur ab mera tax zero ho raha hai."
+  },
+  "t034": {
+   "id": "t034",
+   "answer": "no",
+   "reason": "I'm already in the new regime, and with no deductions I'm staying."
+  },
+  "t035": {
+   "id": "t035",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, tax waise bhi zero hai."
+  },
+  "t036": {
+   "id": "t036",
+   "answer": "no",
+   "reason": "Already on new regime; tax drops anyway, nothing to switch."
+  },
+  "t037": {
+   "id": "t037",
+   "answer": "yes",
+   "reason": "Old mein ₹70,200 de raha hoon; new mein 12 lakh tak zero."
+  },
+  "t038": {
+   "id": "t038",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, kuch badalne ki zarurat nahi."
+  },
+  "t039": {
+   "id": "t039",
+   "answer": "no",
+   "reason": "I'm already in the new regime and still pay no tax."
+  },
+  "t040": {
+   "id": "t040",
+   "answer": "no",
+   "reason": "New regime mein hi hoon, ab toh tax bhi zero lagega."
+  },
+  "t025": {
+   "id": "t025",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur tax zero hai. Switch kya karna?"
+  },
+  "t026": {
+   "id": "t026",
+   "answer": "no",
+   "reason": "I'm already on new regime, and now my tax is zero."
+  },
+  "t027": {
+   "id": "t027",
+   "answer": "no",
+   "reason": "I am already in the new regime and pay no tax."
+  },
+  "t028": {
+   "id": "t028",
+   "answer": "unsure",
+   "reason": "Old regime mein ₹47,840 ja raha hai; CA se new wala check karwaungi."
+  },
+  "t029": {
+   "id": "t029",
+   "answer": "no",
+   "reason": "Already on the new regime; next year my tax becomes nil."
+  },
+  "t030": {
+   "id": "t030",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, ab tax bhi zero."
+  },
+  "t031": {
+   "id": "t031",
+   "answer": "no",
+   "reason": "Already new regime hai, bas ab tax nahi lagega."
+  },
+  "t032": {
+   "id": "t032",
+   "answer": "no",
+   "reason": "I am already in the new regime, so nothing to switch."
+  },
+  "t001": {
+   "id": "t001",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur tax zero hi hai."
+  },
+  "t002": {
+   "id": "t002",
+   "answer": "no",
+   "reason": "I'm already in the new regime, so nothing to switch."
+  },
+  "t003": {
+   "id": "t003",
+   "answer": "no",
+   "reason": "Pehle se new regime hai, tax bhi nahi lagta."
+  },
+  "t004": {
+   "id": "t004",
+   "answer": "no",
+   "reason": "Already on new regime, and now my tax becomes zero."
+  },
+  "t005": {
+   "id": "t005",
+   "answer": "no",
+   "reason": "Main already new regime mein hoon, tax zero hi rehta hai."
+  },
+  "t006": {
+   "id": "t006",
+   "answer": "yes",
+   "reason": "With only ₹70,000 deductions, new slabs clearly save me lakhs."
+  },
+  "t007": {
+   "id": "t007",
+   "answer": "no",
+   "reason": "Already in the new regime; wider slabs just reduce my tax."
+  },
+  "t008": {
+   "id": "t008",
+   "answer": "no",
+   "reason": "Bhai, already new regime mein hoon, ab tax zero."
+  },
+  "t009": {
+   "id": "t009",
+   "answer": "no",
+   "reason": "Already on new regime, so I just enjoy the lower tax."
+  },
+  "t010": {
+   "id": "t010",
+   "answer": "yes",
+   "reason": "New regime gives rebate up to ₹12 lakh; old costs me ₹92,560."
+  },
+  "t011": {
+   "id": "t011",
+   "answer": "no",
+   "reason": "Main pehle se new mein hoon, tax zero hai."
+  },
+  "t012": {
+   "id": "t012",
+   "answer": "no",
+   "reason": "Already in the new regime, and now I pay nothing."
+  },
+  "t077": {
+   "id": "t077",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, switch kya karna; bas wahi continue karungi."
+  },
+  "t078": {
+   "id": "t078",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, aur ab tax zero hai."
+  },
+  "t079": {
+   "id": "t079",
+   "answer": "no",
+   "reason": "I'm already on the new regime, so I'll simply stay there."
+  },
+  "t080": {
+   "id": "t080",
+   "answer": "no",
+   "reason": "Main already new regime mein hoon, aur tax waise bhi zero hai."
+  },
+  "t041": {
+   "id": "t041",
+   "answer": "no",
+   "reason": "Already in the new regime, bas wider slabs ka fayda lunga."
+  },
+  "t042": {
+   "id": "t042",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, switch kya karna."
+  },
+  "t043": {
+   "id": "t043",
+   "answer": "no",
+   "reason": "New regime mein hi hoon, ab toh tax zero hai."
+  },
+  "t044": {
+   "id": "t044",
+   "answer": "no",
+   "reason": "Already on the new regime; nothing to switch."
+  },
+  "t045": {
+   "id": "t045",
+   "answer": "no",
+   "reason": "Pehle se new regime hai, ab pension par tax nahi."
+  },
+  "t046": {
+   "id": "t046",
+   "answer": "no",
+   "reason": "Main already new wale mein hoon, tax waise bhi zero."
+  },
+  "t047": {
+   "id": "t047",
+   "answer": "unsure",
+   "reason": "New slabs achhe lag rahe hain, par pehle dono ka hisaab karunga."
+  },
+  "t048": {
+   "id": "t048",
+   "answer": "no",
+   "reason": "Hum pehle se new mein hain, koi tax lagta nahi."
+  },
+  "t049": {
+   "id": "t049",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, tax thoda aur kam hoga."
+  },
+  "t050": {
+   "id": "t050",
+   "answer": "no",
+   "reason": "New regime mein hi hoon, ab rebate se tax zero."
+  },
+  "t051": {
+   "id": "t051",
+   "answer": "yes",
+   "reason": "Ran the numbers: new slabs beat my deductions comfortably now."
+  },
+  "t052": {
+   "id": "t052",
+   "answer": "yes",
+   "reason": "Sirf ek lakh 80C hai, new regime mein kaafi bachega."
+  },
+  "t053": {
+   "id": "t053",
+   "answer": "yes",
+   "reason": "12 lakh tak rebate hai, toh mera ₹39,520 tax bach jayega."
+  },
+  "t054": {
+   "id": "t054",
+   "answer": "no",
+   "reason": "I'm already in the new regime, and my tax drops anyway."
+  },
+  "t055": {
+   "id": "t055",
+   "answer": "yes",
+   "reason": "Old mein ₹92,560 de raha hoon, new mein shayad zero lagega."
+  },
+  "t056": {
+   "id": "t056",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, tax zero hi hai."
+  },
+  "t057": {
+   "id": "t057",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, koi tax nahi lagta."
+  },
+  "t058": {
+   "id": "t058",
+   "answer": "yes",
+   "reason": "Naye slabs mein tax kaafi kam banega, CA se karwa lungi."
+  },
+  "t059": {
+   "id": "t059",
+   "answer": "no",
+   "reason": "I'm already on the new regime; nothing to switch."
+  },
+  "t060": {
+   "id": "t060",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, ab tax bhi zero ho gaya."
+  },
+  "t069": {
+   "id": "t069",
+   "answer": "no",
+   "reason": "Already in new regime yaar, nothing to switch; bas tax thoda kam hoga."
+  },
+  "t070": {
+   "id": "t070",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, tax zero hi hai."
+  },
+  "t071": {
+   "id": "t071",
+   "answer": "no",
+   "reason": "Already on new regime, and the new slabs save me some money."
+  },
+  "t072": {
+   "id": "t072",
+   "answer": "no",
+   "reason": "My tax is already nil in old regime, so why disturb things?"
+  },
+  "t073": {
+   "id": "t073",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, aur tax lagta hi nahi."
+  },
+  "t074": {
+   "id": "t074",
+   "answer": "yes",
+   "reason": "Old mein 23,400 de raha hoon; new mein 12 lakh tak zero."
+  },
+  "t075": {
+   "id": "t075",
+   "answer": "no",
+   "reason": "New regime mein hi hoon, ab toh tax bilkul zero ho gaya."
+  },
+  "t076": {
+   "id": "t076",
+   "answer": "unsure",
+   "reason": "Abhi bhi zero tax hai; switch karne se fayda hoga kya, pata nahi."
+  },
+  "t061": {
+   "id": "t061",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, switch karne ko kuch nahi."
+  },
+  "t062": {
+   "id": "t062",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur tax zero hai."
+  },
+  "t063": {
+   "id": "t063",
+   "answer": "no",
+   "reason": "New regime mein hi hoon; ab tax zero, bas TDS refund lena hai."
+  },
+  "t064": {
+   "id": "t064",
+   "answer": "no",
+   "reason": "I'm already on the new regime, so there's nothing to switch."
+  },
+  "t065": {
+   "id": "t065",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, ab tax bhi zero ho gaya."
+  },
+  "t066": {
+   "id": "t066",
+   "answer": "no",
+   "reason": "Main already new regime mein hoon, wahi rahungi."
+  },
+  "t067": {
+   "id": "t067",
+   "answer": "no",
+   "reason": "New regime mein hi hoon, tax pehle bhi zero tha."
+  },
+  "t068": {
+   "id": "t068",
+   "answer": "unsure",
+   "reason": "Naye slabs faydemand lagte hain, par CA se hisaab karwa ke decide karunga."
+  },
+  "t085": {
+   "id": "t085",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, tax zero hi hai."
+  },
+  "t086": {
+   "id": "t086",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur naye slabs se tax kam ho raha hai."
+  },
+  "t087": {
+   "id": "t087",
+   "answer": "no",
+   "reason": "I'm already in the new regime; there's nothing to switch to."
+  },
+  "t088": {
+   "id": "t088",
+   "answer": "yes",
+   "reason": "New regime mein 12 lakh tak rebate hai, toh ₹31,720 kyun doon?"
+  },
+  "t081": {
+   "id": "t081",
+   "answer": "no",
+   "reason": "Abhi bhi zero tax hai, toh regime badalne ka jhanjhat kyun?"
+  },
+  "t082": {
+   "id": "t082",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, switch karne ko kuch nahi."
+  },
+  "t083": {
+   "id": "t083",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur tax waise bhi zero hai."
+  },
+  "t084": {
+   "id": "t084",
+   "answer": "yes",
+   "reason": "New regime mein 12 lakh tak rebate hai, mera ₹39,000 bach jayega."
+  },
+  "t105": {
+   "id": "t105",
+   "answer": "no",
+   "reason": "Main already new regime mein hoon, aur tax zero hai. Switch kya karna?"
+  },
+  "t106": {
+   "id": "t106",
+   "answer": "no",
+   "reason": "Already on new regime; my tax drops to ₹72,800, so I'm staying."
+  },
+  "t107": {
+   "id": "t107",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, ab tax zero; bas TDS refund dekhna hai."
+  },
+  "t108": {
+   "id": "t108",
+   "answer": "no",
+   "reason": "I am already in the new regime, and my tax is much lower now."
+  },
+  "t089": {
+   "id": "t089",
+   "answer": "yes",
+   "reason": "Old regime mein ₹8.9 lakh ja raha hai; new slabs sasta padega."
+  },
+  "t090": {
+   "id": "t090",
+   "answer": "unsure",
+   "reason": "New regime sasta lagta hai, par pehle CA se hisaab karwaungi."
+  },
+  "t091": {
+   "id": "t091",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, tax zero hi hai."
+  },
+  "t092": {
+   "id": "t092",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur ab tax kam bhi ho gaya."
+  },
+  "t109": {
+   "id": "t109",
+   "answer": "no",
+   "reason": "Main already new regime mein hoon, ab toh tax zero hai."
+  },
+  "t110": {
+   "id": "t110",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, switch kya karna; tax bhi kam hua."
+  },
+  "t111": {
+   "id": "t111",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, wahi rahungi, ab zero tax."
+  },
+  "t112": {
+   "id": "t112",
+   "answer": "no",
+   "reason": "New regime pehle se hai, rebate se tax zero, bas continue."
+  },
+  "t101": {
+   "id": "t101",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, ab tax zero ho gaya."
+  },
+  "t102": {
+   "id": "t102",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, rebate se tax zero. Switch kya karna?"
+  },
+  "t103": {
+   "id": "t103",
+   "answer": "no",
+   "reason": "I'm already on the new regime; my tax just comes down."
+  },
+  "t104": {
+   "id": "t104",
+   "answer": "unsure",
+   "reason": "Old regime mein kuch nahi badla, new wala calculate karke dekhunga."
+  },
+  "t093": {
+   "id": "t093",
+   "answer": "yes",
+   "reason": "Itni kam deductions pe old regime mehenga hai, CA se confirm karke shift karungi."
+  },
+  "t094": {
+   "id": "t094",
+   "answer": "no",
+   "reason": "Main already new regime mein hoon, switch karne ko kuch nahi."
+  },
+  "t095": {
+   "id": "t095",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, aur ab tax zero hai."
+  },
+  "t096": {
+   "id": "t096",
+   "answer": "no",
+   "reason": "I'm already in the new regime, and it now costs me less."
+  },
+  "t097": {
+   "id": "t097",
+   "answer": "no",
+   "reason": "Beta, main pehle se new regime mein hoon, tax bhi zero hai."
+  },
+  "t098": {
+   "id": "t098",
+   "answer": "yes",
+   "reason": "Barah lakh tak rebate hai, toh new regime mein mera tax zero ho sakta hai."
+  },
+  "t099": {
+   "id": "t099",
+   "answer": "no",
+   "reason": "Already on the new regime; the wider slabs apply to me anyway."
+  },
+  "t100": {
+   "id": "t100",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, ab tax bhi nahi lagega."
+  },
+  "t113": {
+   "id": "t113",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, aur ab tax zero hoga."
+  },
+  "t114": {
+   "id": "t114",
+   "answer": "no",
+   "reason": "Already on the new regime, so nothing to switch; I'll just stay."
+  },
+  "t115": {
+   "id": "t115",
+   "answer": "no",
+   "reason": "Pehle se new regime mein hoon, tax tab bhi zero, ab bhi zero."
+  },
+  "t116": {
+   "id": "t116",
+   "answer": "no",
+   "reason": "I'm already in the new regime, and my tax drops anyway."
+  },
+  "t129": {
+   "id": "t129",
+   "answer": "no",
+   "reason": "Already in new regime; bas wahi rahungi, tax bhi kaafi kam hoga."
+  },
+  "t130": {
+   "id": "t130",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, tax zero hi hai."
+  },
+  "t131": {
+   "id": "t131",
+   "answer": "no",
+   "reason": "Already on new regime, so nothing to switch; staying put."
+  },
+  "t132": {
+   "id": "t132",
+   "answer": "no",
+   "reason": "I'm already in the new regime, and it just got cheaper."
+  },
+  "t121": {
+   "id": "t121",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, switch karne ko kuch nahi."
+  },
+  "t122": {
+   "id": "t122",
+   "answer": "yes",
+   "reason": "Sirf ₹1.4 lakh deductions hain, new slabs mein kaafi tax bachega."
+  },
+  "t123": {
+   "id": "t123",
+   "answer": "yes",
+   "reason": "12 lakh tak new regime mein zero tax, ₹65,000 kyun doon?"
+  },
+  "t124": {
+   "id": "t124",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, bas tax thoda kam ho jayega."
+  },
+  "t117": {
+   "id": "t117",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, ab tax zero ho jayega."
+  },
+  "t118": {
+   "id": "t118",
+   "answer": "no",
+   "reason": "Already new regime mein hoon, tax pehle bhi zero, ab bhi zero."
+  },
+  "t119": {
+   "id": "t119",
+   "answer": "no",
+   "reason": "I'm already in the new regime and still pay no tax."
+  },
+  "t120": {
+   "id": "t120",
+   "answer": "unsure",
+   "reason": "Naye slab achhe lag rahe hain, par pehle CA se hisaab karwaungi."
+  },
+  "t133": {
+   "id": "t133",
+   "answer": "yes",
+   "reason": "Nayi regime mein 12 lakh tak zero tax, toh ₹38,480 kyun doon?"
+  },
+  "t134": {
+   "id": "t134",
+   "answer": "no",
+   "reason": "I'm already in the new regime, so there's nothing to switch."
+  },
+  "t135": {
+   "id": "t135",
+   "answer": "yes",
+   "reason": "Purane mein 2.11 lakh ja raha hai, naye slabs mein kaafi kam lagega."
+  },
+  "t136": {
+   "id": "t136",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, aur tax zero hai."
+  },
+  "t125": {
+   "id": "t125",
+   "answer": "yes",
+   "reason": "Old regime mein ₹1 lakh tax; new mein 12 lakh tak zero, switch karungi."
+  },
+  "t126": {
+   "id": "t126",
+   "answer": "no",
+   "reason": "Main pehle se new regime mein hoon, aur tax zero hai."
+  },
+  "t127": {
+   "id": "t127",
+   "answer": "yes",
+   "reason": "₹3.6 lakh bhar raha hoon; meri chhoti deductions ke saath new kaafi sasta."
+  },
+  "t128": {
+   "id": "t128",
+   "answer": "no",
+   "reason": "Tax toh abhi bhi zero hai, regime badalne ka jhanjhat kyun?"
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 27344
+}

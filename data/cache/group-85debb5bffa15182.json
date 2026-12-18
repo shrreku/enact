@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Haan, mere liye toh farak hai, Mumbai mein paratha aur health insurance pe GST NIL ho gaya, almost Rs 1,404 saal ka bachat. Bas cigarette 28% se 40% ho gayi, wo jeb pe laga."
+  },
+  {
+   "id": "s8",
+   "text": "Mera chhota sa fayda hai, around Rs 435. Medical devices 18% se 5% hue, wahi mere liye sabse kaam ki cheez hai."
+  },
+  {
+   "id": "s11",
+   "text": "Mujhe bhi fayda hua, life insurance premium NIL ho gaya aur cement 28% se 18%. Dukaan pe MRP dekhna padta hai, har cheez turant sasti nahi dikhti."
+  },
+  {
+   "id": "s49",
+   "text": "Mera sabse zyada, Rs 2,047, kyunki life aur health dono premium NIL ho gaye. Insurance wale pensioners ko sabse zyada raahat mili."
+  },
+  {
+   "id": "s53",
+   "text": "Meri pension sirf Rs 10,000 hai, toh mera fayda sirf Rs 238 hai. Chalo, kuch toh hai, chappal 18% se 5% hui."
+  },
+  {
+   "id": "s56",
+   "text": "Mera Rs 1,317 ka fayda hai, paratha aur health insurance se. Lekin coal 5% se 18% ho gaya, wo thoda chubha."
+  },
+  {
+   "id": "s1",
+   "text": "Aarav ji, insurance wale humein zyada mil gaya, ye sach hai. Bill pe GST line zaroor check karna, trick yahi hai."
+  },
+  {
+   "id": "s8",
+   "text": "Sahi hai Anjali ji, mere paas insurance nahi toh meri bachat kam hi rahegi. Phir bhi dawai aur devices sasti hui, shukar hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-87c4f9b8e21d",
+ "ctxKey": "default",
+ "sector": "Pensioner",
+ "personaIds": [
+  "s1",
+  "s8",
+  "s11",
+  "s49",
+  "s53",
+  "s56"
+ ],
+ "question": "Are prices really lower where you shop?",
+ "at": "2026-12-18T05:54:24.428Z"
+}

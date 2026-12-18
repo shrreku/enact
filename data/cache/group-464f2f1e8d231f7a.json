@@ -1,0 +1,46 @@
+{
+ "lines": [
+  {
+   "id": "s8",
+   "text": "Tenant farmers ko bhi milna chahiye, I think, kyunki wahi asli kheti karte hain. Mere liye kuch nahi badla, mujhe pehle bhi Rs.6000 mil raha tha aur ab bhi mil raha hai, but zameen ke kaagaz walon tak hi scheme rukti hai."
+  },
+  {
+   "id": "s71",
+   "text": "Sahi bola Rohan ji. Mujhe naye rule se fayda hua hai: papa ke guzarne ke baad zameen meri naam par aayi, cut-off ke baad bhi succession wali chhoot se ab Rs.6000 saal ka milega. Par tenant ka naam kisi record mein hota hi nahi, to unka kya?"
+  },
+  {
+   "id": "s89",
+   "text": "Meera, tumhe succession se mila, mujhe 2 hectare cap hatne se. Meri 2.05 ha thi aur pehle zero tha, ab Rs.6000 hai. Tenant ko dena theek hai, par kaun tenant hai ye verify kaise hoga, wahi asli dikkat hai."
+  },
+  {
+   "id": "s129",
+   "text": "Haan Sneha, mera case bhi same hai, 2.3 ha thi to pehle kuch nahi mila, ab cap hatne se Rs.6000 aayega. Tenant ko dene mein fraud ka darr hai, malik aur tenant dono claim karenge. Isliye mujhe lagta hai pehle landlord ki sahmati ka system chahiye."
+  },
+  {
+   "id": "s11",
+   "text": "Mujhe to ab bhi kuch nahi milta, kyunki maine 2019 ke baad zameen kharidi aur naye rule mein transferee ko bar kiya hai. To main bhi ek tarah se bina haq wali hoon, tenant ki takleef samajhti hoon. Zameen meri naam hai, phir bhi scheme se bahar, ye thoda ajeeb lagta hai."
+  },
+  {
+   "id": "s12",
+   "text": "Nandini, tumhari baat samajh aati hai. Mera 2 ha cap hat gaya, par mera portal par upload hi nahi hua, to ab bhi paisa nahi aa raha. Pehle upload karwao, phir tenant ki baat karo."
+  },
+  {
+   "id": "s8",
+   "text": "Meera Iyer, jaldi se panchayat ya tehsil mein jaake upload karwa lo, Aadhaar aur bank seeding to tumhare paas hai. Tenant ke liye bhi aisa hi simple certificate route ban jaye to accha rahega."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "sector": "Marginal farmer",
+ "personaIds": [
+  "s71",
+  "s89",
+  "s129",
+  "s8",
+  "s11",
+  "s12"
+ ],
+ "question": "Should PM-KISAN reach tenant farmers too?",
+ "at": "2026-12-18T06:35:04.562Z"
+}

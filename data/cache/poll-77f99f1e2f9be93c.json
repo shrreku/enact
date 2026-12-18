@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "question": "Will 125 days of work change your household income?",
+ "answers": {
+  "s24": {
+   "id": "s24",
+   "answer": "yes",
+   "reason": "Haan, 25 din zyada kaam milega, aur allowance ka rok bhi hat gaya."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Main nurse hoon, shehar mein; ye kaam meri income se related nahi hai."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "yes",
+   "reason": "Hamara 100 din poora ho gaya tha, ab 25 din aur kaam mil sakta hai."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Shehar mein thela lagata hoon, job card nahi, mere ghar ki income nahi badlegi."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "yes",
+   "reason": "Ghar ko 25 din extra kaam milega, to kuch paisa zyada aayega."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "100 din ho gaye the, ab 25 aur din milenge aur allowance bhi mil sakta hai."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "no",
+   "reason": "Hamare ghar ka job card hi nahi hai, to 125 din se kya farak."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "yes",
+   "reason": "93 din kaam kiya, ab 125 tak mil sakta hai, thodi income badhegi."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Meri chai ki dukaan hai, manual kaam nahi karta, mere ghar ki income nahi badlegi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Main 83 saal ki hoon, kaam nahi kar sakti, isse income par fark nahi."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "yes",
+   "reason": "Haan, 125 din kaam ki guarantee se meri kamai badhegi, ab card bhi chalega."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Main 13 saal ka student hoon, mere ghar ki income pe asar nahi."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Haan, 100 se 125 din hone se kamai badhegi, par harvest ke time kaam nahi milega."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Panchayat clerk hoon, meri salary hai, ye kaam nahi karunga, income wahi rahegi."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Main ghar sambhalti hoon, manual kaam nahi karti, income mein koi badlaav nahi."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "no",
+   "reason": "Apni kheti karta hoon, mazdoori ke liye taiyaar nahi, to income nahi badlegi."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Main sarkari naukri karta hoon, rural work guarantee se mere ghar ki income par asar nahi."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "yes",
+   "reason": "Haan, 125 din aur allowance milne se meri kamai badhegi, kaam time pe nahi mila."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "Haan, 25 din zyada kaam ka haq mila to income thodi badhegi, bas payment time pe aaye."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "unsure",
+   "reason": "Pehle hi 134 din kaam kiya, to extra din milenge ya nahi, pata nahi."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Main IT job karta hoon, rural work guarantee se meri income pe farak nahi."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Bank mitra salary hai, manual work nahi karungi, income same rahegi."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Job card nahi hai aur manual work ke liye ready nahi, mere liye kuch nahi badlega."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "yes",
+   "reason": "Pehle 100 din pe ruk gaya tha, ab 125 din milenge, kamai badhegi."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Job card hai, 25 din zyada kaam mil sakta hai, income badhegi."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Job card pe 125 din ka haq, kaam mila toh kamai badhegi."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Sarkari clerk hoon, is yojana se meri income pe asar nahi."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "Job card nahi aur manual kaam nahi karta, mujhe koi farak nahi padega."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "yes",
+   "reason": "Job card hai, 125 din tak kaam mil sakta hai, thodi extra kamai."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "unsure",
+   "reason": "Job card nahi bana, banwa liya toh 125 din se fayda ho sakta hai."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "unsure",
+   "reason": "Shehar mein rehta hoon, job card nahi; gaon ka kaam mere liye nahi."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Manual kaam nahi karna chahta aur job card nahi, income nahi badlegi."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Main IT job karta hoon, rural work guarantee se mere income pe koi farak nahi."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Haan, 100 se 125 din matlab kaafi zyada kamai, lagbhag ₹9,000 extra."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "yes",
+   "reason": "Haan, 25 din aur kaam milega toh ghar ki income badhegi."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Job card nahi hai aur manual kaam nahi karta, mujhe koi farak nahi."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Apni kheti hai, job card nahi, 125 din se meri income nahi badlegi."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "Shehar mein delivery karta hoon, gaon ki yojana mere liye nahi hai."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "yes",
+   "reason": "Haan, 125 din milenge toh kamai badhegi, par allowance kitna milega pata nahi."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "yes",
+   "reason": "Haan, 125 din ki guarantee se kaam aur kamai dono badh sakte hain."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Main IT job karta hoon, NREGA se mera income par koi asar nahi."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Nurse hoon, salary se kaam chalta hai; yeh scheme mere liye nahi."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, job card nahi hai, kaam ke liye taiyar nahi."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Apni kheti hai, job card nahi, 125 din se meri aamdani nahi badlegi."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "Pehle naam kat raha tha, ab 125 din kaam mile to kamai badhegi."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "yes",
+   "reason": "25 din zyada kaam mil sakta hai, par harvest pause aur der se paisa dikkat hai."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Job card nahi banaya, kaam ke liye taiyar nahi, to farak nahi padega."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "yes",
+   "reason": "Din badhne se zyada kaam ya bhatta milega, par bhatta kitna pata nahi."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "Main buzurg pensioner hoon, kaam nahi kar sakti, meri aamdani wahi rahegi."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "yes",
+   "reason": "Sau din poore ho gaye the, ab 25 din aur kaam mil sakta hai."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Retired hoon, pension se chalta hai, NREGA mere liye matlab nahi rakhta."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Auto chalata hoon, gaon ka job card nahi, to koi badlav nahi."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "yes",
+   "reason": "Haan, 100 se 125 din hue toh kamai badhegi, lagbhag ₹7,000 zyada."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "125 din guarantee se kuch zyada kaam milega, par harvest pause mein kaam nahi milega."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "Main sarkari clerk hoon, is yojana se meri income par koi farak nahi."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Main shehar mein thela lagata hoon, gaon ka rozgar mere liye nahi hai."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "no",
+   "reason": "Main student hoon, meri koi income nahi, mujhe isse farak nahi padega."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "yes",
+   "reason": "Pehle naam kat raha tha, ab 125 din ka kaam milega, income badhegi."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Delivery rider hoon shehar mein, gaon ke kaam ki guarantee se mujhe farak nahi."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "Meri anganwadi ki salary hai, 125 din kaam se income nahi badlegi."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Main bunkar hoon, kaam nahi chahiye, mere ghar ki income par asar nahi padega."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Sarkari naukri hai, NREGA se mera koi lena-dena nahi, income same rahegi."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Guarantee 100 se 125 din hui, to kaam aur kamai badh sakti hai."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "125 din tak kaam ka haq mila, to ghar ki kamai badhegi."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Shehar mein rider hoon, job card nahi hai, gaon ki yojana se kuch nahi badlega."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Main student hoon, kaam nahi karta, ghar ki income par farak nahi."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "unsure",
+   "reason": "Chai dukaan chalti hai, job card nahi; 125 din kaam lunga ya nahi, pata nahi."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "unsure",
+   "reason": "125 din milte hain par fasal ke 60 din kaam band rahega, to kitna fayda pata nahi."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "yes",
+   "reason": "Haan, 125 din mile toh kamai ₹31,200 se ₹39,000 ho jayegi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "yes",
+   "reason": "Haan, 125 din aur allowance se kamai badhegi, lagbhag ₹7,700 zyada."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "unsure",
+   "reason": "Mere paas job card nahi hai, toh 125 din ka fayda milega ya nahi, pata nahi."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "unsure",
+   "reason": "Job card nahi hai abhi, banwaunga toh hi 125 din ka fayda milega."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Auto chala ke kamata hoon, job card nahi hai, 125 din se farak nahi."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Main weaver hoon, manual kaam nahi karunga, mere liye koi change nahi."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "no",
+   "reason": "Nurse hoon, salary se ghar chalta hai, is yojana se kuch nahi badlega."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "yes",
+   "reason": "Haan, 125 din ka guarantee mil raha hai, par kaam time pe milna chahiye."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "no",
+   "reason": "Main 78 saal ka hoon, kaam nahi kar sakta, income wahi rahegi."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Dukaan se kamai hai, manual kaam nahi karna, koi farak nahi."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Dukaan achhi chal rahi hai, job card bhi nahi, income par asar nahi."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Main kaam nahi karti, job card nahi hai, mere ghar ki income nahi badlegi."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "yes",
+   "reason": "Haan, 25 din aur kaam mile toh kamai badhegi, sharecropping se kam padta hai."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "yes",
+   "reason": "Haan, 100 din pehle hi poore the, ab 125 mein aur kaam aur bhatta milega."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Main buzurg hoon, kaam nahi kar sakta, mere ghar ki income nahi badlegi."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "yes",
+   "reason": "Haan, 125 din aur bhatta milne se thodi zyada kamai hogi, kaam mile tab."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Main retired hoon, shehri hoon, job card nahi hai. Mere ghar ki income nahi badlegi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Main kumhar ka kaam karta hoon, manual mazdoori nahi chahiye. Income par farak nahi padega."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Job card hai aur kaam ko tayyar hoon, 25 din zyada kaam mile toh kamai badhegi."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Khet mazdoori ke saath 25 din zyada NREGA kaam mila toh income badhegi."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "yes",
+   "reason": "Haan, 125 din milenge to kamai badhegi, lagbhag ₹6000 aur, kaam mil jaye to."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Main auto chalata hoon, NREGA se mera kuch lena-dena nahi, income nahi badlegi."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "yes",
+   "reason": "Din badhne se thoda zyada kaam milega, par kataai ke time kaam band rahega."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "Main IT mein hoon, shehar mein rehta hoon, is yojana se income par asar nahi."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Main factory supervisor hoon, NREGA kaam nahi karta, meri income pe koi farak nahi."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "yes",
+   "reason": "Job card banwa kar 125 din kaam mila toh ghar ki income badhegi."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "125 din aur bhatta milne se kamai badhegi, par wage der se aati hai."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Mai khud kheti karta hoon, manual mazdoori nahi karunga, income same rahegi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Main ghar ka kaam karti/karta hoon shehar mein, gaon ka kaam nahi karna, koi farak nahi."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "yes",
+   "reason": "Haan, 25 din aur kaam mile toh kareeb ₹6,000 zyada kamayenge."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "yes",
+   "reason": "100 din ho chuke the, ab 125 din milenge toh aur kaam aur paisa milega."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "Main retired hoon, kaam nahi kar sakti, mere ghar ki income nahi badlegi."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "no",
+   "reason": "Main student hoon, ghar ka NREGA se koi lena-dena nahi, income nahi badlegi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "no",
+   "reason": "Hamare ghar mein job card nahi hai aur kaam ke liye taiyaar nahi, to fark nahi."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "IT job hai meri, rozgar guarantee se mere income par koi asar nahi."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Job card nahi hai aur apply nahi kiya, shehar mein domestic kaam se hi kamai hai."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "Bank mitra ki salary hai, NREGA kaam nahi karta, income wahi rahegi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Anganwadi ki tankhwah milti hai, 125 din ke kaam se mujhe fark nahi."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Factory ki naukri hai, NREGA ke din badhne se income nahi badlegi."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Teacher hoon, salary fixed hai, is yojana ka mere ghar par asar nahi."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Main kaam nahi kar sakta, job card nahi hai. Meri income pension se hi chalegi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Budhapa hai, mazdoori nahi kar sakti. Pension hi sahara hai, 125 din se farak nahi."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Main 10 saal ki bachchi hoon, school jaati hoon. Mere liye kuch nahi badlega."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "81 saal ki hoon, kaam nahi kar sakti, job card bhi nahi. Income wahi rahegi."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "no",
+   "reason": "Main school mein padhti hoon, humare ghar ka job card nahi hai, koi farak nahi."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Meri panchayat ki salary hai, manual kaam nahi karti, 125 din se income nahi badlegi."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Shehar mein sarkari naukri hai, gramin rozgar yojana se mera koi lena-dena nahi."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Main shehar ki school student hoon, humara ghar is yojana mein nahi aata."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Main student hoon, ghar ka NREGA se koi lena-dena nahi, income nahi badlegi."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Main school ki bachchi hoon, mere liye kuch nahi badlega."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "yes",
+   "reason": "Kaam milne par 125 din se kamai badhegi, lekin pehle job card banwana padega."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "yes",
+   "reason": "Job card hai, 125 din milenge to kamai badhegi, lagbhag ₹6,500 extra."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Mera orchard hai, job card nahi aur kaam nahi karna. Koi farak nahi padega."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "yes",
+   "reason": "125 din aur allowance milne se meri aamdani badhegi, abhi kaam nahi mila."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Main 14 saal ki student hoon, meri koi income nahi hai."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Main shehar mein domestic worker hoon, job card nahi hai. Mujhe farak nahi padega."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "yes",
+   "reason": "Haan, 125 din aur berozgari bhatta mil sakta hai, meri aay badhegi."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Main manual kaam nahi karti, na job card hai, mujhe fark nahi padega."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Mere ghar mein job card nahi, manual kaam bhi nahi chahta, koi fark nahi."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "yes",
+   "reason": "Haan, 100 se 125 din hone par 25 din ka kaam aur paisa badhega."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "Haan, 125 din mein kaam badhta, ₹6,000 se zyada milta, par harvest pause mein kaam nahi milega."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Main street vendor hoon, manual kaam nahi karta, mujhe isse koi farak nahi padega."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Shehar mein thela lagata hoon, mera job card nahi hai, income same rahegi."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Main khet sambhalta hoon, mazdoori kaam nahi karna, job card bhi nahi hai."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Main nurse hoon Srinagar mein, salaried hoon. Ye rozgar guarantee mere kaam ka nahi."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Meri chai ki dukaan hai, manual kaam nahi karna. Income par koi farak nahi."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Main manual kaam ke liye ready nahi hoon, to 125 din se meri income nahi badlegi."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "yes",
+   "reason": "Haan, job card hai aur kaam chahiye. 125 din milenge to kamai kaafi badhegi."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 28189
+}

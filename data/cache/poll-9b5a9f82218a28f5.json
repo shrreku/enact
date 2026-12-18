@@ -1,0 +1,689 @@
+{
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "question": "Will you spend the tax you save rather than invest it?",
+ "answers": {
+  "t013": {
+   "id": "t013",
+   "answer": "unsure",
+   "reason": "Around ₹25,000 bachega; stock aur ghar ke kharche dekh kar decide karungi."
+  },
+  "t014": {
+   "id": "t014",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, toh bacha hi kya kharchne ko?"
+  },
+  "t015": {
+   "id": "t015",
+   "answer": "no",
+   "reason": "Pehle bhi zero tax tha, ab bhi zero; extra bachat kuch nahi."
+  },
+  "t016": {
+   "id": "t016",
+   "answer": "no",
+   "reason": "Lakh se upar bachega, zyada tar SIP aur retirement mein daalunga."
+  },
+  "t041": {
+   "id": "t041",
+   "answer": "no",
+   "reason": "Lakh-plus saved goes into my SIPs; rent and lifestyle are already covered."
+  },
+  "t042": {
+   "id": "t042",
+   "answer": "no",
+   "reason": "Practice income covers expenses, so this extra 1.26 lakh gets invested."
+  },
+  "t043": {
+   "id": "t043",
+   "answer": "no",
+   "reason": "Retirement paas hai, ye 37 hazaar FD ya PF mein daalungi."
+  },
+  "t044": {
+   "id": "t044",
+   "answer": "no",
+   "reason": "1.26 lakh won't change my lifestyle; it goes back into investments."
+  },
+  "t045": {
+   "id": "t045",
+   "answer": "yes",
+   "reason": "Is umar mein dawa, ghar kharch aur parivaar par hi lagega."
+  },
+  "t046": {
+   "id": "t046",
+   "answer": "no",
+   "reason": "Pehle bhi tax zero tha, toh bachat kuch hui hi nahi."
+  },
+  "t047": {
+   "id": "t047",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, kuch bacha hi nahi."
+  },
+  "t048": {
+   "id": "t048",
+   "answer": "no",
+   "reason": "Tax pehle bhi nahi tha, kharch karne ko kuch naya nahi."
+  },
+  "t049": {
+   "id": "t049",
+   "answer": "unsure",
+   "reason": "Around 34 thousand bachega; kuch kharch, kuch invest, abhi decide nahi."
+  },
+  "t050": {
+   "id": "t050",
+   "answer": "yes",
+   "reason": "Rent aur ghar ke kharche hain, ye 24 hazaar wahin lagega."
+  },
+  "t051": {
+   "id": "t051",
+   "answer": "no",
+   "reason": "I stay on old regime and my tax is unchanged, so no saving."
+  },
+  "t052": {
+   "id": "t052",
+   "answer": "no",
+   "reason": "Old regime mein tax wahi hai, bachat zero hai."
+  },
+  "t001": {
+   "id": "t001",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, ab bhi zero; bachat hi nahi."
+  },
+  "t002": {
+   "id": "t002",
+   "answer": "unsure",
+   "reason": "Around 26 hazaar bachenge; kuch ghar kharch, kuch SIP, dekhte hain."
+  },
+  "t003": {
+   "id": "t003",
+   "answer": "no",
+   "reason": "Mera tax pehle se zero hai, kharch karne ko kuch naya nahi."
+  },
+  "t004": {
+   "id": "t004",
+   "answer": "yes",
+   "reason": "Lagbhag 33 hazaar bachenge, ghar ke kharchon mein hi lag jayenge."
+  },
+  "t005": {
+   "id": "t005",
+   "answer": "no",
+   "reason": "Tax pehle bhi nil tha, toh koi extra paisa nahi mila."
+  },
+  "t006": {
+   "id": "t006",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, koi saving hi nahi."
+  },
+  "t007": {
+   "id": "t007",
+   "answer": "no",
+   "reason": "About 1.14 lakh saved; I'll put it into retirement investments."
+  },
+  "t008": {
+   "id": "t008",
+   "answer": "yes",
+   "reason": "56k bachega yaar, naya phone aur ek trip pakka."
+  },
+  "t009": {
+   "id": "t009",
+   "answer": "no",
+   "reason": "My expenses are covered, so the 1.14 lakh goes into investments."
+  },
+  "t010": {
+   "id": "t010",
+   "answer": "no",
+   "reason": "Old regime mein mera tax wahi hai, kuch bacha hi nahi."
+  },
+  "t011": {
+   "id": "t011",
+   "answer": "no",
+   "reason": "Pehle bhi tax nahi bharta tha, toh bachat kahan se?"
+  },
+  "t012": {
+   "id": "t012",
+   "answer": "unsure",
+   "reason": "Around 53 hazaar bachenge; bachchon ke kharch aur savings mein baantungi."
+  },
+  "t025": {
+   "id": "t025",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, ab bhi zero; bachat kuch hai hi nahi."
+  },
+  "t026": {
+   "id": "t026",
+   "answer": "no",
+   "reason": "Around 83k bach raha hai, mostly SIP mein daalunga, thoda enjoy."
+  },
+  "t027": {
+   "id": "t027",
+   "answer": "no",
+   "reason": "Pehle bhi tax nahi dena padta tha, toh extra paisa kahan se?"
+  },
+  "t028": {
+   "id": "t028",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, kuch bacha hi nahi."
+  },
+  "t029": {
+   "id": "t029",
+   "answer": "no",
+   "reason": "Retirement paas hai, ye 31 hazaar RD ya PPF mein jayega."
+  },
+  "t030": {
+   "id": "t030",
+   "answer": "yes",
+   "reason": "Ghar kharch aur bachchon ki zarooraton mein hi lag jayega."
+  },
+  "t031": {
+   "id": "t031",
+   "answer": "yes",
+   "reason": "Mehngai itni hai, 28 hazaar ghar ke kharch mein jayega."
+  },
+  "t032": {
+   "id": "t032",
+   "answer": "no",
+   "reason": "Bank mein hoon, retirement ke liye FD ya PPF mein daalunga."
+  },
+  "t017": {
+   "id": "t017",
+   "answer": "yes",
+   "reason": "At 75, this ₹2,700 a month goes on medicines and household needs."
+  },
+  "t018": {
+   "id": "t018",
+   "answer": "no",
+   "reason": "I paid no tax before and none now, so nothing extra to spend."
+  },
+  "t019": {
+   "id": "t019",
+   "answer": "no",
+   "reason": "Around ₹9,500 monthly extra will just go into my SIPs, yaar."
+  },
+  "t020": {
+   "id": "t020",
+   "answer": "unsure",
+   "reason": "Kuch ghar kharch mein, kuch FD mein; abhi tay nahi kiya."
+  },
+  "t021": {
+   "id": "t021",
+   "answer": "no",
+   "reason": "Mera tax pehle bhi zero tha, bachat kuch nayi nahi hui."
+  },
+  "t022": {
+   "id": "t022",
+   "answer": "yes",
+   "reason": "Rent aur bachchon ke kharche hain, yeh ₹4,300 wahi lag jayega."
+  },
+  "t023": {
+   "id": "t023",
+   "answer": "no",
+   "reason": "Jo bachega woh stock aur business mein hi wapas lagaungi."
+  },
+  "t024": {
+   "id": "t024",
+   "answer": "unsure",
+   "reason": "Some will go on lifestyle, some into SIPs; haven't really decided."
+  },
+  "t033": {
+   "id": "t033",
+   "answer": "yes",
+   "reason": "Rent 43 hazaar hai, bacha hua paisa ghar kharch mein hi jayega."
+  },
+  "t034": {
+   "id": "t034",
+   "answer": "no",
+   "reason": "Around 1.26 lakh saved; I'd rather put it into investments."
+  },
+  "t035": {
+   "id": "t035",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, bachat hi nahi toh kharch kya."
+  },
+  "t036": {
+   "id": "t036",
+   "answer": "no",
+   "reason": "Extra 6 hazaar mahina seedha SIP mein daal dunga."
+  },
+  "t037": {
+   "id": "t037",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, kuch bacha hi nahi."
+  },
+  "t038": {
+   "id": "t038",
+   "answer": "no",
+   "reason": "Pehle bhi tax nahi tha, toh kharch karne ko kuch extra nahi."
+  },
+  "t039": {
+   "id": "t039",
+   "answer": "no",
+   "reason": "Mera tax pehle bhi zero tha, kuch naya bachta nahi."
+  },
+  "t040": {
+   "id": "t040",
+   "answer": "unsure",
+   "reason": "Kuch dukaan ke stock mein, kuch ghar mein; abhi tay nahi."
+  },
+  "t061": {
+   "id": "t061",
+   "answer": "no",
+   "reason": "Retirement is close, so the ₹62,400 saved goes into my investments."
+  },
+  "t062": {
+   "id": "t062",
+   "answer": "no",
+   "reason": "Mera tax pehle bhi zero tha, toh bachat hui hi nahi."
+  },
+  "t063": {
+   "id": "t063",
+   "answer": "yes",
+   "reason": "FD byaj se ghar chalta hai, bacha paisa dawa aur kharche mein jayega."
+  },
+  "t064": {
+   "id": "t064",
+   "answer": "no",
+   "reason": "About ₹1.1 lakh extra will simply go into my SIPs."
+  },
+  "t065": {
+   "id": "t065",
+   "answer": "yes",
+   "reason": "₹34 hazaar bache toh ghar aur rent ke kharche mein lagenge."
+  },
+  "t066": {
+   "id": "t066",
+   "answer": "yes",
+   "reason": "Rent aur ghar ka kharcha bhaari hai, ₹39 hazaar wahin jayenge."
+  },
+  "t067": {
+   "id": "t067",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, kharch ya invest karne ko kuch naya nahi."
+  },
+  "t068": {
+   "id": "t068",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, kuch bacha hi nahi."
+  },
+  "t053": {
+   "id": "t053",
+   "answer": "no",
+   "reason": "Mera tax same hi raha, kharch karne ko koi bachat nahi."
+  },
+  "t054": {
+   "id": "t054",
+   "answer": "yes",
+   "reason": "Around ₹9,500 extra monthly, main 24 ka hoon, travel aur gadgets pe."
+  },
+  "t055": {
+   "id": "t055",
+   "answer": "no",
+   "reason": "Old regime mein kuch bacha hi nahi, toh spend kya karun?"
+  },
+  "t056": {
+   "id": "t056",
+   "answer": "no",
+   "reason": "Pehle bhi tax zero tha, ab bhi zero; koi extra paisa nahi."
+  },
+  "t057": {
+   "id": "t057",
+   "answer": "no",
+   "reason": "Tax pehle bhi nahi lagta tha, toh bachat kuch nayi nahi."
+  },
+  "t058": {
+   "id": "t058",
+   "answer": "no",
+   "reason": "Old regime mein tax wahi hai, mujhe koi saving nahi mili."
+  },
+  "t059": {
+   "id": "t059",
+   "answer": "no",
+   "reason": "Rent already bada hai; yeh ₹1.14 lakh zyada tar SIP mein daalungi."
+  },
+  "t060": {
+   "id": "t060",
+   "answer": "yes",
+   "reason": "Sirf ₹1,700 mahina bachta hai, ghar ke kharche mein hi jayega."
+  },
+  "t081": {
+   "id": "t081",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, ab bhi zero, bachat kuch nahi hui."
+  },
+  "t082": {
+   "id": "t082",
+   "answer": "no",
+   "reason": "Around 63 thousand bachega, retirement paas hai, zyaadatar invest karunga."
+  },
+  "t083": {
+   "id": "t083",
+   "answer": "no",
+   "reason": "Hum tax dete hi nahi, toh kharch karne ko bachat kahan?"
+  },
+  "t084": {
+   "id": "t084",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, kuch extra bacha hi nahi."
+  },
+  "t077": {
+   "id": "t077",
+   "answer": "no",
+   "reason": "About ₹10k monthly extra won't change my lifestyle; SIP mein daal dungi."
+  },
+  "t078": {
+   "id": "t078",
+   "answer": "yes",
+   "reason": "₹5k mahine ka bachega, ghar ke kharche mein hi lag jayega."
+  },
+  "t079": {
+   "id": "t079",
+   "answer": "no",
+   "reason": "I don't need it for expenses, so I'll invest the extra."
+  },
+  "t080": {
+   "id": "t080",
+   "answer": "no",
+   "reason": "Mera tax pehle bhi zero tha, bachat kuch hui hi nahi."
+  },
+  "t069": {
+   "id": "t069",
+   "answer": "no",
+   "reason": "About ₹1.3 lakh extra a year goes into investments; lifestyle is already covered."
+  },
+  "t070": {
+   "id": "t070",
+   "answer": "no",
+   "reason": "Pehle bhi tax zero tha, ab bhi zero; kuch bacha hi nahi."
+  },
+  "t071": {
+   "id": "t071",
+   "answer": "no",
+   "reason": "Retirement paas hai, ye ₹4,500 mahina SIP mein daalunga."
+  },
+  "t072": {
+   "id": "t072",
+   "answer": "no",
+   "reason": "My tax was nil before and still is, so nothing extra to spend."
+  },
+  "t073": {
+   "id": "t073",
+   "answer": "no",
+   "reason": "Tax pehle bhi nahi tha, toh bachat kahan se aayegi?"
+  },
+  "t074": {
+   "id": "t074",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, koi saving nahi hui."
+  },
+  "t075": {
+   "id": "t075",
+   "answer": "yes",
+   "reason": "Ghar aur dukaan ke kharche bahut hain, ₹6,500 mahina wahin lagega."
+  },
+  "t076": {
+   "id": "t076",
+   "answer": "no",
+   "reason": "Mera tax pehle bhi zero tha, kuch naya bacha nahi."
+  },
+  "t085": {
+   "id": "t085",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, ab bhi zero; bachat hi nahi hui."
+  },
+  "t086": {
+   "id": "t086",
+   "answer": "no",
+   "reason": "Around 58 hazaar bachega, at 55 I'll put it into retirement savings."
+  },
+  "t087": {
+   "id": "t087",
+   "answer": "no",
+   "reason": "Kharche already income se nikal jaate hain; yeh 1.26 lakh invest karunga."
+  },
+  "t088": {
+   "id": "t088",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, toh kharchne ko kuch extra nahi."
+  },
+  "t089": {
+   "id": "t089",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, bachat hi nahi toh kharcha kya."
+  },
+  "t090": {
+   "id": "t090",
+   "answer": "no",
+   "reason": "Mera tax bilkul utna hi hai, extra paisa kuch bacha hi nahi."
+  },
+  "t091": {
+   "id": "t091",
+   "answer": "no",
+   "reason": "Pehle bhi tax zero tha, ab bhi zero; bachaya kuch nahi."
+  },
+  "t092": {
+   "id": "t092",
+   "answer": "unsure",
+   "reason": "Lagbhag 54 hazaar bachenge; kuch ghar kharch, kuch SIP, abhi tay nahi."
+  },
+  "t109": {
+   "id": "t109",
+   "answer": "no",
+   "reason": "Bachat ka zyada hissa FD aur retirement ke liye rakhungi, umar ho rahi hai."
+  },
+  "t110": {
+   "id": "t110",
+   "answer": "unsure",
+   "reason": "Thoda dukaan ke stock mein, thoda ghar kharch mein, dekhte hain."
+  },
+  "t111": {
+   "id": "t111",
+   "answer": "unsure",
+   "reason": "Kuch kharch karungi, kuch RD mein daalungi, abhi pakka nahi."
+  },
+  "t112": {
+   "id": "t112",
+   "answer": "yes",
+   "reason": "Itna rent bharti hoon, bacha paisa ghar ke kharchon mein hi jayega."
+  },
+  "t101": {
+   "id": "t101",
+   "answer": "yes",
+   "reason": "Do hazaar mahina bachega, ghar ke kharche mein hi lag jayega."
+  },
+  "t102": {
+   "id": "t102",
+   "answer": "yes",
+   "reason": "Kiraya 19 hazaar hai, yeh bachat ghar chalane mein jayegi."
+  },
+  "t103": {
+   "id": "t103",
+   "answer": "no",
+   "reason": "Bachat business aur stock mein wapas lagaungi, udana nahi hai."
+  },
+  "t104": {
+   "id": "t104",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, kharch karne ko bachat nahi."
+  },
+  "t093": {
+   "id": "t093",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, bachat hi nahi toh kharcha kya."
+  },
+  "t094": {
+   "id": "t094",
+   "answer": "unsure",
+   "reason": "Saal ke 53 hazaar bachenge, kuch ghoomne mein, kuch SIP mein shayad."
+  },
+  "t095": {
+   "id": "t095",
+   "answer": "yes",
+   "reason": "Sirf 1,300 mahina bachta hai, rent aur ghar kharch mein nikal jayega."
+  },
+  "t096": {
+   "id": "t096",
+   "answer": "no",
+   "reason": "Main CA hoon, ye 66 hazaar seedha investment mein daalunga."
+  },
+  "t097": {
+   "id": "t097",
+   "answer": "no",
+   "reason": "Pehle bhi tax zero tha, toh naya kuch bacha hi nahi."
+  },
+  "t098": {
+   "id": "t098",
+   "answer": "no",
+   "reason": "Mera tax utna hi hai, kuch bacha nahi kharchne ko."
+  },
+  "t099": {
+   "id": "t099",
+   "answer": "no",
+   "reason": "Around 1.14 lakh extra goes into mutual funds; retirement is getting closer."
+  },
+  "t100": {
+   "id": "t100",
+   "answer": "yes",
+   "reason": "Is umar mein bachat dawai, ghar aur pariwar par hi kharch karungi."
+  },
+  "t113": {
+   "id": "t113",
+   "answer": "no",
+   "reason": "Retirement paas hai, ₹55,000 bachenge toh FD ya PPF mein daalungi."
+  },
+  "t114": {
+   "id": "t114",
+   "answer": "no",
+   "reason": "About ₹1.26 lakh saved goes into investments; my lifestyle is already covered."
+  },
+  "t115": {
+   "id": "t115",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero tha, toh bachane ko kuch naya nahi."
+  },
+  "t116": {
+   "id": "t116",
+   "answer": "yes",
+   "reason": "₹46,000 rent ke baad, yeh extra ₹2,200 mahina kharche mein hi jayega."
+  },
+  "t105": {
+   "id": "t105",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, abhi bhi zero; bachat kuch nahi hui."
+  },
+  "t106": {
+   "id": "t106",
+   "answer": "yes",
+   "reason": "Rent itna hai, ye do hazaar mahina ghar kharch mein hi jayega."
+  },
+  "t107": {
+   "id": "t107",
+   "answer": "no",
+   "reason": "Pension se kharcha chal jata hai, bacha paisa FD mein daalunga."
+  },
+  "t108": {
+   "id": "t108",
+   "answer": "yes",
+   "reason": "Is umar mein kya invest karna, dawai aur ghar mein lagega."
+  },
+  "t117": {
+   "id": "t117",
+   "answer": "yes",
+   "reason": "Ghar kiraya aur family kharche hain, ₹83,200 zyadatar wahi lagega."
+  },
+  "t118": {
+   "id": "t118",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, ab bhi zero; bachat hai hi nahi."
+  },
+  "t119": {
+   "id": "t119",
+   "answer": "no",
+   "reason": "Mera tax pehle bhi nahi lagta tha, toh kharch karne ko kuch naya nahi."
+  },
+  "t120": {
+   "id": "t120",
+   "answer": "no",
+   "reason": "Old regime mein kuch badla nahi, ₹1,34,160 tax utna hi dena hai."
+  },
+  "t121": {
+   "id": "t121",
+   "answer": "no",
+   "reason": "Around ₹1.14 lakh bachega, seedha SIP aur retirement corpus mein daalunga."
+  },
+  "t122": {
+   "id": "t122",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, toh bachat hi nahi hui."
+  },
+  "t123": {
+   "id": "t123",
+   "answer": "no",
+   "reason": "Mera tax ₹65,000 hi raha, spend karne ko extra kuch nahi."
+  },
+  "t124": {
+   "id": "t124",
+   "answer": "no",
+   "reason": "₹1.3 lakh meri income pe chhota hai, investments mein hi chala jayega."
+  },
+  "t133": {
+   "id": "t133",
+   "answer": "no",
+   "reason": "Mera tax toh utna hi hai, bachat kuch nahi hui kharchne ko."
+  },
+  "t134": {
+   "id": "t134",
+   "answer": "no",
+   "reason": "Around ₹1.26 lakh bachega, mostly SIP mein daalungi, kharch waise hi chalta hai."
+  },
+  "t135": {
+   "id": "t135",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same hai, koi saving hi nahi."
+  },
+  "t136": {
+   "id": "t136",
+   "answer": "no",
+   "reason": "Pehle bhi tax zero tha, ab bhi zero, extra kuch nahi mila."
+  },
+  "t125": {
+   "id": "t125",
+   "answer": "no",
+   "reason": "Old regime mein mera tax same ₹1,05,040 hai, bacha hi kya?"
+  },
+  "t126": {
+   "id": "t126",
+   "answer": "no",
+   "reason": "Pehle bhi tax zero tha, ab bhi zero; extra paisa kuch nahi."
+  },
+  "t127": {
+   "id": "t127",
+   "answer": "no",
+   "reason": "Old regime mein ek rupaya nahi bacha, toh kharch kya karun?"
+  },
+  "t128": {
+   "id": "t128",
+   "answer": "no",
+   "reason": "Mera tax pehle bhi nil tha, koi bachat hui hi nahi."
+  },
+  "t129": {
+   "id": "t129",
+   "answer": "unsure",
+   "reason": "Around ₹1.14 lakh bachega; kuch ghar pe kharch, kuch retirement ke liye."
+  },
+  "t130": {
+   "id": "t130",
+   "answer": "no",
+   "reason": "Tax pehle bhi zero tha, ab bhi zero; bachat hai hi nahi."
+  },
+  "t131": {
+   "id": "t131",
+   "answer": "no",
+   "reason": "Main CA hoon, ye ₹89,000 seedha SIP mein jaayega."
+  },
+  "t132": {
+   "id": "t132",
+   "answer": "no",
+   "reason": "Saving is about ₹1.26 lakh; with my income, it goes into investments."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 23806
+}

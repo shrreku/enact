@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "id": "s14",
+   "text": "Mere liye toh kaafi better hai, bhai. Ab appointment letter milna chahiye, minimum wage pakka, aur ESIC cover bhi. Pehle kuch bhi likha nahi tha."
+  },
+  {
+   "id": "s23",
+   "text": "Haan, secure toh lagta hai, 18 saal se kaam kar raha hoon aur gratuity ka haq ab banta hai. Overtime bhi ab double milna chahiye, mere case mein around Rs 7125 a month."
+  },
+  {
+   "id": "s24",
+   "text": "Mujhe sabse zyada fayda free health check-up ka lagta hai, 53 ki hoon na. Appointment letter aur equal pay ka rule bhi achha hai, kyunki contract pe kaam karte hain."
+  },
+  {
+   "id": "s30",
+   "text": "Sahi bola Lakshmi ji, mujhe bhi health check-up aur gratuity dono milenge. Overtime ka double, roughly Rs 3475, bonus jaisa hai. Bas contractor ye sab actually de, tabhi secure hoga."
+  },
+  {
+   "id": "s47",
+   "text": "Mera overtime sabse zyada hai, 65 hours a week, toh double pay Rs 12963 tak banta hai. But mera consent hai, toh bas ye dekhna hai ki paisa time pe aaye."
+  },
+  {
+   "id": "s82",
+   "text": "Mere liye commuting accident wala rule kaam ka hai, mera accident hua tha. Gratuity aur safety committee bhi hai, kyunki hamari company mein 500 log hain."
+  },
+  {
+   "id": "s14",
+   "text": "Sneha, tera toh jackpot hai overtime mein! Main toh abhi 47 hours hi karta hoon, mera fayda letter aur wage guarantee mein hai."
+  },
+  {
+   "id": "s23",
+   "text": "Anjali, tujhe 6 saal ho gaye toh gratuity pakki hai. Humein migrant ko PDS portability bhi mili, ye bada sahara hai."
+  },
+  {
+   "id": "s47",
+   "text": "Haan, par asli secure tab hoga jab letter haath mein ho aur site pe rule follow ho. Sirf kagaz pe nahi chalega."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-c5c938f68df0",
+ "ctxKey": "default",
+ "sector": "Construction",
+ "personaIds": [
+  "s14",
+  "s23",
+  "s24",
+  "s30",
+  "s47",
+  "s82"
+ ],
+ "question": "Will the new Labour Codes make your job more secure?",
+ "at": "2026-12-18T06:00:33.019Z"
+}

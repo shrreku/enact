@@ -1,4 +1,3 @@
-import vm from 'node:vm';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -7,7 +6,8 @@ import type { CrossCheckEvent, CrossCheckResult, StudioEvent, StudioMeta, Studio
 import { SCENARIOS, registerScenario, scenarioById, type ScenarioDef } from '../shared/scenarios/index';
 import { genericImpact } from '../shared/scenarios/generic';
 import { callText, LEAD, LIVE_MODEL, WORKER } from './claude';
-import { compile, DATA } from './compile';
+import { compile, cachedCompileModel, DATA } from './compile';
+import { runSandboxed } from './sandbox';
 
 // Scenario Studio: a document nobody prepared in advance becomes a runnable scenario.
 // 1. The lead model reads it, decides which facts about a resident its provisions turn on, and writes a population generator.
@@ -92,29 +92,27 @@ function basePeople(place: 'delhi' | 'india'): { personas: Persona[]; crowd: Per
   return { personas: base.personas, crowd: base.crowd.filter((_p, i) => i % step === 0), geo: base.geo, placeName: base.place };
 }
 
-function populate(code: string, people: Persona[], prefix: string, seed: number): { out: Persona[]; errors: number; firstError?: string } {
-  const context = vm.createContext({});
-  new vm.Script(`${code}\n;globalThis.__make = makeResident;`).runInContext(context, { timeout: 1000 });
+const POPULATE_DRIVER = `(a, fns) => {
+  const make = fns[0];
+  if (typeof make !== 'function') throw new Error('makeResident is not a function');
+  let s = a.seed >>> 0;
+  const r = () => { s = (s + 0x6d2b79f5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const out = new Array(a.places.length);
+  let errors = 0, firstError;
+  for (let i = 0; i < a.places.length; i++) {
+    try { out[i] = make(r, a.places[i]) || {}; }
+    catch (e) { errors++; if (!firstError) firstError = String((e && e.message) || e).slice(0, 200); out[i] = {}; }
+  }
+  return { out, errors, firstError };
+}`;
+
+async function populate(code: string, people: Persona[], prefix: string, seed: number): Promise<{ out: Persona[]; errors: number; firstError?: string }> {
   const places = people.map((b) => ({
     locality: b.locality,
     group: b.group,
     residesIn: String((b as Record<string, unknown>).residesIn ?? (b as Record<string, unknown>).state ?? b.group),
   }));
-  context.__placesJson = JSON.stringify(places);
-  context.__seed = seed >>> 0;
-  const runAll = new vm.Script(`(() => {
-    let a = __seed >>> 0;
-    const r = () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-    const pl = JSON.parse(__placesJson);
-    const out = new Array(pl.length);
-    let errors = 0, firstError;
-    for (let i = 0; i < pl.length; i++) {
-      try { out[i] = __make(r, pl[i]) || {}; }
-      catch (e) { errors++; if (!firstError) firstError = String(e && e.message || e).slice(0, 200); out[i] = {}; }
-    }
-    return JSON.stringify({ out, errors, firstError });
-  })()`);
-  const res = JSON.parse(runAll.runInContext(context, { timeout: 10000 }) as string) as { out: Record<string, unknown>[]; errors: number; firstError?: string };
+  const res = await runSandboxed<{ out: Record<string, unknown>[]; errors: number; firstError?: string }>([{ code, name: 'makeResident' }], POPULATE_DRIVER, { places, seed: seed >>> 0 });
   const out: Persona[] = people.map((b, i) => {
     const f = res.out[i] ?? {};
     const occupation = typeof f.occupation === 'string' ? f.occupation : 'Resident';
@@ -130,7 +128,7 @@ function populate(code: string, people: Persona[], prefix: string, seed: number)
 
 interface Saved { id: string; req: StudioRequest; raw: string; model: string; createdAt: string }
 
-function buildDef(saved: Saved): { def: ScenarioDef; errors: number; firstError?: string } {
+async function buildDef(saved: Saved): Promise<{ def: ScenarioDef; errors: number; firstError?: string }> {
   const { raw, req, id } = saved;
   let spec: { title?: string; blurb?: string; versionLabels?: Record<string, string>; flagLabels?: Record<string, string>; amountLabels?: Record<string, string>; money?: StudioMoney | null };
   try { spec = JSON.parse(block(raw, 'spec') ?? ''); } catch (e) { throw new Error(`the model's <spec> block is not valid JSON: ${(e as Error).message}`); }
@@ -141,13 +139,15 @@ function buildDef(saved: Saved): { def: ScenarioDef; errors: number; firstError?
     : null;
   if (!schemaDoc || !outcomeDoc || !generatorCode) throw new Error('the model left out the schema, outcome or generator block');
   const base = basePeople(req.place);
-  const named = populate(generatorCode, base.personas, 's', 20261215);
-  const crowd = populate(generatorCode, base.crowd, 'c', 4242);
+  const named = await populate(generatorCode, base.personas, 's', 20261215);
+  const crowd = await populate(generatorCode, base.crowd, 'c', 4242);
   const single = !req.before?.trim();
   const header = (v: string) => `Supplied in Scenario Studio on ${saved.createdAt.slice(0, 10)} as version ${v}. Not checked against an official source by this project.\n---\n`;
   fs.writeFileSync(path.join(DOCS, `${id}-A.md`), header('A') + (single ? NO_LAW : req.before!.trim()));
   fs.writeFileSync(path.join(DOCS, `${id}-B.md`), header('B') + req.after.trim());
-  const money = spec.money && spec.amountLabels && spec.money.amount in spec.amountLabels ? { amount: spec.money.amount, sign: (spec.money.sign === -1 ? -1 : 1) as 1 | -1, per: spec.money.per || 'one-time' } : null;
+  // A fine someone would risk by breaking the law is not money the law moves; those laws are read by status instead.
+  const penalty = !!spec.money && /fine|penalt/i.test(`${spec.money.amount} ${spec.amountLabels?.[spec.money.amount] ?? ''}`);
+  const money = spec.money && !penalty && spec.amountLabels && spec.money.amount in spec.amountLabels ? { amount: spec.money.amount, sign: (spec.money.sign === -1 ? -1 : 1) as 1 | -1, per: spec.money.per || 'one-time' } : null;
   const studio: StudioMeta = { place: req.place, money, generatorCode, schemaDoc, model: saved.model, singleDocument: single, createdAt: saved.createdAt };
   const def: ScenarioDef = {
     id, title: req.title?.trim() || spec.title || 'Uploaded document', blurb: spec.blurb ?? '',
@@ -170,9 +170,9 @@ function install(def: ScenarioDef) {
 }
 
 /** Scenarios built in earlier sessions come back at start-up; their populations regenerate from the saved generator. */
-export function loadSavedStudios(): void {
+export async function loadSavedStudios(): Promise<void> {
   for (const f of fs.readdirSync(STUDIO).filter((x) => x.endsWith('.json'))) {
-    try { install(buildDef(JSON.parse(fs.readFileSync(path.join(STUDIO, f), 'utf8')) as Saved).def); } catch (e) { console.warn(`studio scenario ${f} did not load:`, (e as Error).message); }
+    try { install((await buildDef(JSON.parse(fs.readFileSync(path.join(STUDIO, f), 'utf8')) as Saved)).def); } catch (e) { console.warn(`studio scenario ${f} did not load:`, (e as Error).message); }
   }
 }
 
@@ -187,19 +187,19 @@ export async function handleStudio(body: StudioRequest, emit: (e: StudioEvent) =
   const file = path.join(STUDIO, `${id}.json`);
 
   const isSaved = !body.fresh && fs.existsSync(file);
-  emit({ type: 'stage', stage: 'design', model: isSaved ? LEAD : LIVE_MODEL, note: 'reading the document and designing the residents it needs' });
+  const savedDesigner = isSaved ? ((JSON.parse(fs.readFileSync(file, 'utf8')) as Saved).model ?? LEAD) : null;
+  emit({ type: 'stage', stage: 'design', model: savedDesigner ?? LIVE_MODEL, note: 'reading the document and designing the residents it needs' });
   let saved: Saved;
   if (isSaved) {
     saved = JSON.parse(fs.readFileSync(file, 'utf8')) as Saved;
-    const code = block(saved.raw, 'generator') ?? '';
-    const step = Math.max(1, Math.ceil(code.length / 50));
-    for (let i = 0; i < code.length; i += step) { emit({ type: 'delta', stage: 'design', text: code.slice(i, i + step), replay: true }); await sleep(60); }
+    emit({ type: 'delta', stage: 'design', text: block(saved.raw, 'generator') ?? '', replay: true }); // saved: loaded whole, not typed out again
+    await sleep(400);
   } else {
     const r = await callText({ model: LEAD, system: SYSTEM, user: prompt, maxTokens: 24000, effort: 'medium', fast: true, onDelta: (t) => emit({ type: 'delta', stage: 'design', text: t }) });
     saved = { id, req: { place: body.place, before: body.before, after: body.after, title: body.title }, raw: r.text, model: r.model, createdAt: new Date().toISOString() };
   }
 
-  const built = buildDef(saved);
+  const built = await buildDef(saved);
   const total = built.def.personas.length + built.def.crowd.length;
   if (built.errors > total * 0.02) throw new Error(`the generator the model wrote failed on ${built.errors} of ${total} residents: ${built.firstError ?? ''}`);
   fs.writeFileSync(file, JSON.stringify(saved, null, 1));
@@ -208,7 +208,7 @@ export async function handleStudio(body: StudioRequest, emit: (e: StudioEvent) =
   emit({ type: 'stage', stage: 'population', note: `ran the generator ${total.toLocaleString('en-IN')} times` });
   emit({ type: 'population', named: built.def.personas.length, crowd: built.def.crowd.length, fields: Object.keys(built.def.personas[0] ?? {}).filter((k) => !fixed.has(k)), sample: built.def.personas.slice(0, 6), generatorErrors: built.errors });
 
-  emit({ type: 'stage', stage: 'compile', model: LIVE_MODEL, note: 'compiling the document into code, each rule quoted from the text' });
+  emit({ type: 'stage', stage: 'compile', model: (body.fresh ? null : cachedCompileModel(built.def, LEAD)) ?? LIVE_MODEL, note: 'compiling the document into code, each rule quoted from the text' });
   const compiled = await compile({ scenario: built.def, fresh: !!body.fresh, onDelta: (t) => emit({ type: 'delta', stage: 'compile', text: t }) });
   const first = Object.values(compiled)[0];
   if (first?.stats.parseError) throw new Error(`the compiled program did not load: ${first.stats.parseError}`);

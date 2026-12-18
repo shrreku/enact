@@ -1,0 +1,1315 @@
+{
+ "key": "f04ade64256c2d3c",
+ "reactions": {
+  "s24": {
+   "id": "s24",
+   "bubble": "Savings yes, but no ITC hurts",
+   "stance": "mixed",
+   "quote": "Life insurance premium and groceries cost less, that's nice. But my spa must charge 5% without input credit, so my product costs come straight out of my margin.",
+   "willComply": true,
+   "workaround": "Recheck my supplier bills and consider adjusting service prices slightly to cover the lost input credit.",
+   "workaroundType": "compliance"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "TV cheaper, fancy clothes costlier",
+   "stance": "support",
+   "quote": "The TV getting cheaper and the hotel and personal care savings are good. The 40% on my fizzy drinks and 18% on pricey shirts is a small irritation, that's all.",
+   "willComply": true,
+   "workaround": "Buy the TV now at the lower rate and cut down on fizzy drinks.",
+   "workaroundType": "substitution"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Premium NIL, pan masala costlier",
+   "stance": "mixed",
+   "quote": "ULIP premium without GST is a big relief, and cement is cheaper too. Pan masala going to 40% pinches, but what to do.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "Health premium NIL, cigarettes costlier",
+   "stance": "mixed",
+   "quote": "My family floater premium has no GST now, that's a real saving at my age. Cigarettes at 40% are costlier, so I'll try to cut down.",
+   "willComply": true,
+   "workaround": "Reduce cigarette buying and wait to buy the TV at 18%.",
+   "workaroundType": "substitution"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "Everyday things cheaper, fine with me",
+   "stance": "support",
+   "quote": "Paneer, medicines, footwear and the kids' stationery are all cheaper now. Cement at 18% helps with my house construction too.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Medicine tax gone, tobacco rate up",
+   "stance": "support",
+   "quote": "My lifesaving medicines at nil GST is a big help every month. The tobacco and cold drink rate going up is fine, I use little of it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Bike cheaper, pan masala costlier",
+   "stance": "support",
+   "quote": "The bike at 18% instead of 28% is good, and term premium no longer carries GST. Pan masala at 40% is annoying, but I can manage.",
+   "willComply": true,
+   "workaround": "Buy the motorcycle now at the lower rate.",
+   "workaroundType": "substitution"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Many savings, farm costs lower too",
+   "stance": "support",
+   "quote": "Insurance, tractor parts and bio-pesticide GST all came down, so my farm and household both save. The 40% on cold drinks I won't miss.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s12": {
+   "id": "s12",
+   "bubble": "Grocery sasta, lodge pe ITC gaya",
+   "stance": "mixed",
+   "quote": "Ghar ka doodh, paratha, sabun sab sasta hua aur health premium bhi zero, achha hai. Par mere lodge ka tariff 7,500 tak hai to ab 5% bina ITC ke lagana padega, uska hisaab dekhna padega.",
+   "willComply": true,
+   "workaround": "Lodge ke bills 5% GST bina ITC ke banayegi aur supplier kharche ka hisaab dekhkar tariff thoda adjust karegi.",
+   "workaroundType": "compliance"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "Bachat hui, par delivery pe 18%",
+   "stance": "mixed",
+   "quote": "Insurance premium zero hua aur cement, khana, sabun sab sasta, ye achha hai. Par pan masala aur cold drink 40% ho gaya, aur delivery pe 18% e-commerce wale ke through lagega, uska tension hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "Ghar ka kharcha halka hua",
+   "stance": "support",
+   "quote": "Term insurance pe GST zero, doodh, sabun aur chappal sab sasta ho gaya. Chhoti si rahat hai par mahine ke budget mein dikhegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "Zyada sasta hua, kapde thode mehnge",
+   "stance": "support",
+   "quote": "Overall it helps: insurance is NIL, groceries, personal care and hotel stays are cheaper. The 18% on apparel above Rs 2,500 is a small irritant, but it's nothing against the savings.",
+   "willComply": true,
+   "workaround": "Will try to buy apparel just under Rs 2,500 during sales to stay in the 5% slab.",
+   "workaroundType": "substitution"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Insurance sasta, par gutka mehnga",
+   "stance": "mixed",
+   "quote": "Insurance ka premium pe GST hata, ye accha hai, thoda bachega. Par pan masala aur cigarette 40% ho gaya, mera kharcha wahan badh jayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "Grocery sasti, mehngi saree thodi chubhi",
+   "stance": "support",
+   "quote": "Ghar ke saaman, personal care aur dawai pe GST kam hua, ye achha lagta hai. Rs 2,500 se upar ke kapde pe 18% thoda chubhta hai, but overall fayda hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "Cement aur saaman sasta, chalo raahat",
+   "stance": "support",
+   "quote": "Roz ke saaman pe thoda bachat hoga, aur cement bhi sasta hua. Ghar banane mein kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s19": {
+   "id": "s19",
+   "bubble": "Savings fine, gaming pe 40% ouch",
+   "stance": "mixed",
+   "quote": "Term premium pe GST gone and hotels, groceries cheaper, that's a decent saving. Online gaming at 40% stings, so I'll probably cut that down.",
+   "willComply": true,
+   "workaround": "Reduce gaming spend",
+   "workaroundType": "compliance"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Paratha, bike, parlour sab sasta",
+   "stance": "support",
+   "quote": "Paratha pe tax hat gaya aur bike bhi sasti hogi, ye bahut accha hai. Kapde upar ke rate pe badhe, par baaki sab mein bachat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Copy-kitab sasti, bike bhi sasti",
+   "stance": "support",
+   "quote": "Stationery pe tax nahi, aur bike bhi sasti hogi, mere jaise student ke liye badhiya hai. Kapde thode mehnge hue but chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Parlour ka ITC gaya, tension hai",
+   "stance": "mixed",
+   "quote": "Grahak ko 5% pe sasta padega, but ITC nahi milega to mere costs ka kya hoga. Insurance aur ghar ke kharche mein bachat hai, par parlour ka hisaab dobara lagana padega.",
+   "willComply": true,
+   "workaround": "Raise service prices slightly and recheck accounts",
+   "workaroundType": "compliance"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Sasta khana, cold drink 40% hai",
+   "stance": "support",
+   "quote": "Paratha, dairy aur kapde-juto pe tax kam hua, student ke budget ke liye accha hai. Cold drink mehngi hui, to kam piyunga.",
+   "willComply": true,
+   "workaround": "Cut down cold drinks",
+   "workaroundType": "compliance"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "Insurance sasta, tobacco mehenga, theek hai",
+   "stance": "support",
+   "quote": "ULIP aur senior citizen health premium pe GST hatna bada fayda hai, dishwasher bhi sasta hoga. Cigarette 40% ho gayi, thoda chubhta hai but chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "Cold drink aur cigarette ka tax badha, ugh",
+   "stance": "mixed",
+   "quote": "Paratha aur dudh sasta hua, cinema ticket bhi, ye achha hai. Par cold drink, cigarette aur gaming pe 40% ho gaya, mere budget mein chubhta hai.",
+   "willComply": true,
+   "workaround": "Cut down soft drinks and gaming a bit, use the savings on cinema.",
+   "workaroundType": "substitution"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "Gaadi pe tax badha, insurance ne bachaya",
+   "stance": "mixed",
+   "quote": "Insurance premium zero GST hua, khane-peene ka kharcha bhi kam hoga. Par jo bada diesel car lena tha, usme 40% lag raha hai, aur 9,000 wale kapde aur business class flight bhi mehenge.",
+   "willComply": true,
+   "workaround": "Re-check the car's specs or dealer options for a model that passes the small-car test, or postpone the purchase.",
+   "workaroundType": "substitution"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "Health insurance free, pan masala mehenga",
+   "stance": "support",
+   "quote": "Health insurance pe GST khatam, dawai aur chappal bhi sasta, ye accha hua. Pan masala aur cold drink pe 40% hai, thoda zyada lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "Cement, bima, kapda sab sasta, badhiya",
+   "stance": "support",
+   "quote": "Ghar banane ke liye cement 18% ho gaya aur insurance pe GST nahi, dukaan ka kharcha halka hua. Betting pe 40% hai, wo to kam hi karna padega.",
+   "willComply": true,
+   "workaround": "Time the cement purchase after the new rate applies and trim betting.",
+   "workaroundType": "compliance"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Pan masala, cigarette pe 40%, dard hai",
+   "stance": "mixed",
+   "quote": "Insurance aur medical device sasta hua, wo achha laga. Par pan masala, tobacco aur satta pe 40% lag gaya, meri kamai mein ye bhaari hai.",
+   "willComply": true,
+   "workaround": "Buy smaller quantities of pan masala and tobacco, maybe switch to cheaper loose options.",
+   "workaroundType": "substitution"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Dukaan ke liye thoda fayda, tobacco ka dukh",
+   "stance": "mixed",
+   "quote": "Joota aur personal care sasta hua, ghar ka kharcha thoda kam hoga. Pan masala aur cigarette ka 40% chubhta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "Truck sasta, insurance free, bas satta mehenga",
+   "stance": "support",
+   "quote": "Goods vehicle 28 se 18% hua aur cement bhi sasta, insurance premium pe GST hata, ye bada raahat hai. 2,501 wale kapde pe 18% lagna ajeeb hai, aur betting pe 40% hai.",
+   "willComply": true,
+   "workaround": "Buy the truck and cement after the new rates apply; keep apparel under Rs 2,500 where possible.",
+   "workaroundType": "compliance"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Thoda sasta hua, bike bhi sasti",
+   "stance": "support",
+   "quote": "Daily ka saaman, sabun, dawai sab thoda sasta ho gaya, accha hai. Bike abhi 28 se 18 pe aayi hai, toh lene ka plan pakka kar leta hoon.",
+   "willComply": true,
+   "workaround": "Will go ahead with the planned motorcycle purchase at the lower 18% rate.",
+   "workaroundType": "none"
+  },
+  "s1": {
+   "id": "s1",
+   "bubble": "Health premium zero, cigarette mehengi",
+   "stance": "mixed",
+   "quote": "Health insurance ka GST khatam hua, ye badi rahat hai. Cigarette 40% pe gayi, woh thoda chubhega, par bachat zyada hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "Bima sasta, par gaming mehengi",
+   "stance": "mixed",
+   "quote": "Bima, dawai, jootey sab pe fayda hai, ye achha laga. Bidi sasti hui, par cold drink aur betting pe 40% ho gaya, wo chubhta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Insurance free, delivery pe 18% tension",
+   "stance": "mixed",
+   "quote": "Life insurance aur khane-peene pe bachat hai, accha hai. Par meri delivery pe 18% e-commerce wale ke through lagega, uska kya asar padega wo dekhna padega.",
+   "willComply": true,
+   "workaround": "Check with the platform how the 18% under Section 9(5) will show up in her payouts before deciding whether to keep taking the same delivery slots.",
+   "workaroundType": "compliance"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "Insurance free, thoda fayda hai",
+   "stance": "support",
+   "quote": "Term insurance pe tax gaya, kapde-juute bhi sasta, achha hai. Cold drink aur betting pe 40% ho gaya hai, wo kam karna padega.",
+   "willComply": true,
+   "workaround": "Cut back on betting and cold drinks a bit.",
+   "workaroundType": "compliance"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Dawai sasti, thanda mehnga hua",
+   "stance": "support",
+   "quote": "Dawai, khad-dawa aur chappal sasti hui, kheti mein kaam aayega. Cold drink mehengi hui to kam piyenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Roti sasti, cold drink 40%",
+   "stance": "mixed",
+   "quote": "Dairy, paratha aur sabun sasta hua, student budget mein helps. Cold drink aur betting pe 40% ho gaya, ab sochna padega.",
+   "willComply": true,
+   "workaround": "Switch from packaged soft drinks to chai or plain water, and skip betting.",
+   "workaroundType": "substitution"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Insurance free, flights aur kapde mehenge",
+   "stance": "mixed",
+   "quote": "Overall my life insurance and groceries are cheaper, so net I am better off. Premium flights and clothes above 2,500 now cost more, which is a bit annoying.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Pension mein rahat, dawai sasti",
+   "stance": "support",
+   "quote": "Dawai, upkaran aur ghar ka saaman sab sasta hua, pension mein farak dikhega. Accha kadam hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Copy-kitab aur saaman sasta",
+   "stance": "support",
+   "quote": "Stationery nil ho gayi, sabun aur chappal bhi sasti. Mazdoori mein har rupaya gina jata hai, toh accha lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "Bachat badhiya, par 40% chubhta",
+   "stance": "mixed",
+   "quote": "Family floater ka GST gaya aur ghar ka kharcha kaafi sasta hua, ye bada fayda hai. Cigarette, soft drinks aur betting pe 40% chubhta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Insurance free, cement bhi sasta",
+   "stance": "support",
+   "quote": "Endowment premium pe tax gaya aur cement 18% pe aaya, ghar ke kaam mein bachat hogi. Dawai bhi sasti hui, accha hai.",
+   "willComply": true,
+   "workaround": "Go ahead and buy the planned cement now at the lower rate.",
+   "workaroundType": "none"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "Bike sasti, thoda raahat mili",
+   "stance": "support",
+   "quote": "Bike pe 28 se 18 percent hua, ye toh badhiya hai, aur ghar ka saaman bhi thoda sasta. Cold drink pe 40 percent ho gaya, wo dekhna padega.",
+   "willComply": true,
+   "workaround": "Will go ahead with the planned 110cc motorcycle purchase and cut back on soft drinks.",
+   "workaroundType": "substitution"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Pension mein thodi rahat mili",
+   "stance": "support",
+   "quote": "Dawai, kapde, chappal sab thoda sasta hua, pension mein fark padta hai. Bahut bada nahi, par achha lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Dukaan ke liye coal mehnga hua",
+   "stance": "mixed",
+   "quote": "Health insurance pe GST gaya aur doodh-bread nil hua, ye accha hai. Par coal 5 se 18 percent ho gaya, wo cheez khatak rahi hai.",
+   "willComply": true,
+   "workaround": "Will buy coal in smaller lots and look for a cheaper supplier.",
+   "workaroundType": "substitution"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Insurance sasta, tambaku mehnga",
+   "stance": "mixed",
+   "quote": "Paratha, kapde, LIC premium pe raahat hai, mazaa aaya. Par gutka aur cigarette 40 percent ho gaya, jeb pe lagega.",
+   "willComply": true,
+   "workaround": "Will smoke and chew less, and buy the cheaper local brands.",
+   "workaroundType": "substitution"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Premium pe GST hata, sukoon",
+   "stance": "support",
+   "quote": "Senior citizen health premium pe GST khatam hua, ye mere liye sabse badi baat hai. Coal thoda mehnga hua, par baaki sab sasta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Roti sasti, par thoda dar",
+   "stance": "support",
+   "quote": "Paratha, saaman, dawai sab sasta hua, bidi bhi 28 se 18. Cold drink pe 40 percent ho gaya, wo kam kar dunga.",
+   "willComply": true,
+   "workaround": "Will cut cold drinks and keep buying bidi at the lower rate.",
+   "workaroundType": "substitution"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Net saving, par drinks mehnge",
+   "stance": "support",
+   "quote": "Endowment premium pe GST nil hua aur groceries, personal care, apparel sab cheaper. Aerated drinks 40 percent hain, par honestly that's minor.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "Insurance free, cigarette ka jhatka",
+   "stance": "mixed",
+   "quote": "Health premium pe GST gaya aur groceries cheaper, that's a clear saving. Cigarettes 40% ho gayi, thoda chubhta hai, shayad kam kar dunga.",
+   "willComply": true,
+   "workaround": "Will cut down on cigarettes.",
+   "workaroundType": "substitution"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "Thoda saste mein saaman, achha hai",
+   "stance": "support",
+   "quote": "Dukaan mein sabun, biscuit, dawai sab thoda sasta hua, aur TV bhi 28 se 18 pe aa gaya, toh achha hai. Bas cold drink wali cheezein 40% ho gayi, uska sale thoda dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "Cigarette mehngi, baaki sab thoda sasta",
+   "stance": "mixed",
+   "quote": "Footwear, kapde, sabun sasta hua aur AC pe bhi tax kam hua, ye achha hai. Par cigarette aur betting pe 40% ho gaya, wo jeb pe lagega.",
+   "willComply": true,
+   "workaround": "Cigarette kam karenge, shayad loose ya sasta brand lenge",
+   "workaroundType": "substitution"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "Bima aur roti pe tax gaya, rahat",
+   "stance": "support",
+   "quote": "Paratha, doodh aur bachchon ki copy-pencil pe tax hat gaya, aur life insurance ka 18% bhi gaya. Mahine ke kharche mein thodi raahat milti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "Khaad, tyre, cement sab thoda sasta",
+   "stance": "support",
+   "quote": "Tractor ke parts, bio-pesticide aur cement pe tax kam hua, kheti aur ghar ke kaam mein bachat hogi. Dawai aur sabun bhi thoda sasta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Thoda sasta, dukaan ko fayda",
+   "stance": "support",
+   "quote": "Doodh, paratha aur personal care pe GST kam hua to ghar ka kharcha halka hua, thoda bachat hai. Dukaan pe bhi saaman ke rate dekhne padenge, par overall theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Thoda sasta, cold drink mehngi",
+   "stance": "mixed",
+   "quote": "Kapde, chappal aur sabun thode saste hue, accha laga. Par cold drink pe tax badh gaya, ab kam hi piyunga.",
+   "willComply": true,
+   "workaround": "Cuts down on aerated drinks and buys them less often.",
+   "workaroundType": "substitution"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "Insurance pe tax gaya, rahat",
+   "stance": "support",
+   "quote": "ULIP aur floater health premium pe GST zero hona sabse badi raahat hai, har saal kaafi bachta hai. TV bhi sasta padega to ab hi le lungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "Kapde, kitab, khaad sab sasta",
+   "stance": "support",
+   "quote": "Copy-kitab, chappal aur dawai thodi sasti hui, bacchon ke kaam aayegi. Kheti ka bio-pesticide bhi sasta hua, chhoti raahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Gutka-cigarette mehnga, baaki sasta",
+   "stance": "mixed",
+   "quote": "Sabun, biscuit, chappal sasta hua, par pan masala aur cigarette pe 40% ho gaya, jeb pe lagega. Thoda kam khaunga shayad.",
+   "willComply": true,
+   "workaround": "Buys fewer pan masala and cigarette packs, maybe loose single sticks from the local shop.",
+   "workaroundType": "substitution"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Dawai sasti, masala-satta mehnga",
+   "stance": "mixed",
+   "quote": "Dawai aur machine-device sasti hui, ye achha hai. Par pan masala aur satta pe 40% laga, wo chubhega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "Rickshaw sasta, bidi bhi sasti",
+   "stance": "support",
+   "quote": "Naya CNG rickshaw 28 se 18% par aaya, lakhs ka fark padega. Bidi, paratha, sabun bhi sasta, bas cold drink mehngi hai.",
+   "willComply": true,
+   "workaround": "Plans to buy the new three-wheeler now rather than delay.",
+   "workaroundType": "compliance"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "Insurance zero, tambaku mehnga",
+   "stance": "mixed",
+   "quote": "Senior citizen health premium pe GST hatna badi rahat hai, ghar ka budget halka hua. Cigarette aur pan masala 40% par gaye, ye ab khalta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Thoda sasta, par cigarette mehengi",
+   "stance": "mixed",
+   "quote": "Doodh, biscuit, sabun sab thoda sasta hua, achha hai. Par cigarette aur cold drink pe 40% lag gaya, wo jeb mein chubhega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Bidi aur bike dono sasti hui",
+   "stance": "support",
+   "quote": "Bidi pe tax kam hua aur dawai, sabun bhi sasta. Bike lene ka soch raha hoon, 28 se 18 hua to achha mauka hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Ghar ka kharcha thoda halka",
+   "stance": "support",
+   "quote": "Rozmarra ki cheezein, kapde aur chappal sab 5% mein aa gaye, to monthly budget mein farak dikhega. Hotel stay bhi sasta hua, good.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Kheti ka saman sasta, kapda mehnga",
+   "stance": "support",
+   "quote": "Tractor ke parts aur khaad-dawai pe tax kam hua, kheti ke liye bahut kaam ki baat hai. Mehnge kapde pe 18% thoda khatka, par main waise bhi kam hi kharidta hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "Thoda bachat, game mehnga",
+   "stance": "mixed",
+   "quote": "Khane-peene aur sports ka saman sasta hua, scene theek hai. Par online gaming pe 40% ho gaya, ab kam khelungi.",
+   "willComply": true,
+   "workaround": "Online gaming ka kharcha kam karke sasta sports saman lungi",
+   "workaroundType": "substitution"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "Dawai aur saman sasta, shukr hai",
+   "stance": "support",
+   "quote": "Dawai, machine aur roz ka saman sasta hua, budget mein rahat hai. Parlour aur cinema bhi thoda kam lagega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Chhoti bachat, phir bhi achhi",
+   "stance": "support",
+   "quote": "Hum jaise students ke liye har rupya matter karta hai. Doodh, sabun, chappal aur cinema sab thoda sasta, achha lag raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Gutkha mehnga, baaki sasta",
+   "stance": "mixed",
+   "quote": "Khaad-dawai, tractor parts aur dawai sasti hui, kheti ko fayda. Par pan masala pe 40% ho gaya, ye chubhta hai.",
+   "willComply": true,
+   "workaround": "Pan masala thoda kam kharidungi",
+   "workaroundType": "substitution"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "Copy-kitab sasti, padhai ko rahat",
+   "stance": "support",
+   "quote": "Stationery NIL hui aur sabun, kapde sab sasta, to mera tight budget thoda khulega. Achha laga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "Insurance premium se badi rahat",
+   "stance": "support",
+   "quote": "Life aur health insurance pe GST hatne se saal mein kaafi bachat hogi, pension mein ye badi baat hai. Baaki saman bhi thoda sasta hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "Insurance sasta, cigarette aur kapde mehnge",
+   "stance": "mixed",
+   "quote": "Insurance aur ghar ka saman sasta hua, wo achha hai. Par cigarette 40% aur mehnge kapde pe 18%, wo khalta hai.",
+   "willComply": true,
+   "workaround": "Cigarette ka kharcha kam karne ki koshish karunga",
+   "workaroundType": "substitution"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "AC aur cement sasta, shauk mehnga",
+   "stance": "support",
+   "quote": "AC aur cement pe 18% hone se ghar ka kaam sasta padega. Gaming aur pan masala mehnge hue, unpe dhyan rakhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "Thoda sasta, pan masala mehenga",
+   "stance": "mixed",
+   "quote": "Doodh, sabun, dawai sab thoda sasta hua, achha hai. Par pan masala 40% ho gaya, wo mujhe chubhega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Savings hain, job work mehenga",
+   "stance": "mixed",
+   "quote": "Ghar ka kharcha aur health premium ka GST gaya, wo achha hai. But residual job work 18% ho gaya, ITC milta hai phir bhi customers se rate discussion karna padega.",
+   "willComply": true,
+   "workaround": "Revise job work quotations to pass the 18% GST on to clients, with ITC set off against it.",
+   "workaroundType": "compliance"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Bike sasti, kapde thode mehenge",
+   "stance": "support",
+   "quote": "Bike pe 28 se 18% hua, ye mere liye bada fayda hai. Rs 2,600 wale kapde pe 18% lagega, to ab kam mehenge kapde lunga.",
+   "willComply": true,
+   "workaround": "Buy clothes priced under Rs 2,500 instead of the Rs 2,600 ones.",
+   "workaroundType": "substitution"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "Roz ke kharche mein rahat",
+   "stance": "support",
+   "quote": "Dawai, sabun, kitaab-copy sab sasta hua, achha lag raha hai. Cigarette ab 40% hai, so thoda kam piyunga.",
+   "willComply": true,
+   "workaround": "Cut down on cigarettes a bit.",
+   "workaroundType": "compliance"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Insurance free, cigarette mehengi",
+   "stance": "support",
+   "quote": "Life aur health premium pe GST nil hone se kaafi bachat hogi. Cigarette aur betting pe 40% theek hai, mujhe zyada fark nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Premium pe GST gaya, shukriya",
+   "stance": "support",
+   "quote": "Term policy ka GST khatam hua aur paratha, dawai, hotel sab sasta hua. Middle-class ke liye ye sensible relief hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Bachat hai, GTA pe jhatka",
+   "stance": "mixed",
+   "quote": "Ghar ke kharche mein relief hai, but my GTA option 12% se 18% ho gaya. Pan masala bhi 40% hai, aur kapde above 2,500 pe 18%.",
+   "willComply": true,
+   "workaround": "Raise freight rates slightly and claim ITC properly on fuel and repairs.",
+   "workaroundType": "compliance"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Insurance sasta, tambaku mehenga",
+   "stance": "mixed",
+   "quote": "Policy ka GST gaya aur footwear, sabun sasta hua, achha hai. Par pan masala 40% hua aur bidi pe 18%, wo bhi dekhna padega.",
+   "willComply": true,
+   "workaround": "Switch to bidi, which is taxed lower, and buy less pan masala.",
+   "workaroundType": "substitution"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "Mostly relief, but car costs more",
+   "stance": "mixed",
+   "quote": "Ghar ke saman, dawai aur health insurance pe tax kam hua, ye achha hai. Par jo bigger car lene ka plan tha, uspe 40% lag raha hai, to wo ab sochna padega.",
+   "willComply": true,
+   "workaround": "Would rethink the planned larger car and check whether a smaller car that passes the small-car test fits the family's needs.",
+   "workaroundType": "substitution"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Dawai aur roz ka kharcha sasta",
+   "stance": "support",
+   "quote": "Medicines, soap aur packaged food pe GST kam hua hai, to dukaan aur ghar dono mein thoda fayda hai. Bidi bhi 18% pe aa gayi, to apna kharcha thoda kam hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Insurance free, cold drinks mehngi",
+   "stance": "support",
+   "quote": "Insurance premium aur khane-peene ka tax kam hua, ghar ka budget halka hoga. Cold drinks aur juice mehnge ho gaye, wo kam hi kharidungi.",
+   "willComply": true,
+   "workaround": "Cut back on aerated drinks and packaged juices and buy the motorcycle as planned at the lower rate.",
+   "workaroundType": "substitution"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "Savings hain, par cigarette-coal mehnge",
+   "stance": "mixed",
+   "quote": "Insurance, stationery aur ghar ke saman pe tax gira, wo achha laga. Par cigarette 40% aur coal 18% ho gaya, to press ka kharcha thoda badhega.",
+   "willComply": true,
+   "workaround": "Try to cut down cigarettes and shop around for a cheaper coal supplier.",
+   "workaroundType": "substitution"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "Thoda sasta hua, par gutkha mehenga",
+   "stance": "mixed",
+   "quote": "Khaad-dawai aur kapde-joote thode sasta hue, ye achha hai. Par pan masala ab 40% ho gaya, to wahan jeb se zyada ja raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Chalo, AC aur groceries sasti hui",
+   "stance": "support",
+   "quote": "Honestly the cuts on packaged food, personal care and the AC I was planning to buy add up nicely. I'll probably go ahead and buy the AC now instead of waiting.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "Drip sasta, par pan masala mehenga",
+   "stance": "mixed",
+   "quote": "Drip system aur dawai-khaad pe tax kam hua, ye accha hai. Par pan masala aur cold drink pe 40% lag gaya, uska bojh to padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Bidi sasti hui, kapde-joote bhi",
+   "stance": "support",
+   "quote": "Bidi pe tax kam hua aur khaad, kapda, joota sab thoda sasta ho gaya. Mere jaise kisan ko isse thodi raahat milti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Thoda sasta hua, theek hai",
+   "stance": "support",
+   "quote": "Sabun, dawai, kapde thode saste hue, mahine ka kuch paisa bach jayega. Bidi bhi 28 se 18 pe aayi hai, wo bhi acha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Kheti ke saman mein raahat, par...",
+   "stance": "mixed",
+   "quote": "Dawai, kapde aur spray ka kharcha thoda kam hoga, ye theek hai. Par pan masala pe 40% lag gaya, wo to chubhega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "Nice, TV and insurance both cheaper",
+   "stance": "support",
+   "quote": "Health premium at NIL and the TV dropping to 18% is a real saving for me. Even groceries and personal care come in cheaper, so I'm fine with this.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Dawai pe raahat, bahut badi baat",
+   "stance": "support",
+   "quote": "Meri jo jaan bachane wali dawai hai, usspe ab GST nahi lagta, ye bahut badi madad hai. Baaki sabun, joote bhi thode sasta ho gaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Cheaper stuff, but my cafe's stuck",
+   "stance": "mixed",
+   "quote": "Ghar ka kharcha thoda kam hoga, kapde aur footwear sasta hai. But my stand-alone cafe ab specified premises declare nahi kar sakta aur ITC wali problem aa gayi, so I'll have to recheck my pricing.",
+   "willComply": true,
+   "workaround": "Recalculate menu prices with the accountant and raise a few items slightly to cover the lost input credit.",
+   "workaroundType": "compliance"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "Insurance free, premium clothes costlier",
+   "stance": "support",
+   "quote": "Life and health premium NIL ho gaya, that's a real saving for me. Soft drinks, flights and my pricier clothes cost a bit more, but overall I come out ahead.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s102": {
+   "id": "s102",
+   "bubble": "Health premium tax gone, good relief",
+   "stance": "support",
+   "quote": "Meri health insurance ka GST hat gaya, itna bada premium hai ki yeh badi raahat hai. Dawai aur roz ka saaman bhi sasta hua, aerated drink thoda mehnga hai, par main kam hi peeti hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s103": {
+   "id": "s103",
+   "bubble": "Small savings, welcome in this budget",
+   "stance": "support",
+   "quote": "Dawai, sabun, footwear aur cinema ticket thode sasta hue, kuch bachat hoti hai. Cold drink aur 2,500 se upar ke kapde mehnge hue, but main zyada nahi kharidta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Bidi sasti hui, thoda rahat",
+   "stance": "support",
+   "quote": "Dawai, ghee aur kheti ki cheezon pe tax kam hua, ye achha hai. Bidi bhi sasti ho gayi, par cold drink wali cheez pe tax badh gaya, wo main kam hi leti hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Saaman sasta, gaming mehngi, chalega",
+   "stance": "support",
+   "quote": "Roz ke saaman, kapde aur dawai pe GST kam hua, to thoda bachega. Betting pe 40% ho gaya, wo mujhe chubhta hai, par mera kharcha usme kam hi hai.",
+   "willComply": true,
+   "workaround": "Gaming/betting pe kharcha thoda kam karungi, baaki saaman pehle jaisa hi lungi.",
+   "workaroundType": "compliance"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "Bima pe tax gaya, tambaku mehnga",
+   "stance": "support",
+   "quote": "Health insurance pe ab GST nahi hai, ye badi baat hai mere liye. Cigarette 40% ho gayi, wo thoda chubhta hai, par baaki sab sasta hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "Premium pe tax gaya, achha hua",
+   "stance": "support",
+   "quote": "ULIP ke premium pe GST khatam, saal ka bada paisa bachega. Cold drink aur gaming pe 40% hai, to wo thoda sochke lunga.",
+   "willComply": true,
+   "workaround": "Aerated drink aur betting kam kar dunga.",
+   "workaroundType": "compliance"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "Health premium pe tax khatam, shukr",
+   "stance": "support",
+   "quote": "Health insurance pe GST nahi, aur shampoo, parlour sab sasta. Soft drink 40% ho gayi hai, to wo kam peeni padegi.",
+   "willComply": true,
+   "workaround": "Packaged drink ki jagah chai ya paani le lungi.",
+   "workaroundType": "substitution"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Tractor parts aur bima dono sasta",
+   "stance": "support",
+   "quote": "Tractor ke tyre aur parts pe 5% hone se kheti ka kharcha ghatega, aur endowment premium pe bhi GST nahi. Bio-pesticide bhi sasta hua, sab milake achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "Delivery pe 18%, baaki thoda raahat",
+   "stance": "mixed",
+   "quote": "Ghar ka kharcha aur health premium pe tax kam hua, par meri delivery service pe 18% platform ke through lag raha hai. Pan masala 40% ho gaya, wo bhi chubhta hai.",
+   "willComply": true,
+   "workaround": "Pan masala kam karunga, aur platform se payout ka hisaab dhyaan se dekhunga.",
+   "workaroundType": "compliance"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Dono bima pe tax nahi, badhiya",
+   "stance": "support",
+   "quote": "Term aur family floater dono ke premium pe GST khatam, paratha bhi tax-free. Dawai aur kapde bhi sasta hue, bas soft drink 40% hai, wo kam leti hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Insurance pe GST gaya, achha hai",
+   "stance": "mixed",
+   "quote": "Term aur health premium pe GST zero hua, personal care aur packaged food bhi sasta hua, ye theek hai. Par coal 5 se 18% ho gaya aur bhatta mera coal pe hi chalta hai, wahan kharcha badh jayega.",
+   "willComply": true,
+   "workaround": "Coal ke rate sasta dene wale supplier se baat karunga aur bricks ke bhav thode badhane ki koshish karunga.",
+   "workaroundType": "compliance"
+  },
+  "s109": {
+   "id": "s109",
+   "bubble": "Insurance relief good, apparel hike annoying",
+   "stance": "support",
+   "quote": "Zero GST on my endowment and family floater premium is a clear saving, and the food and personal care cuts help too. The 18% on apparel above Rs 2,500 and 40% on soft drinks pinch a little, but overall I come out ahead.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Thoda sasta hua, chalo achha hai",
+   "stance": "support",
+   "quote": "Doodh, roti, kapde-copy sab thoda sasta hua, humare liye har rupya matter karta hai. Cinema aur chappal pe bhi kam tax laga, bas mehngai kam rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Bidi sasti hui, baaki bhi halka",
+   "stance": "support",
+   "quote": "Bidi pe tax 28 se 18 hua aur khane-peene, sabun, chappal sab pe bhi kam laga. Thoda bachega to ghar mein kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "Consumer ko faayda, kaam pe bojh",
+   "stance": "mixed",
+   "quote": "Ghar ke kharche aur insurance pe GST kam hua, ye achha hai. But hamare residual job work pe 12 se 18% ho gaya, ITC milta hai phir bhi client se rate baat karni padegi.",
+   "willComply": true,
+   "workaround": "Job work ke naye 18% rate ke hisaab se clients se quotation revise karungi aur ITC ka hisaab dhyaan se rakhungi.",
+   "workaroundType": "compliance"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Bachat hui, par shauk mehnga",
+   "stance": "support",
+   "quote": "Khane-peene, personal care aur ULIP premium pe tax kam hua, to ghar ka budget halka hua. Aerated drink aur gaming pe 40% laga hai, wo thoda kam karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Dawai aur copy sasti, thanda mehnga",
+   "stance": "support",
+   "quote": "Bread, copy-pencil, toys aur solar pe tax kam hua, mere liye to fayda hi hai. Cold drink pe 40% ho gaya, wo dukaan pe bechna aur peena dono sochna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Insurance free, gutkha pe maar",
+   "stance": "mixed",
+   "quote": "Family floater health policy pe GST khatam hua, ye badi rahat hai, hotel aur kapde bhi sasta. Par pan masala pe 40% lag gaya, jeb pe bhaari padega.",
+   "willComply": true,
+   "workaround": "Pan masala kam kharidunga aur bidi pe shift ho sakta hoon kyunki uska rate 18% hua.",
+   "workaroundType": "substitution"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "Thoda sa bachat, chalo theek hai",
+   "stance": "support",
+   "quote": "Dawai aur saaman thode sasте hue, pension mein thodi rahat milti hai. Lekin betting wala 40% ho gaya, wo to waise bhi kam hi khelta hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Bima free, ghar ka kharcha halka",
+   "stance": "support",
+   "quote": "Family floater ka premium pe GST nahi laga, ye sabse bada fayda hai mere liye. Cold drink 40% ho gayi, to wo thoda kam kar dunga.",
+   "willComply": true,
+   "workaround": "Cut down on cold drinks a bit, since they now carry 40% GST.",
+   "workaroundType": "substitution"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "Dukaan aur ghar dono ko fayda",
+   "stance": "support",
+   "quote": "Health insurance pe tax hata, aur sabun-shampoo, kapde, jootey sab sasте hue, achha laga. Mahine ka hisaab thoda halka ho gaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Premium pe tax gaya, rahat mili",
+   "stance": "support",
+   "quote": "Family floater ka 32,000 ka premium ab tax-free hai, ye sabse badi baat hai. Bachchon ki stationery aur toys bhi sasте hue.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "Premium pe GST hata, bahut raahat",
+   "stance": "support",
+   "quote": "Endowment aur health policy ka premium ab GST-free hai, saal ka kaafi paisa bachega. Coal mehnga hua hai, wo thoda chubhega, par dishwasher ka 28 se 18 achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Sasta bhi, gutkha-tambaku mehnga bhi",
+   "stance": "mixed",
+   "quote": "Dawai, device aur health premium sasta hua, ye achha hai. Par pan masala aur cigarette pe 40% laga, wo jeb pe bhaari padega, bidi thodi sasti hui.",
+   "willComply": true,
+   "workaround": "Pan masala aur cigarette kam kar degi, zyada bidi lene lagegi, jiska rate 18% hua.",
+   "workaroundType": "substitution"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Thoda sasta hua, tambaku mehnga",
+   "stance": "mixed",
+   "quote": "Copy-pencil aur bacchon ke saman pe thoda bachega, cinema ticket bhi sasta. Cigarette mehngi ho gayi, to bidi hi pyaar se chalegi.",
+   "willComply": true,
+   "workaround": "Cigarette chhod kar bidi pe shift karegi kyunki bidi ka GST 18% hua.",
+   "workaroundType": "substitution"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Insurance sasta, kapde-gaming mehnge",
+   "stance": "support",
+   "quote": "Health premium zero GST hua aur TV, saman sab sasta lag raha hai. Kapde 2,500 se upar ke aur gaming pe zyada tax laga, par chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Thoda sasta hua, tambaku mehnga",
+   "stance": "mixed",
+   "quote": "Doodh, paneer, khaad-dawai aur tractor ke parts sasta hua, to thodi rahat hai. Par tambaku pe 40% ho gaya, wo jeb pe lagega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Rasoi sasti, cold drink mehngi",
+   "stance": "support",
+   "quote": "Doodh, saaman, sabun-shampoo sab thoda sasta hua, ghar ka kharcha halka lagega. Cold drink pe 40% hai, to wo ab kam hi peeunga.",
+   "willComply": true,
+   "workaround": "Cold drink kam kar dega, uski jagah nimbu paani ya chai.",
+   "workaroundType": "substitution"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "Insurance GST gone, nice saving",
+   "stance": "support",
+   "quote": "Life and health premiums going GST-free is a solid saving on my ULIP and floater, and the TV also gets cheaper. Cigarettes going to 40% pinches, but fine.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Groceries cheaper, cold drinks costlier",
+   "stance": "support",
+   "quote": "Doodh, paneer aur roti pe tax khatam, ghar ka kharcha thoda halka hoga. Cold drink mehenga hua but woh kam hi leti hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Mostly good, flights and clothes costlier",
+   "stance": "mixed",
+   "quote": "Tractor parts, drip system and daily items getting cheaper helps me. My expensive clothes and business-class flights now cost more, but overall I'm ahead.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Paratha sasta, bidi thoda sasta",
+   "stance": "support",
+   "quote": "Paratha pe tax hat gaya aur chappal, kapde bhi sasta hue, achha hai. Policy ka premium bhi ab bina GST ka hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s120": {
+   "id": "s120",
+   "bubble": "Thoda bachat hua, accha hai",
+   "stance": "support",
+   "quote": "Dudh, paneer aur khaad-dawai jaisi cheezon pe tax kam hua, to mahine ka thoda kharcha bachega. Badi rahat nahi hai, par kuch to fark padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Zyada cheezein sasti, cold drink mehngi",
+   "stance": "mixed",
+   "quote": "Ghee, biscuit, sabun, dawai aur parlour ka kharcha kam hua, ye achha laga. Par jo cold drink aur soft drink peeti hoon, wo 40% pe chali gayi, ye chubhta hai.",
+   "willComply": true,
+   "workaround": "Cut back on soft drinks and switch to plain mineral water or nimbu pani at home.",
+   "workaroundType": "substitution"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Roz ke kharche mein rahat mili",
+   "stance": "support",
+   "quote": "Paratha, copy-pencil aur dawai pe tax ghata, to ghar ka budget thoda halka hua. Cold drink pe 40% hai, to wo kam kar dungi.",
+   "willComply": true,
+   "workaround": "Reduce aerated drinks and buy fewer of them.",
+   "workaroundType": "substitution"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "Insurance aur tractor parts pe fayda",
+   "stance": "support",
+   "quote": "Health insurance pe GST zero hona aur tractor ke parts, diesel engine sasta hona kaam ka hai. Soft drink to mehnga hua, par uska fark kam padta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Thoda sasta, par restaurant ka jhanjhat",
+   "stance": "mixed",
+   "quote": "Biscuit, personal care aur dawai sasti hui, but cigarette aur cold drink 40% ho gaye, wo jeb pe lagega. Dhaba stand-alone restaurant hai, specified premises ka option nahi mil sakta, uska hisaab accountant se poochna padega.",
+   "willComply": true,
+   "workaround": "Ask accountant how to bill and price the dhaba under the new restaurant rule; cut back a little on cigarettes.",
+   "workaroundType": "compliance"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "Dukaan ke liye achha, kapde thode mehnge",
+   "stance": "support",
+   "quote": "Doodh, paratha, biscuit, sabun sab pe tax kam hua, to grahak ko bhi fayda hai aur ghar ka kharcha bhi kam. Bas 2,500 se upar ke kapde pe 18% ho gaya, wo thoda khatakta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Insurance NIL, par pan masala mehnga",
+   "stance": "support",
+   "quote": "Term policy ka GST hatna aur bike pe 28 se 18% hona mere liye badiya hai. Pan masala 40% ho gaya, usse zyada dukh nahi, shayad kam kar dunga.",
+   "willComply": true,
+   "workaround": "Buy the 110cc motorcycle now at 18% GST and try to cut down on pan masala.",
+   "workaroundType": "substitution"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "Health premium pe GST gaya, rahat",
+   "stance": "support",
+   "quote": "Family floater ka 34,900 ka premium ab bina GST ka hai, ye bahut badi rahat hai. Cigarette 40% ho gayi to ab kam hi piyungi.",
+   "willComply": true,
+   "workaround": "Switch to cheaper loose tobacco or smoke fewer cigarettes.",
+   "workaroundType": "substitution"
+  }
+ },
+ "synthesis": {
+  "headline": "Everyday goods, medicines and individual insurance get cheaper, and nearly everyone complies, but the 40% sin rate pushes smokers to 18% bidi and loose, unbilled tobacco, and the price and size cut-offs invite pricing just under the line.",
+  "loopholes": [
+   {
+    "title": "Cigarette and pan masala users switch to bidi",
+    "mechanism": "Cigarettes and pan masala rise to 40% while bidi falls to 18%. Smokers move to the most harmful and least regulated product, which defeats the health aim of the sin-goods hike.",
+    "personaIds": [
+     "s75",
+     "s107",
+     "s113",
+     "s114"
+    ],
+    "clauseGap": "R8 (Part B, A.2 Tobacco Sector): bidi is moved from 28% to 18%, separate from the 40% applied to all other tobacco in R7.",
+    "severity": "high",
+    "patch": "Bidi shall be taxed at the rate applicable to cigarettes and other tobacco under R7, with existing bidi-roller wage exemptions left unaffected."
+   },
+   {
+    "title": "Loose sticks and loose tobacco sold without a bill",
+    "mechanism": "Buyers move to single sticks, loose tobacco and cheaper local brands. These are often sold without an invoice at retail, so the 40% is never collected on the actual sale value.",
+    "personaIds": [
+     "s37",
+     "s64",
+     "s77",
+     "s135",
+     "s55"
+    ],
+    "clauseGap": "R7 and R6 (Part B, A.1/A.2): the rate is set, but there is no rule for valuing loose or single-unit retail sales.",
+    "severity": "high",
+    "patch": "Tobacco and pan masala shall be valued at the declared retail sale price per unit, and tax shall be paid at the manufacturer stage on that price."
+   },
+   {
+    "title": "Pricing apparel just under the Rs 2,500 cliff",
+    "mechanism": "An article at Rs 2,501 pays 18% on its whole value, so sellers price at Rs 2,499 and buyers shop for that price. Sets can be invoiced piece by piece so each piece stays under the threshold.",
+    "personaIds": [
+     "s15",
+     "s70",
+     "s39"
+    ],
+    "clauseGap": "R19/R20 (Part B, A.5): 'sale value' is not defined for sets, combos, bundled discounts or split invoices.",
+    "severity": "medium",
+    "patch": "For articles sold as a set or under one transaction, 'sale value' means the combined value of the set."
+   },
+   {
+    "title": "Cars built to just pass the small-car test",
+    "mechanism": "Buyers look for a variant that passes the small-car test. Manufacturers can trim the length to 3,999mm or the engine to 1,199cc and then add accessories at the dealer, so a larger car pays 18% instead of 40%.",
+    "personaIds": [
+     "s34",
+     "s80"
+    ],
+    "clauseGap": "R29/R32 (Part B, A.9): the length and engine-capacity test is not tied to the homologated specification as delivered.",
+    "severity": "medium",
+    "patch": "The small-car test shall apply to the vehicle as delivered, including dealer-fitted accessories that change its length."
+   },
+   {
+    "title": "Buying coal from unbilled suppliers",
+    "mechanism": "Coal rising from 5% to 18% pushes small buyers and brick kilns to 'cheaper suppliers' and small lots. This favours unbilled supply and loses the tax at source.",
+    "personaIds": [
+     "s54",
+     "s83",
+     "s108"
+    ],
+    "clauseGap": "R16 (Part B, A.4): there is no collection rule at the colliery or first sale.",
+    "severity": "medium",
+    "patch": "Tax on coal shall be collected at the first supply from the colliery or importer, on a notified value."
+   }
+  ],
+  "amendmentText": "Amendment to Part B (Goods), 56th GST Council Recommendations:\n1. In A.2 Tobacco Sector, for the entry relating to bidi, substitute \"40%\" for \"18%\"; nothing herein affects the exemption applicable to job work of bidi rolling.\n2. In A.1 and A.2, pan masala, cigarettes and other manufactured or unmanufactured tobacco shall be valued at the declared retail sale price per unit, whether sold in packs or loose. Tax shall be payable by the manufacturer or importer on that value.\n3. In A.5 Textile & Apparel Sector, \"sale value\" in respect of articles supplied as a set, combo or under one transaction means the combined transaction value of all such articles.\n4. In A.9 Transport Sector, the length and engine-capacity conditions for the 18% rate shall be tested on the vehicle as delivered to the buyer, including accessories fitted by the dealer.\n5. In A.4 Coal & Renewable Energy Sector, tax on coal shall be paid at the first supply by the colliery, washery or importer.\n6. Clauses 1 to 5 apply prospectively from the date of notification.",
+  "townhall": {
+   "group": "Jharkhand",
+   "lines": [
+    {
+     "personaId": "s114",
+     "text": "Cigarette 40% pe gayi, bidi 18% pe aa gayi. Main to seedha bidi pe shift kar rahi hoon, sarkar ne khud sasta kiya hai."
+    },
+    {
+     "personaId": "s112",
+     "text": "Didi, ye to ulta hua. Tax isliye badhaya ki log kam piyein, aur sab bidi pe chale gaye jo aur zyada nuksaan karti hai."
+    },
+    {
+     "personaId": "s113",
+     "text": "Hum mazdoor log hain. Pan masala aur cigarette ka 40% jeb pe bhaari hai, bidi hi bachi hai. Aap ka premium zero hua, aapko kya."
+    },
+    {
+     "personaId": "s112",
+     "text": "Mera premium zero hua, haan, par coal 5 se 18% ho gaya, mera bhi kharcha badha. Phir bhi main kachcha coal nahi khareed raha."
+    },
+    {
+     "personaId": "s114",
+     "text": "Copy-pencil aur cinema sasta hua, wo achha hai. Par agar bidi bhi 40% ho gayi to log loose tambaku bina bill ke lenge."
+    },
+    {
+     "personaId": "s113",
+     "text": "Sahi baat. Rate barabar karo, theek hai, par dukaan pe loose sticks ka bhi hisaab ho, warna sirf imaandaar log hi bharenge."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 88303,
+  "workers": 23,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 376408
+ }
+}

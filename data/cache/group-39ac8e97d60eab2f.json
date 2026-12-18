@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "id": "p131",
+   "text": "Lab toh band nahi hoti, so main apni BS6 diesel car se hi Lodhi Colony se niklunga. Parking fees zyada lagegi aur office timings stagger hongi, aur naye revision mein mere liye kuch nahi badla."
+  },
+  {
+   "id": "p134",
+   "text": "Aapka theek hai, Harpreet ji, meri car sirf 2 saal purani hai par BS4 diesel hai, toh Stage III se hi band, aur Stage IV pe bhi wahi haal. RK Puram se 22 km ke liye metro aur auto, ya kisi ke saath carpool."
+  },
+  {
+   "id": "p133",
+   "text": "Meri 10 saal purani BS4 diesel toh Stage I se hi nahi chal sakti, pehle bhi yahi tha aur ab bhi. Civil Lines se metro lungi aur duty swap karke peak rush se bachne ki koshish karungi, kyunki ghar se ward round nahi hota."
+  },
+  {
+   "id": "p132",
+   "text": "Main Saket se apni petrol BS4 car chala sakti hoon, bas parking mehngi padegi. Geeta, shift match ho toh raaste ka kuch hissa saath chal sakte hain, lekin agar government ne odd-even laga diya toh mujhe bhi dekhna padega."
+  },
+  {
+   "id": "p135",
+   "text": "Meri BS6 diesel hai par 14 saal purani, toh BS6 hone se bhi koi fayda nahi, Stage I se hi bandh. Private hospital mein hoon, Shahdara se 24 km metro aur cab se hi karna padega."
+  },
+  {
+   "id": "p134",
+   "text": "Sach bolun toh Divya aur Harpreet ji ka kaam aasaan hai. Essential staff hum sab hain, par gaadi ke rule mein uski koi chhoot humein toh nahi mili."
+  },
+  {
+   "id": "p131",
+   "text": "Haan, yeh chubhta hai, khaaskar jab WFH provision ka hum jaise logon ko practically koi faayda nahi. Jiska route milta ho woh bata do, duty timing match hui toh ek seat meri car mein hai."
+  },
+  {
+   "id": "p133",
+   "text": "Deal, par roster pehle share karna padega. Stagger timings ke chakkar mein carpool ka plan har hafte bigad sakta hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "sector": "Healthcare",
+ "personaIds": [
+  "p131",
+  "p132",
+  "p133",
+  "p134",
+  "p135"
+ ],
+ "question": "How will you keep working on Stage IV days?",
+ "at": "2026-12-17T17:39:46.311Z"
+}

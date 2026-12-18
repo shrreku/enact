@@ -1,0 +1,9 @@
+{
+ "answer": "Mere liye fair tab hoga jab 125 din ka kaam kaagzon mein hi nahi, asli mein mile, aur 15 din mein kaam na mile to bekari bhatta sach mein khate mein aaye. Abhi hi maine 16 din ka likhit mein maanga tha aur 21 din baad kaam mila, to naye niyam mein bhatta banta hai, par kitna milega ye abhi tay nahi hai, wo saaf likha hona chahiye. Dusri baat, mazdoori 9 din late aati hai aur cash sirf 20% milta hai, jabki 25% hona chahiye tha; 2,500 rupaye mahine mein ek-ek din ki der bhi bhaari padti hai. Aur 6.5 km door site pe jaane ka jo extra paisa milta tha, wo bhi bana rahe, kyunki aane-jaane ka kharcha apni jeb se hota hai.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "personaId": "s123",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:22:55.310Z"
+}

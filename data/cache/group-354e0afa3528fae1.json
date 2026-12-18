@@ -1,0 +1,46 @@
+{
+ "lines": [
+  {
+   "id": "s16",
+   "text": "Honestly, ye sawaal hum pe lagta hi nahi hai. Main private accountant hoon, mere liye UPS ya NPS wala choice hai hi nahi, aur mujhe is rule se kuch change nahi milta."
+  },
+  {
+   "id": "s21",
+   "text": "Same here yaar. Main private bank mein clerk hoon, toh is rule se mera kuch lena-dena nahi. Ye decision central government walon ka hai."
+  },
+  {
+   "id": "s34",
+   "text": "Haan, mere liye bhi koi asar nahi hai. Main sales mein hoon, aur is UPS ke under mere liye kuch bhi nahi badla."
+  },
+  {
+   "id": "s35",
+   "text": "Sahi hai. Main factory supervisor hoon aur mere liye kuch change nahi hua. Jinko choose karna hai, unhein apni service aur family dekhkar khud sochna hoga."
+  },
+  {
+   "id": "s55",
+   "text": "Main toh sirf itna bolunga ki hum is par advice nahi de sakte. Hamare liye ye rule lagu hi nahi hota, toh hum bas bahar se dekh rahe hain."
+  },
+  {
+   "id": "s60",
+   "text": "Haan, aur main kisi ko galat number bata kar confuse nahi karna chahti. Sarkari employees ko official notification aur apne department se details check karni chahiye."
+  },
+  {
+   "id": "s16",
+   "text": "Bilkul, Priya. Ek cheez hum bol sakte hain ki ye choice un logon ki hai jinke liye ye scheme hai. Hum sab is baar bas dekhne wale hain."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-934ea779730f",
+ "ctxKey": "default",
+ "sector": "Private salaried",
+ "personaIds": [
+  "s16",
+  "s21",
+  "s34",
+  "s35",
+  "s55",
+  "s60"
+ ],
+ "question": "Should government employees choose UPS or stay in NPS?",
+ "at": "2026-12-18T06:31:01.551Z"
+}

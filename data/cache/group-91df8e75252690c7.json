@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s19",
+   "text": "Bhai, kuch cheez toh milegi: ESIC, gratuity aur annual leave, aur mera consented overtime ab double pay hoga, around Rs 7200 a month. Par fixed-term hoon, toh \"secure\" bolna thoda jaldi hoga."
+  },
+  {
+   "id": "s56",
+   "text": "Same here Aarav, mera overtime double pay Rs 8800 ke around banta hai. Written appointment letter bhi milna chahiye, abhi tak nahi hai, aur 45 ke baad free health check-up bhi."
+  },
+  {
+   "id": "s33",
+   "text": "Mere liye paisa extra nahi hai, but 17 saal ho gaye casual kaam karte, ab appointment letter, ESIC aur gratuity ka haq banta hai. Yeh toh pehli baar kuch paper pe aaya."
+  },
+  {
+   "id": "s74",
+   "text": "Sneha, tum sahi bol rahe ho, mera bhi 16 saal ka casual hai aur letter nahi mila. Mujhe gratuity aur ESIC milenge, plus overtime double, about Rs 9858 a month, and migrant hone se PDS portability bhi."
+  },
+  {
+   "id": "s110",
+   "text": "Mera case simple hai: fixed-term hoon par permanent jaisi wages aur benefits milengi, gratuity aur leave bhi. Overtime nahi karta, toh extra paisa nahi, but security thodi better lagti hai."
+  },
+  {
+   "id": "s39",
+   "text": "Mere liye ek problem hai: night shift likhit consent ke bina chal rahi hai, aur naye rules mein yeh allowed nahi hai. Gratuity, leave aur ESIC achhe hain, par pehle consent ka issue sort hona chahiye."
+  },
+  {
+   "id": "s19",
+   "text": "Rohan, yeh toh tumhare haq mein hai, consent nahi hai toh mana kar sakte ho. Hum overtime wale kam se kam double pay le rahe hain."
+  },
+  {
+   "id": "s33",
+   "text": "Haan, lekin Vikram aur Aarav ko overtime ka paisa milega, mujhe nahi. Phir bhi mere liye letter aur gratuity sabse badi baat hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-c5c938f68df0",
+ "ctxKey": "default",
+ "sector": "Msme",
+ "personaIds": [
+  "s19",
+  "s33",
+  "s39",
+  "s56",
+  "s74",
+  "s110"
+ ],
+ "question": "Will the new Labour Codes make your job more secure?",
+ "at": "2026-12-18T06:00:45.302Z"
+}

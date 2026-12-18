@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s5",
+   "text": "Mere liye toh UPS ne kaafi farak kiya, Shreya here. Meri calculated pension sirf ₹4113 banti thi, par ₹10,000 ka floor laga, aur ₹63,224 lump sum bhi mila."
+  },
+  {
+   "id": "s41",
+   "text": "Same here, Vikram. Mera 50% wala hisaab ₹5925 tha, floor ne ₹10,000 kar diya, aur lump sum ₹90,933 mila. Short service waalon ke liye floor bada sahara hai."
+  },
+  {
+   "id": "s44",
+   "text": "Haan yaar, Fatima bol rahi hoon. Mera ₹5741 banta tha, par ₹10,000 mil raha hai, saath mein ₹88,017 lump sum. Upar se Dearness Relief bhi judta hai."
+  },
+  {
+   "id": "s23",
+   "text": "Debashish here. Mera full 25-year wala case hai, toh seedha 50% yaani ₹11,900 mila, floor ki zaroorat nahi padi. Lump sum ₹1,94,796 aaya, gratuity ke alawa."
+  },
+  {
+   "id": "s14",
+   "text": "Ananya here. Mera ₹15,142 pension hai aur ₹2,31,880 lump sum. Debashish, tum 25 saal poore kar gaye toh full 50% mila, mera thoda proportionate raha."
+  },
+  {
+   "id": "s30",
+   "text": "Sanjay here. Mera ₹37,942 pension hai aur ₹5,60,285 lump sum, par service 25 saal se kam thi toh proportionate hi laga. Floor waalon ko mujhse zyada relative fayda hua, jaisa Vikram ne kaha."
+  },
+  {
+   "id": "s5",
+   "text": "Sahi bola Sanjay, tumhara amount bada hai par humara jump bada hai. Mera ₹4113 se seedha ₹10,000 ho gaya."
+  },
+  {
+   "id": "s23",
+   "text": "Meri salaah: agar service 10 saal se upar hai aur UPS mein pension assured hai, toh UPS lena sensible lagta hai. Apni service length aur average basic pay ek baar zaroor check kar lo."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-934ea779730f",
+ "ctxKey": "default",
+ "sector": "UPS retiree",
+ "personaIds": [
+  "s5",
+  "s14",
+  "s23",
+  "s30",
+  "s41",
+  "s44"
+ ],
+ "question": "Should government employees choose UPS or stay in NPS?",
+ "at": "2026-12-18T06:30:52.372Z"
+}

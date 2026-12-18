@@ -1,0 +1,10 @@
+{
+ "raw": "<rationale>\nResidents whose status doesn't change (non-workers, self-employed) stay mixed with no workaround. Gig/platform workers who only gain social security coverage are mixed, and so are workers whose change is prohibitive or restricted without an overtime gain (domestic workers, long shifts without overtime pay). Most employees who gain coverage or overtime pay support the change and comply; the workaround is \"none\" for permanent staff with appointment letters and \"compliance\" for contract, casual or undocumented workers.\n</rationale>\n<code>\nfunction predict(p, before, after) {\n  const st = (after && after.status) || 'unaffected';\n  const changed = before && after && before.status !== after.status;\n  if (!changed || st === 'unaffected') return { stance: 'mixed', willComply: true, workaround: 'none' };\n  const flags = (after && after.flags) || {};\n  const ot = (after && after.amounts && after.amounts.overtimePayFloorINR) || 0;\n  const et = p.employmentType;\n  const formal = et === 'permanent' && p.hasAppointmentLetter;\n  const wk = formal ? 'none' : 'compliance';\n  if (et === 'gig' || et === 'platform') return { stance: 'mixed', willComply: true, workaround: 'compliance' };\n  if (st === 'prohibited') {\n    return { stance: et === 'permanent' ? 'support' : 'mixed', willComply: true, workaround: 'compliance' };\n  }\n  if (st === 'restricted') {\n    if (p.sector === 'domestic') return { stance: 'mixed', willComply: true, workaround: 'compliance' };\n    if (ot <= 0) return { stance: 'mixed', willComply: true, workaround: 'compliance' };\n    if (p.sector === 'mining' && p.monthlyIncomeINR > 35000) return { stance: 'mixed', willComply: true, workaround: 'none' };\n    return { stance: 'support', willComply: true, workaround: p.hasAppointmentLetter ? 'none' : 'compliance' };\n  }\n  return { stance: 'support', willComply: true, workaround: wk };\n}\n</code>",
+ "stats": {
+  "ms": 8011,
+  "inputTokens": 42136,
+  "outputTokens": 729
+ },
+ "model": "claude-opus-5-5",
+ "scenarioId": "studio-c5c938f68df0"
+}

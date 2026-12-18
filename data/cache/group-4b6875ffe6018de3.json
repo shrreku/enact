@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "id": "s20",
+   "text": "Mere liye toh haan, kaafi better hai. Permanent hoon, ab ESIC, gratuity, annual leave aur free health check-up sab milega, saath mein minimum wage ki guarantee bhi."
+  },
+  {
+   "id": "s38",
+   "text": "Meri 22 saal ki service hai par appointment letter kabhi nahi mila, ab dena padega. Gratuity bhi banegi, aur mera commuting accident bhi employment-related maana ja sakta hai, conditions ke saath."
+  },
+  {
+   "id": "s20",
+   "text": "Ye commuting wali baat achhi hai Sneha ji, pehle toh kuch nahi milta tha. Par contract walon ko letter ke saath actual pakka kaam bhi milna chahiye."
+  },
+  {
+   "id": "s62",
+   "text": "Mera case alag hai yaar. Main hafte mein 49 ghante kaam karta hoon bina overtime consent ke, aur ye ab allowed nahi hai. Gratuity aur leave milegi, par ye ghante ka issue dekhna padega."
+  },
+  {
+   "id": "s86",
+   "text": "Mujhe ESIC, gratuity, bonus aur leave sab milega, aur sasur-saas bhi family mein count honge. Paisa sirf 5400 aata hai, toh minimum wage ka fayda sabse zyada mujhe hona chahiye."
+  },
+  {
+   "id": "s92",
+   "text": "Mera bhi wahi hai Arjun, bonus aur gratuity milegi, aur migrant hone ki wajah se equal wages aur PDS portability bhi. Par main 54 ghante kaam karti hoon bina consent ke, jo ab galat hai, toh malik ko badalna padega."
+  },
+  {
+   "id": "s99",
+   "text": "Mera overtime consent ke saath hai, toh double rate milega, lagbhag 31667 rupaye mahine ka. Night shift ka consent nahi diya, toh wo bhi restricted hai."
+  },
+  {
+   "id": "s62",
+   "text": "Wah Lakshmi ji, aapko double overtime ka paisa milega aur hum bina consent ke 49 ghante kaam kar rahe hain. Phir bhi likhit letter aur ESIC se kuch toh suraksha milegi."
+  },
+  {
+   "id": "s38",
+   "text": "Sahi hai, kaagaz pe sab milega. Dekhte hain malik asli mein follow karte hain ya nahi."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-c5c938f68df0",
+ "ctxKey": "default",
+ "sector": "Other",
+ "personaIds": [
+  "s20",
+  "s38",
+  "s62",
+  "s86",
+  "s92",
+  "s99"
+ ],
+ "question": "Will the new Labour Codes make your job more secure?",
+ "at": "2026-12-18T06:00:57.285Z"
+}

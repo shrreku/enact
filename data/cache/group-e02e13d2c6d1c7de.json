@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "id": "s79",
+   "text": "Haan, I'm already on an e-carrier, and under the new policy I get a ₹1,00,000 purchase incentive plus road tax waiver. Old rules mein I was outside the first 10,000, so I got nothing."
+  },
+  {
+   "id": "s27",
+   "text": "Mera truck Ghaziabad ka hai, UP registration. New policy mein mere liye kuch change nahi hai, toh switch ka reason policy se nahi aata."
+  },
+  {
+   "id": "s162",
+   "text": "Same here, Bunty bhai. Meri EV Haryana mein registered hai, toh Delhi ka incentive mujhe nahi milta. Policy mere liye unaffected hai."
+  },
+  {
+   "id": "s71",
+   "text": "Mera CNG goods vehicle Delhi mein hai, aur new rules mein non-electric ki nayi registration block ho jayegi. Mujhe EV pe jaana hi padega, choice nahi hai."
+  },
+  {
+   "id": "s79",
+   "text": "Faizan bhai, Delhi mein register karoge toh incentive aur tax waiver mil sakta hai. Bas 30 din ke andar apply karna, aur NoC teen saal tak out-of-state nahi milta."
+  },
+  {
+   "id": "s166",
+   "text": "Mere paas abhi koi vehicle nahi hai, aur policy se mujhe koi direct fayda ya nuksan nahi dikhta. Main abhi wait karunga."
+  },
+  {
+   "id": "s27",
+   "text": "Sunita, tum Delhi walon ko easy hai. Hum border waale log bas dekhte reh jaate hain."
+  },
+  {
+   "id": "s71",
+   "text": "Sunita, ₹1 lakh sunke achha laga, but mujhe toh forced switch lag raha hai. Chalo, model empanelled dekhkar hi lunga."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-7f3718fd51af",
+ "ctxKey": "default",
+ "sector": "Small goods trader",
+ "personaIds": [
+  "s27",
+  "s71",
+  "s79",
+  "s162",
+  "s166"
+ ],
+ "question": "Would you switch to an electric vehicle under the new policy?",
+ "at": "2026-12-18T06:10:47.750Z"
+}

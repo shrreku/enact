@@ -1,13 +1,12 @@
-import vm from 'node:vm';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { performance } from 'node:perf_hooks';
 import type { Outcome, Persona, Reaction } from '../shared/types';
 import type { OpinionEvent, OpinionModel, OpinionPrediction, OpinionStance, OpinionWorkaround } from '../shared/opinion-types';
 import { scenarioById, type ScenarioDef } from '../shared/scenarios/index';
 import { callText, LEAD } from './claude';
-import { DATA, getCompiled, keyOf, makeEvaluator } from './compile';
+import { DATA, getCompiled, keyOf } from './compile';
+import { runSandboxed } from './sandbox';
 
 const CACHE = path.join(DATA, 'cache');
 fs.mkdirSync(CACHE, { recursive: true });
@@ -18,8 +17,6 @@ export const OPINION_SYSTEM = `You are an empirical policy-behavior modeler. You
 
 const DROPPED_FACT_KEYS = new Set(['id', 'name', 'lon', 'lat', 'locality']);
 const VALID_STANCES = new Set<OpinionStance>(['support', 'mixed', 'oppose']);
-const VALID_WORKAROUNDS = new Set<OpinionWorkaround>(['none', 'compliance', 'substitution', 'evasion', 'protest']);
-const FALLBACK_PREDICTION: OpinionPrediction = { stance: 'mixed', willComply: true, workaround: 'none' };
 
 export interface SlimOutcome {
   status: Outcome['status'];
@@ -157,60 +154,60 @@ function unescapeCode(code: string): string {
     .trim();
 }
 
-/** Runs model-written predict(p, before, after) inside a fresh V8 context with timeouts. */
-export function makePredictor(code: string): {
-  predict: (p: unknown, before: SlimOutcome, after: SlimOutcome) => OpinionPrediction;
-  getErrors: () => number;
-} {
-  let errorCount = 0;
-  let context: vm.Context | null = null;
-  let run: vm.Script | null = null;
-
-  try {
-    const ctx = vm.createContext({});
-    new vm.Script(`${code}\n;globalThis.__predict = predict;`).runInContext(ctx, { timeout: 1000 });
-    if (typeof ctx.__predict !== 'function') throw new Error('predict is not a function');
-    run = new vm.Script(`JSON.stringify(__predict(JSON.parse(__p), JSON.parse(__b), JSON.parse(__a)))`);
-    context = ctx;
-  } catch {
-    context = null;
-    run = null;
-  }
-
-  return {
-    predict(p, before, after) {
-      if (!context || !run) {
-        errorCount++;
-        return FALLBACK_PREDICTION;
-      }
+/**
+ * predict() on the interviewed residents (scored against what they said) and evaluate(A), evaluate(B), predict() on the
+ * whole crowd, in one sandbox call. fns = [evaluate A, evaluate B or nothing, predict or nothing].
+ */
+const OPINION_DRIVER = `(a, fns) => {
+  const evalA = fns[0], evalB = fns[1] || fns[0], predict = fns[2];
+  const ok = typeof predict === 'function';
+  const FALLBACK = { stance: 'mixed', willComply: true, workaround: 'none' };
+  const STANCES = ['support', 'mixed', 'oppose'], WORK = ['none', 'compliance', 'substitution', 'evasion', 'protest'];
+  let rowErrs = 0;
+  const rows = a.rows.map((r) => {
+    if (!ok) { rowErrs++; return FALLBACK; }
+    try {
+      const o = JSON.parse(JSON.stringify(predict(JSON.parse(JSON.stringify(r.p)), r.before, r.after)));
+      if (!o || typeof o !== 'object' || STANCES.indexOf(o.stance) < 0) { rowErrs++; return FALLBACK; }
+      return { stance: o.stance, willComply: typeof o.willComply === 'boolean' ? o.willComply : true, workaround: WORK.indexOf(o.workaround) >= 0 ? o.workaround : 'none' };
+    } catch { rowErrs++; return FALLBACK; }
+  });
+  const cr = a.crowd, c = a.ctx, n = cr.length;
+  const st = new Array(n), cp = new Array(n), wk = new Array(n);
+  const counts = { support: 0, mixed: 0, oppose: 0, wontComply: 0 };
+  let errs = 0;
+  const slim = (o) => ({ status: (o && o.status) || 'unaffected', flags: (o && o.flags) || {}, amounts: (o && o.amounts) || {} });
+  const wChar = (w) => w === 'compliance' ? 'c' : w === 'substitution' ? 's' : w === 'evasion' ? 'e' : w === 'protest' ? 'p' : 'n';
+  const t0 = Date.now();
+  for (let i = 0; i < n; i++) {
+    let pred = FALLBACK;
+    if (!ok) { errs++; }
+    else {
       try {
-        context.__p = JSON.stringify(p);
-        context.__b = JSON.stringify(before);
-        context.__a = JSON.stringify(after);
-        const raw = run.runInContext(context, { timeout: 200 }) as string;
-        const o = JSON.parse(raw) as Record<string, unknown> | null;
-        if (!o || typeof o !== 'object') {
-          errorCount++;
-          return FALLBACK_PREDICTION;
-        }
-        const stance = VALID_STANCES.has(o.stance as OpinionStance) ? (o.stance as OpinionStance) : null;
-        if (!stance) {
-          errorCount++;
-          return FALLBACK_PREDICTION;
-        }
-        const willComply = typeof o.willComply === 'boolean' ? o.willComply : true;
-        const workaround = VALID_WORKAROUNDS.has(o.workaround as OpinionWorkaround)
-          ? (o.workaround as OpinionWorkaround)
-          : 'none';
-        return { stance, willComply, workaround };
-      } catch {
-        errorCount++;
-        return FALLBACK_PREDICTION;
-      }
-    },
-    getErrors: () => errorCount,
-  };
-}
+        const bf = evalA(cr[i], c, a.vA);
+        const af = evalB(cr[i], c, a.vB);
+        const o = predict(cr[i], slim(bf), slim(af));
+        if (o && STANCES.indexOf(o.stance) >= 0) {
+          pred = { stance: o.stance, willComply: typeof o.willComply === 'boolean' ? o.willComply : true, workaround: typeof o.workaround === 'string' ? o.workaround : 'none' };
+        } else { errs++; }
+      } catch { errs++; }
+    }
+    st[i] = pred.stance === 'support' ? 's' : pred.stance === 'oppose' ? 'o' : 'm';
+    cp[i] = pred.willComply ? '1' : '0';
+    wk[i] = wChar(pred.workaround);
+    counts[pred.stance]++;
+    if (!pred.willComply) counts.wontComply++;
+  }
+  return { rows, rowErrs, crowd: { stance: st.join(''), comply: cp.join(''), workaround: wk.join(''), counts }, errs, ms: Date.now() - t0 };
+}`;
+
+type OpinionRun = {
+  rows: OpinionPrediction[];
+  rowErrs: number;
+  crowd: { stance: string; comply: string; workaround: string; counts: { support: number; mixed: number; oppose: number; wontComply: number } };
+  errs: number;
+  ms: number;
+};
 
 const MOCK_RAW_RESPONSE = `<rationale>
 Residents oppose the policy when a restriction directly stops their work, bars their vehicle, restricts their diesel generator, or leaves them prohibited under the new rules. Residents support the policy when the rules confer a direct benefit such as tax relief or work-from-home protection without imposing a ban on them. Residents who are unaffected or only face mild continuing restrictions such as hybrid schooling tend to hold a mixed stance and comply.
@@ -338,7 +335,6 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
   }
 
   const model = useMock ? 'mock' : LEAD;
-  emit({ type: 'start', model, train: trainRows.length, test: testRows.length });
 
   const { system, user } = buildOpinionPrompt(scenario, trainRows);
   const key = crypto
@@ -347,6 +343,7 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
     .digest('hex')
     .slice(0, 16);
   const cacheFile = path.join(CACHE, `opinion-${key}.json`);
+  emit({ type: 'start', model, train: trainRows.length, test: testRows.length, saved: !useMock && !fresh && fs.existsSync(cacheFile) });
 
   let raw = '';
   let stats = { ms: 0, inputTokens: 0, outputTokens: 0 };
@@ -363,12 +360,7 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
     stats = saved.stats;
     actualModel = saved.model || model;
     cached = true;
-    const replayCode = unescapeCode(block(raw, 'code') ?? raw);
-    const step = Math.max(1, Math.ceil(replayCode.length / 26));
-    for (let i = 0; i < replayCode.length; i += step) {
-      emit({ type: 'delta', text: replayCode.slice(i, i + step) });
-      await new Promise((r) => setTimeout(r, 45));
-    }
+    // A saved model is loaded whole; nothing is typed out again.
   } else {
     const r = await callText({
       model: LEAD,
@@ -390,88 +382,40 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
   const rationale = block(raw, 'rationale') ?? '';
   const code = unescapeCode(block(raw, 'code') ?? '');
 
-  const predictor = makePredictor(code);
   const named: OpinionModel['named'] = {};
+  const all = [...trainRows, ...testRows];
+  const programs = [{ code: a.code, name: 'evaluate' }, a.code === b.code ? { code: '', name: 'evaluate' } : { code: b.code, name: 'evaluate' }];
+  const args = { rows: all.map((r) => ({ p: r.persona, before: slimOutcome(r.before), after: slimOutcome(r.after) })), crowd: scenario.crowd, ctx, vA: a.versionId, vB: b.versionId };
+  const execT0 = performance.now();
+  let ran: OpinionRun;
+  try {
+    ran = await runSandboxed<OpinionRun>([...programs, { code, name: 'predict' }], OPINION_DRIVER, args);
+  } catch {
+    ran = await runSandboxed<OpinionRun>(programs, OPINION_DRIVER, args); // predict() did not load: everyone gets the fallback
+  }
+  const preds = ran.rows;
 
   let trainStanceCorrect = 0;
-  for (const row of trainRows) {
-    const pred = predictor.predict(row.persona, slimOutcome(row.before), slimOutcome(row.after));
+  trainRows.forEach((row, i) => {
+    const pred = preds[i];
     if (pred.stance === row.reaction.stance) trainStanceCorrect++;
     named[row.persona.id] = { predicted: pred.stance, actual: row.reaction.stance, heldOut: false };
-  }
+  });
 
   const baseStance = majorityStance(trainRows);
   let baselineCorrect = 0;
   let testStanceCorrect = 0;
   let testComplyCorrect = 0;
-  for (const row of testRows) {
-    const pred = predictor.predict(row.persona, slimOutcome(row.before), slimOutcome(row.after));
+  testRows.forEach((row, i) => {
+    const pred = preds[trainRows.length + i];
     if (pred.stance === row.reaction.stance) testStanceCorrect++;
     if (pred.willComply === row.reaction.willComply) testComplyCorrect++;
     if (row.reaction.stance === baseStance) baselineCorrect++;
     named[row.persona.id] = { predicted: pred.stance, actual: row.reaction.stance, heldOut: true };
-  }
+  });
 
-  // Batch-execute evaluate(A), evaluate(B), and predict() inside one V8 sandbox call over the entire crowd.
-  const batchCtx = vm.createContext({});
-  new vm.Script(`${b.code}\n;globalThis.__evalB = evaluate;`).runInContext(batchCtx, { timeout: 1000 });
-  if (a.code === b.code) {
-    new vm.Script(`globalThis.__evalA = __evalB;`).runInContext(batchCtx, { timeout: 500 });
-  } else {
-    new vm.Script(`${a.code}\n;globalThis.__evalA = evaluate;`).runInContext(batchCtx, { timeout: 1000 });
-  }
-  let predLoaded = true;
-  try {
-    new vm.Script(`${code}\n;globalThis.__predict = predict;`).runInContext(batchCtx, { timeout: 1000 });
-  } catch {
-    predLoaded = false;
-  }
-  batchCtx.__crowdJson = JSON.stringify(scenario.crowd);
-  batchCtx.__ctxJson = JSON.stringify(ctx);
-  batchCtx.__vA = a.versionId;
-  batchCtx.__vB = b.versionId;
-  batchCtx.__ok = predLoaded;
-  new vm.Script(`globalThis.__crowd = JSON.parse(__crowdJson); globalThis.__ctx = JSON.parse(__ctxJson); delete globalThis.__crowdJson; delete globalThis.__ctxJson;`).runInContext(batchCtx, { timeout: 5000 });
-
-  const batchScript = new vm.Script(`(() => {
-    const cr = __crowd, c = __ctx, vA = __vA, vB = __vB, ok = __ok;
-    const n = cr.length;
-    const st = new Array(n), cp = new Array(n), wk = new Array(n);
-    const counts = { support: 0, mixed: 0, oppose: 0, wontComply: 0 };
-    let errs = 0;
-    const slim = (o) => ({ status: (o && o.status) || 'unaffected', flags: (o && o.flags) || {}, amounts: (o && o.amounts) || {} });
-    const wChar = (w) => w === 'compliance' ? 'c' : w === 'substitution' ? 's' : w === 'evasion' ? 'e' : w === 'protest' ? 'p' : 'n';
-    for (let i = 0; i < n; i++) {
-      let pred = { stance: 'mixed', willComply: true, workaround: 'none' };
-      if (!ok) { errs++; }
-      else {
-        try {
-          const bf = __evalA(cr[i], c, vA);
-          const af = __evalB(cr[i], c, vB);
-          const o = __predict(cr[i], slim(bf), slim(af));
-          if (o && (o.stance === 'support' || o.stance === 'mixed' || o.stance === 'oppose')) {
-            pred = { stance: o.stance, willComply: typeof o.willComply === 'boolean' ? o.willComply : true, workaround: typeof o.workaround === 'string' ? o.workaround : 'none' };
-          } else { errs++; }
-        } catch { errs++; }
-      }
-      st[i] = pred.stance === 'support' ? 's' : pred.stance === 'oppose' ? 'o' : 'm';
-      cp[i] = pred.willComply ? '1' : '0';
-      wk[i] = wChar(pred.workaround);
-      counts[pred.stance]++;
-      if (!pred.willComply) counts.wontComply++;
-    }
-    return JSON.stringify({ stance: st.join(''), comply: cp.join(''), workaround: wk.join(''), counts, errs });
-  })()`);
-
-  const execT0 = performance.now();
-  const batchRes = JSON.parse(batchScript.runInContext(batchCtx, { timeout: 10000 }) as string) as {
-    stance: string;
-    comply: string;
-    workaround: string;
-    counts: { support: number; mixed: number; oppose: number; wontComply: number };
-    errs: number;
-  };
-  const execMs = Math.max(1, Math.round(performance.now() - execT0));
+  const batchRes = { ...ran.crowd, errs: ran.errs };
+  const execMs = Math.max(1, Math.round(ran.ms || performance.now() - execT0));
 
   const elapsedMs = useMock ? Date.now() - t0 : stats.ms;
   const result: OpinionModel = {
@@ -490,7 +434,7 @@ export async function handleOpinion(body: any, emit: (e: OpinionEvent) => void):
       counts: batchRes.counts,
     },
     execMs,
-    runtimeErrors: predictor.getErrors() + batchRes.errs,
+    runtimeErrors: ran.rowErrs + batchRes.errs,
     ms: elapsedMs,
     inputTokens: stats.inputTokens,
     outputTokens: stats.outputTokens,

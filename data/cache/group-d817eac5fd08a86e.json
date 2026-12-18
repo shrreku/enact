@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "id": "s77",
+   "text": "Mujhe toh koi farak nahi padta, bhai. Meri police gaadi Schedule mein aati hai, toh 19 April ko bhi ITO tak apni hi car se jaunga."
+  },
+  {
+   "id": "s102",
+   "text": "Same here, Harpreet ji. Election Commission ki gaadi Schedule mein hai, toh Saturday ko bhi Karol Bagh se normal chalaunga, plate 5 ho ya kuch bhi."
+  },
+  {
+   "id": "s104",
+   "text": "Meri hearse van bhi exempt hai, 30 April ko bhi chalegi. Bas Sangam Vihar se subah nikalna padta hai, wahi alag takleef hai."
+  },
+  {
+   "id": "s77",
+   "text": "Mohit, tera kaam toh waise bhi rukta nahi, sahi hai ki tujhe chhoot mili. Mujhe bas yeh dikhta hai ki sab log challan se darte hain, hum nahi."
+  },
+  {
+   "id": "s166",
+   "text": "Mere liye bhi ban nahi lagta. Meri car Schedule mein hai aur CNG sticker bhi laga hai, toh Sonipat se Singhu Border aate waqt koi dikkat nahi."
+  },
+  {
+   "id": "s102",
+   "text": "Tere paas toh double cover hai, Harpreet Negi. Sticker bhi hai aur authorisation bhi."
+  },
+  {
+   "id": "s166",
+   "text": "Haan, par sticker lagana toh sabke liye aasan hai. Mujhe asli fayda Schedule se hi hai."
+  },
+  {
+   "id": "s104",
+   "text": "Chalo, hum chaaron ko kisi aur gaadi ya Metro ka jugaad nahi karna padega. Baaki log bahut pareshaan honge."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "sector": "Emergency or enforcement driver",
+ "personaIds": [
+  "s77",
+  "s102",
+  "s104",
+  "s166"
+ ],
+ "question": "How will you get to work on your restricted days?",
+ "at": "2026-12-18T06:06:01.808Z"
+}

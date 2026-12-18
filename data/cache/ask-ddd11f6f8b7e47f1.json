@@ -1,0 +1,9 @@
+{
+ "answer": "Mere mahine pe seedha asar ye hai ki ab PM-KISAN ke Rs.2000 ki kisht nahi aayegi, jo pehle saal ke Rs.6000 mil rahe the, wo band. Meri 1.47 hectare zameen maine 2019 ke baad bech di, to ab mere naam kuch zameen bachi nahi, aur naye rule mein isi wajah se main ineligible ho gayi hoon. Mahine ki kamai Rs.10,500 hai, usme se Rs.500 ke aas-paas ka hissa dawai aur ghar ke kharche mein jaata tha, wo ab apni jeb se nikalna padega, thoda tight rahega.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "personaId": "s16",
+ "question": "How does this change your month?",
+ "at": "2026-12-18T06:33:57.619Z"
+}

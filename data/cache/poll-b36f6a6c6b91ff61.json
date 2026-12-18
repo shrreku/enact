@@ -1,0 +1,839 @@
+{
+ "scenarioId": "studio-7f3718fd51af",
+ "ctxKey": "default",
+ "question": "Do you need a charger at home before you switch?",
+ "answers": {
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Already have my e-auto; I charge at station or swap, no home charger needed."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "Main gaadi nahi kharid raha, mujhe charger ki zaroorat nahi hai."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "yes",
+   "reason": "Society mein EV ke liye apna charger ghar par lagwana hi behtar hai."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Tempo raat ko ghar par charge karna padta hai, warna kaam rukta hai."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "yes",
+   "reason": "Home charger ke bina EV mein risk hai, isliye lagwa raha hoon."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "yes",
+   "reason": "Ghar par charging na ho to scooter lena mushkil hai, public charger door hain."
+  },
+  "s141": {
+   "id": "s141",
+   "answer": "yes",
+   "reason": "Roz office jaati hoon, raat ko ghar par charge karna zaroori hai."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Already own e-scooter; haan, ghar pe charger chahiye, roz raat ko charge karta hoon."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "unsure",
+   "reason": "Abhi gaadi lene ka plan nahi, charger ka sochna door hai."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "yes",
+   "reason": "Agar EV lunga to ghar pe charger zaroor chahiye, public pe depend nahi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "yes",
+   "reason": "Gaadi ghar pe charge karni padegi, warna kamai ruk jayegi; charger chahiye."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "unsure",
+   "reason": "Gaadi lene ka plan nahi hai, charger ke baare mein socha nahi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "unsure",
+   "reason": "Abhi koi vehicle nahi, flat mein charger lag payega ya nahi pata nahi."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Main gaadi nahi chalati, mujhe charger ki zaroorat nahi."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "yes",
+   "reason": "Truck electric karun to depot ya ghar pe charger bina kaam nahi chalega."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "Mere paas gaadi nahi, charger ka sawaal hi nahi uthta."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "unsure",
+   "reason": "Gaadi kharidne ke paise nahi, charger ka abhi socha hi nahi."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "yes",
+   "reason": "Auto chalane wale ko ghar ya paas mein charging chahiye hogi, warna kaam ruk jayega."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Ghar pe charger chahiye, scooter roz chalani hai, bahar charging door hai."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "unsure",
+   "reason": "Abhi vehicle nahi hai, rider ko pehle dekhna padega charging kahan milegi."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Mere paas gaadi lene ka plan hi nahi, charger ka sawal nahi."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Roz auto chalani hai, ghar ya stand ke paas charging zaroori hai."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "unsure",
+   "reason": "Abhi EV nahi soch rahi, parking ho to ghar pe lagwana padega shayad."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Mere paas na licence na gaadi, charger ki zaroorat nahi."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "Flat mein ghar pe charging na ho to EV nahi loonga."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Gaadi kharidne ki aukat nahi, charger ka sawal hi nahi uthta."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Mujhe gaadi nahi leni, charger se kya matlab."
+  },
+  "s139": {
+   "id": "s139",
+   "answer": "yes",
+   "reason": "Ghar pe charger ho tabhi electric scooter loongi, roz office jaana hai."
+  },
+  "s146": {
+   "id": "s146",
+   "answer": "yes",
+   "reason": "E-rickshaw roz raat ko ghar pe charge karta hoon, charger chahiye hi."
+  },
+  "s150": {
+   "id": "s150",
+   "answer": "yes",
+   "reason": "Society mein charger lagwana hi padta hai, mera to already laga hai."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "yes",
+   "reason": "Truck ke liye depot pe charger chahiye hoga, bina charging ke switch nahi karunga."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "yes",
+   "reason": "Auto chalane wale ko ghar ya paas mein charging chahiye, warna switch risky hai."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Main ghar sambhalti hoon, gaadi ka koi plan nahi, charger ki zaroorat nahi."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Chhota scooter hai, battery nikaal ke ghar ke plug se charge kar lunga."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "yes",
+   "reason": "E-rickshaw roz charge karni padti hai, ghar pe charging point ke bina mushkil."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Mere paas gaadi nahi hai, charger ka sawal hi nahi uthta."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "School ki electric buses ke liye campus mein charger zaroori hai."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "yes",
+   "reason": "Goods gaadi EV lene se pehle godown pe charger lagwana padega."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "yes",
+   "reason": "E-rickshaw lene se pehle pakka charging ka intezaam chahiye, warna kaam nahi chalega."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Scooter ki battery normal socket se ghar pe charge ho jaati hai."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "yes",
+   "reason": "Electric auto lene se pehle charging ki jagah pakki honi chahiye."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Abhi gaadi lene ka plan nahi, charger ki zaroorat nahi."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "yes",
+   "reason": "EV car lun toh ghar pe apna charger lagwaunga, convenience ke liye."
+  },
+  "s137": {
+   "id": "s137",
+   "answer": "yes",
+   "reason": "Ghar pe apna CMS wala charger already hai, car ke liye zaroori hai."
+  },
+  "s144": {
+   "id": "s144",
+   "answer": "no",
+   "reason": "Scooter ko ghar ke normal plug se charge kar leti hoon."
+  },
+  "s156": {
+   "id": "s156",
+   "answer": "no",
+   "reason": "Meri umar mein gaadi badalne ka plan nahi, charger ki zaroorat nahi."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Burari mein parking gali mein hai, ghar pe charging point chahiye warna scooter nahi lunga."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "unsure",
+   "reason": "Abhi gaadi lene ka plan nahi, flat mein charger lagana society par depend karta hai."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "yes",
+   "reason": "Daily office jaana hai, ghar pe charger ho tabhi EV scooter lunga."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Auto already electric chala raha hoon, charging station se kaam chal jata hai."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Meri gaadi lene ki aukaat nahi, charger ka sawal hi nahi."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "yes",
+   "reason": "Ghar pe charge kar sakun tabhi badlungi, bahar jaana mushkil hai."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "unsure",
+   "reason": "Auto badalna ho to charging station paas mile, ghar pe lagana mushkil hai."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Battery nikaal ke charge kar leta hoon, alag charger ki zarurat nahi."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "unsure",
+   "reason": "Gaadi lene ka socha nahi, charger ka pata nahi."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "yes",
+   "reason": "Ghar ya dukaan pe charger ho to hi EV lunga."
+  },
+  "s136": {
+   "id": "s136",
+   "answer": "no",
+   "reason": "Gaadi kharidne ka paisa nahi, charger ki baat door ki hai."
+  },
+  "s145": {
+   "id": "s145",
+   "answer": "yes",
+   "reason": "Ghar pe charging na ho to EV lena risky hai."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "yes",
+   "reason": "Haan, 101 kWh gaadi ke liye ghar par charger lagwaunga, wahi convenient hai."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "Haan, ghar par charger ho tabhi EV lunga; society se permission bhi chahiye."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "unsure",
+   "reason": "Main retired hoon, gaadi lene ka plan nahi, charger ka nahi pata."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "unsure",
+   "reason": "Student hoon, abhi EV nahi le rahi; charger ka sochna nahi pada."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "unsure",
+   "reason": "Abhi vehicle nahi hai; agar lete to home charging chahiye hogi, par pakka nahi."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Ghar pe charger ho to roz college ke liye aasaan, warna dikkat hogi."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "yes",
+   "reason": "E-cart roz raat ko ghar pe charge karta hoon, charging point zaroori hai."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "yes",
+   "reason": "Office aur ghar ke beech roz chalani hai, home charger ke bina nahi lunga."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Main gaadi chalati nahi, mere liye charger ka sawal hi nahi."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "unsure",
+   "reason": "Is umar mein gaadi badalne ka plan nahi, charger ka kya sochun."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Mere paas na licence hai na gaadi, charger ka kya karna."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Retired hoon, gaadi lene ka iraada nahi hai."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "yes",
+   "reason": "Electric truck ke liye depot pe charger chahiye, bina uske nahi chalega."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "yes",
+   "reason": "Dukaan se ghar aake raat ko charge karungi, ghar pe charger chahiye."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "no",
+   "reason": "Battery swappable hai, nikaal ke ghar pe saadi socket se charge kar lunga."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Main gaadi nahi chalati, mujhe charger nahi chahiye."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "yes",
+   "reason": "Switch karungi to ghar pe charging chahiye, bahar bharosa nahi."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "yes",
+   "reason": "Ghar pe charger ho tabhi EV scooter lunga, roz ka kaam hai."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "unsure",
+   "reason": "Abhi licence bhi nahi hai, baad mein dekhungi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "unsure",
+   "reason": "Abhi gaadi lene ka plan nahi, soch nahi paayi."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "unsure",
+   "reason": "Gaadi ka plan nahi hai abhi, charger baad ki baat hai."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "yes",
+   "reason": "EV lunga to ghar pe charger chahiye, office ke paas bharosa nahi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "unsure",
+   "reason": "Abhi licence nahi, gaadi ka sochna door hai."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Main gaadi nahi chalati, mujhe charger ki zaroorat nahi."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "yes",
+   "reason": "School buses ke liye campus mein charger lagana hi padega."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "yes",
+   "reason": "Delivery ke liye roz charge chahiye, ghar pe charger ho to sahi."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "unsure",
+   "reason": "Gaadi lene ka plan nahi, ghar walon se poochna padega."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Retired hoon, gaadi nahi lunga to charger kyun."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Student hoon, gaadi nahi hai, charger ki zaroorat nahi."
+  },
+  "s138": {
+   "id": "s138",
+   "answer": "yes",
+   "reason": "Electric auto lunga to raat ko charge karna padega, charging chahiye."
+  },
+  "s140": {
+   "id": "s140",
+   "answer": "yes",
+   "reason": "E-rickshaw roz charge hoti hai, ghar pe charging point chahiye."
+  },
+  "s142": {
+   "id": "s142",
+   "answer": "unsure",
+   "reason": "Abhi licence nahi hai, pehle wo banwana hai."
+  },
+  "s153": {
+   "id": "s153",
+   "answer": "unsure",
+   "reason": "Licence nahi hai abhi, EV ka baad mein sochunga."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "yes",
+   "reason": "Haan, ghar pe charging chahiye, warna rozana kaam ke beech charge karna mushkil hai."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "yes",
+   "reason": "Haan, office jaane ke liye ghar pe charger ho tabhi scooter badlunga."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Already EV hai, ghar ka charging setup chal raha hai, naya nahi chahiye."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "no",
+   "reason": "Main retired hoon, gaadi lene ka plan nahi, charger ka sawal nahi."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "unsure",
+   "reason": "Abhi gaadi nahi leni, hostel/ghar ki charging dekhni padegi."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "unsure",
+   "reason": "Gaadi lene ka plan nahi, lekin lun to dukaan pe charging dekhunga."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Retired hoon, gaadi badalne ka koi irada nahi hai."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "yes",
+   "reason": "E-cart ke liye ghar ya paas mein charging point zaroori hai."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "unsure",
+   "reason": "Abhi gaadi nahi hai, switch karun to charging ki jagah dekhni hogi."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "yes",
+   "reason": "Rider hoon, EV lun to ghar pe charge karna padega, kharcha bachega."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Electric auto lunga to ghar ya stand pe charging chahiye hi."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Haan, society mein home charger ho tabhi EV lungi."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "unsure",
+   "reason": "Quarter mein charger lagega ya nahi, pata nahi; pehle dekhunga."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "unsure",
+   "reason": "Gaadi lene ka paisa nahi, charging ka sochna abhi door hai."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Mere paas gaadi hi nahi, licence bhi nahi, charger ka sawal nahi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Haan, ghar pe charger ke bina EV scooter lena risky hai."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Mere paas charger pehle se laga hai, ghar pe charging ho jaati hai."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "yes",
+   "reason": "Electric auto ke liye charging paas mein chahiye, ghar ya stand pe."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "unsure",
+   "reason": "Switch ka mann nahi abhi, lena hua to ghar pe charger dekhunga."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Diesel hi chalaunga, aur ghar pe charger pehle se hai."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "yes",
+   "reason": "Haan, ghar pe charging na ho to EV lena bekaar hai."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "yes",
+   "reason": "Ghar pe charger lagwana pehle zaroori hai, tabhi switch karunga."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "unsure",
+   "reason": "School buses ke liye depot charging chahiye, ghar ka charger alag baat hai."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Ghar pe charger pehle se install hai, bas gaadi lena baaki hai."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "unsure",
+   "reason": "Gaadi chalaata nahi, switch ka sawal abhi nahi uthta."
+  },
+  "s143": {
+   "id": "s143",
+   "answer": "no",
+   "reason": "Eighty saal ka hoon, naya vehicle nahi lena, charger nahi chahiye."
+  },
+  "s149": {
+   "id": "s149",
+   "answer": "no",
+   "reason": "Main gaadi nahi chalati, mere liye charger ka sawal nahi."
+  },
+  "s151": {
+   "id": "s151",
+   "answer": "yes",
+   "reason": "E-rickshaw ke liye charging point zaroori hai, ghar ya stand pe."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "yes",
+   "reason": "Haan, ghar pe charger chahiye; main private charger laga hi raha hoon."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "unsure",
+   "reason": "Abhi gaadi badalne ka plan nahi, charger ka kuch socha nahi."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "yes",
+   "reason": "Fleet bike EV leni padegi, to charging ka intezaam depot ya ghar pe chahiye."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Mere paas gaadi hi nahi, switch ka sawal nahi uthta."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "yes",
+   "reason": "Car EV lun to ghar pe charger zaroori, bina uske roz dikkat hogi."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "Haan, ghar pe charger lagwaya hai, roz raat ko charge karti hoon."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Gaadi lene ka plan nahi hai, charger ki zaroorat nahi."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "unsure",
+   "reason": "Bike EV leni ho to charging dekhni padegi, ghar pe jagah nahi."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "Meri gaadi nahi hai, itna paisa bhi nahi, charger ka kya karun."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Main gaadi nahi chalati abhi, charger ka sochna nahi."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Main retired hoon, gaadi nahi leni, charger ki zaroorat nahi."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Meri EV car hai, ghar pe charger bina roz chalana mushkil hai."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Fleet EV karni hai to depot pe charger pehle chahiye hoga."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "yes",
+   "reason": "Scooter EV lun to ghar pe charge karna padega, charger chahiye."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Mere paas gaadi nahi, switch ka plan nahi, charger nahi chahiye."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Scooter chhoti hai, ghar ke plug se charge ho jati hai."
+  },
+  "s147": {
+   "id": "s147",
+   "answer": "no",
+   "reason": "Gaadi hai hi nahi, charger ki baat bekaar hai mere liye."
+  },
+  "s148": {
+   "id": "s148",
+   "answer": "yes",
+   "reason": "E-auto ke liye charging pakki chahiye, ghar ya paas mein charger hona chahiye."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "yes",
+   "reason": "Ghar pe charging na ho to scooter ka kya fayda, roz office jaana hai."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "yes",
+   "reason": "Haan, raat ko ghar pe charge karunga, bina charger switch nahi karunga."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "Depot mein charging point pehle chahiye, warna delivery vehicles chalenge nahi."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "yes",
+   "reason": "Ghar pe charging se hi e-cart roz chalta hai, wahi zaroori hai."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Main gaadi nahi lene wala, mujhe charger ki zaroorat nahi."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "unsure",
+   "reason": "Society mein charging allow hogi ya nahi, pehle yeh dekhna padega."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "yes",
+   "reason": "Gaadi 13 kWh ki hai, godown pe charger bina kaam nahi chalega."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "Bade truck ke liye apne yard mein charger chahiye hi chahiye."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "yes",
+   "reason": "Ghar pe charger ho tabhi EV lunga, public charging pe bharosa nahi."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "yes",
+   "reason": "Maine already charger lagwa liya hai, ghar pe zaroori hai."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "yes",
+   "reason": "Dukaan ya ghar pe charging socket ho tabhi scooter badlunga."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Charging ghar ya garage pe hoti hai, bina uske rickshaw nahi chalega."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "Hostel ya ghar pe plug mil jaye tabhi electric scooter lunga."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "yes",
+   "reason": "Ghar pe charger ho to hi EV sochunga, roz office jaata hoon."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "Ghar pe charger pehle lagwana padega, public charger pe depend nahi."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Mere paas gaadi lene ka plan nahi, charger ka sawal hi nahi."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "yes",
+   "reason": "Ghar pe charging na ho to dukaan aana-jaana mushkil hoga."
+  },
+  "s152": {
+   "id": "s152",
+   "answer": "no",
+   "reason": "Student hoon, abhi koi gaadi nahi lene wala."
+  },
+  "s154": {
+   "id": "s154",
+   "answer": "unsure",
+   "reason": "Gaadi lene ka plan nahi, flat mein charger lagega ya nahi pata nahi."
+  },
+  "s155": {
+   "id": "s155",
+   "answer": "no",
+   "reason": "Main gaadi nahi chalati, mujhe charger se matlab nahi."
+  },
+  "s158": {
+   "id": "s158",
+   "answer": "yes",
+   "reason": "Ghar pe charging ho tabhi scooter 3.8 kWh ka theek rahega."
+  },
+  "s159": {
+   "id": "s159",
+   "answer": "unsure",
+   "reason": "School bus ke liye campus mein charger lagana padega, kharcha dekhna hai."
+  },
+  "s160": {
+   "id": "s160",
+   "answer": "yes",
+   "reason": "Ghar pe charger lagwa liya hai, switch se pehle wahi zaroori hai."
+  },
+  "s161": {
+   "id": "s161",
+   "answer": "yes",
+   "reason": "Fleet ko electric karne ke liye hub pe chargers pehle chahiye."
+  },
+  "s162": {
+   "id": "s162",
+   "answer": "yes",
+   "reason": "Godown pe charger chahiye, warna loading vehicle roz chalega kaise."
+  },
+  "s163": {
+   "id": "s163",
+   "answer": "unsure",
+   "reason": "Abhi gaadi ka plan nahi, dukaan pe charger lag sakta hai ya nahi."
+  },
+  "s164": {
+   "id": "s164",
+   "answer": "yes",
+   "reason": "E-rickshaw ke liye ghar ya garage pe charging point zaroori hai."
+  },
+  "s165": {
+   "id": "s165",
+   "answer": "yes",
+   "reason": "Truck ke liye apne yard pe fast charger pehle lagwana padega."
+  },
+  "s166": {
+   "id": "s166",
+   "answer": "unsure",
+   "reason": "Gaadi lene ka mann hai, par charger kahan lagega pata nahi."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 28350
+}

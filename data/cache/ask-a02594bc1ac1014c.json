@@ -1,0 +1,9 @@
+{
+ "answer": "Dekhiye, mere liye to naye rule se seedha kuch nahi badla, na koi paisa milega na kategar kuch kategar katega, kyunki main abhi koi gaadi nahi le raha. Purane rule mein charger ke liye jo ₹6,000 ka grant aur CMS wala sasta tariff tha, wo society ke charging point ke kaam aata, ab wo nahi dikh raha. Fair tab lagega jab hamari RWA jaise chhote log, jinka charger queue mein 774 number pe atka hai, unko bhi charger grant ya subsidy phir se mile aur line jaldi chale, sirf gaadi kharidne wale ko hi nahi.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-7f3718fd51af",
+ "ctxKey": "default",
+ "personaId": "s10",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:10:26.458Z"
+}

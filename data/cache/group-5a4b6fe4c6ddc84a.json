@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s2",
+   "text": "Haan bhai, kaafi cheezein sasti hui hain. Mere dudh, paneer, bread aur paratha pe ab GST zero hai, aur health insurance bhi NIL ho gaya. Mera hisaab roughly Rs 660 ka faayda hai, par aerated drink aur gaming pe 40% lag raha hai."
+  },
+  {
+   "id": "s35",
+   "text": "Mere liye bhi dudh-paneer pe zero aur medicines, personal care, footwear pe 5% hua. Health premium NIL hone se mujhe Rs 429 ka fayda dikha. Lekin pan masala pe 40% hai, wahan koi rahat nahi."
+  },
+  {
+   "id": "s61",
+   "text": "Mujhe Rs 198 ka fayda hai, utna bada nahi. Health insurance mera hai hi nahi, to wahan kuch nahi mila. Haan, kapde 2,500 tak aur beauty service 5% pe aayi, wo achha laga."
+  },
+  {
+   "id": "s65",
+   "text": "Mera Rs 232 ka fayda hai, medical device aur footwear 18% se 5% hue to wahan asar dikha. Par pan masala aur betting pe 40% lagta hai, to wahan jeb se zyada ja raha hai. Rahul Singh, tumhe insurance se bada fayda mila, humein wo nahi mila."
+  },
+  {
+   "id": "s68",
+   "text": "Priya didi, sahi bol rahi ho, mera pan masala ka kharcha bhi bada hai aur wo 28 se 40% ho gaya. Phir bhi medical device aur dawai sasti hui, to mera net Rs 139 ka fayda hai. Solar device pe bhi 12 se 5% hoga."
+  },
+  {
+   "id": "s78",
+   "text": "Mujhe sabse zyada, Rs 569, kyunki life insurance premium NIL ho gaya aur paratha, stationery bhi zero hui. Mere paas na pan masala hai na drink, to 40% wala rate mujhe nahi laga."
+  },
+  {
+   "id": "s2",
+   "text": "Kavya, tumhe to jackpot lag gaya, mere ghar mein bidi aur drink ka kharcha tax bacha nahi paata. Bidi 28 se 18% hui, wo thoda theek hai."
+  },
+  {
+   "id": "s35",
+   "text": "Trick ye hai ki jo cheez zero ya 5% pe aayi hai wahi zyada lo, aur sin goods kam karo. Dukaan pe bill dekho, kai baar daam utna nahi girta jitna rate girta hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-87c4f9b8e21d",
+ "ctxKey": "default",
+ "sector": "Farm labourer",
+ "personaIds": [
+  "s2",
+  "s35",
+  "s61",
+  "s65",
+  "s68",
+  "s78"
+ ],
+ "question": "Are prices really lower where you shop?",
+ "at": "2026-12-18T05:54:37.683Z"
+}

@@ -1,0 +1,9 @@
+{
+ "answer": "Pehle toh mujhe lagta tha ki zameen mere naam 2022 mein chadhi, cutoff ke baad, isliye PM-KISAN mera nahi banta. Ab pata chala ki baap-dada ke guzarne ke baad jo zameen succession se aayi, uspe woh cutoff lagta hi nahi, aur main portal pe pehle se registered bhi hoon. Toh ab main bank passbook mein dekhunga ki Rs 2000 ki kisht aa rahi hai ya nahi, aur agar nahi aayi toh Aadhaar-seeded account le kar kisaan office ya CSC jaa kar status poochunga, saath mein patta aur guzarne wale ka death certificate le jaunga. Saal ke Rs 6000 mere paas jo Rs 5500 mahine ki aamdani hai usme dawai aur rashan mein kaafi kaam aayenge.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "personaId": "s25",
+ "question": "What will you do differently now?",
+ "at": "2026-12-18T06:34:12.038Z"
+}

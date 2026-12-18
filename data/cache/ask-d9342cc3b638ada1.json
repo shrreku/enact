@@ -1,0 +1,9 @@
+{
+ "answer": "Yaar, meri diesel car ka plate 0 pe end hota hai, matlab even, toh 29 April, Friday, ko wo sadak pe nahi chal sakti, subah 9:15 ka meri Seelampur se office ka trip ban slot mein aa jata hai. Pakda gaya toh Rs 2000 ka challan, aur mere paas CNG sticker ya koi exemption bhi nahi hai. Toh odd dates pe hi gaadi nikalunga, even dates pe metro ya cab se jaunga, thoda extra time aur kharcha lagega, par Rs 2000 dene se toh sasta hi padega.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "personaId": "s1",
+ "question": "How does this change your month?",
+ "at": "2026-12-18T06:05:24.065Z"
+}

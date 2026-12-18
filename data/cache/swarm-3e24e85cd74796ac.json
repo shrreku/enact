@@ -1,0 +1,1599 @@
+{
+ "key": "3e24e85cd74796ac",
+ "reactions": {
+  "s19": {
+   "id": "s19",
+   "bubble": "Metro hai na, mujhe fark nahi",
+   "stance": "support",
+   "quote": "I take the metro and bus anyway, so this doesn't change my commute. Roads might be a little less jammed, which helps the bus.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Meri bus wahi, kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main toh bus aur metro se aata-jaata hoon, mere liye kuch nahi badla. Bas shayad raasta thoda khaali mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Plate 5, aaj 29 hai, theek",
+   "stance": "mixed",
+   "quote": "My plate ends in 5 and the 29th is an odd date, so I can drive today. But I'll have to plan around the even dates, which is a hassle.",
+   "willComply": true,
+   "workaround": "Check the date each morning and use metro or a cab-share on even dates.",
+   "workaroundType": "compliance"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "Bike pe hoon, mujhe kya",
+   "stance": "mixed",
+   "quote": "Meri toh bike hai, mujhpe yeh rule lagta hi nahi. Dukaan jaane mein koi dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "Sunday hai, raat ko bhi chalega",
+   "stance": "support",
+   "quote": "Sunday ko toh rule hai hi nahi, aur raat ke 8 baj chuke the. Mujhe koi problem nahi hui.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Dus pe zero, 16 ko chalega",
+   "stance": "mixed",
+   "quote": "Meri gaadi ka number 0 pe khatam hota hai, aur 16 tareekh even hai, toh aaj chala sakta hoon. Par CNG sticker nahi lagaya, aage dikkat hogi.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker put on the windscreen so the car is exempt on banned dates.",
+   "workaroundType": "compliance"
+  },
+  "s137": {
+   "id": "s137",
+   "bubble": "Aaj toh sirf auratein, exempt",
+   "stance": "support",
+   "quote": "I was alone in the car, so I'm exempt as a woman-only vehicle. It does make my evening drive easier.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s156": {
+   "id": "s156",
+   "bubble": "Scooter hai, koi tension nahi",
+   "stance": "mixed",
+   "quote": "Main scooter se jaata hoon, toh yeh rule mere liye nahi hai. Sab kuch normal chal raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "UP plate, par aaj chalega",
+   "stance": "mixed",
+   "quote": "UP plate hai toh bhi rule lagta hai Delhi mein, par 22 ko meri 8 wali gaadi even hai, so chalegi. Phir bhi 15 din ka scene hai, planning karni padegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Meri cab pe koi farak nahi",
+   "stance": "support",
+   "quote": "Meri cab toh transport gaadi hai, mujhe koi dikkat nahi. Shayad sawari thodi zyada mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "Auto hai, apna kaam chalega",
+   "stance": "mixed",
+   "quote": "Auto pe toh rule lagta hi nahi, main normal chalaunga. Dekhte hain sawari badhti hai ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Metro hi sahi hai bhai",
+   "stance": "mixed",
+   "quote": "Main toh metro-bus se jaata hoon, mujhpe seedha asar nahi. Bas bhid badh gayi toh dikkat hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "13 tarikh, 7 wali, theek",
+   "stance": "mixed",
+   "quote": "My car ends in 7 and the 13th is odd, so I'm fine that day. But I'll have to plan alternate days carefully, yaar.",
+   "willComply": true,
+   "workaround": "Plan carpooling with a colleague on the alternate days his plate is banned.",
+   "workaroundType": "compliance"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "29 ko 3 wali, chalegi, sticker nahi",
+   "stance": "mixed",
+   "quote": "29 tareekh ko meri 3 wali gaadi chalegi, toh aaj tension nahi. CNG sticker nahi laga hai, wo lagwana padega warna even dates pe fas jaunga.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker fitted on the windscreen.",
+   "workaroundType": "compliance"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main gaadi se nahi chalti aur Sunday ko toh waise bhi chhoot hai. Mujhe koi farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s144": {
+   "id": "s144",
+   "bubble": "Bachche ki wajah se chhoot mili",
+   "stance": "support",
+   "quote": "Gaadi mein sirf main aur bachcha uniform mein hai, toh chhoot hai. Phir bhi uniform wali baat yaad rakhni padegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Sunday shaam, mere liye kuch nahi",
+   "stance": "mixed",
+   "quote": "Main toh bus aur metro se jaata hoon, aur 1 May ko trip bhi nahi restricted tha. Mujhe is rule se koi farak nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "CNG sticker hai, chalo theek hai",
+   "stance": "support",
+   "quote": "My car is CNG with the sticker on the windscreen, so I'm exempt anyway. Honestly, if it helps the air, I have no issue with the scheme.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Sunday subah, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Meri gaadi hai hi nahi, aur Sunday ko toh rule lagta bhi nahi. Mere liye sab same hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "CNG aur ladies, double chhoot",
+   "stance": "support",
+   "quote": "Meri CNG gaadi pe sticker laga hai aur main akeli thi, toh mujhe chhoot mili hui hai. Dukaan time pe pahunch gayi, koi tension nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Trip Delhi ke bahar, koi asar nahi",
+   "stance": "mixed",
+   "quote": "That trip was on 14 April, before the scheme started, so it didn't affect me. For the later days I'll see how the school run works out.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Sunday hai, gaadi chalegi bindaas",
+   "stance": "mixed",
+   "quote": "Sunday ko toh rule lagta hi nahi, aur meri gaadi cab hai. Bhaiya, mujhe is baar koi dikkat nahi hui.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Auto pe rule nahi, kaam chalu",
+   "stance": "mixed",
+   "quote": "Auto transport vehicle hai, toh mujhpe odd-even nahi lagta. Subah ki sawari milti rahe, bas yahi chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s131": {
+   "id": "s131",
+   "bubble": "Auto hoon, mujhe rok nahi",
+   "stance": "mixed",
+   "quote": "Auto pe yeh rule lagta hi nahi, toh main raat tak chalata raha. Sawari zyada milti hai jab log gaadi nahi nikalte.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s142": {
+   "id": "s142",
+   "bubble": "Sunday aur bachcha, dono bachaav",
+   "stance": "mixed",
+   "quote": "Sunday tha, toh waise bhi ban nahi tha, aur gaadi mein sirf main aur meri 9 saal ki beti thi. Weekdays pe diesel car ke saath alternate din ka plan banana padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s1": {
+   "id": "s1",
+   "bubble": "Aaj gaadi nikalna mehenga padega",
+   "stance": "oppose",
+   "quote": "29 tareekh ko meri gaadi ka number 0 pe end hota hai, toh aaj Rs 2000 ka challan ban sakta hai. Main aaj Metro se office chala jaunga, dhai sau ka risk nahi lena.",
+   "willComply": true,
+   "workaround": "Leave the car at home and take the metro or a cab to office on even-plate-banned dates, or carpool with a neighbour whose plate is odd.",
+   "workaroundType": "substitution"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Mujhe toh koi farak nahi pada",
+   "stance": "mixed",
+   "quote": "Meri toh gaadi hi nahi hai, Metro-bus se hi jaata hoon. Sunday ko waise bhi kuch nahi lagta, toh mere liye same hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Bus-metro wali hoon, bas bheed",
+   "stance": "mixed",
+   "quote": "Meri gaadi nahi hai, toh challan ka tension nahi. Bas bheed badhegi toh Metro mein thoda zyada dhakka lagega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "Sunday ko waise bhi chhoot hai",
+   "stance": "support",
+   "quote": "Us din Sunday tha aur gaadi mein main akeli aurat thi, toh mujhe koi dikkat nahi. Rule theek lagta hai, hawa saaf ho toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s103": {
+   "id": "s103",
+   "bubble": "Subah subah challan ka darr, uff",
+   "stance": "oppose",
+   "quote": "27 ko mere number ka 0 aakhri digit hai, toh gaadi nahi chal sakti 8 baje ke baad, aur main 8.2 pe nikal raha tha. Business ke kaam mein dikkat hai, par Rs 2000 bharne se achha hai cab le lun.",
+   "willComply": true,
+   "workaround": "Book an Ola/Uber or ask a friend with an odd-plate car to share the ride to the shop and meetings.",
+   "workaroundType": "substitution"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Meri bike pe koi asar nahi",
+   "stance": "mixed",
+   "quote": "Main scooter chalata hoon, toh mujhpe yeh rule lagta hi nahi. Dukaan ke liye roz jaisa hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s141": {
+   "id": "s141",
+   "bubble": "Aaj toh gaadi chala sakta hoon",
+   "stance": "mixed",
+   "quote": "30 tareekh ko even number wali gaadi chal sakti hai, toh aaj mujhe koi dikkat nahi. Baaki dino ka plan banana padega, kabhi kabhi pool karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Auto CNG hai, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Mera auto toh chalta rahega, isme koi rok nahi hai. Bas sawari thodi badh jaaye toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "Metro hi lunga, mujhe kya",
+   "stance": "mixed",
+   "quote": "Meri toh gaadi hai hi nahi, metro aur bus se jaata hoon. Bas bheed zyada na ho jaaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Bike pe koi rok nahi",
+   "stance": "mixed",
+   "quote": "Meri bike hai, uspe yeh rule lagta nahi. Subah thoda traffic kam mile toh achha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Scooter wale ko chhoot hai",
+   "stance": "mixed",
+   "quote": "Mera toh do-pahiya hai, mujhe koi dikkat nahi. Office roz ki tarah jaunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "Aaj gaadi nahi, 2000 kaun dega",
+   "stance": "oppose",
+   "quote": "Meri gaadi ka number 1 pe khatam hota hai, 26 ko even date hai, toh chalana mana hai. Rs 2000 ka jurmana nahi bharna, college metro se chala jaunga.",
+   "willComply": true,
+   "workaround": "Leave the car at home and take the metro to college, or carpool with a friend whose plate has an even digit.",
+   "workaroundType": "substitution"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Subah jaldi nikli, bach gayi",
+   "stance": "mixed",
+   "quote": "Mera number odd hai par main 8 baje se pehle nikal gayi, toh theek hai. Aage se timing dhyan se dekhni padegi.",
+   "willComply": true,
+   "workaround": "Keep her trips before 8 AM or after 8 PM on banned dates.",
+   "workaroundType": "compliance"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "Aaj ki date meri hai, chalo",
+   "stance": "mixed",
+   "quote": "Aaj 19 hai aur meri gaadi odd number ki hai, toh chala sakta hoon. Even dates pe CNG sticker lagwana padega, abhi toh laga nahi hai.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker fixed on the windscreen so the car is exempt on even dates.",
+   "workaroundType": "compliance"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Jurmana nahi, gaadi ghar rahegi",
+   "stance": "oppose",
+   "quote": "16 tarikh ko mera 5 wala number nahi chal sakta, aur 2000 ka challan koi nahi chahta. Us din carpool ya cab karni padegi.",
+   "willComply": true,
+   "workaround": "Share a ride with a colleague whose plate is even, or take a cab on odd-plate banned dates.",
+   "workaroundType": "substitution"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "Mera metro ka safar same hai",
+   "stance": "mixed",
+   "quote": "Main metro se duty jaati hoon, mujhpe koi asar nahi. Raat ko bheed kam rahe toh achha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "Disability ki wajah se chhoot mili",
+   "stance": "support",
+   "quote": "Gaadi mein disabled person hain, toh exempt hai, yeh sahi hai. Phir bhi proof saath rakhunga, kya pata koi rok le.",
+   "willComply": true,
+   "workaround": "Keep disability certificate in the car to show if stopped.",
+   "workaroundType": "compliance"
+  },
+  "s139": {
+   "id": "s139",
+   "bubble": "Exempt hoon, phir bhi dhyan rakhungi",
+   "stance": "support",
+   "quote": "Meri gaadi exempt hai, toh main roz ki tarah chalaungi. Bachche ki school uniform wali baat bhi kaam aati hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s146": {
+   "id": "s146",
+   "bubble": "Sticker nahi, ab 2000 ka risk",
+   "stance": "oppose",
+   "quote": "CNG gaadi hai par sticker nahi lagwaya, isliye chhoot nahi milegi aur 23 ko mera even number banned hai. Challan ka risk nahi lunga, pehle sticker lagwaunga.",
+   "willComply": true,
+   "workaround": "Skip the car on banned dates and go get the IGL CNG sticker affixed before the next even-plate banned day.",
+   "workaroundType": "compliance"
+  },
+  "s150": {
+   "id": "s150",
+   "bubble": "Bike hai, delivery chalti rahegi",
+   "stance": "mixed",
+   "quote": "Meri bike pe rule nahi lagta, toh delivery normal chalegi. Baaki gaadiyan kam hongi toh shayad jaldi pahunchun.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Meri toh gaadi hi nahi hai, main bus aur metro se jaata hoon. Mujhe koi farak nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "Emergency hai, ab rule ki chinta nahi",
+   "stance": "support",
+   "quote": "Mummy ko hospital le jaana tha, Sunday ko waise bhi ban nahi hota. Emergency aur women-only wali chhoot bhi hai, toh tension nahi thi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Chhoot hai, phir bhi dar rehta hai",
+   "stance": "mixed",
+   "quote": "Humare saath disabled person hain, toh gaadi exempt hai. Phir bhi checking mein rokenge toh samjhana padega, isliye proof saath rakhti hoon.",
+   "willComply": true,
+   "workaround": "Carry disability certificate in the car to show at checkpoints",
+   "workaroundType": "compliance"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Do hazaar ka chaalaan, yaar!",
+   "stance": "oppose",
+   "quote": "Saturday ko meri gaadi ka number even hai aur date 23 thi, toh ban tha. Rs 2000 ka fine hai, isliye ab Ola ya metro se jaana padega.",
+   "willComply": true,
+   "workaround": "Use cab or metro on banned dates, or carpool with a colleague who has an odd-plate car",
+   "workaroundType": "substitution"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "CNG sticker ne bacha liya",
+   "stance": "support",
+   "quote": "Meri CNG gaadi pe sticker laga hai, aur us din subah jaldi thi. Mujhe koi dikkat nahi hui.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "Hearse ko toh rokna hi nahi chahiye",
+   "stance": "support",
+   "quote": "Hamari hearse van schedule mein aati hai, toh roka nahi jaata. Last rites ke time pe rok-tok hoti toh bahut galat lagta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "Exempt hai, bas routine chalta rahe",
+   "stance": "support",
+   "quote": "My vehicle is exempt under the Schedule, and the escort is with me anyway. The trip was in the morning, so nothing changed for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Meri cab pe toh lagu nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi taxi hai, toh yeh ban mujh par lagu nahi hota. Bas sawaari badh jaati hai, dekhte hain kitna kaam milta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s140": {
+   "id": "s140",
+   "bubble": "Bacche ki wajah se rahat mili",
+   "stance": "support",
+   "quote": "13 April ko ban shuru bhi nahi hua tha. Aage bhi school uniform wala bachcha saath ho toh gaadi chalegi, yeh raahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Mera CNG cab, mujhe fark nahi",
+   "stance": "mixed",
+   "quote": "Meri cab transport vehicle hai, toh mujhpe yeh odd-even nahi lagta. Bas subah sawari mil jaye, baaki sab normal chal raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Aaj chalega, kal dikkat hogi",
+   "stance": "mixed",
+   "quote": "Aaj Saturday ko meri gaadi ka number chalta hai, toh theek hai. Par CNG sticker nahi laga, toh baaki dino ke liye lagwa lena chahiye.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker put on the windscreen so the car stays exempt on banned dates.",
+   "workaroundType": "compliance"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "Mahilaon ko chhoot, kaam aasaan",
+   "stance": "support",
+   "quote": "I'm driving with only my toddler son, so my car is exempt. It makes my site visits much easier, though I do worry about everyone else's commute.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Yeh trip toh pehle ki hai",
+   "stance": "mixed",
+   "quote": "My trip was on the 14th, before the rule starts, so nothing changes for me today. From the 15th I'll have to plan around my plate parity.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Punjab plate bhi nahi bachegi",
+   "stance": "mixed",
+   "quote": "Even with a PB plate, the rule applies to me in Delhi, but today my parity is fine. On the wrong dates I'll have to take the Metro or carpool.",
+   "willComply": true,
+   "workaround": "On banned dates, take the Metro or carpool with a colleague whose car has the other parity.",
+   "workaroundType": "substitution"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "Electric hai, koi tension nahi",
+   "stance": "support",
+   "quote": "My electric car is exempt, and it's Sunday anyway, so no issue at all. I'm fine with the rule if it actually cuts pollution.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Gaadi hai hi nahi, bas Metro",
+   "stance": "support",
+   "quote": "Main Metro aur bus se jaata hoon, toh mujhpe seedha asar nahi. Bas bus mein bheed badh jaye toh dikkat hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "May mein toh rule khatam",
+   "stance": "mixed",
+   "quote": "Yeh 2 May ki trip hai, rule 30 April tak hi tha. Waise Metro mein bheed rehti hai, par mujhe adat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s138": {
+   "id": "s138",
+   "bubble": "Schedule mein hoon, chalta hoon",
+   "stance": "mixed",
+   "quote": "My vehicle falls under the Schedule, so the ban doesn't apply to me. I still think the exemptions should be kept narrow, so the public sees the rule as fair.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s153": {
+   "id": "s153",
+   "bubble": "Do hazaar ka jhatka, bekaar",
+   "stance": "oppose",
+   "quote": "My plate is even and today is the 21st, so this trip is banned and I could be fined Rs 2000. I'll leave the car at home and go by Metro or share a ride.",
+   "willComply": true,
+   "workaround": "Leave the car at home on even-plate-banned dates and take the Metro to Okhla, or share a ride with a colleague who has an odd plate.",
+   "workaroundType": "substitution"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "Sunday hai, gaadi nikal sakta hoon",
+   "stance": "mixed",
+   "quote": "Meri gaadi ka number odd hai aur 24 ko even date hai, par Sunday ko chhoot hai, toh koi dikkat nahi. Baaki din dekhna padega, car-pool karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Sunday ko toh free hoon",
+   "stance": "support",
+   "quote": "Main waise bhi weekend pe hi gaadi chalata hoon, aur Sunday ko rule lagta hi nahi. Mere liye koi farak nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "CNG sticker lagaya, ab chinta nahi",
+   "stance": "support",
+   "quote": "Meri CNG gaadi pe sticker laga hai aur bachche ki school uniform bhi hai, toh mujhe chhoot milti hai. Sticker windscreen pe laga ke rakhunga taaki challan na kate.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "compliance"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "Duty wali gaadi, rule alag",
+   "stance": "mixed",
+   "quote": "Police ki gaadi Schedule mein aati hai, toh mujhe ban nahi lagta. Waise main subah 8 se pehle nikla tha, tab bhi time nahi tha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Do hazaar ka challan? Bilkul nahi",
+   "stance": "oppose",
+   "quote": "15 tareekh ko meri even number gaadi nahi chal sakti, aur subah 8:20 par pakde gaye toh Rs 2000 lagenge. Main aaj taxi ya kisi ki odd gaadi se jaungi.",
+   "willComply": true,
+   "workaround": "Take a cab or ask a friend with an odd-plate car to carpool on odd dates.",
+   "workaroundType": "substitution"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Ladies ke liye chhoot, theek hai",
+   "stance": "support",
+   "quote": "Gaadi mein main aur mera chhota beta hai, toh women aur 12 saal tak ke bachche wali chhoot lagti hai. Mujhe boutique jaana hai, rok-tok nahi hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Scooter pe toh koi rok nahi",
+   "stance": "support",
+   "quote": "Meri toh bike hai, mujhpe ye rule lagta hi nahi. Dukaan wahi time pe khulegi, bas sadak pe thodi bheed kam hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Bike hai, meri kya tension",
+   "stance": "support",
+   "quote": "Do-pahiya pe ye ban nahi hai, toh main roz ki tarah lab jaunga. Shayad traffic kam mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Metro mein bheed badhegi shayad",
+   "stance": "mixed",
+   "quote": "Meri gaadi hai nahi, toh mujhpe rule ka seedha asar nahi. Bas bus-metro mein thodi zyada bheed na ho jaaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Subah saat baje nikal jaunga",
+   "stance": "mixed",
+   "quote": "Meri gaadi ka number aaj chal sakta hai aur main 8 baje se pehle nikal jaata hoon, so mujhe dikkat nahi. Bas timing thodi adjust karni padegi, aur baaki din ka dekhna padega.",
+   "willComply": true,
+   "workaround": "Leave home before 8 AM on banned dates and plan around the window; otherwise compliance.",
+   "workaroundType": "compliance"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Do hazaar ka challan? Bahut hai",
+   "stance": "oppose",
+   "quote": "Mera number even digit pe khatam hota hai aur 25 ko Monday, odd date hai, shaam ko gaadi nikalna ban hai. Rs 2000 ka challan lag sakta hai, isliye main Azadpur se metro ya cab lunga.",
+   "willComply": true,
+   "workaround": "Leave the car at home on the 25th and take the metro or a shared cab back from Azadpur.",
+   "workaroundType": "substitution"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Sunday ko toh koi tension nahi",
+   "stance": "support",
+   "quote": "Sunday hai aur gaadi mein sirf main hoon, toh mujhe koi dikkat nahi. Rule se mere ko fark nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "Meri gaadi nahi, mujhe kya",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh mere liye kuch nahi badla. Bus mein shayad bheed badhe, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "Metro se jaati hoon, theek hai",
+   "stance": "support",
+   "quote": "Main metro aur bus se hi aati-jaati hoon, mujhe rule se koi farak nahi. Hawa saaf ho toh achha hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Bus mein bheed na badh jaye",
+   "stance": "mixed",
+   "quote": "Meri toh gaadi hai hi nahi, main bus-metro se jaata hoon. Bas dar hai ki bheed badh jayegi aur shift ke liye late na ho jaun.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Saade saat se pehle, bach gaya",
+   "stance": "mixed",
+   "quote": "Mera trip 8 baje se pehle ka hai aur date ka parity bhi chal raha hai, so I'm fine. Par jin dino number ban hoga, office timing adjust karni padegi.",
+   "willComply": true,
+   "workaround": "Keep leaving before 8 AM and carpool with a colleague on banned dates.",
+   "workaroundType": "compliance"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Disability wali chhoot mil gayi",
+   "stance": "support",
+   "quote": "Gaadi mein disabled person hai aur Sunday bhi hai, toh main exempt hoon. Chhoot sahi hai, warna bahut mushkil hota.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Sunday hai, restaurant jaana hai",
+   "stance": "mixed",
+   "quote": "Sunday ko rule laagu nahi hota, toh main aaram se gaadi leke restaurant jaunga. Baaki hafte ke din dekhna padega, staff aur saaman ka issue hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s151": {
+   "id": "s151",
+   "bubble": "Emergency hai, rukna nahi mujhe",
+   "stance": "support",
+   "quote": "Main medical emergency pe ja rahi hoon aur gaadi mein sirf aurtein hain, toh mere liye exemption hai. Doctors ke liye yeh zaroori hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "Exempt hoon, kaam normal chalega",
+   "stance": "support",
+   "quote": "Schedule mein judges ki gaadi exempt hai, so my evening drive home in Rohini is unaffected. I'll still keep an eye on how the public takes it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "Mera bike, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Bhai meri to bike hai, mujhe kuch farak nahi padta. Sunday ko waise bhi Azadpur mandi mein kaam chalta rehta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Aaj theek hai, kal dekhna padega",
+   "stance": "mixed",
+   "quote": "My plate ends in 2, so on the 18th I'm fine, but every alternate day I'll have to plan around it. Bawana is badly connected, so cab or carpool will be needed on odd dates.",
+   "willComply": true,
+   "workaround": "Carpool with a colleague or book a cab on odd dates when her even-ending car is barred",
+   "workaroundType": "compliance"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Meri trip pe koi asar nahi",
+   "stance": "mixed",
+   "quote": "Main metro aur bus se hi chalta hoon, aur 1 May ko Sunday hai, so mujhe koi farak nahi. Hopefully road pe bheed kam ho to bus time pe aaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Bus-metro wale ko kya farak",
+   "stance": "support",
+   "quote": "Main to metro-bus se office jaati hoon, mere liye kuch nahi badla. Agar traffic kam hua to bus thodi jaldi mil jaye, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Women-only car, so exempt hoon",
+   "stance": "support",
+   "quote": "Gaadi mein sirf main hoon, so women exemption lagta hai, PB plate ke bawajood. Phir bhi checking mein jhanjhat na ho, isliye I'll stay careful.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Ladies exemption se kaam chal gaya",
+   "stance": "support",
+   "quote": "Meri car mein sirf main hoon, so I'm exempt under the women clause. Still, I won't carry any male passenger without checking the rule.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s143": {
+   "id": "s143",
+   "bubble": "Bike hai, tension nahi",
+   "stance": "mixed",
+   "quote": "Meri to bike hai, to rule mujh pe lagta hi nahi. Customers ke yahan jaana hai, kaam waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s157": {
+   "id": "s157",
+   "bubble": "Subah 8 se pehle nikal gayi",
+   "stance": "mixed",
+   "quote": "Mera trip 8 baje se pehle ka tha, to rule abhi nahi lagta. Par baaki din agar late nikli, even date pe mere 0 wale number ki gaadi nahi chalegi.",
+   "willComply": true,
+   "workaround": "Leave before 8 AM or take metro/carpool on odd dates when her 0-ending car is barred",
+   "workaroundType": "compliance"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "Odd plate, odd date, chalo theek",
+   "stance": "mixed",
+   "quote": "My plate ends in 1 and 19th is odd, so I can take the car to the office. Still, planning every day around dates is a headache.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "compliance"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "Auto pe koi asar nahi, bas",
+   "stance": "mixed",
+   "quote": "Meri auto pe to ye rule lagta hi nahi, bhai. Kaam waise hi chalega, bas sawari thodi badh jaye to accha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "School uniform wala bachha, chhoot mil gayi",
+   "stance": "support",
+   "quote": "Bachche ki school uniform hai gaadi mein, to humari gaadi exempt hai. Kam se kam school run ki tension nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Sunday hai, gaadi nikal lo",
+   "stance": "mixed",
+   "quote": "Sunday ko to ban hai hi nahi, so I'm driving as usual. Weekdays pe plate ka dhyan rakhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "CNG sticker laga hai, tension nahi",
+   "stance": "support",
+   "quote": "Meri CNG gaadi pe sticker laga hai aur saath mein disabled person bhi hain, to exempt hoon. Mujhe koi dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Hybrid hai, exempt, sab theek",
+   "stance": "support",
+   "quote": "My hybrid is exempt, so my commute stays the same. Good to see cleaner cars not penalised.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Sunday ko chhoot, baaki din dikkat",
+   "stance": "mixed",
+   "quote": "Sunday ko rule nahi lagta, so today is fine. My diesel car will be an issue on the wrong dates, so I'll have to plan carpooling.",
+   "willComply": true,
+   "workaround": "Carpool with a colleague on banned dates",
+   "workaroundType": "compliance"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Emergency duty hai, gaadi chalegi",
+   "stance": "support",
+   "quote": "Medical emergency trip hai, so my car is exempt. Hospital pahunchna zaroori hai, usme rukawat nahi honi chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s147": {
+   "id": "s147",
+   "bubble": "Metro se jaati hoon, farak nahi",
+   "stance": "mixed",
+   "quote": "Main to metro aur bus se school jaati hoon, mujhpe koi asar nahi. Shayad sadak pe bheed thodi kam ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s24": {
+   "id": "s24",
+   "bubble": "Narela trip, not in Delhi roads",
+   "stance": "mixed",
+   "quote": "My trip that evening wasn't inside Delhi limits, so this rule doesn't touch me. Still, I'll keep checking the date before I take the car out.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Cab hoon, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi taxi hai, CNG wali, toh yeh rule mujh par lagta nahi. Haan, sawari badhengi toh kamai thodi achhi ho sakti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "Sunday hai, gaadi nikaal sakti hoon",
+   "stance": "mixed",
+   "quote": "Sunday ko rule lagta hi nahi, toh main normal gaadi le jaungi. Baaki din ke liye CNG sticker lagwana padega, abhi toh laga nahi hai.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker fitted on the windscreen so the car is exempt on banned weekdays.",
+   "workaroundType": "compliance"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "Bus-metro wala hoon, chalta hai",
+   "stance": "support",
+   "quote": "Meri toh gaadi hai hi nahi, toh mujhe koi dikkat nahi. Shayad road thodi khali mile toh bus jaldi pahunch jaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Scooter par rule nahi, theek hai",
+   "stance": "support",
+   "quote": "Do-pahiya par yeh rule lagta nahi, toh main dukaan roz scooter se hi jaungi. Traffic kam hua toh achha hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Metro-bus se hi jaana hai",
+   "stance": "support",
+   "quote": "Meri gaadi nahi hai, toh mere liye kuch nahi badla. Bas bhid wali bus aur metro ka dar hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "CD plate hai, exempt hoon",
+   "stance": "mixed",
+   "quote": "My car has CD plates, so the ban doesn't apply to me, and it was a Sunday anyway. I'll drive as usual but stay mindful of the traffic situation.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Hybrid hai, free hoon",
+   "stance": "support",
+   "quote": "Hybrid is exempt, and it was a Sunday anyway, so nothing changes for me. Good to see cleaner cars being recognised.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s149": {
+   "id": "s149",
+   "bubble": "Subah jaldi nikla, bach gaya",
+   "stance": "mixed",
+   "quote": "Meri trip 8 baje se pehle thi aur plate bhi allowed thi, toh koi issue nahi. Par CNG sticker nahi lagwaya, woh ab karwana padega warna bina sticker ke 8 se 8 ke beech dikkat hogi.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker fitted soon, and plan trips by plate parity and before 8 AM.",
+   "workaroundType": "compliance"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Seven baje nikla, bach gaya",
+   "stance": "mixed",
+   "quote": "My plate ends in 7 and the 27th is odd, so I'm fine anyway, and I leave Burari before 8 also. Still, I have to plan every trip around the clock now.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "compliance"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "Sunday hai, koi tension nahi",
+   "stance": "support",
+   "quote": "It's Sunday, so the ban doesn't even apply, and the kids are in uniform anyway. Weekdays are where the uniform exemption will help me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Ladies car hai, chhoot mil gayi",
+   "stance": "support",
+   "quote": "My car has only women and a small boy, so I'm exempt even at 7 PM. But my CNG sticker is missing, so I'll get it from IGL to be safe.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker put on the windscreen as a backup",
+   "workaroundType": "compliance"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "Raat nau baje, koi dikkat nahi",
+   "stance": "support",
+   "quote": "I was out at 9 PM, which is after the ban hours, and I'm exempt anyway as a woman driving alone. It doesn't change much for the boutique.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Bike hai, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Meri bike pe toh kuch lagu nahi hota, so I carry on as usual. Bas bus aur metro mein bheed zyada hogi, wahi dikkat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "UP plate, phir bhi rule lagega",
+   "stance": "mixed",
+   "quote": "UP plate hai toh bhi Delhi mein rule lagta hai, but I was out at 7:30 and 9 is odd, so I was okay. I'll keep checking the date and time every day.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "compliance"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "Zero wali gaadi, even date theek",
+   "stance": "mixed",
+   "quote": "My plate ends in 0 and the 28th is even, so I'm banned on odd dates. The odd days I'll have to go by metro or share a ride.",
+   "willComply": true,
+   "workaround": "Carpool or take the metro on odd dates",
+   "workaroundType": "substitution"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Delhi ke bahar tha, chill",
+   "stance": "mixed",
+   "quote": "That trip was outside Delhi, so the rule didn't touch me, and the uniform exemption is there anyway. Still, it's confusing where exactly the limit is.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Sunday ko chhoot, aaraam se",
+   "stance": "mixed",
+   "quote": "May 1st is after the period and a Sunday, so no problem for my HR car. In the weeks before it, I had to plan around the dates.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Defence plate hai, chhoot mili",
+   "stance": "support",
+   "quote": "My MoD plate is exempt under the Schedule, so I drive normally. I still think the rule is a good effort for the city.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s136": {
+   "id": "s136",
+   "bubble": "Mahila gaadi, exempt, shukr hai",
+   "stance": "support",
+   "quote": "I had my young son and no men in the car, so I'm exempt. Subah ki bheed se bachna achha laga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s145": {
+   "id": "s145",
+   "bubble": "Beta chhota hai, mujhe chhoot",
+   "stance": "support",
+   "quote": "I'm a woman with my 9-year-old son, so the car is exempt even in the afternoon. It makes the school run easy.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Scooter pe hoon, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Meri scooty pe toh yeh rule lagta hi nahi hai. Bas road pe thodi bheed kam mile toh Mahipalpur se duty jaana easy ho jaayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Taxi hoon, mujhpe rule nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi taxi hai, toh mujhpe odd-even nahi lagta. Sawari zyada milegi shayad, dekhte hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Saturday ko 23 tareekh, gaadi band",
+   "stance": "oppose",
+   "quote": "Mera plate 0 pe end hota hai aur 23 odd date hai, toh gaadi nahi chala sakta, warna Rs 2000 ka challan. Dwarka se cab ya metro lena padega, time kharab hoga.",
+   "willComply": true,
+   "workaround": "Leave the car at home on odd dates and take Metro or an app cab from Dwarka; consider carpooling with a colleague whose plate is odd.",
+   "workaroundType": "substitution"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Meri toh gaadi hai hi nahi, bus aur metro se chalta hoon. Mujhpe koi asar nahi, bas sadak shayad thodi khaali mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Mera trip Delhi ke bahar, chill",
+   "stance": "mixed",
+   "quote": "Mera route Delhi ke bahar ka hai aur gaadi bhi nahi hai, toh mujhe kuch farak nahi. Metro-bus se hi jaoongi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "Aaj meri baari hai, chalegi",
+   "stance": "support",
+   "quote": "14 tareekh ko rule shuru hi nahi hua tha, toh gaadi nikaal li. 15 se mujhe plate parity dekhni padegi, odd plate even date pe nahi chalegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "Mahila gaadi hai, chhoot mil gayi",
+   "stance": "support",
+   "quote": "Main akeli gaadi chala rahi hoon, aur sirf auratein hon toh chhoot hai. Toh mujhe Saturday ko bhi dikkat nahi, bacchon ko chhodne jaa sakti hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "26 ko even plate chalegi, theek",
+   "stance": "mixed",
+   "quote": "26 even date hai aur meri gaadi 4 pe end hoti hai, toh chala sakta hoon. Kal odd date pe dikkat hogi, plan karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s148": {
+   "id": "s148",
+   "bubble": "Taxi hoon, kaam normal chalega",
+   "stance": "mixed",
+   "quote": "Meri gaadi taxi hai, toh yeh rule mujhpe nahi lagta. Log gaadi chhod ke cab lenge toh kaam badhega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "Mera toh koi lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi hi nahi hai, aur 1 May ko toh rule bhi khatam ho chuka hai. Mujhe bas bus ya auto se jaana hai, mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Exemption mili, rahat hai yaar",
+   "stance": "support",
+   "quote": "Meri gaadi mein disabled person bhi hai aur school uniform wala bachcha bhi, toh exempt hoon, aur trip toh 8 baje se pehle ki thi. Rule se mujhe koi dikkat nahi hai, bas papers saath rakhungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s130": {
+   "id": "s130",
+   "bubble": "Scooter hai, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Main scooter se jaata hoon aur ye rule sirf four-wheelers pe hai. Mera route aur time waisa hi rahega, bas road pe thodi kam bheed mil jaaye toh achha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "Ladies-only gaadi, exempt hoon, theek",
+   "stance": "support",
+   "quote": "Main akeli hi gaadi mein thi, toh women-only exemption lagti hai, aur 8 baje se pehle nikli thi. Fir bhi even plate hai toh main time dhyaan se dekhti rahungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s12": {
+   "id": "s12",
+   "bubble": "Mujhe toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main metro-bus se hi duty jaata hoon, gaadi hai hi nahi. Mere liye toh kuch change nahi hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Rs 2000 ka challan, seriously?",
+   "stance": "oppose",
+   "quote": "My car is RJ-registered and ends in 9, and 22nd is an even date, so I can't take it into Delhi after 8 AM. I'd rather not pay Rs 2000, so I'll have to rethink this trip.",
+   "willComply": true,
+   "workaround": "Park the car in Faridabad and go by Metro, or finish the Delhi trip before 8 AM or after 8 PM. If I must drive, I'd ask a colleague with an even-numbered plate to carpool.",
+   "workaroundType": "substitution"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "Meri taxi pe toh rok nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi taxi hai, private car nahi, toh mujhe is rule se koi dikkat nahi. Sawari milegi, kaam chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Aaj Delhi nahi ja rahi, theek",
+   "stance": "mixed",
+   "quote": "Meri gaadi ka number even hai, par aaj mera trip Delhi ke andar nahi hai. Toh mujhe kuch nahi karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "Mujhe toh bas bus-metro chahiye",
+   "stance": "mixed",
+   "quote": "Meri koi gaadi nahi hai, toh mujhpe rule lagta hi nahi. Bas umeed hai ki metro aur bus mein bheed zyada na ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Gaadi hai nahi, tension nahi",
+   "stance": "mixed",
+   "quote": "Main bus-metro se aata-jaata hoon, mere liye kuch badla nahi. Haan, bheed badh gayi toh dikkat hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s154": {
+   "id": "s154",
+   "bubble": "Auto hai, hum pe nahi lagta",
+   "stance": "support",
+   "quote": "Mera auto transport vehicle hai, toh mujhpe odd-even nahi lagta. Sawari zyada milti hai toh achha hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s159": {
+   "id": "s159",
+   "bubble": "EV hai, aaj Delhi nahi jaana",
+   "stance": "support",
+   "quote": "My car is electric, so it's exempt anyway, and today's trip isn't even in Delhi. Fine by me if it cuts pollution.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s162": {
+   "id": "s162",
+   "bubble": "May mein toh rule khatam",
+   "stance": "mixed",
+   "quote": "Meri trip 2 May ki hai, jab ye rule khatam ho chuka hoga. Isliye gaadi le jaane mein koi dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s165": {
+   "id": "s165",
+   "bubble": "Mera toh koi lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai aur meri trip Delhi ke bahar thi. Mujhpe iska koi asar nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "Bike hai, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Meri toh bike hai aur Delhi ke andar jaana bhi nahi tha, mujhe kuch farak nahi padta. Bas Ghazipur pe jam na ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "Not going into Delhi, fine",
+   "stance": "mixed",
+   "quote": "My trip stayed outside Delhi, so this doesn't touch me right now. Still, I'd check the rule before any Delhi run with my HR diesel car.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "Delhi nahi gaya, bach gaya",
+   "stance": "mixed",
+   "quote": "Main Delhi ke andar gaya hi nahi, toh challan ka sawal nahi. CNG hai par sticker nahi lagaya, ab lagwana padega.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker fitted on the windscreen before driving into Delhi.",
+   "workaroundType": "compliance"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "Rs 2000 ka challan, yaar",
+   "stance": "oppose",
+   "quote": "Mera HR number Delhi mein bhi chalta hai ye rule, aur 7 wali gaadi aaj band thi. Rs 2000 ka challan lag sakta hai, factory ke kaam mein dikkat hai.",
+   "willComply": true,
+   "workaround": "Leave the car at home on banned dates and use Metro or share a ride with a colleague whose plate parity is allowed.",
+   "workaroundType": "substitution"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "support",
+   "quote": "Mere paas gaadi nahi hai, toh mujhe kuch farak nahi. Bus mein thodi bheed kam ho jaye toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s152": {
+   "id": "s152",
+   "bubble": "Bachche ke saath exempt, theek hai",
+   "stance": "support",
+   "quote": "Delhi nahi gayi aur gaadi mein sirf main aur chhota bachcha the, toh exempt hoon. Phir bhi rules dhyaan se dekhti rahungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s158": {
+   "id": "s158",
+   "bubble": "Sunday hai, koi dikkat nahi",
+   "stance": "support",
+   "quote": "Main sirf weekend pe gaadi nikalta hoon aur Sunday ko ban nahi hai. Mere liye koi problem nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s161": {
+   "id": "s161",
+   "bubble": "Meri bus chalti rahegi, theek",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, main bus aur metro se jaata hoon. Bas bheed zyada na ho, subah late nahi hona.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s164": {
+   "id": "s164",
+   "bubble": "Sunday ko chhoot hai, aaram",
+   "stance": "mixed",
+   "quote": "Sunday ko ye rule lagu nahi hota, toh aaj nikalna theek raha. Weekdays pe PB plate wali gaadi ke liye dhyaan rakhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "13 tarikh, odd plate, mujhe dikkat nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi 3 pe khatam hoti hai aur 13 odd date hai, toh aaj mujhe koi issue nahi. Par even dates pe UP plate se Delhi aana band hai, uska plan banana padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Odd date hai, aaj to chalega",
+   "stance": "mixed",
+   "quote": "21 tarikh ko meri 3 wali gaadi chal sakti hai, toh aaj ka din theek hai. HR plate pe bhi rule lagta hai, yeh baat yaad rakhni padegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Sunday subah hai, koi tension nahi",
+   "stance": "mixed",
+   "quote": "Mera number 8 pe khatam hota hai, aur 17 odd date hai. Par Sunday hai aur subah ke 7 baje hain, toh rule lagta hi nahi. Baaki din dekhne padenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "support",
+   "quote": "Main metro aur bus se aati hoon, mere liye koi farak nahi hai. Gaadi kam hongi toh shayad bheed thodi halki ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "Taxi hoon, rule mujhpe nahi lagta",
+   "stance": "support",
+   "quote": "Meri gaadi taxi hai, toh mujhpe yeh rule nahi lagta. Sawari zyada milegi, yahi sochta hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "Aaj Delhi gaya hi nahi, bach gaya",
+   "stance": "mixed",
+   "quote": "Aaj main Delhi ke andar gaya hi nahi, toh mujhe kuch nahi lagta. Meri gaadi 6 pe khatam hoti hai, toh odd dates pe Delhi jaana mushkil hoga. CNG sticker lagwane ka sochna padega.",
+   "willComply": true,
+   "workaround": "Get the IGL CNG sticker put on the windscreen so the car is exempt on banned dates.",
+   "workaroundType": "compliance"
+  },
+  "s155": {
+   "id": "s155",
+   "bubble": "Bachche aur main, gaadi exempt hai",
+   "stance": "support",
+   "quote": "Gaadi mein sirf main aur mera chhota bachcha hai, school uniform mein. Toh hum exempt hain, mujhe tension nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s160": {
+   "id": "s160",
+   "bubble": "Aaj ke din plate theek, raahat",
+   "stance": "mixed",
+   "quote": "18 even date hai aur meri gaadi 6 pe khatam hoti hai, toh aaj chal sakti hai. HR plate pe bhi rule lagta hai, toh odd dates pe Delhi nahi aa sakta. Us din kuch aur socna padega.",
+   "willComply": true,
+   "workaround": "On odd dates he will park at the Sonipat side and take the Metro or share a ride into Delhi.",
+   "workaroundType": "substitution"
+  },
+  "s163": {
+   "id": "s163",
+   "bubble": "School uniform wala bachcha, exempt hoon",
+   "stance": "mixed",
+   "quote": "Mere saath school uniform mein bachcha hai, toh meri gaadi exempt hai. Aise koi bhi gaadi chala sakta hai, yeh thoda ajeeb lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s166": {
+   "id": "s166",
+   "bubble": "Duty gaadi hai, exempt hai",
+   "stance": "support",
+   "quote": "Meri gaadi enforcement duty ki hai aur CNG sticker bhi laga hai. Toh mujhe rok-tok nahi, main apna kaam karta hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "Only 12 of 164 residents actually had a trip banned, and all of them switched to Metro, cabs or carpools; meanwhile 14 kept driving between 8 AM and 8 PM on Schedule exemptions that need little or no proof (child in uniform, CNG sticker, self-declared emergency, disability), and the CNG sticker has become a common route out of the ban.",
+  "loopholes": [
+   {
+    "title": "CNG sticker works as a pass for the car",
+    "mechanism": "Owners who would otherwise be banned are rushing to get the IGL sticker so they can drive on every date. The rule checks only whether the sticker is on the windscreen. It never asks whether the car's registration certificate records CNG as its fuel, or whether the sticker belongs to that car, so retrofitted cars and moved stickers pass.",
+    "personaIds": [
+     "s31",
+     "s35",
+     "s48",
+     "s66",
+     "s83",
+     "s116",
+     "s121",
+     "s146",
+     "s149",
+     "s73"
+    ],
+    "clauseGap": "R5b – Schedule item (xxiii): the CNG exemption depends only on the sticker being displayed, not on the fuel recorded in the registration certificate",
+    "severity": "high",
+    "patch": "The CNG exemption shall apply only where the registration certificate records CNG as fuel and the IGL sticker carries that vehicle's registration number."
+   },
+   {
+    "title": "School-uniform exemption covers the whole day",
+    "mechanism": "Any car with a child in uniform is exempt all day, on any route, so parents treat it as a general weekday pass. Exempt residents themselves say 'aise koi bhi gaadi chala sakta hai'.",
+    "personaIds": [
+     "s163",
+     "s49",
+     "s33",
+     "s32",
+     "s139",
+     "s140",
+     "s144",
+     "s155"
+    ],
+    "clauseGap": "R5f – Schedule item (xxviii): the exemption is triggered by a child being present, with no link to a school trip",
+    "severity": "high",
+    "patch": "The exemption shall apply only while the vehicle is on a trip to or from the child's school."
+   },
+   {
+    "title": "Self-declared medical emergency covers routine trips",
+    "mechanism": "A doctor's daily drive to work is labelled a 'medical emergency trip', and the trip is exempt on the driver's word alone, with nothing to check on the spot.",
+    "personaIds": [
+     "s129",
+     "s151",
+     "s36"
+    ],
+    "clauseGap": "R5c – Schedule item (xxiv): 'self-declared' emergency has no definition and no particulars to give on demand",
+    "severity": "medium",
+    "patch": "On demand, the driver must give the patient's name and the hospital; a routine commute to a place of work is not a medical emergency."
+   },
+   {
+    "title": "Disability exemption needs no proof and no link to the trip",
+    "mechanism": "'Driven or occupied by' a person with a disability exempts the car for any trip. Some careful residents carry a certificate, but the clause doesn't require one, so a passenger can make any trip exempt.",
+    "personaIds": [
+     "s59",
+     "s61",
+     "s123",
+     "s128",
+     "s119"
+    ],
+    "clauseGap": "R5e – Schedule item (xxvi): 'driven or occupied by', with no certificate requirement and no link to the purpose of the trip",
+    "severity": "medium",
+    "patch": "The exemption applies on production of a disability certificate, and only where the trip is for the purposes of that person."
+   },
+   {
+    "title": "Starting before 8 AM is read as covering the whole trip",
+    "mechanism": "Residents treat 'I left before 8' as making the whole trip lawful, even though the car stays on the road inside the window (compare s103, caught at 8:02).",
+    "personaIds": [
+     "s6",
+     "s69",
+     "s114",
+     "s157",
+     "s149"
+    ],
+    "clauseGap": "R3 – Operative para (iii): the text doesn't say whether the test is when the trip started or when the car is found plying",
+    "severity": "low",
+    "patch": "A vehicle found plying at any time between 8:00 AM and 8:00 PM is in breach, whenever its trip began."
+   }
+  ],
+  "amendmentText": "AMENDMENT TO NOTIFICATION DATED 11 APRIL 2016\nIn exercise of the powers aforesaid, the Notification shall be amended as follows, with immediate effect:\n1. In para (iii), add at the end: \"A vehicle found plying at any time within the said hours shall be deemed in breach, irrespective of when its trip commenced.\"\n2. In Schedule item (xxiii), after \"sticker\", insert: \"bearing the registration number of the vehicle, issued only where the certificate of registration records CNG as fuel; a sticker displayed on any other vehicle shall confer no exemption.\"\n3. In Schedule item (xxiv), add: \"The driver shall, on demand, state the patient's name and the hospital; a routine journey to a place of work shall not constitute a medical emergency.\"\n4. In Schedule item (xxvi), add: \"on production of a disability certificate issued by a competent authority, where the journey is for the purposes of such person.\"\n5. In Schedule item (xxviii), add: \"only while plying on a journey to or from the school of such child.\"\nProvided that no fine shall be compounded for want of a document under clauses 3 or 4 where the exemption is established before the Transport Department within seven days.",
+  "townhall": {
+   "group": "NCR border",
+   "lines": [
+    {
+     "personaId": "s16",
+     "text": "My RJ car ends in 9, and the 22nd was an even date. I parked in Faridabad and took the Metro. Rs 2000 isn't worth it."
+    },
+    {
+     "personaId": "s155",
+     "text": "I come in from Gurugram with my little one in school uniform, so we're exempt. Why should a mother with a schoolchild be pushed onto the Metro?"
+    },
+    {
+     "personaId": "s163",
+     "text": "I'm exempt too, my child's in uniform. But honestly, anyone can drive all day like this. It feels odd to me."
+    },
+    {
+     "personaId": "s16",
+     "text": "Exactly. My car stays parked, and at noon a car with a uniformed kid goes past on the school exemption. So where's the pollution saving?"
+    },
+    {
+     "personaId": "s155",
+     "text": "For me it's only the school run, nothing else. Don't punish parents because some people misuse it."
+    },
+    {
+     "personaId": "s163",
+     "text": "Then tie it to the school trip. Real school runs like hers lose nothing, and the rest of us stop pretending."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 105101,
+  "workers": 18,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 203616
+ }
+}

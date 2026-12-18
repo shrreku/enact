@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "t009",
+   "text": "Mera tax ₹7,69,600 se ₹6,55,200 ho raha hai, yaani ₹1,14,400 saal ka, roughly ₹9,500 mahine. ₹34,000 rent ke baad yeh extra seedha SIP mein daalunga, lifestyle wahi rahegi."
+  },
+  {
+   "id": "t054",
+   "text": "Mera ₹4,23,280 se ₹3,09,400, toh ₹1,13,880 bach rahe hain. Thoda invest karunga, but honestly ek trip toh banti hai yaar."
+  },
+  {
+   "id": "t019",
+   "text": "Aarav, trip le lo, but pehle auto-debit set karo, warna ₹9-10 hazaar mahine ka Swiggy aur gadgets mein gayab ho jayega. Mera bhi ₹1,14,400 bach raha hai, main seedha retirement corpus mein bhejunga."
+  },
+  {
+   "id": "t134",
+   "text": "Mera ₹1,25,840 kam hua hai, lekin 10% surcharge abhi bhi laga hua hai aur total ₹15,03,216 banta hai. Achha hai, par spending badalne wali feeling nahi aa rahi; savings mein hi jayega."
+  },
+  {
+   "id": "t099",
+   "text": "Sneha, sahi baat. Main 51 ka hoon, ₹1,14,400 ko bonus nahi samajhta; retirement paas hai toh poora debt aur equity funds mein."
+  },
+  {
+   "id": "t064",
+   "text": "Mera tax ab bhi ₹10,31,160 hai, toh celebration thoda muted hai. ₹1,14,400 welcome hai, shayad bacchon ya ghar ke kisi goal ke liye alag rakh doon."
+  },
+  {
+   "id": "t009",
+   "text": "Arjun bhai, sabko lagbhag same rupaye mile hain, toh chhoti salary wale Aarav ko relatively zyada maza hai."
+  },
+  {
+   "id": "t054",
+   "text": "Haan, but ₹12 lakh tak wale rebate walon jaisa jackpot mera bhi nahi hai! Trip chhoti rakhunga, baaki SIP, Imran sir ki baat maan li."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "sector": "Senior engineering manager",
+ "personaIds": [
+  "t009",
+  "t019",
+  "t054",
+  "t064",
+  "t099",
+  "t134"
+ ],
+ "question": "Will this change how you spend or save?",
+ "at": "2026-12-17T17:50:15.631Z"
+}

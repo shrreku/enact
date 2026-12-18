@@ -1,0 +1,9 @@
+{
+ "answer": "Honestly, the new rule already works for me: on ₹12 lakh taxable I go from about ₹83,200 tax to zero, so that's roughly ₹6,900 a month staying in my account, which I can put into an SIP or my trip home. What would make it feel properly fair is if the slabs and the ₹12 lakh rebate limit moved up with inflation every year, because my appraisal will push me past that line soon and Chennai costs aren't standing still. I'd want to be sure a small hike doesn't end up costing me more in tax than it gives me.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "personaId": "t026",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-17T17:49:35.669Z"
+}

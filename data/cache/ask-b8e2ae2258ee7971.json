@@ -1,0 +1,9 @@
+{
+ "answer": "Dekho, is mahine toh seedha fark nahi dikhta, kyunki hamare ghar ke 100 din is saal pehle hi poore ho chuke hain, aur abhi kaam nahi mil raha. Naya niyam 100 ki jagah 125 din ka hai, toh agar ye is saal se lage to 25 din aur milenge, yaani lagbhag ₹7,775 aur (311 ke hisaab se). Ab tak 12.7 km door site pe jaake kaam kiya, 5 km ke baad ka extra bhi mila tha, toh dekhna padega naye mein wo extra rahega ya nahi, mujhe iska pata nahi. Mera 8,900 ka mahina hai, usme 25 din ka kaam jud jaye to ghar ka kharcha, bachchon ki fees thodi aasaan ho jayegi.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "personaId": "s3",
+ "question": "How does this change your month?",
+ "at": "2026-12-18T06:23:07.974Z"
+}

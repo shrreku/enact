@@ -19,6 +19,9 @@ export interface CityScene {
   setSelected(beaconId: string | null): void; // highlight + vertical light beam
   focus(lon: number, lat: number, opts?: { distance?: number; ms?: number }): void; // smooth camera fly
   resetCamera(ms?: number): void;
+  /** Shift the picture's centre right by px/2 so a side panel of width px does not cover it; eased. */
+  /** Shift the picture by (dx, dy) screen pixels, eased, so the map centres in the space floating panels leave free. */
+  setInset?(dx: number, dy?: number): void;
   setAutoRotate(on: boolean): void;
   onPickBeacon(cb: (id: string | null) => void): void; // click
   onHoverBeacon(cb: (id: string | null, screen: { x: number; y: number } | null) => void): void;
@@ -1068,6 +1071,13 @@ export function createCityScene(
     composer.setPixelRatio(pixelRatio);
     composer.setSize(w, h);
     camera.aspect = w / h;
+    applyInset();
+  };
+  let inset = 0, insetTo = 0, insetY = 0, insetYTo = 0;
+  const applyInset = () => {
+    const w = Math.max(1, container.clientWidth), h = Math.max(1, container.clientHeight);
+    if (Math.abs(inset) < 0.5 && Math.abs(insetY) < 0.5) camera.clearViewOffset();
+    else camera.setViewOffset(w, h, -inset, -insetY, w, h);
     camera.updateProjectionMatrix();
   };
   resize();
@@ -1089,6 +1099,12 @@ export function createCityScene(
     last = t;
     time += dt;
     riverUniforms.uTime.value = time;
+    if (inset !== insetTo || insetY !== insetYTo) {
+      const k = Math.min(1, dt * 7);
+      inset += (insetTo - inset) * k; if (Math.abs(insetTo - inset) < 0.5) inset = insetTo;
+      insetY += (insetYTo - insetY) * k; if (Math.abs(insetYTo - insetY) < 0.5) insetY = insetYTo;
+      applyInset();
+    }
 
     // wards
     if (wardsAnimating) {
@@ -1358,6 +1374,8 @@ export function createCityScene(
     resetCamera(ms = 1400) {
       flyTo(HOME_POS, HOME_TARGET, ms);
     },
+
+    setInset(dx, dy = 0) { insetTo = dx; insetYTo = dy; },
 
     setAutoRotate(on) {
       controls.autoRotate = on;

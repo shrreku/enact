@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "t016",
+   "text": "Mera tax ₹5,12,200 se ₹3,97,800 ho raha hai, yaani ₹1,14,400 saal ka. Lifestyle nahi badlegi, bas SIP mein mahine ke ₹9-10 hazaar extra daal dunga."
+  },
+  {
+   "id": "t086",
+   "text": "Mere liye ₹58,240 bachte hain, achha hai par itna bhi nahi ki kharch ka plan badlu. 55 ki ho gayi hoon, seedha retirement corpus mein jayega."
+  },
+  {
+   "id": "t131",
+   "text": "Main toh thoda enjoy karungi, ₹89,440 kam tax matlab Shimla se bahar ek proper trip! Baaki aadha save, promise."
+  },
+  {
+   "id": "t096",
+   "text": "Harpreet, trip se pehle advance tax ka hisaab naye figure pe kar lena. Mera ₹66,040 bachta hai, par ₹60,000 rent ke saamne woh ek mahine ke kiraye jitna hi hai, toh emergency fund mein."
+  },
+  {
+   "id": "t041",
+   "text": "Imran, rent toh mera ₹69,000 hai, aur 2% TDS kaatne ka jhanjhat dono versions mein same hai. ₹1,14,400 ki bachat se kharch nahi badhaunga, investment badhaunga."
+  },
+  {
+   "id": "t121",
+   "text": "₹1,14,400 mera bhi bachta hai, par total tax abhi bhi ₹8,43,960 hai, toh party wali feeling nahi aa rahi. Trick simple hai: bachat ka auto-debit laga do, warna pata bhi nahi chalega kahan gaya."
+  },
+  {
+   "id": "t086",
+   "text": "Rahul se agree, auto-debit hi sahi hai. Aur shikayat mat karo, tum teeno ko mujhse lagbhag double fayda mil raha hai."
+  },
+  {
+   "id": "t016",
+   "text": "Fayda zyada hai toh tax bhi zyada bhar rahe hain, Shreya ji! Clients ko bhi yahi bolunga: pehle bachat invest karo, phir naya phone dekho."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "sector": "Chartered accountant",
+ "personaIds": [
+  "t016",
+  "t041",
+  "t086",
+  "t096",
+  "t121",
+  "t131"
+ ],
+ "question": "Will this change how you spend or save?",
+ "at": "2026-12-17T17:49:55.984Z"
+}

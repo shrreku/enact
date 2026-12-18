@@ -1,0 +1,941 @@
+{
+ "generatedAt": "2026-12-18T06:44:08.012Z",
+ "laws": [
+  {
+   "id": "delhi-grap",
+   "title": "Delhi-NCR · GRAP air-emergency rules",
+   "place": "Delhi",
+   "n": 10000,
+   "worse": 494,
+   "better": 0,
+   "money": -378611,
+   "moneyUnit": "/day",
+   "medianMoney": -923,
+   "topGroup": {
+    "label": "Medium goods vehicle (essential supplies)",
+    "share": 0.452
+   },
+   "rules": 29,
+   "quotes": [
+    29,
+    29
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 15,
+    "mixed": 94,
+    "oppose": 57
+   },
+   "headline": "At Stage IV the removal of the essential-goods exception parks older outside-Delhi goods vehicles. Freight, milk and medicine loads now move through ad-hoc border handovers to Delhi-registered vehicles. Construction wage-earners drift to vaguely defined 'less-polluting' work, and BS-III two-wheelers and outage-time DG sets keep running.",
+   "loopholes": [
+    {
+     "title": "Border transshipment into Delhi-registered BS-IV diesel LGVs",
+     "severity": "high",
+     "clauseGap": "R16b/R17c (Stage III cl. 5 and 7): cl. 5 covers only Delhi-registered MGVs and cl. 7 only outside-registered LGVs, so Delhi-registered BS-IV diesel LGVs fall outside both clauses.",
+     "mechanism": "Barred outside-Delhi trucks, MGVs and LGVs unload at Ghazipur, Kapashera, Badarpur and Okhla and hand Delhi-bound loads to 'Delhi-registered' vehicles. Delhi-registered BS-IV-or-below diesel LGVs face no Stage III/IV restriction, so the same diesel fleet still does the last mile. Extra handling, idling and trips cluster at the borders.",
+     "n": 10,
+     "who": {
+      "id": "p025",
+      "name": "Vikas Negi",
+      "occupation": "Goods tempo driver",
+      "said": "Delhi border pe maal utaarkar Delhi-registered ya BS-VI gaadi wale ko de dega, aur Delhi ke andar ki trips us se karwayega."
+     }
+    },
+    {
+     "title": "Essential supply driven into informal subcontracting and non-compliance",
+     "severity": "high",
+     "clauseGap": "R16b/R17b/R22b/R23b (Stage III cl. 5–6, Stage IV cl. 1–2): the exception is deleted and nothing replaces it for essential supply.",
+     "mechanism": "With the essential-goods exception gone and no alternative channel, milk, vegetable, foodgrain and medicine drivers say they will not comply or will informally sub-hire compliant vehicles. The result is unrecorded loads, fragmented small trips, and pressure to sneak older vehicles in.",
+     "n": 7,
+     "who": {
+      "id": "p024",
+      "name": "Suresh Yadav",
+      "occupation": "Goods tempo driver",
+      "said": "Will try to get Delhi-side loading work with another driver's BS6 vehicle for a cut of the fare, and keep the tempo parked meanwhile."
+     }
+    },
+    {
+     "title": "'Less-polluting work' used to keep finishing and painting running",
+     "severity": "medium",
+     "clauseGap": "R10 (Stage III cl. 1(i)): 'less-polluting work may continue' has no closed list and no carve-out for small private repairs.",
+     "mechanism": "Contractors and labourers shift crews to 'interiors', 'finishing' and private-house painting and repairs. Painting and material handling are on the stopped list, but 'less-polluting work' is undefined, so dust-generating work continues under that label.",
+     "n": 7,
+     "who": {
+      "id": "p049",
+      "name": "Gurmeet Qureshi",
+      "occupation": "Painter",
+      "said": "Kisi private ghar ke painting ya chhote repair ka kaam dhundega jo ban nahi hai."
+     }
+    },
+    {
+     "title": "Old two-wheelers outside the vehicle restriction",
+     "severity": "medium",
+     "clauseGap": "R14b (Stage III cl. 4): limited to 'four-wheeler LMVs'.",
+     "mechanism": "BS-III petrol bikes under 15 years old keep plying daily for delivery work at Severe+, because the Stage III emission-norm restriction names only four-wheeler LMVs.",
+     "n": 1,
+     "who": null
+    },
+    {
+     "title": "'Regular source of power' lets DG sets run whenever the grid fails",
+     "severity": "medium",
+     "clauseGap": "R2/R3b (Stage I cl. 17–18): 'regular source of power' is undefined, and there is no hour cap or outage logging for non-listed users.",
+     "mechanism": "Shops, stalls and units without listed emergency status run DG sets 'only when power goes off'. Frequent outages turn backup into routine use without breaching the 'regular source' wording.",
+     "n": 5,
+     "who": {
+      "id": "p105",
+      "name": "Mohit Dagar",
+      "occupation": "Momo stall owner",
+      "said": "Switch to an LPG or induction setup for the stall and run the generator only when power actually goes off."
+     }
+    }
+   ]
+  },
+  {
+   "id": "india-budget",
+   "title": "India · Union Budget income tax",
+   "place": "India",
+   "n": 8160,
+   "worse": 0,
+   "better": 4511,
+   "money": 26308514,
+   "moneyUnit": "/month",
+   "medianMoney": 5893,
+   "topGroup": {
+    "label": "Chartered accountant",
+    "share": 0.8028503562945368
+   },
+   "rules": 16,
+   "quotes": [
+    16,
+    16
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 53,
+    "mixed": 70,
+    "oppose": 13
+   },
+   "headline": "Version B zeroes tax for new-regime residents with income up to ₹12 lakh and cuts it for higher earners, leaves old-regime filers untouched, and moves bank-interest TDS thresholds up while rent TDS stays as it was.",
+   "loopholes": [
+    {
+     "title": "Income splitting and bunching to stay under the ₹12 lakh rebate line",
+     "severity": "high",
+     "clauseGap": "R11 (para 4(i)-(ii)): rebate is keyed only to each individual's 'total income up to ₹12 lakh' with no clubbing or anti-diversion reference",
+     "mechanism": "The ₹60,000 rebate goes to each individual, and tax rises steeply just above ₹12 lakh. Shopkeepers and traders with flexible business income have a reason to route takings through family members or under-book receipts so each person lands at or below ₹12 lakh, as near-threshold filers note.",
+     "n": 6,
+     "who": null
+    },
+    {
+     "title": "FD splitting and Form 15H misuse to avoid interest TDS",
+     "severity": "high",
+     "clauseGap": "R17 (Section 194A, para 3): threshold is 'a year' per bank, with no aggregation across deposits and no check on nil-liability declarations",
+     "mechanism": "The thresholds apply per payer, so deposits can be spread across banks or branches to keep each below ₹1 lakh or ₹50,000. Some old-regime seniors with real tax liability also plan to file Form 15H to stop deduction entirely.",
+     "n": 6,
+     "who": {
+      "id": "t098",
+      "name": "Priya Iyer",
+      "occupation": "Senior citizen living on FD interest",
+      "said": "Submit Form 15H or check with the bank whether any TDS can be claimed back while filing the return."
+     }
+    },
+    {
+     "title": "Rent split below ₹50,000 to avoid 194-IB and pad HRA",
+     "severity": "medium",
+     "clauseGap": "R16 (Section 194-IB, para 2): 'rent above ₹50,000 a month' per landlord; R8 lets old-regime filers deduct HRA 'as given'",
+     "mechanism": "Rent of ₹65,000–68,000 can be split into 'rent' plus maintenance or furniture charges, or between co-owners, to fall under ₹50,000 a month. Old-regime HRA claimants can pay rent to relatives below the TDS trail, leaving the claim unverified.",
+     "n": 7,
+     "who": {
+      "id": "t037",
+      "name": "Vikram Pillai",
+      "occupation": "Government officer",
+      "said": "Compare tax under old and new regime with a calculator before the next declaration to my office, and stay on old if it is lower."
+     }
+    },
+    {
+     "title": "Unbounded annual regime arbitrage",
+     "severity": "low",
+     "clauseGap": "R8 (Budget Speech 2024, para 136) and R3: no statement of who may switch regimes, or how often",
+     "mechanism": "Filers recompute every year and switch to whichever regime is cheaper. Business-income traders assume they can switch as freely as salaried filers, though the text is silent on any switching limit.",
+     "n": 6,
+     "who": {
+      "id": "t014",
+      "name": "Kavya Das",
+      "occupation": "Marketing manager",
+      "said": "Recalculate her tax under the new regime with the ₹75,000 standard deduction to compare, and switch only if it works out lower."
+     }
+    },
+    {
+     "title": "Founder pay structuring around surcharge thresholds",
+     "severity": "low",
+     "clauseGap": "R13 and R14 (para A.4.3, A.5): cap and marginal relief computed on the individual's year-wise income only",
+     "mechanism": "Founders control their own payroll. They can keep salary just under ₹50 lakh or ₹1 crore, retain profits in the company, and rely on the new-regime 25% surcharge cap and marginal relief.",
+     "n": 4,
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "studio-24b4c8131ef4",
+   "title": "Delhi-NCR · End-of-Life Vehicles (CAQM Dir. 89)",
+   "place": "Delhi",
+   "n": 5000,
+   "worse": 0,
+   "better": 25,
+   "money": 0,
+   "moneyUnit": "",
+   "medianMoney": 0,
+   "topGroup": {
+    "label": "tradesperson",
+    "share": 0.00946372239747634
+   },
+   "rules": 6,
+   "quotes": [
+    6,
+    6
+   ],
+   "model": "gpt-6.2-sol",
+   "stance": {
+    "support": 34,
+    "mixed": 124,
+    "oppose": 9
+   },
+   "headline": "The July amendment delays Delhi’s pump-based fuel denial to 1 November 2025, aligning it with five neighbouring districts, while leaving the NCR road ban, installation deadlines and 1 April 2026 fuel-denial start elsewhere in the NCR unchanged.",
+   "loopholes": [
+    {
+     "title": "A missed pump read can leave the denial duty untriggered",
+     "severity": "high",
+     "clauseGap": "R2B, amended clause (ii), requires positive identification by an installed pump system but prescribes no fallback.",
+     "mechanism": "A manual-only check, as reported in Faridabad, does not itself satisfy the installed-system trigger; after the applicable start date, an outage or unreadable plate can leave an otherwise covered vehicle unverified.",
+     "n": 1,
+     "who": null
+    },
+    {
+     "title": "Installation deadlines do not ensure working checks",
+     "severity": "high",
+     "clauseGap": "R5, clause (i), sets installation deadlines but does not expressly require operational testing, downtime reporting or restoration.",
+     "mechanism": "The manual-only encounter does not establish whether equipment was absent or simply not used, but either case can leave a station without an effective check even after its installation deadline.",
+     "n": 2,
+     "who": null
+    },
+    {
+     "title": "A disputed match has no stated correction route",
+     "severity": "medium",
+     "clauseGap": "R2B and R3, clause (ii), and R4, clause (iii), require positive identification but do not specify how to resolve conflicting plate or registration evidence.",
+     "mechanism": "Residents anticipate plate or record errors; without a prompt check, a wrong match could lead to fuel denial or road action against an eligible vehicle, while an incorrect record could also let a covered vehicle pass.",
+     "n": 3,
+     "who": null
+    },
+    {
+     "title": "A pump transaction is not proof of lawful road use",
+     "severity": "medium",
+     "clauseGap": "R2B, amended clause (ii), limits the pump duty by station location and date, while R3–R4 provide separate road enforcement but do not require point-of-sale notice of that distinction.",
+     "mechanism": "Fuel bought outside the NCR or supplied before a local start date does not lift the road ban; the reactions show those transactions are possible, not that anyone used them to evade enforcement.",
+     "n": 4,
+     "who": {
+      "id": "s20",
+      "name": "Harpreet Sharma",
+      "occupation": "retired clerical worker",
+      "said": "Leave the car parked and take an auto for local errands."
+     }
+    }
+   ]
+  },
+  {
+   "id": "studio-27596e3a76a6",
+   "title": "India · Online gaming ban",
+   "place": "India",
+   "n": 4080,
+   "worse": 833,
+   "better": 0,
+   "money": 0,
+   "moneyUnit": "",
+   "medianMoney": 0,
+   "topGroup": {
+    "label": "social_game_developer",
+    "share": 1
+   },
+   "rules": 18,
+   "quotes": [
+    18,
+    18
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 26,
+    "mixed": 89,
+    "oppose": 21
+   },
+   "headline": "Real-money gaming in India shuts down. Founders, product managers, rummy-app support staff and bank analysts all face cognizable, non-bailable charges, and small depositors lose access and move to free games. Meanwhile, operators and endorsers are already moving through the e-sports entry-fee exemption and through brand-only advertising.",
+   "loopholes": [
+    {
+     "title": "Entry-fee e-sports used as a new home for stake games",
+     "severity": "high",
+     "clauseGap": "R13, section 2(1)(g): the exemption covers any fee 'only for entry or administration' without barring entry-fee-funded prizes, and it does not require recognition under section 3 first.",
+     "mechanism": "Money-game founders say they will rebuild as e-sports or social formats. Because the exemption counts any 'entry or administration' fee, a tournament can pool entry fees into a prize. That is a stake game in practice, and it can run before the title is recognised.",
+     "n": 5,
+     "who": {
+      "id": "s48",
+      "name": "Shreya Kulkarni",
+      "occupation": "Executive director, fantasy sports company",
+      "said": "Shut down or pivot the stake-based games to a non-stake social or e-sports format, and get criminal counsel immediately."
+     }
+    },
+    {
+     "title": "Junior staff carry the criminal risk while people in charge use the due-diligence defence",
+     "severity": "high",
+     "clauseGap": "R2, section 5 covers all 'staff' with no knowledge threshold. R10, section 11(2) lets those in charge escape on a no-knowledge claim, without requiring documented controls.",
+     "mechanism": "Rummy-app support staff and bank fraud and compliance analysts face non-bailable section 5 and 7 charges for routine work. Their reaction is to resign or stop working. Managers in charge can argue the offence happened 'without knowledge or despite due diligence', so liability falls on the people with the least control.",
+     "n": 6,
+     "who": {
+      "id": "s10",
+      "name": "Aarav Gupta",
+      "occupation": "Rummy app customer-support executive",
+      "said": "Resign immediately and look for support jobs in non-stake social gaming or e-sports firms, which the government is promoting."
+     }
+    },
+    {
+     "title": "Surrogate and brand-only advertising",
+     "severity": "medium",
+     "clauseGap": "R3, section 6 reaches only advertisements 'promoting online money games', not promotion of a shared brand or a free-to-play version. R9, section 10 leaves section 6 non-cognizable.",
+     "mechanism": "Influencers, celebrities and marketers move to 'non-stake' brand deals. A money-game operator can sponsor them through a free-to-play twin app under the same brand. Section 6 offences alone are not cognizable, which leaves little reason to stop.",
+     "n": 5,
+     "who": {
+      "id": "s3",
+      "name": "Lakshmi Pillai",
+      "occupation": "YouTube gaming influencer",
+      "said": "Take down all money-game promo videos and sponsorship links, and pivot the channel to e-sports and free social game content with brand deals from non-stake games."
+     }
+    },
+    {
+     "title": "Payment channels outside banks",
+     "severity": "medium",
+     "clauseGap": "R4, section 7 is limited to workers of a 'bank, payment firm or financial institution'.",
+     "mechanism": "Players are cut off only because bank and payment-firm workers are barred from processing deposits. Recharge shops, voucher and gift-card sellers, crypto services and cash agents are not covered, so offshore platforms can still collect deposits.",
+     "n": 5,
+     "who": {
+      "id": "s64",
+      "name": "Imran Das",
+      "occupation": "Auto-rickshaw driver",
+      "said": "Switch to free social games and keep the deposit money for auto EMI and household expenses."
+     }
+    },
+    {
+     "title": "Decision-makers labelled as non-executive directors",
+     "severity": "medium",
+     "clauseGap": "R11, section 11(3) proviso exempts any independent or non-executive director 'not involved in actual decision-making' and does not define that involvement.",
+     "mechanism": "A fantasy-sports non-executive director is exempt even though the record shows committed prohibited conduct. Firms can give promoters or their nominees a non-executive title to put them outside section 11(3).",
+     "n": 3,
+     "who": {
+      "id": "s45",
+      "name": "Fatima Yadav",
+      "occupation": "Non-executive director, fantasy sports firm",
+      "said": "Get a formal legal opinion, document non-involvement, and consider resigning from the board."
+     }
+    }
+   ]
+  },
+  {
+   "id": "studio-4a83ab70993e",
+   "title": "India · VB-G RAM G rural jobs law",
+   "place": "India",
+   "n": 4080,
+   "worse": 0,
+   "better": 1614,
+   "money": 13728725,
+   "moneyUnit": "/year",
+   "medianMoney": 7600,
+   "topGroup": {
+    "label": "rural agricultural labourer",
+    "share": 0.9082125603864735
+   },
+   "rules": 6,
+   "quotes": [
+    6,
+    6
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 40,
+    "mixed": 96,
+    "oppose": 0
+   },
+   "headline": "Households hit the old 100-day ceiling can now get up to 125 days of work, and J&K is now covered, but the unemployment allowance has no rate, the 60-day farm-season pause wipes out work requested in peak season, and pay-delay compensation only reaches workers who chase it.",
+   "loopholes": [
+    {
+     "title": "Allowance is owed but has no amount, so the State can delay or pay a token sum",
+     "severity": "high",
+     "clauseGap": "R10 (Benefits, labourers): 'fixes no allowance rate and no allowance conditions; they are left to rules', read with R8, which fixes no time limit for making those rules.",
+     "mechanism": "The State owes the daily allowance after 15 days, but no rate is set and no notification deadline exists. A State can leave the rate unnotified, or set a token rate, and pay nothing in the meantime. Applicants who waited 17 to 74 days hold a claim worth nothing in practice, and the State loses its reason to provide work on time.",
+     "n": 12,
+     "who": {
+      "id": "s13",
+      "name": "Kavya Das",
+      "occupation": "marginal farmer",
+      "said": "Apply again in writing, keep the receipt, and ask the block office what allowance rate has been notified."
+     }
+    },
+    {
+     "title": "The farm-season pause wipes out work requested in peak season, and the allowance with it",
+     "severity": "high",
+     "clauseGap": "R18 (Key Features, para 1): 'no scheme work is given and no allowance is due for that period'. It is silent on carrying requests forward, on notice before a pause, and on whether the 60 days must run in one stretch.",
+     "mechanism": "A request that falls in the notified pause gets no work and no allowance, and the request is not carried over to a later date. Workers must reapply after the pause and the 15-day clock starts again. The State sets the pause window with no limits on how it is split up or timed, so the poorest labourers lose income in the weeks they need it most.",
+     "n": 6,
+     "who": {
+      "id": "s36",
+      "name": "Vikram Pillai",
+      "occupation": "casual farm worker",
+      "said": "Ask for scheme work outside the notified pause period, and look for casual farm wage work in the pause weeks."
+     }
+    },
+    {
+     "title": "Pay-delay compensation reaches only workers who file a claim",
+     "severity": "medium",
+     "clauseGap": "R19 (A: Section 3(3) with Schedule II para 30; B: Key Features, para 1): the worker 'is entitled to compensation under the Payment of Wages Act, 1936', with no duty to work it out or pay it without a claim.",
+     "mechanism": "Compensation for late wages depends on the worker claiming it under the Payment of Wages Act. Workers paid 4 to 8 days late get nothing because no one tells them they are owed it. Only those who file and follow up at the block office can recover it, so paying late costs the scheme almost nothing.",
+     "n": 10,
+     "who": {
+      "id": "s29",
+      "name": "Arjun Reddy",
+      "occupation": "brick kiln worker",
+      "said": "Will file a claim for compensation for the delayed wages with the gram panchayat and follow up on the allowance once the rules fix the rate."
+     }
+    },
+    {
+     "title": "Rules can later bring back disentitlement and strike-off conditions",
+     "severity": "medium",
+     "clauseGap": "R10 (Benefits, labourers): 'no allowance conditions; they are left to rules', with no rule against applying them backwards and no cap on their scope.",
+     "mechanism": "Version B drops Version A's disentitlement and strike-off conditions and leaves 'allowance conditions' to rules, with no limit on what those rules may say or when they take effect. Workers who believe the old penalties are gone could have them reimposed, including on past waiting periods, or face new conditions on how they apply, such as written forms or minimum request lengths.",
+     "n": 6,
+     "who": {
+      "id": "s57",
+      "name": "Pooja Khan",
+      "occupation": "casual farm worker",
+      "said": "Apply in writing for work at the nearby site and keep a receipt."
+     }
+    },
+    {
+     "title": "The 125-day count is undefined, so workers can wait unpaid with no remedy",
+     "severity": "medium",
+     "clauseGap": "R17 (Key Features, para 1): 'Once the household has had 125 days of work in the year', which does not define 'had' or the year, and does not say how R17 relates to R8 allowance days.",
+     "mechanism": "R17 does not say whether the 125 days count days actually worked, days allotted, or allowance days, or how days worked before the change are treated. One worker waited 72 days without work and was then told the 125-day cap closed off both work and allowance. The count can be used to end the State's duty while demand goes unmet.",
+     "n": 5,
+     "who": {
+      "id": "s49",
+      "name": "Meera Menon",
+      "occupation": "casual farm worker",
+      "said": "Keep asking the gram rozgar sevak for work, and take casual daily labour elsewhere meanwhile."
+     }
+    }
+   ]
+  },
+  {
+   "id": "studio-7f3718fd51af",
+   "title": "Delhi · Electric Vehicles Policy 2026",
+   "place": "Delhi",
+   "n": 5000,
+   "worse": 579,
+   "better": 234,
+   "money": -1080296,
+   "moneyUnit": " one-time",
+   "medianMoney": -6000,
+   "topGroup": {
+    "label": "delivery fleet operator",
+    "share": 0.7872340425531915
+   },
+   "rules": 25,
+   "quotes": [
+    25,
+    25
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 9,
+    "mixed": 135,
+    "oppose": 22
+   },
+   "headline": "For Delhi residents the 2026 policy mostly comes down to the road-tax waiver, because many buyers lose the purchase incentive by applying after 30 days; meanwhile fleets dodge the electric-only mandates by using CNG, NCR registrations and stock bought before the cutoffs.",
+   "loopholes": [
+    {
+     "title": "CNG carve-out keeps fleets fossil-fuelled",
+     "severity": "high",
+     "clauseGap": "B-FLEET-BAN, Para 8.5.1: 'pure petrol or diesel N1 LCVs/LGVs or two-wheelers'",
+     "mechanism": "Para 8.5.1 bans only 'pure petrol or diesel' vehicles, so aggregator and delivery fleets switch new inductions to CNG LCVs and CNG two-wheelers instead of electric ones. CNG two-wheelers can keep entering fleets until the 2028 registration ban.",
+     "n": 4,
+     "who": {
+      "id": "s15",
+      "name": "Ajay Rawat",
+      "occupation": "last-mile logistics owner",
+      "said": "Switch new inductions to electric two-wheelers or CNG-compliant vehicles, and ask riders to bring their own e-bikes."
+     }
+    },
+    {
+     "title": "NCR registration sidesteps Delhi-only registration bans",
+     "severity": "high",
+     "clauseGap": "B-MAND-L5 / B-MAND-N1 / B-MAND-2W, Paras 8.1.1, 8.1.2, 8.2.1: 'cannot be newly registered in Delhi'",
+     "mechanism": "Paras 8.1–8.2 only stop a vehicle being 'newly registered in Delhi'. Fleets and operators register petrol, diesel or CNG autos, N1s and bikes in Haryana or UP and run them inside Delhi full-time.",
+     "n": 6,
+     "who": {
+      "id": "s161",
+      "name": "Lakshmi Pal",
+      "occupation": "delivery fleet manager",
+      "said": "Shift new two-wheeler purchases to electric models and buy the remaining petrol bikes before the 31.12.2026 cutoff if timing allows."
+     }
+    },
+    {
+     "title": "Pre-cutoff stockpiling and delayed induction",
+     "severity": "medium",
+     "clauseGap": "B-FLEET-BS6, Para 8.5.1 proviso: 'may still be inducted … up to 31.12.2026'; B-MAND-N1, Para 8.1.2",
+     "mechanism": "Fleets and traders buy or register non-electric N1s and BS-VI petrol bikes just before 31.12.2026 or 01.01.2027 and induct them into fleets later. Nothing in the proviso ties induction to the purchase or registration date.",
+     "n": 2,
+     "who": {
+      "id": "s71",
+      "name": "Faizan Arora",
+      "occupation": "kirana distributor",
+      "said": "Register the new goods vehicle before the 01.01.2027 cutoff, or else buy an empanelled electric N1 and apply for the incentive within 30 days of the RC."
+     }
+    },
+    {
+     "title": "Rider-owned and contract-hired vehicles fall outside 'induct'",
+     "severity": "medium",
+     "clauseGap": "B-FLEET-BAN, Para 8.5.1: 'may not induct'",
+     "mechanism": "Fleets ask riders to 'bring their own' bikes or hire CNG or petrol vehicles on contract. Those vehicles are never inducted by the fleet, so the ban does not reach them.",
+     "n": 4,
+     "who": {
+      "id": "s15",
+      "name": "Ajay Rawat",
+      "occupation": "last-mile logistics owner",
+      "said": "Switch new inductions to electric two-wheelers or CNG-compliant vehicles, and ask riders to bring their own e-bikes."
+     }
+    },
+    {
+     "title": "GNCTD and MCD work done through contractors' diesel trucks",
+     "severity": "medium",
+     "clauseGap": "B-GOVT, Para 8.6.3: 'trucks acquired for use by GNCTD departments, MCD …'",
+     "mechanism": "Para 8.6.3 covers only trucks that public bodies acquire themselves. Waste and transport contractors serving MCD keep using diesel trucks, including ones registered in Haryana or UP.",
+     "n": 3,
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "studio-87c4f9b8e21d",
+   "title": "India · GST 2.0 rate cuts",
+   "place": "India",
+   "n": 4080,
+   "worse": 154,
+   "better": 3925,
+   "money": 3574985,
+   "moneyUnit": "/month",
+   "medianMoney": 569,
+   "topGroup": {
+    "label": "restaurant_owner",
+    "share": 1
+   },
+   "rules": 43,
+   "quotes": [
+    40,
+    43
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 84,
+    "mixed": 50,
+    "oppose": 0
+   },
+   "headline": "Everyday goods, medicines and individual insurance get cheaper, and nearly everyone complies, but the 40% sin rate pushes smokers to 18% bidi and loose, unbilled tobacco, and the price and size cut-offs invite pricing just under the line.",
+   "loopholes": [
+    {
+     "title": "Cigarette and pan masala users switch to bidi",
+     "severity": "high",
+     "clauseGap": "R8 (Part B, A.2 Tobacco Sector): bidi is moved from 28% to 18%, separate from the 40% applied to all other tobacco in R7.",
+     "mechanism": "Cigarettes and pan masala rise to 40% while bidi falls to 18%. Smokers move to the most harmful and least regulated product, which defeats the health aim of the sin-goods hike.",
+     "n": 4,
+     "who": {
+      "id": "s75",
+      "name": "Anjali Mehta",
+      "occupation": "Textile mill worker",
+      "said": "Switch to bidi, which is taxed lower, and buy less pan masala."
+     }
+    },
+    {
+     "title": "Loose sticks and loose tobacco sold without a bill",
+     "severity": "high",
+     "clauseGap": "R7 and R6 (Part B, A.1/A.2): the rate is set, but there is no rule for valuing loose or single-unit retail sales.",
+     "mechanism": "Buyers move to single sticks, loose tobacco and cheaper local brands. These are often sold without an invoice at retail, so the 40% is never collected on the actual sale value.",
+     "n": 5,
+     "who": {
+      "id": "s37",
+      "name": "Imran Chaudhary",
+      "occupation": "Private driver",
+      "said": "Buy smaller quantities of pan masala and tobacco, maybe switch to cheaper loose options."
+     }
+    },
+    {
+     "title": "Pricing apparel just under the Rs 2,500 cliff",
+     "severity": "medium",
+     "clauseGap": "R19/R20 (Part B, A.5): 'sale value' is not defined for sets, combos, bundled discounts or split invoices.",
+     "mechanism": "An article at Rs 2,501 pays 18% on its whole value, so sellers price at Rs 2,499 and buyers shop for that price. Sets can be invoiced piece by piece so each piece stays under the threshold.",
+     "n": 3,
+     "who": {
+      "id": "s15",
+      "name": "Arjun Banerjee",
+      "occupation": "IT project manager",
+      "said": "Will try to buy apparel just under Rs 2,500 during sales to stay in the 5% slab."
+     }
+    },
+    {
+     "title": "Cars built to just pass the small-car test",
+     "severity": "medium",
+     "clauseGap": "R29/R32 (Part B, A.9): the length and engine-capacity test is not tied to the homologated specification as delivered.",
+     "mechanism": "Buyers look for a variant that passes the small-car test. Manufacturers can trim the length to 3,999mm or the engine to 1,199cc and then add accessories at the dealer, so a larger car pays 18% instead of 40%.",
+     "n": 2,
+     "who": {
+      "id": "s34",
+      "name": "Lakshmi Das",
+      "occupation": "Homemaker",
+      "said": "Re-check the car's specs or dealer options for a model that passes the small-car test, or postpone the purchase."
+     }
+    },
+    {
+     "title": "Buying coal from unbilled suppliers",
+     "severity": "medium",
+     "clauseGap": "R16 (Part B, A.4): there is no collection rule at the colliery or first sale.",
+     "mechanism": "Coal rising from 5% to 18% pushes small buyers and brick kilns to 'cheaper suppliers' and small lots. This favours unbilled supply and loses the tax at source.",
+     "n": 3,
+     "who": {
+      "id": "s54",
+      "name": "Rohan Deshmukh",
+      "occupation": "Kirana shop owner",
+      "said": "Will buy coal in smaller lots and look for a cheaper supplier."
+     }
+    }
+   ]
+  },
+  {
+   "id": "studio-934ea779730f",
+   "title": "India · Unified Pension Scheme",
+   "place": "India",
+   "n": 4080,
+   "worse": 121,
+   "better": 431,
+   "money": 7050340,
+   "moneyUnit": "/month",
+   "medianMoney": 12450,
+   "topGroup": {
+    "label": "UPS family pensioner",
+    "share": 1
+   },
+   "rules": 5,
+   "quotes": [
+    5,
+    5
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 16,
+    "mixed": 119,
+    "oppose": 1
+   },
+   "headline": "Only 18 of the 136 simulated residents gain anything, and none of the 136 tries to game the scheme: 14 retirees get assured pensions or lump sums (four of them only the lump sum because they fall short of 10 years), 4 family members get family pensions, and everyone else is unaffected; the gaps that matter are the 10-year cutoff and loose definitions, not evasion seen in this sample.",
+   "loopholes": [
+    {
+     "title": "10-year cutoff with no clear rule for counting service",
+     "severity": "high",
+     "clauseGap": "R1 and R2, 'at least 10 years of qualifying service': the rules never say how service is counted (completed years or months, rounding, which periods count) or whether service after superannuation counts.",
+     "mechanism": "At 119 months a person gets nothing, while at 120 months they get at least ₹10,000 a month for life. That pushes people to pull training, breaks, deputation or extension periods into qualifying service. Retirees who fall just short are already asking pension offices to recount their records.",
+     "n": 5,
+     "who": {
+      "id": "s3",
+      "name": "Lakshmi Pillai",
+      "occupation": "CAPF constable",
+      "said": "Check with the department's pension cell whether the service counts as 10 years once I complete one more month."
+     }
+    },
+    {
+     "title": "Assured pension not tied to the NPS corpus",
+     "severity": "high",
+     "clauseGap": "R1, 'A superannuated UPS employee … gets a monthly pension of 50%': there is no election step and no condition on the corpus.",
+     "mechanism": "R1 does not define 'UPS employee' and does not make the assured pension depend on the individual NPS corpus being transferred to the scheme. An NPS entrant could withdraw their corpus and still draw the full assured pension, so the government pays twice. No simulated resident did this; the risk comes from the wording.",
+     "n": 0,
+     "who": null
+    },
+    {
+     "title": "Pay boosted in the final months raises both the pension and the lump sum",
+     "severity": "medium",
+     "clauseGap": "R1, 'average last-12-month basic pay', and R4, 'monthly emoluments (pay + DA) at superannuation': neither excludes pay changes made outside the normal course.",
+     "mechanism": "The pension is based on the average of the last 12 months' basic pay, and the lump sum on monthly emoluments at superannuation. Timing a promotion, financial upgrade or arrears into the final year or month raises both for life. The higher-pay retirees in the simulation (₹37,942 and ₹18,705 pensions) show how large the stakes are, though no resident tried this.",
+     "n": 2,
+     "who": null
+    },
+    {
+     "title": "Family pension: 'family' not defined and no cover for death in service",
+     "severity": "medium",
+     "clauseGap": "R3, 'surviving family member' and 'pension the employee drew immediately before death'.",
+     "mechanism": "R3 pays 60% of the pension 'drawn immediately before death'. A family whose earning member dies while still in service has no pension drawn, so on a literal reading they get nothing. Because 'surviving family member' is undefined, claims could also come from dependants added after retirement.",
+     "n": 4,
+     "who": null
+    },
+    {
+     "title": "Unclear whether Dearness Relief is calculated on the ₹10,000 minimum or on the lower formula amount",
+     "severity": "low",
+     "clauseGap": "R5, 'on top of the base amounts computed here'.",
+     "mechanism": "The four retirees lifted to the ₹10,000 minimum all expect Dearness Relief on ₹10,000. R5 says only 'on top of the base amounts', so pension offices may apply it to the formula amount (₹4,113 to ₹6,857) instead, which invites disputes and inconsistent payments.",
+     "n": 4,
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "studio-a6feb45ccc28",
+   "title": "India · PM-KISAN income support",
+   "place": "India",
+   "n": 4080,
+   "worse": 45,
+   "better": 436,
+   "money": 2382000,
+   "moneyUnit": "/year",
+   "medianMoney": 6000,
+   "topGroup": {
+    "label": "medium_farmer",
+    "share": 0.6894977168949772
+   },
+   "rules": 25,
+   "quotes": [
+    25,
+    25
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 39,
+    "mixed": 73,
+    "oppose": 24
+   },
+   "headline": "Version B adds farmers who were above the 2 ha cap and heirs who inherit after the cut-off, but most of the residents still left out are stuck on portal upload or Aadhaar seeding, and a few gaps let ineligible families keep being paid.",
+   "loopholes": [
+    {
+     "title": "NRI families already registered keep getting paid",
+     "severity": "high",
+     "clauseGap": "R10 (B 4.1(c)): 'being newly uploaded' limits the exclusion to new registrations.",
+     "mechanism": "The NRI bar only applies at fresh upload. An NRI family that was uploaded before the revision keeps receiving installments, and so does any family that registers while the member is home on leave and moves abroad afterwards.",
+     "n": 3,
+     "who": null
+    },
+    {
+     "title": "No duty to report later changes, and recovery covers only false declarations",
+     "severity": "high",
+     "clauseGap": "R11 (B 4.2) only covers a family that 'falsely declared'; R21 (B 5.3.3(ii)) sets no reporting duty.",
+     "mechanism": "A family that later starts paying income tax, takes a government job, or sells all its land has no duty to tell anyone. Recovery covers only a false declaration made at entry, so later ineligibility is caught only if someone notices. Meanwhile, wrong PAN matches can wrongly exclude genuine farmers.",
+     "n": 4,
+     "who": {
+      "id": "s40",
+      "name": "Karthik Iyer",
+      "occupation": "Grain trader",
+      "said": "Stop claiming PM-KISAN and ask a CA or the tehsil office how to handle the recovery notice, repaying if it comes."
+     }
+    },
+    {
+     "title": "Will versus succession, and the start date for late updates",
+     "severity": "medium",
+     "clauseGap": "R19/R20 (B 5.3.3(i)-(ii), 5.3.4) list 'will' among barred transfers but leave 'succession' undefined; R18 (B 5.3.1) gives no date from which payment starts.",
+     "mechanism": "B allows succession on death but bars a will, even though a will also takes effect on death. Transfers to non-heirs can therefore be recorded as 'succession'. For deaths before 01.12.2018 there is no time limit on updating the records and no rule on when payment starts, which invites arrears claims going back to 2018.",
+     "n": 6,
+     "who": null
+    },
+    {
+     "title": "Village and block panchayat heads are not excluded",
+     "severity": "medium",
+     "clauseGap": "R5 (B 4.1(b)(ii)): the list of elected offices is closed.",
+     "mechanism": "The exclusion stops at District Panchayat Chairperson and Municipal Corporation Mayor. A sitting Sarpanch, a Block Panchayat Chairperson or a Municipal Council chair with land qualifies unless they pay income tax.",
+     "n": 1,
+     "who": null
+    },
+    {
+     "title": "Professionals can self-declare that they do not practise",
+     "severity": "low",
+     "clauseGap": "R9 (B 4.1(b)(vi)): 'practising' rests only on self-declaration.",
+     "mechanism": "A registered doctor, CA or lawyer avoids the exclusion just by saying they do not practise. Nothing is checked against the registering council.",
+     "n": 2,
+     "who": null
+    }
+   ]
+  },
+  {
+   "id": "studio-c5c938f68df0",
+   "title": "India · The four Labour Codes",
+   "place": "India",
+   "n": 4080,
+   "worse": 1459,
+   "better": 714,
+   "money": 4487801,
+   "moneyUnit": "/month",
+   "medianMoney": 4292,
+   "topGroup": {
+    "label": "Construction labourer",
+    "share": 1
+   },
+   "rules": 28,
+   "quotes": [
+    28,
+    28
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 54,
+    "mixed": 81,
+    "oppose": 1
+   },
+   "headline": "On the ground, the Codes mostly turn excess hours into paid overtime rather than ending them: workers on 50–65-hour weeks are now flagged \"restricted\" and paid double, while gig workers, people on very long days and workers in small units stay largely outside the hours protections.",
+   "loopholes": [
+    {
+     "title": "A consent form makes any number of overtime hours legal",
+     "severity": "high",
+     "clauseGap": "R14/R15: 'An employee who consents to work more than 48 hours a week… the arrangement is restricted' sets no upper limit on consented hours and does not say consent must be free, written, time-limited or revocable.",
+     "mechanism": "Each resident whose excess hours are 'prohibited' only for lack of consent can be moved to 'restricted' by a signature. The double-pay rule has no weekly ceiling. Workers fear losing shifts, so consent will be signed, and 64–65-hour weeks stay legal.",
+     "n": 7,
+     "who": {
+      "id": "s62",
+      "name": "Debashish Das",
+      "occupation": "Mine machine operator",
+      "said": "Thekedar ko bolunga ki 48 ghante se upar overtime nahi karunga, aur appointment letter maangunga."
+     }
+    },
+    {
+     "title": "Gig and platform workers get coverage but no hours or night-work protection",
+     "severity": "high",
+     "clauseGap": "R1 vs R11, R12, R15, R16: the protective clauses apply only to 'an employee', so a worker covered under R1 as gig or platform falls outside them.",
+     "mechanism": "R1 covers gig workers for social security, but the hours, consent and night-shift rules apply only to an 'employee'. Riders and pickers doing 52-hour weeks or night shifts without consent are recorded as 'benefited', not 'prohibited'. Platforms can therefore classify workers as gig to avoid the caps.",
+     "n": 4,
+     "who": {
+      "id": "s124",
+      "name": "Nandini Singh",
+      "occupation": "Quick-commerce picker",
+      "said": "Dark store manager se likhit mein shift aur overtime ka record maangunga, aur ESIC ya social security card ke baare mein puchunga."
+     }
+    },
+    {
+     "title": "The daily hours cap has no consequence",
+     "severity": "high",
+     "clauseGap": "R16: 'is restricted by the daily hours cap' does not say whether working beyond 12 hours is barred, needs consent or carries a penalty.",
+     "mechanism": "Working more than 12 hours a day only makes a worker 'restricted', and no consequence follows. Shifts of 12.5 to 14 hours carry on, and workers try to negotiate them down quietly because they fear losing work.",
+     "n": 6,
+     "who": {
+      "id": "s16",
+      "name": "Fatima Mehta",
+      "occupation": "Chemical plant operator",
+      "said": "Ask the supervisor in writing to cut his hours to the legal limit and to stop night shifts unless he consents, and ask for the health check-up."
+     }
+    },
+    {
+     "title": "The appointment-letter duty has no deadline and puts the burden on the worker",
+     "severity": "medium",
+     "clauseGap": "R17: 'must now be given one' sets no time limit and places no burden of proof on the employer.",
+     "mechanism": "Dozens of contract, domestic, beedi and site workers say they will 'ask' the thekedar or household employer for a letter and fear being let go if they do. Without a deadline or protection from retaliation, the employer can stall indefinitely. Without a letter, ESIC, gratuity and overtime claims cannot be proved.",
+     "n": 10,
+     "who": {
+      "id": "s7",
+      "name": "Aarav Rao",
+      "occupation": "Domestic help",
+      "said": "Pehle malkin se araam se appointment letter aur minimum wage ke baare mein baat karungi, aur kisi union ya mahila sanstha se poochungi."
+     }
+    },
+    {
+     "title": "Splitting or capping headcount to stay under the thresholds",
+     "severity": "medium",
+     "clauseGap": "R2 '10 or fewer workers and under 5 hectares' and R3 'establishment has 10 or more employees' count each establishment separately and do not combine units under common ownership or control.",
+     "mechanism": "A tea garden with 9 workers is wholly exempt, and units below 10 employees with no hazardous process can leave ESIC voluntary. Small shops and households already show no ESIC. An owner can keep each estate or unit at 10 or fewer workers, or split it, to stay under the line.",
+     "n": 4,
+     "who": {
+      "id": "s134",
+      "name": "Aarav Menon",
+      "occupation": "Supermarket cashier",
+      "said": "Ask the shop owner for a written appointment letter and either a consent-based overtime arrangement or a reduced 48-hour week."
+     }
+    }
+   ]
+  },
+  {
+   "id": "studio-ec369cdd90ad",
+   "title": "Delhi · Odd-even road rationing",
+   "place": "Delhi",
+   "n": 5000,
+   "worse": 2513,
+   "better": 0,
+   "money": 0,
+   "moneyUnit": "",
+   "medianMoney": 0,
+   "topGroup": {
+    "label": "emergency_or_enforcement_driver",
+    "share": 1
+   },
+   "rules": 15,
+   "quotes": [
+    15,
+    15
+   ],
+   "model": "claude-opus-5-5",
+   "stance": {
+    "support": 58,
+    "mixed": 94,
+    "oppose": 12
+   },
+   "headline": "Only 12 of 164 residents actually had a trip banned, and all of them switched to Metro, cabs or carpools; meanwhile 14 kept driving between 8 AM and 8 PM on Schedule exemptions that need little or no proof (child in uniform, CNG sticker, self-declared emergency, disability), and the CNG sticker has become a common route out of the ban.",
+   "loopholes": [
+    {
+     "title": "CNG sticker works as a pass for the car",
+     "severity": "high",
+     "clauseGap": "R5b – Schedule item (xxiii): the CNG exemption depends only on the sticker being displayed, not on the fuel recorded in the registration certificate",
+     "mechanism": "Owners who would otherwise be banned are rushing to get the IGL sticker so they can drive on every date. The rule checks only whether the sticker is on the windscreen. It never asks whether the car's registration certificate records CNG as its fuel, or whether the sticker belongs to that car, so retrofitted cars and moved stickers pass.",
+     "n": 10,
+     "who": {
+      "id": "s31",
+      "name": "Yusuf Jha",
+      "occupation": "property dealer",
+      "said": "Get the IGL CNG sticker put on the windscreen so the car stays exempt on banned dates."
+     }
+    },
+    {
+     "title": "School-uniform exemption covers the whole day",
+     "severity": "high",
+     "clauseGap": "R5f – Schedule item (xxviii): the exemption is triggered by a child being present, with no link to a school trip",
+     "mechanism": "Any car with a child in uniform is exempt all day, on any route, so parents treat it as a general weekday pass. Exempt residents themselves say 'aise koi bhi gaadi chala sakta hai'.",
+     "n": 8,
+     "who": null
+    },
+    {
+     "title": "Self-declared medical emergency covers routine trips",
+     "severity": "medium",
+     "clauseGap": "R5c – Schedule item (xxiv): 'self-declared' emergency has no definition and no particulars to give on demand",
+     "mechanism": "A doctor's daily drive to work is labelled a 'medical emergency trip', and the trip is exempt on the driver's word alone, with nothing to check on the spot.",
+     "n": 3,
+     "who": null
+    },
+    {
+     "title": "Disability exemption needs no proof and no link to the trip",
+     "severity": "medium",
+     "clauseGap": "R5e – Schedule item (xxvi): 'driven or occupied by', with no certificate requirement and no link to the purpose of the trip",
+     "mechanism": "'Driven or occupied by' a person with a disability exempts the car for any trip. Some careful residents carry a certificate, but the clause doesn't require one, so a passenger can make any trip exempt.",
+     "n": 5,
+     "who": {
+      "id": "s61",
+      "name": "Vikas Yadav",
+      "occupation": "government officer",
+      "said": "Carry disability certificate in the car to show at checkpoints"
+     }
+    },
+    {
+     "title": "Starting before 8 AM is read as covering the whole trip",
+     "severity": "low",
+     "clauseGap": "R3 – Operative para (iii): the text doesn't say whether the test is when the trip started or when the car is found plying",
+     "mechanism": "Residents treat 'I left before 8' as making the whole trip lawful, even though the car stays on the road inside the window (compare s103, caught at 8:02).",
+     "n": 5,
+     "who": {
+      "id": "s6",
+      "name": "Anil Saini",
+      "occupation": "bank manager",
+      "said": "Leave home before 8 AM on banned dates and plan around the window; otherwise compliance."
+     }
+    }
+   ]
+  }
+ ]
+}

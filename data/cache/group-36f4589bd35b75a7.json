@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "id": "s18",
+   "text": "Mera plate 2 pe end hota hai, aur 19 April ko shaam saath-saade sat baje ka trip hai, matlab banned slot. But Schedule mein supreme court judge ki category aati hai, toh mujhe exemption hai, normal car se hi jaunga."
+  },
+  {
+   "id": "s138",
+   "text": "Same here, Ajay ji. Main bhi Supreme Court judge hoon, 20 April ko shaam ko jaana hai, aur Schedule ki wajah se mera ban apply hi nahi hota. Gaadi wahi rahegi."
+  },
+  {
+   "id": "s112",
+   "text": "Mera case bhi simple hai. Saturday subah ka trip hai, LG Delhi Schedule mein hain, toh car se hi nikalunga, pilot escort ke saath."
+  },
+  {
+   "id": "s120",
+   "text": "Mujhe bhi chhoot hai, Deputy Chairman Rajya Sabha ke taur pe. Monday subah 8 baje ka slot ban wala hai, par Schedule mein naam hai, toh koi badlav nahi."
+  },
+  {
+   "id": "s128",
+   "text": "Aap logon ko category se chhoot mil gayi, meri alag wajah hai. Meri gaadi mein disabled person hai aur bachcha school uniform mein hai, isliye mujhe bhi exemption hai, Thursday ko bhi car chalegi."
+  },
+  {
+   "id": "s18",
+   "text": "Ramesh ji, aapko do-do reasons se chhoot hai, toh aap safe ho. Hum sabko toh sirf Schedule ka sahara hai."
+  },
+  {
+   "id": "s138",
+   "text": "Sahi baat hai. Bas dhyan rakhna chahiye ki baaki log Rs 2000 ke fine se bachne ke liye carpool ya metro use kar rahe honge."
+  },
+  {
+   "id": "s128",
+   "text": "Haan, mere liye toh school run aur family ki zaroorat hai, warna roz ka jugaad mushkil hota."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "sector": "Other",
+ "personaIds": [
+  "s18",
+  "s112",
+  "s120",
+  "s128",
+  "s138"
+ ],
+ "question": "How will you get to work on your restricted days?",
+ "at": "2026-12-18T06:06:20.614Z"
+}

@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "t034",
+   "text": "Mera total tax ₹21,64,448 se ₹20,38,608 ho raha hai, yaani ₹1,25,840 bachenge, roughly ₹10.5k a month. Lifestyle same rahega, yeh extra seedha SIP mein daalungi."
+  },
+  {
+   "id": "t044",
+   "text": "Same ₹1,25,840 for me, tax ₹16,01,600 se ₹14,75,760. Main toh ise emergency fund mein rakhunga, founder ki salary ka kya bharosa."
+  },
+  {
+   "id": "t069",
+   "text": "Mujhe ₹1,31,560 ka fayda hai, but ₹35 lakh se upar tax dene ke baad party wali feeling nahi aati. Thoda travel, baaki save."
+  },
+  {
+   "id": "t124",
+   "text": "Meera, same ₹1,31,560 idhar bhi, aur tax abhi bhi ₹40,65,204 hai. 15% surcharge waisa ka waisa hai, toh spending plan mein koi bada change nahi."
+  },
+  {
+   "id": "t079",
+   "text": "Aap dono ka bill bada hai, par ₹1,25,840 ko halka mat lo. Meri trick: monthly bachat ke barabar auto-debit laga do, warna paisa Swiggy aur gadgets mein gayab ho jayega."
+  },
+  {
+   "id": "t114",
+   "text": "Kavya, auto-debit wala idea accha hai, main bhi karungi. Mera tax ₹22,02,200 se ₹20,76,360 hoga, toh thoda invest aur thoda ghar bhejna."
+  },
+  {
+   "id": "t044",
+   "text": "₹12 lakh tak wale 87A rebate ki itni charcha hai, asli maze toh unke hain. Humein sirf slabs wala fayda mila hai, surcharge aur cess ke rules same hain."
+  },
+  {
+   "id": "t034",
+   "text": "Sach hai, par complain karke kya milega. Main isse raise nahi, chhota bonus samajh rahi hoon, isliye kharcha badhane ka koi plan nahi."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "sector": "Startup founder",
+ "personaIds": [
+  "t034",
+  "t044",
+  "t069",
+  "t079",
+  "t114",
+  "t124"
+ ],
+ "question": "Will this change how you spend or save?",
+ "at": "2026-12-17T17:50:05.400Z"
+}

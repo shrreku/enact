@@ -1,0 +1,9 @@
+{
+ "answer": "Bhai, meri diesel gaadi BS4 hai, sirf chaar saal purani, aur usme sabzi-doodh jaata hai, koi shaadi ka saamaan nahi. Fair tab hoga jab Stage III mein zaroori saamaan wali chhoot wapas mile, ya kam se kam BS4 gaadi waalon ko nayi gaadi ya CNG ke liye madad aur ek-do saal ka time do. Abhi toh Ghaziabad se Delhi ghusna hi band, upar se mera hisaab se kareeb 962 rupaye ka nuksaan, aur 25 hazaar mahine waala aadmi raaton-raat doosri gaadi kahan se laayega?",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "personaId": "p036",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-17T17:39:21.518Z"
+}

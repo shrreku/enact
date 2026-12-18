@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s48",
+   "text": "Tenant farmers? Honestly, I'm just happy the 2 ha cap is gone, because now my 4.11 ha gets Rs.6000. But the scheme pays landholders, so a tenant with no name in the records is out, and that does feel unfair."
+  },
+  {
+   "id": "s114",
+   "text": "Haan, I agree with Shreya ji. The cap going away helped me too, since I have 4.08 ha in Ranchi. Still, the person who actually ploughs the field should get something, not just the one whose name is in the record."
+  },
+  {
+   "id": "s59",
+   "text": "But how will the government check a tenant? Most leases are verbal. My land came to me by succession, and even that needed papers before I qualified."
+  },
+  {
+   "id": "s127",
+   "text": "Rohan's right, the land record is the only proof the system can check. A tenant can't prove anything on the portal. Maybe the village or panchayat could certify them, like the certificate routes in some states."
+  },
+  {
+   "id": "s0",
+   "text": "I'd support it, but first fix the basics. My account isn't Aadhaar-seeded, so I get nothing even though the cap is gone. Tenants will face the same paperwork problems."
+  },
+  {
+   "id": "s39",
+   "text": "Same for me, Manoj. I'm not on the portal and my account isn't seeded, so I'm blocked too. Tenants can wait until we landowners get our own money."
+  },
+  {
+   "id": "s48",
+   "text": "Seeding the account is a small job, you two. Just go to the bank and do it. And landlords shouldn't lose their share because of tenants. The scheme should add a separate tenant payment."
+  },
+  {
+   "id": "s114",
+   "text": "A separate payment sounds fine to me. The only condition is that it shouldn't cut what registered owners already get."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "sector": "Medium farmer",
+ "personaIds": [
+  "s48",
+  "s59",
+  "s114",
+  "s127",
+  "s0",
+  "s39"
+ ],
+ "question": "Should PM-KISAN reach tenant farmers too?",
+ "at": "2026-12-18T06:34:34.919Z"
+}

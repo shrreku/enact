@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-27596e3a76a6",
+ "ctxKey": "default",
+ "question": "Will you move to an offshore app or a VPN?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "unsure",
+   "reason": "Deposits sirf 850 hain; VPN ka jhanjhat aur risk lagta hai, shayad chhod dun."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Main sirf simple social game khelti hoon, VPN ya offshore app kyun?"
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "no",
+   "reason": "Paise wale game nahi khelti, mujhe VPN ki zarurat nahi hai."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Mera kaam hi is app par tha; offshore jaana nahi, nayi job dhundhunga."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Main paisa wala game nahi khelta, mujhe app ya VPN ki zaroorat nahi."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "I don't play money games, so no reason to use VPN."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Kheti se fursat nahi, game khelta hi nahi, VPN kyun lagaunga."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "no",
+   "reason": "I'll just stop promoting money games; offshore apps aren't worth jail risk."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Main sirf simple games khelti hoon, VPN ka sawaal hi nahi."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "no",
+   "reason": "Paise wale game nahi khelti, VPN ya offshore app nahi chahiye."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Retired hoon, ye sab nahi khelta, VPN ki zaroorat nahi."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "I play recognised e-sports with entry fee only, no need for offshore."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Main bacha hoon, sirf free games khelta hoon, VPN nahi chahiye."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "no",
+   "reason": "Mujhe online games se matlab nahi, VPN nahi lagaungi."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Job risky hai, I'll look for other work, not offshore apps."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Sirf free games khelta hoon, paise wale app ki zaroorat nahi."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Main money games nahi khelti, bas social games. Offshore app ya VPN ki zaroorat nahi."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Mere paas online games ke liye na phone time hai na paisa."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Sirf free games khelti hoon, offshore app ya VPN ka sawal hi nahi."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Main online game nahi khelti, mujhe VPN se kya lena."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "no",
+   "reason": "Kheti mein lagा hoon, online game se mera koi lena-dena nahi."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "no",
+   "reason": "Umar 83, pension thodi hai. VPN samajh nahi aata, chhod dunga khelna."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "no",
+   "reason": "Main game nahi khelta, meri chinta jail aur fine ki hai, VPN ki nahi."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Main money game nahi khelta, social game se kaam chal jata hai."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Main online game nahi khelti, silai ka kaam hai. VPN ki zaroorat nahi."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "no",
+   "reason": "Sirf free social games khelti hoon, money games nahi. VPN kyun lagana?"
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Kheti karta hoon, paisa game mein nahi lagata. Offshore app ka sawal hi nahi."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Mere paas na paisa hai na online game ka shauk. Nahi jaunga."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Kapas ki kheti karti hoon, online game se kuch lena-dena nahi."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "I don't play money games, so no reason to use offshore apps."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, online game nahi khelti. VPN ya offshore app nahi chahiye."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Sirf free games khelta hoon, paise wale nahi. Offshore app ki zaroorat nahi."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Mera e-sports recognised hai, offshore app ya VPN ki zarurat nahi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Main online game khelta hi nahi, auto chalata hoon, VPN kyun lun?"
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Jail aur jurmana ka risk hai, ads band karungi, offshore nahi jaungi."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Main money games nahi khelta, school student hoon, VPN ka kya kaam."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "Mere paas na phone pe games, na paisa; VPN ka sawaal hi nahi."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Money games nahi khelta, social games se kaam chal jaata hai, risk nahi lunga."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Kheti karti hoon, online money game se mera koi lena-dena nahi."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "no",
+   "reason": "Sirf free games khelta hoon, offshore app ya VPN ki zarurat nahi."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Main sirf support staff hoon, offshore app nahi chalaunga; naukri dhundhni padegi."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Main retired kisan hoon, mujhe in apps se kuch lena-dena nahi."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Mera in games se koi lena-dena nahi, VPN ki zarurat nahi."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Main gaming nahi khelta, bas compliance ka kaam hai; offshore jaane ka sawal nahi."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "no",
+   "reason": "Main money games nahi khelti, bas social game; offshore app ya VPN nahi chahiye."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Main sirf non-executive director hoon; offshore shift mera faisla nahi aur kaam nahi."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Main sirf recognised esports khelta hoon, paise ka game nahi; VPN kyun?"
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "no",
+   "reason": "Mere paas itna paisa nahi, na phone pe games khelti hoon."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "unsure",
+   "reason": "Company ko offshore le jaana bhi risky hai, Act bahar wale par bhi lagta hai."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Main bahut boodha hoon, app ya VPN kuch nahi samajhta."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Sirf 250 rupaye ka shauk tha, jail ka risk lekar offshore nahi jaaunga."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "unsure",
+   "reason": "Company band ho sakti hai; offshore chalane mein bhi case ka darr hai."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Main gaming nahi khelti, offshore app ya VPN ka sawaal hi nahi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Mera educational game hai, offshore jaake jail ka risk kyun lunga? Rules follow karunga."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, games nahi khelti, VPN ya offshore app ki zaroorat nahi."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Pehle se conviction hai, offshore se bhi non-bailable case banega, itna risk nahi lunga."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Main online game nahi khelta, kheti karta hoon. VPN ka kya kaam."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Paise wale game khelta hi nahi, delivery se fursat nahi. VPN nahi chahiye."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, game nahi khelti. Offshore app ya VPN kyun lungi?"
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Sirf free games khelta hoon, paise wale nahi. VPN ki zarurat nahi."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Offshore app chalana bhi jurm hai, jail ka risk; main business band ya compliant rakhunga."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Main game nahi khelta, mujhe VPN ya offshore app se kya lena."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "Main sirf free games khelta hoon, VPN ki zarurat nahi."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Dairy ka kaam hai, online game se mera koi lena-dena nahi."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "no",
+   "reason": "Sarkari naukri hai, game ya VPN ka jhanjhat nahi lunga."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Main online game nahi khelti, VPN ya app ka sawal hi nahi."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Sirf free social games khelti hoon, offshore app ya VPN nahi chahiye."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "Money games nahi khelta, free games chalte hain, VPN ki zarurat nahi."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Main game khelta hi nahi, offshore app ya VPN ka sawal hi nahi."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Sirf free social games khelta hoon, VPN ki zaroorat nahi."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "no",
+   "reason": "Bas 180 rupaye lagata tha, risk lekar VPN nahi lagaunga, chhod dunga."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Main online games khelti hi nahi, mujhe offshore app nahi chahiye."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "unsure",
+   "reason": "Thoda shauk hai, par jail ka darr hai; shayad VPN try karun."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Game nahi khelta, phone pe itna paisa bhi nahi hai."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Sirf free games khelti hoon, offshore app ya VPN nahi chahiye."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Kheti karta hoon, online game ya VPN se mera kya lena."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Main payments kaam compliance ka hai, offshore ya VPN ka sawal hi nahi, jail ka risk hai."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Main money games nahi khelta, mujhe VPN ya offshore app ki zaroorat nahi."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "no",
+   "reason": "Main gaming nahi karta, ghar sambhalta hoon. Koi offshore app nahi chahiye."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "Mera in games se koi lena-dena nahi, VPN kyun lagaun?"
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "unsure",
+   "reason": "Thoda khelta hoon, par risk aur paisa kam hai. Dekhna padega, shayad chhod dunga."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Mere liye ad ka risk bahut bada hai, offshore jaakar jail ka khatra nahi lunga."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "no",
+   "reason": "Money games nahi khelta, sirf free games. VPN ki zaroorat nahi."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Main ye games nahi khelta, offshore app ya VPN se kya matlab."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Main games nahi khelti, mujhe app ya VPN ki zaroorat nahi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Mera e-sports title recognised hai, offshore app ya VPN kyun use karun?"
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "no",
+   "reason": "Sirf free social games khelta hoon, VPN ka koi kaam nahi."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "Already offshore operate hota hai; personally jail ka risk hai, VPN se bachat nahi."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Main online game nahi khelta, to offshore app ya VPN kyun lagaun?"
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Mere paas aisa kuch nahi, mobile pe games ya paisa lagana nahi karti."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Main kheti karta hoon, online game se kuch lena-dena nahi."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, online game nahi khelti, VPN ka sawaal hi nahi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Main games nahi khelti, mujhe app ya VPN ki zaroorat hi nahi."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Dukaan chalata hoon, online paise wala game nahi khelta, VPN kyun lagaun?"
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, online game se mera koi lena-dena nahi."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "Money games nahi khelta, sirf free social games. Offshore app ka sawal nahi uthta."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Mera ₹2480 deposit chhota hai, risk nahi lunga; e-sports organiser hoon, legal rehna hai."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Main online game khelta hi nahi, VPN ka koi kaam nahi."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "Money games nahi khelta, mera e-sport fee-only wala exempt hai, VPN kyun?"
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, online game ya VPN se mera lena-dena nahi."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Main paise games nahi khelti, toh offshore app ya VPN ki zarurat nahi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Main online money games khelta hi nahi, VPN ka kya karunga."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Auto chalati hoon, games pe paisa nahi lagati. VPN ka sawaal hi nahi."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Meri pension bahut kam hai, aur main online game nahi khelti."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "no",
+   "reason": "Main online games nahi khelti, to offshore app ya VPN ka sawaal hi nahi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "no",
+   "reason": "Gaming karta nahi, gaadi chalane se time hi nahi milta. VPN ki zaroorat nahi."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Main sirf free games khelti hoon, paise wale nahi. VPN kyun lagaun?"
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Kheti karta hoon, mobile game ya VPN ka kuch pata nahi, na chahiye."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "Paise wale games nahi khelti, to offshore app ya VPN ka chakkar nahi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Cab chalane se fursat nahi, game nahi khelta, VPN ka koi kaam nahi."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Meri kamai kam hai, game pe paisa nahi lagata, VPN nahi lunga."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Silai ka kaam karti hoon, online money game nahi khelti, VPN nahi chahiye."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "no",
+   "reason": "Main online game nahi khelti, mujhe VPN ya offshore app ki zarurat nahi."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Main sirf delivery karti hoon, game nahi khelti. VPN ka sawaal hi nahi."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Kheti karti hoon, paise wale game nahi khelti. VPN kyun lagaun?"
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Bas free social game khelti hoon, uske liye VPN ya offshore app nahi chahiye."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Main game nahi khelta, phone pe bas kaam chalta hai. VPN ka sawaal hi nahi."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Paise wale game nahi khelta, rider ka kaam hi kaafi hai. VPN kyun lagaun?"
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "Money games nahi khelti, pocket money bhi kam hai. Offshore app ki zaroorat nahi."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "no",
+   "reason": "Mera game free social hai, legal hai aur promotion bhi milega. Offshore kyun jaaun?"
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Main game nahi khelti, delivery se kaam chalta hai. Offshore app ya VPN ka sawal hi nahi."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Online money games nahi khelta, teacher hoon. VPN ya offshore app ki zaroorat nahi."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Paise wale games nahi khelta, pocket money kam hai. VPN kyun lagaunga?"
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Sarkari naukri hai, games nahi khelta. Offshore app ya VPN ka jhanjhat nahi chahiye."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Main games nahi khelti, ghar sambhalti hoon. Offshore app ya VPN ka sawaal hi nahi."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Gaming se mera koi lena-dena nahi, cab chalata hoon. VPN ki zaroorat nahi."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Sarkari naukri hai, in games se door hoon. Offshore app ya VPN kyun lagaun?"
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Ad banana risky hai, jail aur jurmana ka dar hai. Offshore ya VPN se bachna nahi chahta."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Main sirf 13 saal ki hoon, padhai karti hoon, games par paisa nahi lagati."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Truck chalata hoon, online paisa wala game nahi khelta, VPN ki zarurat nahi."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Khet mein mazdoori karta hoon, online game ya VPN se mera kya lena."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Kheti karti hoon, mobile game nahi khelti, offshore app ka sawaal hi nahi."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Main game nahi khelta, recharge shop chalata hoon. Offshore app ya VPN ki zaroorat nahi."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "unsure",
+   "reason": "Thoda khelti thi, par kamai kam hai. Jail ka dar hai, shayad chhod dungi."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Payments line mein kaam karta hoon, kanoon jaanta hoon. Risk nahi lunga, khelna band."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Paise wale game nahi khelti, sirf free games. VPN ka kya kaam."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 26014
+}

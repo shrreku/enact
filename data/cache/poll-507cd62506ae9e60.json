@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-87c4f9b8e21d",
+ "ctxKey": "default",
+ "question": "Will you buy something big now that GST is lower?",
+ "answers": {
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Savings small, and my parlour loses input credit. No big purchase planned."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "yes",
+   "reason": "TV was already planned; 28% to 18% makes it cheaper, so I'll buy now."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Cement is cheaper but income is tight; only small savings, no big buying."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "yes",
+   "reason": "TV is cheaper by GST cut, so I may buy it now."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "unsure",
+   "reason": "Cement is cheaper for house work, but I'll wait and see."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "no",
+   "reason": "Medicines cost less but savings are small; nothing big to buy."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "Motorcycle gets 10% cheaper and I earn well, so I'll buy now."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Savings help a bit, but no big purchase planned right now."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Savings thode hain, upar se hotel pe ITC gaya. Badi kharidari nahi karungi."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Kamai kam hai, thoda bachat hoga par badi cheez kharidne layak nahi."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "no",
+   "reason": "Thoda fayda hai, magar income kam hai. Badi cheez abhi nahi lunga."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "unsure",
+   "reason": "Income achhi hai, GST kam se thoda fayda; zaroorat padi to sochunga."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Thoda hi bachat hai, ₹616 se koi badi cheez nahi kharidungi."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "no",
+   "reason": "Bachat chhoti hai, GST kam hone se mera bada kharcha plan nahi badlega."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Meri kamai kam hai, cement ya kuch bada kharidna mushkil hai."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Fayda chhota hai, badi khareed GST dekhkar nahi karta."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "yes",
+   "reason": "Motorcycle lena tha, GST 28 se 18 hua to ab kharidunga."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "yes",
+   "reason": "Bike sasti hui, thoda jodkar ab lene ka plan banaunga."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Parlour pe ITC gaya, bachat kam hai, badi khareed abhi nahi."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Student hoon, paisa kam hai, badi cheez ka sawal hi nahi."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "yes",
+   "reason": "Dishwasher pe GST 28 se 18 hua, ab kharidne ka mann hai."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Meri income bahut kam hai, kuch bada kharidne ka sawal hi nahi."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Car pe tax 40% ho gaya, ab abhi gaadi lene ka plan nahi."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Thoda bachat hui, par bada saman kharidne layak paisa nahi hai."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Cement pe GST kam hua, dukaan ka kaam ab karwa lunga."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Kamai kam hai, bada kharcha possible nahi, bas roz ka kharcha chalta hai."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Thodi bachat hai, par koi bada saman abhi nahi lena."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Goods vehicle pe GST 28 se 18, truck lene ka sahi time hai."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "yes",
+   "reason": "Bike pe GST 28 se 18 hua, ab motorcycle lene ka soch sakta hoon."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Pension se kaam chal jata hai, kuch bada kharidne ka plan nahi hai."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Kamai kam hai, thoda bachat hoga, bada saaman nahi khareed sakta."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "no",
+   "reason": "Delivery pe tax badha, thoda bachat hai, bada kharcha abhi nahi karungi."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Income bahut kam hai, bachat chhoti hai, bada kuch kharidna mushkil."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "no",
+   "reason": "Kheti ki kamai kam hai, bachat se bas ghar ka kharcha chalega."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Student hoon, paisa nahi hai, kuch bada nahi kharidunga."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "Pehle se kharid sakta hoon, GST se mera plan nahi badlega."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Pension kam hai, thoda bachat hoga par bada saaman nahi lunga."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "no",
+   "reason": "Kamai kam hai, thodi bachat se bada kharcha nahi ho sakta."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Ghar ka kharcha halka hua, par bada kharidne ka plan nahi hai."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "yes",
+   "reason": "Cement sasta hua, ghar ka kaam shuru karne ka soch rahi hoon."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Bachat bas thodi hai, ₹305 mein kuch bada nahi kharidunga."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "yes",
+   "reason": "Motorcycle lena tha, 28 se 18% GST hua to ab kharid lunga."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Thoda bachat hua, par koi bada kharcha plan nahi hai."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Kamai kam hai, GST se thoda fayda, bada saman nahi lunga."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "no",
+   "reason": "Student hoon, mere paas bada saman lene ke paise hi nahi."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Ghar ka kharcha chalana hai, bada kuch kharidne ka plan nahi."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Student hoon, itni bachat mein bada saman possible nahi."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "no",
+   "reason": "Income bahut kam hai, GST se bada saman nahi kharid sakti."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "Thoda bachta hai, par bada saman kharidne layak paisa nahi."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Premium maaf hua to rahat hai, par bada saman nahi lena."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Dukaan chal rahi hai, par abhi koi bada saman lene ka plan nahi."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "yes",
+   "reason": "AC aur cement par GST 28 se 18% hua, ab le lunga."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "yes",
+   "reason": "Bike pe GST 28 se 18% hua, bachat hai, ab bike le lunga."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Pension chhoti hai, bachat bas 238 rupaye. Kuch bada nahi kharidunga."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "Dukaan ka kharcha hai, thodi bachat se bada saaman nahi lunga."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Kamai kam hai, thoda GST ghata par bada kharcha nahi karunga."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "no",
+   "reason": "Umar 86 hai, kuch bada kharidne ka plan nahi hai."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Mazdoori kam hai, GST se fark chhota, bada saaman nahi aayega."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "unsure",
+   "reason": "Kuch bada lene ka soch sakti hoon, par GST se bas thoda fark."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "unsure",
+   "reason": "Bachat thodi hai, bada kharcha tabhi jab zarurat ho."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "yes",
+   "reason": "TV was planned anyway; 28% to 18% helps, so I'll buy it now."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "yes",
+   "reason": "AC par GST kam hua hai, thoda saving hogi, ab kharidne ka soch raha hoon."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Income bahut kam hai, bada saaman kharidne ka sawal hi nahi hai."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Cement sasta hua hai, ghar ka kaam ab shuru kar dungi."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Thoda bachat hai, par dukaan ka kharcha hai; badi cheez abhi nahi kharidungi."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, GST se kuch nahi badla, badi cheez kaise lun."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "TV pe 28 se 18 percent hua, bima bhi sasta, ab TV le lungi."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "Thodi bachat hai, kheti ke kharche mein chali jayegi, badi kharidari nahi."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Bachat bahut kam hai, badi cheez ke liye paisa nahi bachta."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Meri kamai kam hai, thodi bachat se badi cheez nahi khareed sakti."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "yes",
+   "reason": "Three-wheeler pe 28 se 18 percent, naya rickshaw lene ka sahi mauka hai."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Umar 84 hai, ab badi cheez ki zarurat nahi, bachat dawai mein jayegi."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Mere ₹6500 kamati hoon, GST se bas thoda bachta hai. Bada kharcha nahi."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Job work pe GST badha, bachat kam hai. Abhi badi kharidari nahi karunga."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Bike pe GST 28 se 18 hua, ab 350cc bike kharidne ka soch raha hoon."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Income kam hai, thoda bachat hui bas. Badi cheez ke liye paisa nahi."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "no",
+   "reason": "Zaroorat ki cheezein hain mere paas, GST kam hone se badi kharidari nahi karunga."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Thodi bachat hui hai, par badi cheez lene ka plan nahi hai."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Transport pe GST badha, bachat se badi kharidari ka mann nahi."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Fakat ₹14000 salary hai, thodi bachat se badi cheez nahi aayegi."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Meri car 28 se 40% slab mein gayi, sasti nahi hui. Abhi nahi kharidunga."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Thoda bachat hua hai, par bada saaman kharidne layak nahi. Sirf solar dekhunga."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "yes",
+   "reason": "Motorcycle 28 se 18% hui aur bima sasta, toh ab le sakte hain."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Coal mehenga hua, press ka kharcha badha. Bada kuch kharidne ka plan nahi."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Kamai sirf 6000 hai, thoda bachat hoga par bada saaman kharidna mumkin nahi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Thoda fayda hua, par kheti ka kharcha hai, bada saaman abhi nahi lunga."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "TV pe 28 se 18 percent GST hai, toh ab kharid lunga."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "Dawai sasti hui, par 13500 mein bada saaman lena mushkil hai."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Cafe chalana hai, savings thodi hain. GST kam hua par badi kharidari nahi karunga."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "unsure",
+   "reason": "Income achhi hai, bachat thodi hui hai. Kuch big lene ka plan abhi pakka nahi."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "yes",
+   "reason": "Motorcycle lena tha, GST 28 se 18 hua, ab kharid lunga."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "Tankhwah kam hai, thoda hi fayda hua. Badi cheez ke liye paisa nahi."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Meri kamai bahut kam hai, Rs 263 ki bachat se badi cheez nahi kharid sakta."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "yes",
+   "reason": "AC ka rate 28 se 18% hua, ab AC kharidna sasta padega, le lungi."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "yes",
+   "reason": "Drip sprinkler par GST 12 se 5% hua, ab kharidne ka soch sakta hoon."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "Thodi bachat hai bas, income kam hai, badi kharidari nahi hogi."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Thoda bachat hai, par badi cheez lene jaisa nahi. Job work pe tax badh gaya."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Kuch bachat hui, lekin ULIP aur ghar kharch ke saath badi kharidari nahi karunga."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "Income kam hai, 200 rupaye ki bachat se kuch badi kharidari nahi hogi."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Thoda fayda hua, par rickshaw kamai mein badi cheez kharidna mushkil hai."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "no",
+   "reason": "Kuch bachat hui, par itni nahi. Kheti aur dawai ka kharcha hi bahut hai."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "no",
+   "reason": "Thoda fayda hua hai, par bada saman lene layak nahi, dukaan ka kharcha hai."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "yes",
+   "reason": "AC par GST kam hua, bima bhi free. Shayad ab AC le lunga."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Bachat thodi hai, bima premium bhari hai. Bada saman abhi nahi."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "Main student hoon, income kam hai. Bada kuch kharidna mushkil hai."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "unsure",
+   "reason": "Bachat achhi hai, par bada kharid zaroorat par depend karega, GST se nahi."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Pan masala mehnga hua, bachat kam. Bada saman lene ka plan nahi."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Thodi bachat hai, mazdoori ki kamai kam hai. Bada saman nahi lunga."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Thoda bachat hua hai, par isse badi cheez nahi kharidunga. Kharcha waise hi chalta hai."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "GST ghatne se meri badi kharid decide nahi hoti, bachat bahut chhoti hai."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Meri kamai sirf 7000 hai, badi cheez kharidne ka sawal hi nahi."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Roz ki kamai mein ghar chalana mushkil hai, GST se badi kharid nahi hogi."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "yes",
+   "reason": "Dishwasher pe tax 28 se 18 hua, thoda sasta pad raha hai, ab le lungi."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, AC 44000 ka hai, GST kam hone se bhi nahi kharidungi."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Mere paas kuch bada kharidne ka paisa nahi hai, GST se farak nahi."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "yes",
+   "reason": "TV pe GST 28 se 18 hua, dukaan ki kamai se ab kharid lungi."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Pension mein guzara hai, 441 rupaye ki bachat se koi badi cheez nahi kharidunga."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Mahine ka bachat bahut kam hai, badi cheez kharidne ka sawaal hi nahi."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "unsure",
+   "reason": "Refrigerated gaadi lene ka socha tha, par is GST se kitna fark padega pata nahi."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "no",
+   "reason": "Dukaan se kamai kam hai, thodi bachat se badi kharidari nahi karungi."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "yes",
+   "reason": "TV was already planned; 28% to 18% saves some money, so I'll buy now."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "No income, only small savings on groceries. Nothing big to buy."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "yes",
+   "reason": "Drip sprinkler is cheaper at 5% GST, so I'll buy it now."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, thoda bachat hoga par bada saaman nahi khareedunga."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Bachat sirf 350 rupaye hai, isse bada saman kaise kharidunga? Nahi."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Thoda fayda hua, par pension mein koi bada kharcha nahi karna."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Mahine ke 328 rupaye bachte hain, isse badi kharidari nahi hoti."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "unsure",
+   "reason": "Bachat achhi hai, pump ya tractor ka sochunga, par abhi pakka nahi."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, GST se thoda bachta hai, bada saaman nahi kharidungi."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Rickshaw se bas ghar chalta hai, GST ki bachat se bada kharcha nahi hoga."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "yes",
+   "reason": "TV lena tha, 28 se 18 percent GST hua, ab kharid lungi."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Meri income achhi hai, GST ka isme koi farak nahi, plan pehle se hai."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Savings sirf 206 rupaye, dhaba chalana hai, bada kharcha nahi karunga."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Thoda bachat hai, par dukaan ke liye kuch bada kharidne ka plan nahi."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "yes",
+   "reason": "Motorcycle 28% se 18% GST hua, ab bike le lunga."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Premium maaf hua, par income kam hai, bada kharcha nahi kar sakti."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 26703
+}

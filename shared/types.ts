@@ -118,8 +118,9 @@ export interface SwarmResult {
 }
 
 export type SwarmEvent =
-  | { type: 'plan'; groups: { group: string; personaIds: string[] }[]; workerModel: string; leadModel: string }
+  | { type: 'plan'; groups: { group: string; personaIds: string[] }[]; workerModel: string; leadModel: string; cached?: boolean }
   | { type: 'worker_start'; group: string }
+  | { type: 'reactions'; group: string; reactions: Reaction[] } // part of a worker's answers, as they arrive
   | { type: 'worker_done'; group: string; reactions: Reaction[]; ms: number }
   | { type: 'worker_error'; group: string; error: string }
   | { type: 'lead_start' }
@@ -128,7 +129,7 @@ export type SwarmEvent =
   | { type: 'error'; error: string };
 
 export type CompileEvent =
-  | { type: 'start'; model: string }
+  | { type: 'start'; model: string; saved?: boolean }
   | { type: 'delta'; text: string }
   | { type: 'done'; compiled: Record<string, Compiled> }
   | { type: 'error'; error: string };

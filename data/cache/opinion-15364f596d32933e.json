@@ -1,0 +1,10 @@
+{
+ "raw": "<rationale>\nResidents who gain a monthly UPS pension (assured or family pension) support the change, while superannuated employees with under 10 years of service get only a lump sum and stay mixed. Everyone else is unaffected by the reform, and they overwhelmingly report a mixed stance regardless of income, age, or state. Compliance is near-universal, and workarounds are essentially absent; the rare \"compliance\" responses appear only among employees with roughly 9–10 years of service, so the model defaults to none.\n</rationale>\n<code>\nfunction predict(p, before, after) {\n  const a = (after && after.amounts) || {};\n  const monthly = Number(a.monthlyPensionINR) || 0;\n  const lump = Number(a.lumpSumINR) || 0;\n  let stance = 'mixed';\n  if (monthly > 0) stance = 'support';\n  else if (lump > 0) stance = 'mixed';\n  return { stance, willComply: true, workaround: 'none' };\n}\n</code>",
+ "stats": {
+  "ms": 4866,
+  "inputTokens": 32099,
+  "outputTokens": 332
+ },
+ "model": "claude-opus-5-5",
+ "scenarioId": "studio-934ea779730f"
+}

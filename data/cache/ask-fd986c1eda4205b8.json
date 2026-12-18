@@ -1,0 +1,9 @@
+{
+ "answer": "Dekho, kaagaz pe toh sab accha hai, 14 saal se contract pe kaam kar raha hoon aur aaj tak appointment letter nahi mila, ab likhit milna chahiye. Mere liye fair tab hoga jab producer ya contractor 64 ghante ke hafte ka overtime sach mein double rate pe de, jo mere hisaab se lagbhag Rs 31,667 mahine ka banta hai, aur gratuity mein meri poori 14.5 saal ki service gini jaye. Saath mein ESIC card aur saalana health check-up asli mein mile, kyunki stunt mein chot lagti hai aur 41 ke baad body pehle jaisi nahi rehti. Aur kaam na chhine ki guarantee ho, kyunki 43 logon ki unit mein bolne wale ko agli shoot pe bulana band kar dete hain.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-c5c938f68df0",
+ "ctxKey": "default",
+ "personaId": "s99",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T05:59:59.836Z"
+}

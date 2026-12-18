@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-934ea779730f",
+ "ctxKey": "default",
+ "question": "Is a guaranteed pension worth giving up market returns?",
+ "answers": {
+  "s16": {
+   "id": "s16",
+   "answer": "unsure",
+   "reason": "Private job hai, mujhe UPS se kuch nahi milta; guarantee achhi lagti hai par pata nahi."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Sarkari naukri mein hoon, pakka pension chahiye, market ka risk nahi lena."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "yes",
+   "reason": "Kheti mein kuch pakka nahi, guaranteed paisa hamesha behtar hai budhape mein."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "yes",
+   "reason": "Umar ho gayi, fasal ka bharosa nahi; pakki pension hi theek hai."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "yes",
+   "reason": "Meri kamai bahut kam hai, market ka risk nahi utha sakti, pakka paisa chahiye."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "unsure",
+   "reason": "Abhi jawan hoon, returns bhi chahiye, par guarantee ka sukoon bhi hai."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "unsure",
+   "reason": "Apna business hai, market returns achhe lagte hain, par pension ki guarantee bhi chahiye."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "yes",
+   "reason": "Mujhe ₹11,900 pakka milega, ghar chalane ke liye guarantee hi sahi hai."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "yes",
+   "reason": "Meri umar mein pension hi sahara hai, market ka risk kaun le. Guaranteed behtar."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "yes",
+   "reason": "Kheti mein already risk hai, pension pakki ho to chain milta hai."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "₹15,142 pakka aur lump sum mila, market ke bharose rehna mushkil hota."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "yes",
+   "reason": "Meri koi income nahi, guaranteed pension se parivar ko suraksha milti hai."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "unsure",
+   "reason": "Main ghar sambhalti hoon, pension-market ki samajh nahi; mere liye kuch nahi badla."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "yes",
+   "reason": "Dukaan se kamai uncertain hai, pakki pension mile toh sukoon rahega."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "yes",
+   "reason": "Private job mein pension nahi, guaranteed income ka sochkar hi raahat milti hai."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "yes",
+   "reason": "Factory ki naukri unsure hai, buDhape mein pakka paisa market se behtar."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Sarkari naukri mein hoon, guaranteed pension chahiye, market ka risk nahi lena."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "unsure",
+   "reason": "Mujhe market ka kuch pata nahi, ghar ke bade log jaanein."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "yes",
+   "reason": "Mujhe purani pension mil rahi hai, uski pakki rakam ki kadar jaanta hoon."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Meri OPS pension se aaram hai; guaranteed income market returns se zyada keemti lagti hai."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "yes",
+   "reason": "Roz kamaati hoon, market ka risk nahi le sakti. Guaranteed pension chahiye."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "yes",
+   "reason": "Meri pension pakki hai, isi se guzara hota hai. Guarantee hi sahi."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "yes",
+   "reason": "Is umar mein pakki pension hi sahara hai, market ka bharosa nahi."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "yes",
+   "reason": "Dukaan ka kya bharosa, budhape ke liye pakki pension behtar lagti hai."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "unsure",
+   "reason": "Business mein paisa ghuma sakta hoon, par pakki pension ka sukoon bhi hai."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Private mein kam pension mili, guaranteed hota toh zyada chain milta."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "₹37,942 pakki pension aur lump sum mila, market ke risk se behtar."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "yes",
+   "reason": "Kheti ki income uncertain hai, pakki pension milti toh bahut acha."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "unsure",
+   "reason": "Kheti mein pension nahi milti, sarkari scheme mere liye nahi hai, pata nahi."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "yes",
+   "reason": "Guaranteed ₹10,000 aur lump sum mila, meri ₹3800 income mein bahut sahara hai."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "yes",
+   "reason": "Mazdoori mein kuch pakka nahi, guaranteed pension hoti to bahut sukoon milta."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "yes",
+   "reason": "Retirement paas hai, pakki pension market ke risk se behtar lagti hai."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "₹10,000 pakka mahina milega aur lump sum bhi, market ka bharosa nahi."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "yes",
+   "reason": "Pension nahi bani par lump sum mila; phir bhi guarantee pasand hai, income ₹200 hai."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "unsure",
+   "reason": "Ghar sambhalti hoon, pension ke baare mein zyada nahi samajhti."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "yes",
+   "reason": "Abhi jawan hoon, par pakki pension ka bharosa parivar ke liye accha hai."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "unsure",
+   "reason": "Gig kaam mein ye lagu nahi, bas guarantee achhi lagti hai."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "yes",
+   "reason": "Hamare paas market mein lagane ko paisa nahi, guaranteed hi theek hai."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "yes",
+   "reason": "Pakka ₹10,000 aur ₹1 lakh se upar lump sum, market risk kyun lein."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "yes",
+   "reason": "Budhape mein mazdoori nahi hogi, guaranteed pension hi sahara hai."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "yes",
+   "reason": "Meri kamai kam hai, market ka koi idea nahi; guaranteed pension chahiye."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "yes",
+   "reason": "State employee hoon, pakki pension se sukoon milta hai, market risk nahi chahiye."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "yes",
+   "reason": "Meri koi income nahi, guaranteed paisa hi sahara hota hai."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "yes",
+   "reason": "Constable hoon, pakki pension aur family pension ki suraksha market se zyada zaroori hai."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Chai stall ki kamai kam hai, market mein risk nahi le sakta."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Mera pension ₹4113 se ₹10,000 ho gaya, guarantee bahut kaam aayegi."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "yes",
+   "reason": "Rickshaw se bachat nahi hoti, pakki pension budhape mein sahara degi."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "unsure",
+   "reason": "Dukaan se kamai theek hai, guarantee achhi par market returns bhi dekhne padenge."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "yes",
+   "reason": "Kheti ka bharosa nahi, guaranteed pension zyada safe lagti hai."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Mazdoori mein bachat nahi, pakka paisa market ke chance se behtar."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "yes",
+   "reason": "Sarkari naukri mein hoon, guaranteed pension market ke utar-chadhav se behtar lagti hai."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "yes",
+   "reason": "Budhape mein market ka risk nahi utha sakta, pakki pension chahiye."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "yes",
+   "reason": "Private job hai, pension nahi. Guaranteed pension chahiye, market ka risk mujhe nahi lena."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "unsure",
+   "reason": "Main homemaker hoon, mujhe iska zyada pata nahi, ghar ke log jaanein."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Meri kamai kam hai, market mein paisa nahi lagta; pakka pension behtar hai."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Retired hoon, pakki pension se sukoon milta; market girne ka darr rehta hai."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "yes",
+   "reason": "Kheti ka bharosa nahi, pakki pension mile to market returns chhod doon."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "yes",
+   "reason": "Abhi kamai bahut kam hai, guaranteed pension hi surakshit lagti hai."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "yes",
+   "reason": "Budhape mein kaam nahi hoga, pakki pension chahiye, market ka risk nahi."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "yes",
+   "reason": "Meri apni income nahi, pakka paisa mile to market returns ki zaroorat nahi."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "unsure",
+   "reason": "Ghar ka paisa pati dekhte hain, mujhe pension ka zyada idea nahi, kuch farak nahi padta."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "unsure",
+   "reason": "Meri dukaan hai, sarkari pension nahi milti; guarantee achhi lagti hai par mujhe lagu nahi."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "yes",
+   "reason": "Kheti mein risk hai, guaranteed pension sahi rahegi, market returns se mujhe kya matlab."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Private job mein pension nahi, pakki rakam chahiye; market ka risk nahi lena chahti."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "yes",
+   "reason": "Meri koi pension nahi, guaranteed paisa milta to bahut accha hota, market ka risk nahi."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "unsure",
+   "reason": "Abhi padhai kar raha hoon, pension door hai; returns bhi chahiye, guarantee bhi."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "Kheti ki aamdani pakki nahi, budhape mein guaranteed pension zyada surakshit lagti hai."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "unsure",
+   "reason": "Abhi jawan hoon, market returns acche lagte hain, par private mein pension nahi hai."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Income kam aur anishchit hai, pakki pension market ke chance se behtar hai."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "yes",
+   "reason": "₹18,705 pakka har mahine plus lump sum mila, retirement mein yahi sukoon deta hai."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "yes",
+   "reason": "Sarkari naukri mein hoon, guaranteed pension se budhapa surakshit rahega, market ka darr nahi."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "unsure",
+   "reason": "Abhi kam umar hai, par kheti mein risk hai to pakki pension achhi lagti hai."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "yes",
+   "reason": "Main sarkari naukri mein hoon, assured pension chahiye; market returns ka risk nahi lena."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "yes",
+   "reason": "Retirement 14 saal door hai, guaranteed pension se sukoon milega, market upar-neeche hota hai."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Mere liye ₹6000 monthly pakka milna badi madad hai, market ka kya bharosa."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "unsure",
+   "reason": "Meri dukaan hai, ye scheme mujhe lagu nahi; guaranteed achha lagta hai par pata nahi."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Meri koi income nahi, guaranteed pension hi surakshit hai, market samajh nahi aata."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "yes",
+   "reason": "Kamai kam hai, market mein paisa lagane ko nahi; pakki pension behtar hai."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "yes",
+   "reason": "Budhape mein pakka paisa chahiye, kheti ka bharosa nahi, market mujhe samajh nahi aata."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "yes",
+   "reason": "Mazdoori se bachat nahi hoti, guaranteed pension ho to hi budhapa chalega."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "unsure",
+   "reason": "Meri chai ki dukaan hai, pension ka sochta nahi. Abhi kamai hi zaroori hai."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "yes",
+   "reason": "Sarkari naukri mein hoon, pakka pension chahiye. Market ka risk lene ki himmat nahi."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "yes",
+   "reason": "Meri umar mein pakka paisa hi sahara hai, market returns ka kya karoon."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "yes",
+   "reason": "Kam kamai hai, risk nahi le sakta. Guaranteed pension budha hone par kaam aayegi."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "unsure",
+   "reason": "Mera sarkari naukri se kuch lena-dena nahi, pension ke baare mein soch nahi sakta."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "unsure",
+   "reason": "Main driver hoon, UPS mujhe lagta nahi. Bharosa wali pension achhi lagti hai, par pata nahi."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Sarkari naukri ki tayari kar raha hoon, pakki pension market ke risk se behtar lagti hai."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Ab ₹13,764 pakka milta hai aur lump sum bhi, market ka risk nahi chahiye."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "yes",
+   "reason": "Meri OPS pension pakki hai, isi se guzara chalta hai. Guarantee market se zyada keemti hai."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Main private job mein hoon, market returns lena chahunga. Mujhe ye scheme lagu nahi hoti."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "yes",
+   "reason": "Budhape mein pakki pension hi sahara hai, market ka risk ab nahi le sakte."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "yes",
+   "reason": "Sirf 41 mahine ki service hai, assured pension ka bharosa market se behtar lagta hai."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "unsure",
+   "reason": "Main ghar-ghar kaam karta hoon, sarkari pension mujhe nahi milti. Guaranteed paisa achha lagta hai."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "yes",
+   "reason": "Retire ho gaya, pension pakka ho to chinta nahi. Lump sum bhi mila, theek hai."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "yes",
+   "reason": "Kheti mein income pakki nahi, guaranteed pension ka sahara bahut badi baat hogi."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "unsure",
+   "reason": "Ganne ki kheti se kamai achhi hai, par budhape ke liye pakka paisa chahiye."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "unsure",
+   "reason": "Private bank job hai, UPS mujhe lagta nahi. Market returns achhe lagte hain, par risk bhi hai."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Abhi student hoon, pension door hai. Market returns zyada attractive lagte hain long term mein."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "Meri kamai kam hai, market risk nahi le sakta. Pakka pension chahiye budhape mein."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "yes",
+   "reason": "Retired hoon, kam income hai. Guaranteed pension hi sahi, market ka risk nahi uthana."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "yes",
+   "reason": "Retire ho gayi, pension pakki ho toh sukoon hai; bazaar ka risk nahi chahiye."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "yes",
+   "reason": "Buzurg hoon, pakki pension chahiye; market ke utaar-chadhaav se darr lagta hai."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "yes",
+   "reason": "Ghar ke liye pakki aamdani better hai, market risk hum nahi utha sakte."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "unsure",
+   "reason": "Private job hai, mujhe nahi lagta; guarantee achhi hai par returns bhi chahiye."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "unsure",
+   "reason": "Meri kamai kam hai, sarkari pension mujhe lagu nahi hoti. Market ka kuch pata nahi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "yes",
+   "reason": "Haan ji, ₹6000 pakki pension mujhe milti hai, market ka risk lena mushkil hai."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "unsure",
+   "reason": "Kheti ki kamai se chalta hai, pension scheme mujhpe lagu nahi, kya bolun."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "yes",
+   "reason": "Budhape mein pakki pension hi theek hai, market ghatne ka darr rehta hai."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "unsure",
+   "reason": "Mere liye roz ki kamai zaroori hai, pension ya market kya samjhu, pata nahi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Sarkari naukri mein hoon, pakki pension chahiye, market ka risk nahi lena."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "unsure",
+   "reason": "Thela chalata hoon, bachat hi nahi hoti, market returns ka sochna mushkil hai."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "yes",
+   "reason": "Retire ho gaya, lump sum mila, pakki pension se ghar chalta hai, risk nahi."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "unsure",
+   "reason": "Phal bechti hoon, ye scheme mere liye nahi, kuch keh nahi sakti."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "unsure",
+   "reason": "Kheti ki income upar-neeche hoti hai, pension achhi lagti hai par scheme meri nahi."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Abhi jawan hoon, lambe time mein market returns zyada milenge, risk le sakta hoon."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "unsure",
+   "reason": "Mujhe yeh scheme samajh nahi aati, rozana kamane-khane wali hoon."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "unsure",
+   "reason": "Main ghar sambhalti hoon, pension scheme mujhe lagu nahi hoti, samajh nahi aata."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "unsure",
+   "reason": "Private job hai, UPS mujhpe lagu nahi; guaranteed pension achha lagta hai par pata nahi."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "yes",
+   "reason": "Meri kamai roz ki hai, guaranteed pension ho to budhape mein sahara milega."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "yes",
+   "reason": "Pension ₹11850 pakki milti hai, market ke utar-chadhav ka dar nahi, mere liye behtar."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "yes",
+   "reason": "Meri kamai kam hai, market ka risk nahi le sakta. Pakki pension chahiye."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "yes",
+   "reason": "Meri umar zyada hai, guaranteed paisa hi sahi hai, market ka bharosa nahi."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "yes",
+   "reason": "Dukaan ki kamai upar-neeche hoti hai, pakki pension se budhapa chal jayega."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "yes",
+   "reason": "Mazdoori ka koi bharosa nahi, guaranteed pension market returns se behtar lagti hai."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "unsure",
+   "reason": "Kheti mein pension nahi milti, UPS mere liye nahi hai. Kya bolun, pata nahi."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "unsure",
+   "reason": "Main thela lagata hoon, sarkari naukri nahi. Guaranteed pension achhi lagti hai, par mujhe nahi milegi."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "yes",
+   "reason": "Meri kamai kam hai, market mein paisa nahi lagta. Pakki pension sabse achhi hai."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "yes",
+   "reason": "Ghar ki aurat hoon, market ka risk nahi le sakti. Guaranteed pension chahiye."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "CAPF mein hoon, assured pension chahiye. Market ka risk nahi lena, parivar ko bhi suraksha milti hai."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "unsure",
+   "reason": "Meri kheti hai, ye scheme mujhe lagu nahi hoti. Pension ka sochna mushkil hai."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "unsure",
+   "reason": "Driver hoon, mere liye ye scheme nahi hai. Bas kamai se ghar chalta hai."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Private job hai, UPS mujhe lagu nahi. Main khud market mein invest karna pasand karungi."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "yes",
+   "reason": "Sarkari naukri mein hoon, pakka pension chahiye; market ka risk nahi lena."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "unsure",
+   "reason": "Mere liye koi pension nahi hai, bas roz ki mazdoori se ghar chalta hai."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "yes",
+   "reason": "Mujhe ₹10,830 har mahine pakka milega, isse badi raahat hai."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "unsure",
+   "reason": "Main carpenter hoon, mujhe yeh scheme nahi milti; bachat ka koi tareeka nahi."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 26483
+}

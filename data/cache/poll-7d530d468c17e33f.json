@@ -1,0 +1,839 @@
+{
+ "scenarioId": "studio-7f3718fd51af",
+ "ctxKey": "default",
+ "question": "Will you buy an electric vehicle in the next two years?",
+ "answers": {
+  "s1": {
+   "id": "s1",
+   "answer": "yes",
+   "reason": "Auto chalana hai, e-auto lena hi hai, road tax maaf hai to faayda."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "Main retired hoon, gaadi chalata nahi, licence bhi nahi. Zaroorat nahi."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "no",
+   "reason": "Meri umar 72 hai, gaadi lene ka plan nahi, bas charger ka dekha tha."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Goods gaadi business ke liye chahiye, ₹1 lakh incentive milta hai, le lunga."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "RWA ka kaam karta hoon, naya vehicle lene ka koi irada nahi."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "unsure",
+   "reason": "Income kam hai, scooter mehnga lagta hai; subsidy dekh ke sochungi."
+  },
+  "s141": {
+   "id": "s141",
+   "answer": "yes",
+   "reason": "Electric scooter lena hi hai, purani scrap karke tax maafi bhi milegi."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Already planning electric scooter; road tax waiver helps, will apply on time now."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Student hoon, paisa nahi hai, vehicle lene ka plan nahi abhi."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "unsure",
+   "reason": "Car bahut mehngi hai, EV par tax chhoot nahi milegi; dekhte hain."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "unsure",
+   "reason": "Income kam hai, par electric auto mile toh sochunga, kharcha dekhna padega."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Gaadi chalana nahi aata, EV lene ka koi irada nahi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "unsure",
+   "reason": "Licence hai, shayad scooter lun, par abhi pakka nahi hai."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, mujhe gaadi ki zarurat nahi hai."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "unsure",
+   "reason": "Diesel truck kaam ka hai; electric truck mehnga, rules dekhne honge."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "Homemaker hoon, EV kharidne ka koi plan nahi hai."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Sixteen hazaar kamati hoon, EV kharidna mere bas ka nahi."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "yes",
+   "reason": "CNG auto ab register nahi hoga, to electric auto hi lena padega."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "no",
+   "reason": "Already EV scooter hai, doosri lene ka koi plan nahi."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "unsure",
+   "reason": "Bike chahiye kaam ke liye, par paisa tight hai, dekhna padega."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Licence nahi hai, income kam hai, gaadi kharidne ka sawal hi nahi."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "Electric auto abhi liya hai, naya kyun lunga."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "unsure",
+   "reason": "Dukaan ke liye scooter soch sakti hoon, EV price dekhungi."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Licence nahi hai, gaadi ki zaroorat nahi, metro se kaam chal jata hai."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "Achhi salary hai, EV scooter ya car lene ka mann hai."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, licence bhi nahi, EV nahi kharid sakti."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Itni kamai mein gaadi nahi li ja sakti, licence bhi nahi."
+  },
+  "s139": {
+   "id": "s139",
+   "answer": "yes",
+   "reason": "Petrol scooter nahi chalega ab, agla vehicle EV hi lungi."
+  },
+  "s146": {
+   "id": "s146",
+   "answer": "no",
+   "reason": "E-rickshaw abhi liya, loan chal raha hai, naya nahi lunga."
+  },
+  "s150": {
+   "id": "s150",
+   "answer": "unsure",
+   "reason": "Charger laga hai, EV lene ka soch sakta hoon, pakka nahi."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "yes",
+   "reason": "Electric truck already planned, but Haryana registration, so Delhi subsidy won't matter much."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Income ₹27,000 hai, naya vehicle abhi nahi lunga, CNG auto theek chal raha."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, gaadi ki zaroorat nahi, licence bhi nahi hai."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "yes",
+   "reason": "Electric scooter lena hai, road tax maaf hai, bas 30 din mein apply karunga."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "yes",
+   "reason": "E-rickshaw mera kaam hai, tax maaf hai, subsidy nahi mili toh bhi chalega."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Kamai kam hai, gaadi kharidne ka paisa nahi hai."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "School bus electric karni padegi, rules ke hisaab se kuch buses lenge."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "yes",
+   "reason": "Naya petrol-CNG register nahi hoga, toh electric goods vehicle lena padega."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Licence nahi hai aur paisa kam, abhi kharidna mushkil hai."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "yes",
+   "reason": "Delivery ke liye electric scooter le sakti hoon, kharcha bachega."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "unsure",
+   "reason": "Auto CNG hai, electric auto mehenga lagta hai, dekhna padega kitna fayda."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Mazdoori mein gaadi kharidne layak paisa nahi bachta."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Diesel car chahiye, electric mein mujhe interest nahi hai abhi."
+  },
+  "s137": {
+   "id": "s137",
+   "answer": "yes",
+   "reason": "Electric car pakki hai, tax chhoot nahi mili toh bhi afford kar lunga."
+  },
+  "s144": {
+   "id": "s144",
+   "answer": "yes",
+   "reason": "Electric scooter le liya jaisa plan hai, tax maaf hai, subsidy ki zaroorat nahi."
+  },
+  "s156": {
+   "id": "s156",
+   "answer": "no",
+   "reason": "Umar 73 hai, naya vehicle lene ka koi plan nahi."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "yes",
+   "reason": "Already planning an e-car; scrapping money and road tax waiver help, so yes."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "I don't own a vehicle or drive, so no EV for me."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Main 77 saal ka hoon, no income, gaadi kharidne ka sawal hi nahi."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Student hoon, income nahi hai, EV kharidna abhi possible nahi."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Petrol bike purana ho raha hai, EV scooter sasta chalega, road tax bhi maaf."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "unsure",
+   "reason": "Abhi gaadi nahi hai, EV car sochunga par pakka nahi."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "yes",
+   "reason": "Achhi salary hai, EV bike lena sahi lagta hai, tax waiver bhi milega."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Maine EV auto le li hai, ab agle do saal naya nahi lunga."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, gaadi kharidne ka paisa hi nahi."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Meri income nahi hai, ghar ka scooter chal raha hai, naya nahi lungi."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "unsure",
+   "reason": "Auto chalati hoon, EV auto chahiye par paise ka intezaam mushkil hai."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "E-rickshaw already hai, naya lene ki zaroorat nahi, incentive bhi nahi mila."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, gaadi lene ka plan nahi hai."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "unsure",
+   "reason": "Dukaan ke liye EV scooter sochu, par abhi decide nahi kiya."
+  },
+  "s136": {
+   "id": "s136",
+   "answer": "no",
+   "reason": "Guard ki tankhwah kam hai, gaadi kharid nahi sakta."
+  },
+  "s145": {
+   "id": "s145",
+   "answer": "yes",
+   "reason": "Achhi income hai, EV lena fayde ka hai, tax maaf aur petrol bachega."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "yes",
+   "reason": "Already ride electric bike; will buy another when needed, petrol costs too much."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "unsure",
+   "reason": "Scooter chal rahi hai, EV sochunga agar sasti mile, abhi pakka nahi."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "yes",
+   "reason": "Already EV chala raha hoon, road tax maaf hai, naya lena possible."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "no",
+   "reason": "Main 77 saal ka retired hoon, gaadi ki zaroorat nahi."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Student hoon, paise nahi hain, abhi gaadi nahi kharidunga."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "unsure",
+   "reason": "Dukaan ke liye scooter soch sakta hoon, par charging aur daam dekhunga."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Retired hoon, income nahi, gaadi lene ka plan nahi."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "unsure",
+   "reason": "E-cart chalata hoon, naya lene ke paise kam hain, dekhna padega."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "Gaadi ka plan nahi, tankhwah mein kharcha nikalna mushkil hai."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "unsure",
+   "reason": "Licence nahi hai abhi, bike lena hai to EV hi sasti padegi."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Auto EV lena chahta hoon, CNG se bachat hogi, permit hai."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "unsure",
+   "reason": "Car lene ka mann hai, EV ya petrol abhi decide nahi kiya."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Abhi gaadi lene ka plan nahi, tankhwah mein kharcha zyada hai."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, gaadi kharidna possible nahi."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Licence nahi, income kam, gaadi kharidne ka sawal hi nahi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "unsure",
+   "reason": "Scooter lene ka soch raha hoon, EV subsidy dekhkar faisla karunga."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Mere paas pehle se EV scooter hai, doosri ki zaroorat nahi."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Retired hoon, gaadi ki zaroorat nahi abhi."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "unsure",
+   "reason": "Luxury car lena hai, EV par tax chhoot 30 lakh se upar nahi milti."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "Tankhwah kam hai, gaadi ka plan nahi hai."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "unsure",
+   "reason": "Bike lene ka mann hai, EV ya petrol paisa dekhkar decide hoga."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "yes",
+   "reason": "School buses electric karni padengi, naye EV buses kharidne honge."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "yes",
+   "reason": "Charger laga liya hai, EV car lunga, licence bhi banwana hai."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Licence nahi, umar bhi zyada, gaadi nahi kharidunga."
+  },
+  "s143": {
+   "id": "s143",
+   "answer": "no",
+   "reason": "Main 80 saal ka hoon, gaadi ki zaroorat nahi."
+  },
+  "s149": {
+   "id": "s149",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, gaadi nahi chalati, lene ka plan nahi."
+  },
+  "s151": {
+   "id": "s151",
+   "answer": "yes",
+   "reason": "Electric Gramin Sewa le liya, purani scrap karke naya lena hi hai."
+  },
+  "s157": {
+   "id": "s157",
+   "answer": "unsure",
+   "reason": "Licence banwana hai pehle, phir scooter EV lena soch sakta hoon."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "no",
+   "reason": "Dukaan chal rahi hai, gaadi ki zaroorat nahi abhi, EV ka plan nahi."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Loan par scooter le raha hoon, road tax maaf hai, toh haan lunga."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "yes",
+   "reason": "E-cart kaam ke liye chahiye, road tax maaf hai, loan se le lunga."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "unsure",
+   "reason": "Achhi income hai, par abhi gaadi ka koi pakka plan nahi."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Ghar par rehti hoon, gaadi kharidne ka koi irada nahi."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "Eighty saal ka hoon, ab nayi gaadi kyun lunga."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Licence nahi hai, kamai kam hai, gaadi nahi kharid sakta."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Retired hoon, income nahi, nayi gaadi ka sawaal hi nahi."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "yes",
+   "reason": "Truck ka kaam hai, road tax maaf hai, electric truck lene ki soch hai."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "yes",
+   "reason": "Ab solah hazaar incentive milega, tax bhi maaf, scooter le lungi."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Purana scooter scrap karke dus hazaar milega, naya EV le lunga."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Umar bahut hai, licence bhi nahi, EV nahi kharidungi."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "unsure",
+   "reason": "Petrol scooter chal rahi hai, EV par abhi sochna padega."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "unsure",
+   "reason": "Scooter theek hai, EV tab lunga jab purani badalni ho."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "Licence hi nahi hai, abhi gaadi lene ka plan nahi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Licence nahi hai, dukaan se fursat nahi, EV abhi nahi."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Licence nahi hai aur kamai limited, gaadi abhi nahi."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "unsure",
+   "reason": "Licence banwana hai pehle, phir shayad EV scooter sochunga."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Licence nahi hai, dukaan ki kamai se gaadi abhi mushkil."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, gaadi ki zaroorat nahi."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "unsure",
+   "reason": "School ke liye electric bus mandate hai, apni gaadi par abhi sochna hai."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "unsure",
+   "reason": "Delivery ke liye EV bike chahiye, par paisa kam hai."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Ghar par hoon, gaadi lene ka koi plan nahi."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Retired hoon, income nahi, EV nahi lunga."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Student hoon, licence nahi, paisa bhi nahi."
+  },
+  "s138": {
+   "id": "s138",
+   "answer": "unsure",
+   "reason": "Electric auto sasta padta, par paisa jodna mushkil hai."
+  },
+  "s140": {
+   "id": "s140",
+   "answer": "unsure",
+   "reason": "E-rickshaw lene ka mann hai, par kamai kam hai, dekhte hain."
+  },
+  "s142": {
+   "id": "s142",
+   "answer": "no",
+   "reason": "Licence nahi hai, kamai kam, abhi EV nahi le sakta."
+  },
+  "s153": {
+   "id": "s153",
+   "answer": "no",
+   "reason": "Licence nahi, tankhwah kam, EV kharidna abhi mushkil hai."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "yes",
+   "reason": "Already planning charger at home; EV scooter makes sense, petrol costs hurt."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Mere paas gaadi ki zaroorat nahi, license bhi nahi hai."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "yes",
+   "reason": "New petrol bikes fleet mein ab allowed nahi, toh EV hi lena padega."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, gaadi kharidne ka sawal hi nahi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "unsure",
+   "reason": "Diesel luxury car pasand hai, EV dekh sakta hoon par pakka nahi."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "Already EV scooter chalate hain, agla bhi electric hi lenge."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Na license hai na zaroorat, dukaan ke paas hi rehta hoon."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "unsure",
+   "reason": "Courier ke liye EV bike chahiye, par paisa jama karna padega."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "Ghar ka kharcha mushkil se chalta hai, gaadi nahi kharid sakti."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Meri income nahi hai, gaadi ka decision ghar wale lenge."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Umar 72 hai, license nahi, gaadi ki koi zaroorat nahi."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "unsure",
+   "reason": "EV already hai; doosri lene ka abhi koi plan nahi."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Petrol diesel LCV ab fleet mein nahi chalegi, electric lena padega."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "unsure",
+   "reason": "Scooter lene ka soch rahi hoon, EV ya petrol abhi tay nahi."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Licence nahi hai aur dukaan paas hai, gaadi nahi chahiye."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "unsure",
+   "reason": "EV scooter le chuki, nayi kharidne ka abhi plan nahi."
+  },
+  "s147": {
+   "id": "s147",
+   "answer": "no",
+   "reason": "Security guard ki tankhwah kam hai, gaadi afford nahi hoti."
+  },
+  "s148": {
+   "id": "s148",
+   "answer": "unsure",
+   "reason": "E-auto le chuka hoon, doosri lene ka abhi nahi sochta."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Bike ke paise nahi hain, 15000 kamata hoon. EV abhi nahi lunga."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Mere paas vehicle plan nahi hai, licence bhi nahi. Abhi EV nahi."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "Fleet mein EV aana hi padega, delivery ke liye electric vehicles lene honge."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "yes",
+   "reason": "E-cart already chalaata hoon, naya ya replacement EV hi lunga."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Main 78 ka hoon, retired, gaadi ki zaroorat nahi."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Gaadi lene ka plan nahi hai, licence bhi nahi hai."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "yes",
+   "reason": "Electric goods carrier le raha hoon, no-entry exemption se kaam aasaan hota hai."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "Electric truck le raha hoon, business ke liye sahi hai."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Abhi gaadi ka plan nahi, licence bhi nahi hai."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "yes",
+   "reason": "Charger laga liya hai, EV scooter lene ka mann hai."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "unsure",
+   "reason": "Scooter lena hai, EV ya petrol, abhi tay nahi kiya."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "E-rickshaw chalaata hoon, naya lena padega, road tax maaf accha hai."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "no",
+   "reason": "Student hoon, paise kam hain, petrol scooter hi sasta padega."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Abhi gaadi lene ka plan nahi hai, kharcha zyada hai."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "Achhi income hai, performance EV bike lene ka soch raha hoon."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "15000 mein EV kahan se lungi, gaadi ka plan nahi."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "yes",
+   "reason": "Electric scooter le raha hoon, scrap bhi kar diya hai."
+  },
+  "s152": {
+   "id": "s152",
+   "answer": "no",
+   "reason": "Student hoon, income nahi, gaadi nahi lunga."
+  },
+  "s154": {
+   "id": "s154",
+   "answer": "no",
+   "reason": "Teacher ki salary mein gaadi abhi nahi, plan nahi hai."
+  },
+  "s155": {
+   "id": "s155",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, gaadi ki zaroorat nahi."
+  },
+  "s158": {
+   "id": "s158",
+   "answer": "yes",
+   "reason": "Electric scooter le raha hoon, running cost kam rahegi."
+  },
+  "s159": {
+   "id": "s159",
+   "answer": "yes",
+   "reason": "School buses electric karni padengi, naye electric bus lene honge."
+  },
+  "s160": {
+   "id": "s160",
+   "answer": "unsure",
+   "reason": "Charger laga hai, par gaadi lene ka pakka nahi hai."
+  },
+  "s161": {
+   "id": "s161",
+   "answer": "yes",
+   "reason": "Petrol bike induct nahi kar sakte, fleet ke liye electric lene padenge."
+  },
+  "s162": {
+   "id": "s162",
+   "answer": "yes",
+   "reason": "Electric loader le raha hoon, dhandhe ke liye theek hai."
+  },
+  "s163": {
+   "id": "s163",
+   "answer": "no",
+   "reason": "Licence nahi hai, income kam, EV abhi nahi lungi."
+  },
+  "s164": {
+   "id": "s164",
+   "answer": "unsure",
+   "reason": "E-rickshaw lena chahta hoon, par paise ka intezaam dekhna padega."
+  },
+  "s165": {
+   "id": "s165",
+   "answer": "yes",
+   "reason": "Electric truck le raha hoon, contract ke liye zaroori hai."
+  },
+  "s166": {
+   "id": "s166",
+   "answer": "no",
+   "reason": "Abhi gaadi lene ka plan nahi, dhandha chhota hai."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 31719
+}

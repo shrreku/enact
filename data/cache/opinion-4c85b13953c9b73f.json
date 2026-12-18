@@ -1,0 +1,10 @@
+{
+ "raw": "<rationale>\nStance is mostly support, turning mixed when a resident's own sin-goods spending (tobacco, pan masala, aerated drinks, gaming) is a large share of their GST savings, when they pay the 40% vehicle rate, or when they run a business that loses its input tax credit or tax option. Everyone complies, and nobody opposes, because nearly every resident saves on net. Business owners who lose ITC or an option work around it through compliance; residents who face the 40% sin or vehicle rate, or a hike on costly apparel, tend to substitute, and the rest make no change.\n</rationale>\n<code>\nfunction predict(p, before, after) {\n  const f = (after && after.flags) || {};\n  const has = k => Array.isArray(f) ? f.includes(k) : !!f[k];\n  const a = (after && after.amounts) || {};\n  const net = Number(a.netMonthlyGstChangeINR) || 0;\n  const one = Number(a.oneTimePurchaseGstChangeINR) || 0;\n  const n = k => Number(p && p[k]) || 0;\n  const sin = n('aeratedDrinkSpendINR') + n('otherSoftDrinkSpendINR') + n('panMasalaSpendINR') + n('cigaretteTobaccoSpendINR') + n('gamingBettingSpendINR');\n  const sinHike = sin * 0.12;\n  let stance = 'support';\n  if (has('supplierLosesItcOrOption') || has('vehicleTaxedAt40')) stance = 'mixed';\n  else if (has('sinGoodsTaxRaised') && sinHike > 0.15 * Math.max(net, 1) + 40) stance = 'mixed';\n  if (net < 0 && one < 0) stance = 'mixed';\n  let workaround = 'none';\n  if (has('supplierLosesItcOrOption')) workaround = 'compliance';\n  else if (has('vehicleTaxedAt40')) workaround = 'substitution';\n  else if (has('sinGoodsTaxRaised') && stance === 'mixed' && sin > 500) workaround = 'substitution';\n  else if (p && p.businessType === 'goods_transport_agency') workaround = 'compliance';\n  return { stance, willComply: true, workaround };\n}\n</code>",
+ "stats": {
+  "ms": 8337,
+  "inputTokens": 104062,
+  "outputTokens": 774
+ },
+ "model": "claude-opus-5-5",
+ "scenarioId": "studio-87c4f9b8e21d"
+}

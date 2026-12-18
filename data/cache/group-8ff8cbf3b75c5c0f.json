@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "id": "s14",
+   "text": "Bhai, mere liye abhi toh paper pe 100 se 125 din ho gaye, but maine apply hi nahi kiya is saal, sirf 11 din kaam mila hai household ko. Guarantee hai, par 7,400 mein Delhi wapas jaane ka mann hi banta hai."
+  },
+  {
+   "id": "s29",
+   "text": "Mera case alag hai Ananya, mere household ne 116 din kaam kar liya aur phir bhi 16 din wait karna pada. Purane rule mein 100 din pe cap tha toh allowance nahi banta, ab 125 mein banta hai, par kitna milega woh rules pe chhoda hai."
+  },
+  {
+   "id": "s52",
+   "text": "Arjun, tu thoda better hai. Mera 131 din ho gaye, toh 125 pe bhi cap lag gaya, aur maine sirf 12 din ka maanga tha, purane rule mein woh invalid tha. Gaon mein rukna mushkil hai jab kaam ka cap hi khatam ho jaye."
+  },
+  {
+   "id": "s86",
+   "text": "Mere paas card abhi naya hai, 109 din ho chuke, toh naye rule se 16 din aur mil sakte hain, achha hai. Par wages 23 din late aaye, compensation banta hai, lekin paisa time pe aaye tabhi gaon mein tikna possible hai."
+  },
+  {
+   "id": "s106",
+   "text": "Mujhe sabse zyada fark pada. Pehle allowance 3 mahine ke liye bar tha, ab 28 din wait ke baad allowance banta hai. Site 14.5 km door thi, 10 din bahar kaam kiya toh ₹271 extra mila tha."
+  },
+  {
+   "id": "s29",
+   "text": "Aarav, tera toh sahi hai, par amount fix nahi hai na. Jab tak rate pata nahi, allowance pe bharosa karna risky hai."
+  },
+  {
+   "id": "s14",
+   "text": "Haan, sab kehte hain guarantee hai, par asli baat time pe kaam aur time pe wages ki hai. Warna Delhi hi wapas."
+  },
+  {
+   "id": "s52",
+   "text": "Bilkul. 125 din bhi saal ke 365 mein adhe se kam hain, toh sirf yeh kaam kaafi nahi, bas ek sahara hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "sector": "Returned migrant worker",
+ "personaIds": [
+  "s14",
+  "s29",
+  "s52",
+  "s86",
+  "s106"
+ ],
+ "question": "Is guaranteed rural work enough to stay in the village?",
+ "at": "2026-12-18T06:23:36.213Z"
+}

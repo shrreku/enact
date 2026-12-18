@@ -1,0 +1,844 @@
+{
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "question": "Should two-wheelers be covered too?",
+ "answers": {
+  "s1": {
+   "id": "s1",
+   "answer": "yes",
+   "reason": "Meri car band hai, scooter wale chhoot jaayein to unfair hai. Sab par lagna chahiye."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "yes",
+   "reason": "Pollution toh bikes se bhi hota hai, metro-bus se jaata hoon, fark nahi padta."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "yes",
+   "reason": "Two-wheelers bhi dhuan karte hain, par rule sab ke liye barabar hona chahiye."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Auratein aur bike wale rozana kaam par jaate hain, unko chhod dena chahiye."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "yes",
+   "reason": "Meri gaadi roki gayi, bikes ko chhoot kyun? Sab par lagao."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Dukaan bike se jaata hoon, kamai kam hai, bike band hui to kaam ruk jaayega."
+  },
+  "s141": {
+   "id": "s141",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek lagta hai, par bike wale gareeb log kaise jaayenge."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Sunday ko meri car chalegi, par scooter wale bhi pollution karte hain, sabko cover karo."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "yes",
+   "reason": "Pollution sabki wajah se hai, two-wheelers ko bhi shaamil karna chahiye."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Two-wheeler walon ke paas aur option nahi, unhe chhod do; mujhe CNG se chhoot hai."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Bikes cover karne se police ke liye bheed sambhalna aur mushkil ho jayega."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "yes",
+   "reason": "Meri car band hui, to bikes ko bhi roko, barabar ka niyam ho."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Do-pahiya par rok se aam aadmi aur auraton ko safety aur travel mein dikkat hogi."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Bike wale gareeb log hain, unko roka to kaam par kaise jayenge."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Dukaan bike se jaata hoon, rok lagi to kamai aur aana-jaana ruk jayega."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "Bike mera roz ka sahaara hai, bus-metro mein bhaari bheed hoti hai."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "unsure",
+   "reason": "Main bus-metro se jaata hoon, par bheed badhne ka darr hai."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "unsure",
+   "reason": "Mera auto CNG hai, mujhe seedha farak nahi. Bikes wale jaane."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Bus-metro se jaata hoon, bikes bhi pollution karti hain, sabko cover karo."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "Bike se hi office aur clients ke paas jaata hoon, ban hua toh dikkat."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Do-pahiya hamara sahara hai, metro door hai, ise mat roko."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Meri car band hui, toh bikes ko chhoot kyun? Sab par barabar lage."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "yes",
+   "reason": "Pollution sab gaadiyon se hota hai, rule sab par barabar hona chahiye."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "yes",
+   "reason": "Bikes bhi dhuan chhodti hain, fairness ke liye unhe bhi cover karo."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "Meri car roki gayi, bikes ko chhoot nahi honi chahiye, barabari chahiye."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Raat ko bus kam milti hai, bikes band hui toh aana-jaana mushkil."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "unsure",
+   "reason": "Mere liye chhoot hai, bikes par faisla sarkar ko sochna chahiye."
+  },
+  "s139": {
+   "id": "s139",
+   "answer": "unsure",
+   "reason": "Mujhe chhoot hai, bikes par kya ho, pata nahi, dono taraf dikkat."
+  },
+  "s146": {
+   "id": "s146",
+   "answer": "yes",
+   "reason": "Meri CNG car bhi roki gayi, bikes ko bhi barabar rokna chahiye."
+  },
+  "s150": {
+   "id": "s150",
+   "answer": "no",
+   "reason": "Delivery bike se hoti hai, ban hua toh meri kamai khatam."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "yes",
+   "reason": "Sirf cars pe bojh kyun? Two-wheelers bhi pollute karte hain, sab par barabar lagna chahiye."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "yes",
+   "reason": "Pollution sab vehicles se hota hai, two-wheelers bhi cover hon to theek rahega."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Do-pahiya wale garib log hain, unka kaam rukega. Cover mat karo."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Bike wale kaam pe jaate hain, metro bhi bhari hai. Unhe chhod do."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Chhote log bike se kamate hain, unpe rok lagi to rozi jayegi."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "yes",
+   "reason": "Fair to tabhi hai jab bikes bhi odd-even follow karein."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "no",
+   "reason": "Meri tankhwah kam hai, bike ya bus hi sahara hai, rok nahi chahiye."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Dukaan bike se jaata hoon, rok lagi to dhandha aur kamai dono girenge."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "yes",
+   "reason": "Sirf car walon ko rok na theek nahi, bikes bhi cover hon."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "yes",
+   "reason": "Pollution kam karna hai to bikes ko bhi shamil karna chahiye."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "yes",
+   "reason": "Bikes bhi dhuan chhodti hain, sab par barabar niyam lagna chahiye."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "yes",
+   "reason": "Sirf car walon par boj kyun, two-wheelers bhi cover hone chahiye."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Students aur kam kamane wale bike use karte hain, unhe chhod dena chahiye."
+  },
+  "s137": {
+   "id": "s137",
+   "answer": "no",
+   "reason": "Two-wheeler wale aam log hain, aur bike pe auratein safe nahi hongi."
+  },
+  "s144": {
+   "id": "s144",
+   "answer": "no",
+   "reason": "Bike wale parivar ke liye zaroori hai, unhe chhoot milni chahiye."
+  },
+  "s156": {
+   "id": "s156",
+   "answer": "no",
+   "reason": "Bike se hi duty jaata hoon, rok lagi to mushkil ho jayegi."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "unsure",
+   "reason": "Meri apni gaadi nahi hai, bus-metro use karti hoon. Mujhe zyada farak nahi padta."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Two-wheelers ko bhi cover karna theek nahi, log kaam pe jaate hain, safety bhi issue hai."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Main bike se hi office jaata hoon, bus-metro mein time lagta hai. Mat lagao."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "yes",
+   "reason": "Pollution sabke liye hai, two-wheelers bhi dhuan karte hain, to barabar rule hona chahiye."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Sirf cars par bojh kyun? Two-wheelers bhi pollute karte hain, sabko cover karo."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "yes",
+   "reason": "Bikes bhi dhuan karti hain, fair hoga agar sab par lagu ho."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "yes",
+   "reason": "Pollution sab vehicles se hota hai, two-wheelers ko bhi shamil karna chahiye."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "yes",
+   "reason": "Two-wheelers bhi cover hone chahiye, tabhi rule sabke liye barabar lagega."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Bike meri roji-roti hai, bus door hai, kam tankhwah mein kaise jaunga."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "yes",
+   "reason": "Sirf car walon ko kyun rokna, bikes bhi pollution karti hain."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "yes",
+   "reason": "Rule fair tabhi hai jab two-wheelers bhi odd-even follow karein."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "unsure",
+   "reason": "Mujhe abhi farak nahi padta, bikes ke baare mein pakka nahi keh sakta."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "yes",
+   "reason": "Bikes ki sankhya bahut hai, unhe bhi shamil karna theek rahega."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "unsure",
+   "reason": "Meri gaadi exempt hai, bikes par faisla traffic experts ko karna chahiye."
+  },
+  "s136": {
+   "id": "s136",
+   "answer": "no",
+   "reason": "Women bike riders ki safety ka sawal hai, aur public transport kam hai."
+  },
+  "s145": {
+   "id": "s145",
+   "answer": "no",
+   "reason": "Do-pahiya walon ke paas aur option nahi, unhe chhod dena chahiye."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "yes",
+   "reason": "Bike walon se bhi dhuan hota hai, sab par barabar rule lagna chahiye."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "unsure",
+   "reason": "Bikes bahut hain, par unka kya hoga? Meri kamai pe asar nahi."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Students ke liye bike hi sasta saadhan hai, unhe chhod do."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "unsure",
+   "reason": "Meri CNG car exempt hai; bikes ka pata nahi, metro kaafi nahi."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "yes",
+   "reason": "Sirf cars par rule unfair hai, bikes bhi pollute karti hain."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "Mere liye emergency mein bike zaroori hoti hai, unhe mat roko."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Bike students ki zarurat hai, bus metro bharpoor nahi hai."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "unsure",
+   "reason": "Pollution kam ho to theek, par bike walon ka transport kaise hoga?"
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "unsure",
+   "reason": "Mujhe exemption mila hai, bikes par faisla sarkar karein."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "unsure",
+   "reason": "Meri gaadi exempt hai, bikes par sochna padega, safety bhi hai."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Cars par rok hai to bikes par bhi honi chahiye, barabari."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "yes",
+   "reason": "Mujhe Rs 2000 ka jurmana lagta, bikes ko bhi chhoot kyun?"
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "yes",
+   "reason": "Sabko barabar rule, bike walon ko free pass kyun milega."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "yes",
+   "reason": "Hum cars wale hi kyun jhelein, bikes bhi cover honi chahiye."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "unsure",
+   "reason": "Meri car exempt hai, par bikes ka bhi pollution hota hai."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Bike walon ki roji-roti sadak pe hai, unhe mat roko."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "yes",
+   "reason": "Pollution kam karna hai to bikes bhi shamil karo."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Mere jaise kaam wale aur garib bike walon ko pareshan mat karo."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "unsure",
+   "reason": "Mere liye emergency exemption tha, bikes par pata nahi."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Guard ki naukri mein bike chahiye, bus time pe nahi milti."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "unsure",
+   "reason": "Policy ka maamla hai, bikes par sarkar vichar kare."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "unsure",
+   "reason": "Bike walon se sawari ko fark pad sakta hai, samajh nahi aata."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "yes",
+   "reason": "Dhuan kam karna hai to sabhi gaadiyan, bikes bhi cover ho."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "unsure",
+   "reason": "Mere ko asar nahi, par bike walon ka kaam bhi chalna chahiye."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "unsure",
+   "reason": "Auto ko chhoot hai, bikes par kya karna hai pata nahi."
+  },
+  "s138": {
+   "id": "s138",
+   "answer": "unsure",
+   "reason": "Yeh nitigat prashn hai, main apni raay nahi dunga."
+  },
+  "s140": {
+   "id": "s140",
+   "answer": "unsure",
+   "reason": "Bachche ki wajah se exempt hoon, bikes par pakka nahi keh sakti."
+  },
+  "s142": {
+   "id": "s142",
+   "answer": "unsure",
+   "reason": "Hum exempt the, bikes par seedha jawab nahi de sakti."
+  },
+  "s153": {
+   "id": "s153",
+   "answer": "yes",
+   "reason": "Meri car banned hai, bikes ko chhoot dena nyay nahi."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "yes",
+   "reason": "Haan, sirf car walon par bandish unfair hai, bikes bhi dhuan karti hain."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "unsure",
+   "reason": "Policy ka sawal hai, pollution data dekhna padega, abhi kuch kehna mushkil."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "unsure",
+   "reason": "Mujhe fark nahi padta, par bikes ka pollution share dekhna chahiye."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Sirf cars kyun? Bikes bhi cover honi chahiye, sab barabar."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Delivery bike meri roji hai, ban hua to kamai band ho jayegi."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "unsure",
+   "reason": "Bikes kam hon to jam kam hoga, par garib log phans jayenge."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "unsure",
+   "reason": "Mujhe seedha asar nahi, par bikes wale kaam par kaise jayenge?"
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "yes",
+   "reason": "Haan, sab gaadiyan pollute karti hain, rule sabpe lagna chahiye."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "yes",
+   "reason": "Bikes bhi dhuan chhodti hain, to unhe bhi shamil karna theek hai."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "yes",
+   "reason": "Hawa saaf honi chahiye, bikes bhi cover ho to achha hai."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Pollution kam karna hai to bikes bhi shamil honi chahiye."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Haan, bikes bahut hain Delhi mein, unhe bhi odd-even mein lo."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "yes",
+   "reason": "Metro bus hain na, bikes bhi cover hon to hawa saaf hogi."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Ladkiyon ke liye bike safe hai, aur bus mein bheed badh jayegi."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Dukaan jaane ke liye bike chahiye, bus se saaman nahi le ja sakti."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Haan, sab par rule lage to hawa behtar hogi."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "yes",
+   "reason": "Rule sab par barabar lagna chahiye, bikes ko chhoot kyun?"
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Bus metro pehle hi bhare hain, bike walon ko dikkat hogi."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "yes",
+   "reason": "Bikes bhi pollute karti hain, to cover karna sahi rahega."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "yes",
+   "reason": "Haan, sabko barabar rakho, bikes bhi dhuan karti hain."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "unsure",
+   "reason": "Main embassy se hoon, is par raay dena mere liye theek nahi."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "unsure",
+   "reason": "Bikes ka pollution hai, par kaam wale logon ko dikkat hogi."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "yes",
+   "reason": "Pollution ke liye sab vehicles par rule hona chahiye."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "yes",
+   "reason": "Haan, bikes bhi cover hon, tabhi hawa mein sudhaar dikhega."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "yes",
+   "reason": "Sirf cars par bojh kyun, bikes bhi barabar cover hon."
+  },
+  "s143": {
+   "id": "s143",
+   "answer": "no",
+   "reason": "Electrician hoon, bike se hi kaam par jaata hoon, ban nahi chahiye."
+  },
+  "s149": {
+   "id": "s149",
+   "answer": "yes",
+   "reason": "Haan, bikes bhi cover ho to rule sabke liye barabar hoga."
+  },
+  "s151": {
+   "id": "s151",
+   "answer": "unsure",
+   "reason": "Doctor hoon, emergency mein gaadi chahiye; bikes par pata nahi."
+  },
+  "s157": {
+   "id": "s157",
+   "answer": "yes",
+   "reason": "Sabko barabar rule, bikes wale bhi ek din chhodein to theek."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "yes",
+   "reason": "Haan, two-wheelers bhi pollute karte hain; sirf cars par bojh unfair hai."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Main bike se lab jaati hoon, bus-metro mein time aur safety dikkat hai. Nahi."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Do-pahiya wale gareeb log hain, unko roka toh kaam kaise karenge."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Two-wheeler waale mazdoor log hain, unpe rok se unka rozgar jayega."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "yes",
+   "reason": "Sab ko barabar rule chahiye, bikes bhi dhuan chhodti hain, cover karo."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "Hum cars wale hi kyun jhelein, bikes ko bhi shamil karo."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "yes",
+   "reason": "Pollution sab ka hai, two-wheelers ko bhi lana chahiye."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Students ke liye bike zaroori hai, public transport bharosemand nahi hai."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "unsure",
+   "reason": "Pollution kam ho toh theek, par aam aadmi ki dikkat bhi dekhni hai."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Bike waalon ko rokna theek nahi, pehle bus-metro badhao."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "yes",
+   "reason": "Agar hawa saaf karni hai toh two-wheelers bhi cover hone chahiye."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Barabari ho, bikes bhi pollute karti hain, unko bhi shaamil karo."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Cars par hi rok unfair hai, two-wheelers bhi cover hon."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Bikes pe rok se aurtein aur kaam-kaji log pareshan honge."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Two-wheelers se jaam kam hota hai, unhe chhod do, emergency mein bhi kaam aate."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "yes",
+   "reason": "Rule sab par ho, bikes ko chhootna unfair hai."
+  },
+  "s147": {
+   "id": "s147",
+   "answer": "no",
+   "reason": "Bahut log bike se kaam par jaate hain, unko rokna theek nahi."
+  },
+  "s148": {
+   "id": "s148",
+   "answer": "no",
+   "reason": "Bike waale garib hain, unki roji-roti par asar padega."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Main bike nahi chalata, bus-metro se jaata hoon; mujhe farak nahi padta."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Mere jaise log pehle hi pareshan hain, aur bikes ko bhi roka to sab ruk jayega."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "no",
+   "reason": "Bike meri roji-roti hai, bus se lab pahunchna mushkil; two-wheeler mat roko."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "yes",
+   "reason": "Meri car pe fine lagta hai, to bikes ko bhi barabar rules lagne chahiye."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "yes",
+   "reason": "Pollution sabke liye hai, bikes ko chhoot kyun? Sab barabar follow karein."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "unsure",
+   "reason": "Mujhe exemption mila hai; bikes ke baare mein pakka nahi keh sakti."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Bikes wale gareeb log hain, unko roka to bahut dikkat hogi."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "no",
+   "reason": "Bikes se kam pollution aur log kaam pe jaate hain; unhe mat roko."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Bike walon ke paas aur option nahi, unhe chhod dena chahiye."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Bikes ko roka to metro bus mein bheed ho jayegi, theek nahi."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Bus already bhari rehti hai, bikes band hui to aur bheed hogi."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Hamari gaadi pe fine hai, bikes bhi pollute karti hain, barabar rule ho."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "no",
+   "reason": "Students aur kaam wale bike pe nirbhar hain, public transport kam hai."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Chhote kamai wale bike se chalte hain, unpe bojh na daalo."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "Bike walon ko rokna galat hoga, bahut log kaam pe jaate hain."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Bus mein pehle hi bheed hai, bikes ko roka to haalat kharab."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "no",
+   "reason": "Bike wale middle class hain, unko rokna theek nahi lagta."
+  },
+  "s152": {
+   "id": "s152",
+   "answer": "no",
+   "reason": "Do-pahiya log kaam pe jaate hain, unhe roka to mushkil hogi."
+  },
+  "s154": {
+   "id": "s154",
+   "answer": "no",
+   "reason": "Bikes ko roka to sab auto-taxi pe aayenge, par unki roji bhi jayegi."
+  },
+  "s155": {
+   "id": "s155",
+   "answer": "no",
+   "reason": "Bikes se bachchon ko school bhi chhodte hain, unhe mat roko."
+  },
+  "s158": {
+   "id": "s158",
+   "answer": "unsure",
+   "reason": "Main sirf Sunday chalata hoon, bikes ke baare mein koi pakki raay nahi."
+  },
+  "s159": {
+   "id": "s159",
+   "answer": "no",
+   "reason": "Bike walon ko chhod do, unke paas aur sasta rasta nahi hai."
+  },
+  "s160": {
+   "id": "s160",
+   "answer": "yes",
+   "reason": "Agar car walon pe rule hai to bikes pe bhi hona chahiye, barabari."
+  },
+  "s161": {
+   "id": "s161",
+   "answer": "no",
+   "reason": "Bike wale gareeb hain, bus mein jagah nahi, unhe chhod dena chahiye."
+  },
+  "s162": {
+   "id": "s162",
+   "answer": "yes",
+   "reason": "Pollution kam karna hai to bikes bhi shamil hon, sabko barabar."
+  },
+  "s163": {
+   "id": "s163",
+   "answer": "no",
+   "reason": "Bikes ko roka to sadkon pe bheed aur dikkat badhegi."
+  },
+  "s164": {
+   "id": "s164",
+   "answer": "no",
+   "reason": "Bike pe aurtein aur kaam wale chalte hain, unhe chhoot milni chahiye."
+  },
+  "s165": {
+   "id": "s165",
+   "answer": "no",
+   "reason": "Students ke liye bike zaroori hai, bus kam hain, mat roko."
+  },
+  "s166": {
+   "id": "s166",
+   "answer": "no",
+   "reason": "Bikes se pollution kam hota hai, unhe rokne ki zaroorat nahi."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 29249
+}

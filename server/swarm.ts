@@ -7,6 +7,7 @@ import type { Compiled, Persona, Reaction, SwarmEvent, SwarmResult, SwarmSynthes
 import type { ScenarioDef } from '../shared/scenarios/index';
 import { callText, LEAD, LIVE_MODEL, USE_OPENAI_LIVE, WORKER } from './claude';
 import { DATA, keyOf } from './compile';
+import { trickle } from './replay';
 
 const CACHE = path.join(DATA, 'cache');
 const PROMPT_VERSION = 's4';
@@ -53,6 +54,12 @@ function brief(p: Persona, a: Compiled, b: Compiled, k: string, s: ScenarioDef) 
   };
 }
 
+/** Where a saved interview run for this scenario, pair of programs and setting lives. */
+export function swarmCacheFile(s: ScenarioDef, a: Compiled, b: Compiled, ctx: Record<string, string | number>): string {
+  const k = keyOf(s.controls, ctx);
+  return path.join(CACHE, `swarm-${crypto.createHash('sha1').update([PROMPT_VERSION, s.id, a.key, b.key, k].join('|')).digest('hex').slice(0, 16)}.json`);
+}
+
 export async function runSwarm(opts: { scenario: ScenarioDef; a: Compiled; b: Compiled; ctx: Record<string, string | number>; fresh?: boolean; emit: (e: SwarmEvent) => void }): Promise<SwarmResult> {
   const { scenario: s, a, b, ctx, emit } = opts;
   const k = keyOf(s.controls, ctx);
@@ -68,17 +75,29 @@ export async function runSwarm(opts: { scenario: ScenarioDef; a: Compiled; b: Co
     for (let i = 0; i < parts; i++) batches.push({ group: parts > 1 ? `${group} · ${i + 1}` : group, personas: ps.filter((_, j) => j % parts === i) });
   }
   const isCached = !opts.fresh && fs.existsSync(file);
-  emit({ type: 'plan', groups: batches.map((x) => ({ group: x.group, personaIds: x.personas.map((p) => p.id) })), workerModel: isCached ? WORKER : (USE_OPENAI_LIVE ? LIVE_MODEL : WORKER), leadModel: isCached ? LEAD : LIVE_MODEL });
+  emit({ type: 'plan', groups: batches.map((x) => ({ group: x.group, personaIds: x.personas.map((p) => p.id) })), workerModel: isCached ? WORKER : (USE_OPENAI_LIVE ? LIVE_MODEL : WORKER), leadModel: isCached ? LEAD : LIVE_MODEL, cached: isCached });
 
   if (isCached) {
     const saved = JSON.parse(fs.readFileSync(file, 'utf8')) as SwarmResult;
-    // replay with a little pacing so the orchestration is visible
-    for (const x of batches) emit({ type: 'worker_start', group: x.group });
-    for (const x of batches) {
-      await new Promise((r) => setTimeout(r, 95));
-      emit({ type: 'worker_done', group: x.group, reactions: x.personas.map((p) => saved.reactions[p.id]).filter(Boolean), ms: 0 });
-    }
+    // Replay as it ran: a few district workers at a time, each handing back its residents' reactions as they come.
+    await trickle(batches.map((x) => ({ group: x.group, items: x.personas.map((p) => saved.reactions[p.id]).filter(Boolean) })), { active: 4, chunk: 2, gapMs: 95 }, {
+      start: (group) => emit({ type: 'worker_start', group }),
+      items: (group, reactions) => emit({ type: 'reactions', group, reactions }),
+      done: (group, reactions) => emit({ type: 'worker_done', group, reactions, ms: 0 }),
+    });
+    // Then what the lead found, one finding at a time.
     emit({ type: 'lead_start' });
+    const syn = saved.synthesis;
+    const pause = (ms: number) => new Promise((r) => setTimeout(r, ms));
+    await pause(700);
+    emit({ type: 'lead_delta', text: `${syn.headline}\n` });
+    for (const [i, l] of syn.loopholes.entries()) {
+      await pause(650);
+      emit({ type: 'lead_delta', text: `\nLoophole ${i + 1} · ${l.severity}: ${l.title}\n  ${l.clauseGap}\n` });
+    }
+    await pause(650);
+    emit({ type: 'lead_delta', text: `\nAmendment drafted: ${syn.amendmentText.split(/\s+/).length} words, closing the gaps above.\n` });
+    await pause(500);
     const res = { ...saved, cached: true };
     emit({ type: 'done', result: res });
     return res;

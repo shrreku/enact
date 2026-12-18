@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s10",
+   "text": "Main toh abhi petrol scooter hi chalata hoon, EV ka plan nahi hai. Purani policy mein charger ka ₹6,000 grant mil raha tha, naye mein mere liye kuch nahi, toh switch ka koi khaas push nahi dikhta."
+  },
+  {
+   "id": "s53",
+   "text": "Mere paas toh already electric scooter hai, lekin meri registration naye policy ke end ke baad ki hai, toh B mujhe cover hi nahi karta. Purane mein bhi bas charger grant mila tha, scooter pe kuch nahi."
+  },
+  {
+   "id": "s15",
+   "text": "Mere liye switch ka sawal hi nahi, force hai. Naye rule mein meri fleet petrol ya diesel two-wheeler induct hi nahi kar sakti, toh EV lena padega."
+  },
+  {
+   "id": "s87",
+   "text": "Same here Ajay bhai, mera ICE LCV bhi block ho gaya hai. Pehle koi rok nahi thi, ab fleet ko EV ki taraf jaana hi padega."
+  },
+  {
+   "id": "s15",
+   "text": "Haan, aur tum logon ko toh baaki policy ka fayda milega, hum par sirf mandate laga hai. RWA wale bas charger grant ginte rahenge."
+  },
+  {
+   "id": "s47",
+   "text": "Arre, hamare charger grant ko kam mat samjho! Par sach yeh hai ki naye rule mein mujhe kuch nahi milta, toh main abhi wait karunga."
+  },
+  {
+   "id": "s128",
+   "text": "Mera bhi yahi haal hai, mere paas licence tak nahi hai, toh vehicle lene ka sawal hi nahi. Purane mein bas ₹6,000 charger grant tha, ab woh bhi nahi."
+  },
+  {
+   "id": "s53",
+   "text": "Meri salah: jo EV lena chahe, woh application time pe kare. Naye mein 30 din ki limit hai, mujhe toh 50 din lag gaye the."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-7f3718fd51af",
+ "ctxKey": "default",
+ "sector": "Other",
+ "personaIds": [
+  "s10",
+  "s15",
+  "s47",
+  "s53",
+  "s87",
+  "s128"
+ ],
+ "question": "Would you switch to an electric vehicle under the new policy?",
+ "at": "2026-12-18T06:10:58.342Z"
+}

@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s8",
+   "text": "Honestly, 100 days becoming 125 is good, Nagpur mein ₹307 a day ke hisaab se about ₹38,375 banta hai. But I've only worked 33 days so far, and wages came 11 days late, so guarantee on paper is not the same as money in hand."
+  },
+  {
+   "id": "s9",
+   "text": "Mere paas toh job card hi nahi hai abhi, Rohan. Guarantee 125 days ki hai, but pehle card banwana padega, tabhi gaon mein rukne ka sochunga."
+  },
+  {
+   "id": "s13",
+   "text": "Delhi mein I applied in writing, but work came after 26 days, not 15. Old rule mein I was barred from allowance for three months, new Act says allowance is due, but amount rules pe chhoda hai, so let's see."
+  },
+  {
+   "id": "s24",
+   "text": "Kavya, that's a real gain for you. Mine is simpler: 83 days already worked in Chennai, and 125 gives me more room than 100, but wages coming 11 days late hurts."
+  },
+  {
+   "id": "s31",
+   "text": "Lakshmi, at least yours is all cash. Mine is only 30% cash, and with 93 days done I'm close to the old 100 limit, so the extra 25 days actually matter to me."
+  },
+  {
+   "id": "s76",
+   "text": "I'm already at 130 days in Hyderabad, so my household has hit the 125 cap too. After that there's no guaranteed work, so for me it's not enough to stay all year."
+  },
+  {
+   "id": "s8",
+   "text": "Imran, Divya, you two are right, work to bas ek hissa hai. Khet ki income plus 125 days might work, but only if payment is on time."
+  },
+  {
+   "id": "s9",
+   "text": "Agreed, Rohan. Guarantee helps, but pehle card aur time pe paisa, uske baad hi gaon mein rukna possible hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "sector": "Marginal farmer",
+ "personaIds": [
+  "s8",
+  "s9",
+  "s13",
+  "s24",
+  "s31",
+  "s76"
+ ],
+ "question": "Is guaranteed rural work enough to stay in the village?",
+ "at": "2026-12-18T06:23:46.952Z"
+}

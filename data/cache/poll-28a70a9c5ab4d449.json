@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "question": "What will you spend your PM-KISAN money on?",
+ "answers": {
+  "s24": {
+   "id": "s24",
+   "answer": "unsure",
+   "reason": "Mujhe PM-KISAN paisa milta hi nahi, so spend karne ka sawal nahi."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "yes",
+   "reason": "Dawai aur ghar ka kharcha mein lagaunga, budhape mein yehi kaam aayega."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "unsure",
+   "reason": "Mere paas zameen nahi, PM-KISAN nahi milta, kuch spend nahi karungi."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "yes",
+   "reason": "Cotton ke beej, khaad aur thoda dawai kharch mein lagaungi."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "unsure",
+   "reason": "Pension aur income tax ki wajah se mujhe yeh paisa milta hi nahi."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "unsure",
+   "reason": "Zameen nahi hai, PM-KISAN mujhe nahi milta, so kuch plan nahi."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "unsure",
+   "reason": "Income tax bharta hoon, PM-KISAN ke liye eligible nahi, paisa aata hi nahi."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "unsure",
+   "reason": "Meri zameen nahi, yeh scheme mere liye nahi, paisa nahi milega."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "unsure",
+   "reason": "Meri zameen bik gayi, ab PM-KISAN band. Paisa mile hi nahi to kya kharch."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "no",
+   "reason": "Mere ghar mein zameen nahi, PM-KISAN milta hi nahi mujhe."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Zameen nahi hai meri, PM-KISAN nahi milta, MGNREGA pe guzara hai."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Student hoon, hamare paas kheti nahi, PM-KISAN ka paisa nahi aata."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Income tax bharte hain, hum PM-KISAN se bahar hain, paisa nahi milta."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "yes",
+   "reason": "Rs.2000 aaye to ghar ke raashan aur auzaar mein lagaunga."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Mere paas zameen nahi, PM-KISAN nahi milta, bas MGNREGA hai."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "yes",
+   "reason": "Chhoti zameen hai, ye paisa beej aur khaad mein lagaunga."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "yes",
+   "reason": "Beej, khad aur dawai mein lagaunga, thoda ghar ke kharche mein bhi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN nahi milta, na zameen hai, na paisa aata hai."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "yes",
+   "reason": "Dhaan ke beej aur khad kharidungi, baaki bachchon ki padhai mein."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "yes",
+   "reason": "Dawai aur ghar ka rashan, thoda kheti ke kharche mein bhi."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Sabzi ke beej, pump ka diesel aur khad mein kharch karunga."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "yes",
+   "reason": "Sabzi ki kheti ke liye beej aur khad lunga, thoda ghar mein."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "yes",
+   "reason": "Khad aur keetnashak lungi, bacha toh ghar ke tel-namak mein."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN ka paisa mil hi nahi raha, Aadhaar seeding baaki hai."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "unsure",
+   "reason": "Abhi portal pe naam hi nahi hai, paisa mila nahi; milega to khaad-beej mein lagaunga."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Ghar mein sarkari naukri wala hai, humein PM-KISAN nahi milta, kuch kharch nahi karna."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "unsure",
+   "reason": "Registration hua nahi, paisa aaya nahi; aaya to beej aur khaad kharidunga."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, mujhe PM-KISAN ka paisa nahi milta."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Income tax bhara hai, mujhe paisa nahi milega, recovery ka darr alag."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Aadhaar nahi hai, installment aata nahi, kharch karne ko kuch nahi."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "yes",
+   "reason": "Rs.6000 milte hain, beej aur sabzi ki khaad par lagaungi."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Zameen nahi hai, PM-KISAN mujhe milta hi nahi."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "Ab Rs.6000 milenge, kheti ke beej-khaad aur ghar ke kharch mein lagaungi."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Portal par naam upload nahi hua, abhi tak paisa nahi aaya."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Parivar mein sarkari naukri hai, yojana ka paisa nahi milta."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "no",
+   "reason": "Bank account Aadhaar se seed nahi, paisa atka hai, kuch nahi mila."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "yes",
+   "reason": "Ab Rs.6000 milenge, bagwani ki dawai aur khaad mein lagaunga."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Meri zameen nahi, yeh yojana mere liye nahi hai."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Student hoon, zameen nahi, PM-KISAN ka paisa mujhe nahi milta."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Sarkari naukri aur income tax hai, yojana ka paisa nahi milega."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN ka paisa milta hi nahi, Aadhaar seeding nahi hai."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, toh PM-KISAN ka paisa mujhe nahi aata."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Income tax bharta hoon aur NRI hoon, PM-KISAN nahi milega."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "no",
+   "reason": "Constitutional post wale parivar ko PM-KISAN nahi milta, expect hi nahi karti."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Pension aur sarkari naukri ki wajah se PM-KISAN nahi milta."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Rs.6000 aate hain, ghar ke kharche aur beej-khaad mein lagaungi."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Portal par naam hi nahi chadha, paisa aaya nahi abhi tak."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "yes",
+   "reason": "Rs.2000 ki kisht kheti ke khaad aur dawai mein laga deta hoon."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "yes",
+   "reason": "Chhoti kheti hai, paisa beej aur khaad par kharch karunga."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Kapas ke beej aur khaad ke liye yeh paisa kaam aata hai."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Zameen nahi hai, PM-KISAN ka paisa mujhe nahi milta."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Zameen 2019 ke baad kharidi, isliye PM-KISAN ka paisa nahi milta."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN nahi milta, income tax bharti hoon, toh spend karne ka sawal nahi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Zameen 2019 ke baad kharidi, isliye paisa nahi milta. Kuch spend nahi karunga."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "yes",
+   "reason": "Rs.6000 milenge, beej aur khaad pe lagaungi, thoda ghar ke kharche mein."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, PM-KISAN milta hi nahi mujhe."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "unsure",
+   "reason": "Mujhe PM-KISAN milta hi nahi, kuch spend nahi karungi."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "unsure",
+   "reason": "Meri zameen nahi hai, PM-KISAN mujhe nahi milta."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "unsure",
+   "reason": "Main mason hoon, zameen nahi, PM-KISAN ka paisa nahi aata."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Rs.6000 aate hain, beej, khaad aur kheti ke kharche mein lagaunga."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "unsure",
+   "reason": "Pensioner hoon, PM-KISAN nahi milta, isliye kuch kharch nahi."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "unsure",
+   "reason": "Sarkari teacher hoon, PM-KISAN ke liye eligible nahi hoon."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "unsure",
+   "reason": "Aadhaar nahi hai, paisa aata hi nahi, pehle Aadhaar banwana padega."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "yes",
+   "reason": "Chhoti zameen hai, paisa ghar ke rashan aur dawai mein lagega."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN milta hi nahi, to uska paisa kahan kharch karoon."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Mere paas zameen nahi, PM-KISAN nahi milta, kharch ka sawal hi nahi."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "Rs.6000 se beej, khaad aur dawai le lunga, kheti mein kaam aayega."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Zameen nahi hai, PM-KISAN mujhe nahi milta, to kharch kaisa."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Ab milega to kheti ka kharcha aur thoda ghar ka kharcha chalaunga."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Meri zameen nahi, yojana ka paisa mujhe nahi aata."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Portal par naam hi nahi chadha, paisa nahi aaya to kharch kya karoon."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "yes",
+   "reason": "Ab milega to khaad, diesel aur kheti ke chhote kharche mein lagaunga."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "yes",
+   "reason": "Beej, khad aur dawai pe lagaunga, thoda ghar ke kharche mein bhi."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "unsure",
+   "reason": "Mere ko paisa aata hi nahi, Aadhaar seeding nahi hui, pehle wo karwana hai."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "unsure",
+   "reason": "Mujhe PM-KISAN nahi milta, zameen nahi hai, to kya kharch karungi."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "unsure",
+   "reason": "Hamare paas zameen nahi, PM-KISAN ka paisa mujhe milta hi nahi."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Mere paas zameen nahi, PM-KISAN milta hi nahi, toh kharch ka sawaal nahi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Main student hoon, mujhe PM-KISAN ka paisa nahi milta."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "no",
+   "reason": "Income tax bharta hoon, mere parivar ko PM-KISAN nahi milta, kuch kharch nahi."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "Income tax wajah se paisa nahi milta, upar se recovery ka dar hai."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "unsure",
+   "reason": "Mujhe PM-KISAN milta hi nahi, gift ki zameen hai. Paisa aaye to ghar kharch."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "unsure",
+   "reason": "Mere ko yeh scheme nahi milti, zameen hi nahi hai meri."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "unsure",
+   "reason": "Hamare liye PM-KISAN nahi hai, koi zameen nahi, toh kharch ka sawal nahi."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "yes",
+   "reason": "Ab succession se milega; khet ke beej, khad aur dawai par lagaungi."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "unsure",
+   "reason": "Zameen nahi hai, PM-KISAN mujhe nahi milta. Mazdoori se ghar chalta hai."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "unsure",
+   "reason": "Pension wale ko PM-KISAN nahi milta, mujhe is paise ka plan nahi."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "unsure",
+   "reason": "Pension ki wajah se exclude hoon, PM-KISAN mujhe milta hi nahi."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "unsure",
+   "reason": "Aadhaar nahi hai, paisa nahi aayega. Pehle Aadhaar banwana padega."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "unsure",
+   "reason": "Mere paas zameen nahi, PM-KISAN milta nahi. Paisa aaye to ghar-rashan par lagega."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "yes",
+   "reason": "Ab Rs.6000 milenge, beej, khad aur sabzi ki kheti mein lagaungi."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Income tax bharta hoon, mujhe yeh paisa milta hi nahi, kuch kharch nahi."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "unsure",
+   "reason": "Zameen nahi hai, PM-KISAN nahi milta. Milta to ghar ke kharch mein lagata."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN nahi milta, pension se guzara hota hai. Kuch kharch nahi karungi."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Income tax bharta hoon, PM-KISAN mujhe milta hi nahi, to uska kharch kya."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "Rs.6000 milenge to beej, khaad aur ghar ke chhote kharch mein lagaungi."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Hamare paas zameen nahi, PM-KISAN nahi milta, kharch ka sawal hi nahi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "yes",
+   "reason": "Dawai aur ghar ka kharcha mein lagega, budhapa hai, yeh paisa kaam aata hai."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN ka paisa milta hi nahi, zameen nahi hai meri."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "yes",
+   "reason": "Ab milega, kheti ke beej aur khaad mein lagaungi, thoda sahara hai."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "Mere paas zameen nahi, koi PM-KISAN paisa nahi aata mujhe."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "unsure",
+   "reason": "Mujhe PM-KISAN milta hi nahi, zameen nahi hai, to kharch ka sawal nahi."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "unsure",
+   "reason": "Main khet mazdoor hoon, zameen nahi, PM-KISAN mujhe nahi milta."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "yes",
+   "reason": "Ab paisa milega to beej, khaad aur kheti ke kharch mein lagaungi."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "yes",
+   "reason": "Ghar ka rashan, dawai aur chhote kharche mein lag jayega, thoda sahara hai."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "unsure",
+   "reason": "Mujhe PM-KISAN nahi milta, zameen nahi hai. Paisa aaya to dawai-khane pe lagaungi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "unsure",
+   "reason": "Zameen nahi, PM-KISAN nahi milta. Milta to ghar ka rashan aur kapde par lagata."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "yes",
+   "reason": "Chhoti zameen ka paisa hai, dawai aur ghar ke rashan pe kharch karungi."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "unsure",
+   "reason": "Mere ghar ko ye paisa nahi milta; milta to ITI ki fees mein lagati."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "Beej, khaad aur khet ke kharche mein lagaungi, thoda ghar ke kaam mein bhi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Ghar ka rashan aur dawai pe kharch karungi, thoda beej bhi kharidungi."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "yes",
+   "reason": "Khet ke liye khaad-beej lungi, bacha hua ghar ke kharche mein."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN ka paisa milta hi nahi, meri zameen nahi hai."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "Zameen nahi hai, PM-KISAN nahi milta mujhe, to kharch kya bataun."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Mere paas khet nahi, ye paisa mujhe nahi aata."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Auto chalata hoon, zameen nahi, PM-KISAN mujhe nahi milta."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Sanstha ki zameen hai, mujhe PM-KISAN nahi milta, kharch ka sawal nahi."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN nahi milta, meri zameen nahi hai, toh kharch ka sawal nahi."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Income tax wali problem se paisa nahi milta, upar se recovery ka darr hai."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "Main tax bharti hoon, PM-KISAN mujhe nahi milta, kuch kharch nahi karungi."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "no",
+   "reason": "Hamare paas zameen nahi, PM-KISAN ka paisa milta hi nahi."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN nahi milta, zameen nahi hai, toh kharch ka sawal hi nahi."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Main farmhand hoon, zameen nahi, PM-KISAN mujhe milta hi nahi."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Ab meri zameen nahi, Aadhaar bhi nahi; PM-KISAN mujhe nahi aata."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "yes",
+   "reason": "Ab paisa milega toh dairy ke chaare aur khaad-beej pe lagaunga."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "Paisa milta hai, dawai aur ghar ka rashan par kharch karungi."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "yes",
+   "reason": "Ab paisa milega to beej aur khaad par lagaungi."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "yes",
+   "reason": "Dawai aur ghar ke kharche mein lagega, thoda kheti mein bhi."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN nahi milta, income tax bharti hoon aur CA hoon."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Mere zameen nahi hai, PM-KISAN milta hi nahi, kharch ka sawaal nahi."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "yes",
+   "reason": "Beej, khaad aur ghar ki dawai pe lagaungi, thoda sahara ho jata hai."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "yes",
+   "reason": "Ghar ka rashan aur bachchon ki school kitaab-copy mein kharch karungi."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Income tax bharta hoon aur NRI hoon, mujhe PM-KISAN nahi milega."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "yes",
+   "reason": "Haan, Rs.6000 milega; ghar ka rashan aur bachchon ki zaroorat par kharch karungi."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Mujhe PM-KISAN ka paisa milta hi nahi, zameen nahi hai meri."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Mere ghar ko yeh paisa nahi milta, main teacher hoon aur tax bharta hoon."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Main darzi hoon, zameen nahi hai, PM-KISAN ka paisa mujhe nahi milta."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 24447
+}

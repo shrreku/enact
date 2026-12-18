@@ -1,0 +1,9 @@
+{
+ "answer": "Bhai, mere liye to kaafi farak padta hai. UPS ke hisaab se ab mujhe har mahine ₹37,942 ki assured pension milti hai, aur upar se Dearness Relief bhi judta rahega, to mehngai ka thoda sahara rahega. Superannuation par ₹5,60,285 ek saath mila hai, gratuity alag se, aur usse pension kam nahi hui. Pehle wale hisaab me kuch bhi nahi tha, to ab Coimbatore me ghar ka kharcha, dawai aur bijli-paani ka bill nikalna kaafi aaraam se ho jaata hai.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-934ea779730f",
+ "ctxKey": "default",
+ "personaId": "s30",
+ "question": "How does this change your month?",
+ "at": "2026-12-18T06:30:04.643Z"
+}

@@ -3,6 +3,9 @@ import type { RunEvent, RunRule, Sample } from '../../shared/run-types';
 import type { OpinionModel } from '../../shared/opinion-types';
 import type { Persona } from '../../shared/types';
 
+/** Where the compiled law runs: on the API server, or in the visitor's browser on the static site. */
+const WHERE = import.meta.env.VITE_STATIC ? 'in your browser' : 'on the server';
+
 export interface ExecOptions {
   host: HTMLElement;
   scenarioId: string;
@@ -11,11 +14,19 @@ export interface ExecOptions {
   ctx: Record<string, string | number>;
   code: string;
   modelName: string;
+  /** One line about the program: who wrote it, how long it took, whether it is a saved run. */
+  codeMeta?: string;
+  /** What was checked before the run, with the real results. */
+  checks?: Check[];
   paceMs?: number;
   onBatch?(indices: number[], done: number, n: number): void;
   onSample?(index: number, color?: string): void;
   onDismiss?(): void;
 }
+
+export interface Check { ok: boolean; text: string }
+
+const checkList = (checks: Check[]) => checks.map((c) => `<li class="${c.ok ? 'ok' : 'bad'}"><span class="ck">${c.ok ? '✓' : '!'}</span><span>${c.text}</span></li>`).join('');
 
 export interface ExecResult {
   n: number;
@@ -25,10 +36,10 @@ export interface ExecResult {
   rulesTotal: number;
 }
 
-const MAX_TICKER = 4;
+const MAX_TICKER = 2;
 const TOP_RULES = 8;
 const BAR_ROW_H = 26;
-const CODE_LINE_H = 17;
+const CODE_LINE_H = 18;
 
 const KEYWORDS = new Set([
   'function', 'var', 'let', 'const', 'if', 'else', 'return', 'for', 'while',
@@ -45,7 +56,7 @@ function esc(s: unknown): string {
 const RULE_ID_RE = /^R(?:_\w+|\d+[A-Za-z0-9_]*)$/;
 
 /** One-time cheap syntax highlight for a single JS line (no per-frame cost). */
-function highlightLine(raw: string): string {
+export function highlightLine(raw: string): string {
   let out = '';
   let i = 0;
   const len = raw.length;
@@ -205,7 +216,7 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
     <header class="exec-hd">
       <div class="exec-hd-left">
         <span class="exec-dot"></span>
-        <div class="exec-title">Running the compiled law…</div>
+        <div class="exec-title">Running the compiled law ${WHERE}…</div>
         <div class="exec-result-line">
           <span class="exec-result-tag">Complete</span>
           <span class="exec-result-text"></span>
@@ -221,16 +232,18 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
     <div class="exec-body">
       <div class="exec-col exec-code-col">
         <div class="exec-col-hd">
-          <span>Code</span>
-          <span class="exec-col-sub">written by <strong>${esc(opts.modelName)}</strong></span>
+          <span>The program</span>
+          <span class="exec-col-sub">${opts.codeMeta ? esc(opts.codeMeta) : `written by <strong>${esc(opts.modelName)}</strong>`}</span>
         </div>
         <div class="exec-code-scroll"></div>
       </div>
       <div class="exec-col exec-calls-col">
         <div class="exec-col-hd">
-          <span>Calls</span>
-          <span class="exec-col-sub exec-calls-sig">evaluate(p, ctx, v)</span>
+          <span>Checks</span>
+          <span class="exec-col-sub exec-calls-sig">before it counts</span>
         </div>
+        <ul class="exec-checks">${checkList(opts.checks ?? [])}<li class="pending exec-runcheck"><span class="ck"></span><span>Running evaluate() on every resident…</span></li></ul>
+        <div class="exec-sub-hd">Residents, as their results are drawn</div>
         <div class="exec-ticker"></div>
       </div>
       <div class="exec-col exec-rules-col">
@@ -242,7 +255,7 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
       </div>
     </div>
     <footer class="exec-ft">
-      <span class="exec-ft-msg">Executing compiled law on server…</span>
+      <span class="exec-ft-msg">Running the compiled law ${WHERE}…</span>
       <span class="exec-ft-ver"></span>
     </footer>
   `;
@@ -262,6 +275,7 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
   const barsEl = card.querySelector<HTMLElement>('.exec-bars')!;
   const ftMsgEl = card.querySelector<HTMLElement>('.exec-ft-msg')!;
   const ftVerEl = card.querySelector<HTMLElement>('.exec-ft-ver')!;
+  const runCheckEl = card.querySelector<HTMLElement>('.exec-runcheck')!;
   const closeBtn = card.querySelector<HTMLButtonElement>('.exec-close');
 
   // Pre-render compiled code once with line numbers and lightweight syntax tokens
@@ -297,7 +311,7 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
   let activeBarIdx = -1;
   let targetScrollTop: number | null = null;
 
-  const pace = typeof opts.paceMs === 'number' && opts.paceMs >= 0 ? opts.paceMs : 4400;
+  const pace = typeof opts.paceMs === 'number' && opts.paceMs >= 0 ? opts.paceMs : 2800;
   const sampleIntervalMs = Math.min(105, Math.max(45, Math.round(pace / 65)));
 
   function setupRules(list: RunRule[]) {
@@ -322,50 +336,15 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
     rulesActiveEl.textContent = `0 / ${list.length}`;
   }
 
-  function highlightCodeRule(ruleIds: string[], immediateScroll = false) {
-    let targetLine = -1;
-    let chosenRule = '';
-    for (const id of ruleIds) {
-      const ln = ruleLineMap.get(id);
-      if (ln !== undefined) {
-        targetLine = ln;
-        chosenRule = id;
-        if (id !== lastRuleId) break;
+  /** After the run: mark, in the program, the lines of the rules that fired for someone. Nothing moves. */
+  function markFiredRules(counts: number[]) {
+    rules.forEach((r, i) => {
+      const ln = ruleLineMap.get(r.id);
+      if (ln !== undefined && counts[i] > 0 && codeLineEls[ln]) {
+        codeLineEls[ln].classList.add('is-fired');
+        codeLineEls[ln].title = `${r.id} fired for ${counts[i].toLocaleString()} residents`;
       }
-    }
-
-    if (activeBarIdx >= 0 && barRows[activeBarIdx]) {
-      barRows[activeBarIdx].el.classList.remove('is-active');
-      activeBarIdx = -1;
-    }
-    if (chosenRule) {
-      lastRuleId = chosenRule;
-      const bi = ruleIdToIdx.get(chosenRule);
-      if (bi !== undefined && barRows[bi]) {
-        barRows[bi].el.classList.add('is-active');
-        activeBarIdx = bi;
-      }
-    }
-
-    if (targetLine < 0 || !codeLineEls[targetLine]) return;
-
-    if (activeCodeLine >= 0 && codeLineEls[activeCodeLine]) {
-      codeLineEls[activeCodeLine].classList.remove('is-hit', 'is-flash-a', 'is-flash-b');
-    }
-    flashToggle = !flashToggle;
-    const lineEl = codeLineEls[targetLine];
-    lineEl.classList.add('is-hit', flashToggle ? 'is-flash-a' : 'is-flash-b');
-    activeCodeLine = targetLine;
-
-    const viewH = codeScrollEl.clientHeight || 220;
-    const maxScroll = Math.max(0, codeScrollEl.scrollHeight - viewH);
-    const desired = Math.min(maxScroll, Math.max(0, targetLine * CODE_LINE_H - viewH / 2 + CODE_LINE_H / 2));
-    if (immediateScroll) {
-      targetScrollTop = null;
-      codeScrollEl.scrollTop = desired;
-    } else {
-      targetScrollTop = desired;
-    }
+    });
   }
 
   function pickNextSample(): Sample | undefined {
@@ -435,24 +414,12 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
         while (tickerEl.children.length > MAX_TICKER) {
           tickerEl.firstElementChild?.remove();
         }
-        highlightCodeRule(s.ruleIds, false);
         const stCol = s.after === 'prohibited' ? '#ff4d5e' : s.after === 'benefited' ? '#34d399' : s.after === 'restricted' ? '#f59e0b' : '#2dd4bf';
         opts.onSample?.(s.index, stCol);
       }
     }
 
-    // Smoothly ease the code scroll toward the active line on every animation frame
-    if (targetScrollTop !== null) {
-      const diff = targetScrollTop - codeScrollEl.scrollTop;
-      if (Math.abs(diff) <= 1.5) {
-        codeScrollEl.scrollTop = targetScrollTop;
-        targetScrollTop = null;
-      } else {
-        codeScrollEl.scrollTop += diff * 0.32;
-      }
-    }
-
-    if ((sampleQueue.length > 0 || targetScrollTop !== null) && !cancelled) {
+    if (sampleQueue.length > 0 && !cancelled) {
       rafId = requestAnimationFrame(flushFrame);
     }
   }
@@ -524,12 +491,12 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
 
         if (ev.type === 'start') {
           totalN = ev.n;
-          titleEl.textContent = `Running the compiled law on ${ev.n.toLocaleString()} residents`;
-          totalCntEl.textContent = ` / ${ev.n.toLocaleString()}`;
-          callsSigEl.textContent = `evaluate(p, ctx, '${ev.target}')`;
-          ftMsgEl.innerHTML =
-            `Executed for real in <strong>${ev.execMs.toLocaleString()} ms</strong> on the server ` +
-            `(<strong>${ev.microsPerResident.toLocaleString()} µs</strong> per resident). Replayed here at watchable speed.`;
+          titleEl.textContent = `Ran the law on ${ev.n.toLocaleString()} residents in ${ev.execMs.toLocaleString()} ms`;
+          totalCntEl.textContent = ` / ${ev.n.toLocaleString()} drawn`;
+          void callsSigEl;
+          runCheckEl.className = 'ok';
+          runCheckEl.innerHTML = `<span class="ck">✓</span><span><b>${ev.n.toLocaleString()}</b> residents × 2 versions in <b>${ev.execMs.toLocaleString()} ms</b> ${WHERE} (${ev.microsPerResident.toLocaleString()} µs each)</span>`;
+          ftMsgEl.innerHTML = `The run took ${ev.execMs.toLocaleString()} ms. The map now draws its ${ev.n.toLocaleString()} results, west to east.`;
           ftVerEl.textContent = `${ev.base} → ${ev.target}`;
           setupRules(ev.rules);
           return;
@@ -568,13 +535,11 @@ export function runExecution(opts: ExecOptions): { done: Promise<ExecResult>; ca
               while (tickerEl.children.length > MAX_TICKER) {
                 tickerEl.firstElementChild?.remove();
               }
-              highlightCodeRule(last.ruleIds, true);
               opts.onSample?.(last.index);
             }
-          } else if (targetScrollTop !== null) {
-            codeScrollEl.scrollTop = targetScrollTop;
-            targetScrollTop = null;
           }
+          markFiredRules(ev.ruleCounts);
+          ftMsgEl.textContent = `All ${ev.n.toLocaleString()} results drawn. Every chart on this page is computed from this run.`;
 
           card.classList.add('is-done');
           resultTextEl.textContent =
@@ -676,7 +641,7 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
   const stances = opinion.crowd.stance;
   const complies = opinion.crowd.comply;
   const works = opinion.crowd.workaround ?? '';
-  const paceMs = typeof opts.paceMs === 'number' && opts.paceMs >= 0 ? opts.paceMs : 3800;
+  const paceMs = typeof opts.paceMs === 'number' && opts.paceMs >= 0 ? opts.paceMs : 2800;
 
   let cancelled = false;
   let rafId = 0;
@@ -692,7 +657,7 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
     <header class="exec-hd">
       <div class="exec-hd-left">
         <span class="exec-dot"></span>
-        <div class="exec-title">Running predict() on ${n.toLocaleString()} residents</div>
+        <div class="exec-title">Ran predict() on ${n.toLocaleString()} residents in ${execMs.toLocaleString()} ms</div>
         <div class="exec-result-line">
           <span class="exec-result-tag">Complete</span>
           <span class="exec-result-text"></span>
@@ -700,7 +665,7 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
       </div>
       <div class="exec-hd-right">
         <span class="exec-changed-pill">${opinion.test.stanceCorrect}/${opinion.test.n} held-out right (${accPct}%)</span>
-        <div class="exec-counter"><span class="exec-counter-done">0</span><span class="exec-counter-total"> / ${n.toLocaleString()}</span></div>
+        <div class="exec-counter"><span class="exec-counter-done">0</span><span class="exec-counter-total"> / ${n.toLocaleString()} drawn</span></div>
         <button type="button" class="exec-close" aria-label="Skip opinion replay" title="Skip to map">×</button>
       </div>
     </header>
@@ -708,16 +673,23 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
     <div class="exec-body">
       <div class="exec-col exec-code-col">
         <div class="exec-col-hd">
-          <span>Behaviour model</span>
-          <span class="exec-col-sub">written by <strong>${esc(opts.modelName)}</strong></span>
+          <span>The behaviour model</span>
+          <span class="exec-col-sub">${(opinion.code || '').split('\n').length} lines · ${esc(opts.modelName)}${opinion.ms ? ` · ${Math.round(opinion.ms / 1000)} s` : ''}${opinion.cached ? ' · saved' : ''}</span>
         </div>
         <div class="exec-code-scroll"></div>
       </div>
       <div class="exec-col exec-calls-col">
         <div class="exec-col-hd">
-          <span>Calls</span>
-          <span class="exec-col-sub">predict(p, before, after)</span>
+          <span>Checks</span>
+          <span class="exec-col-sub">before it counts</span>
         </div>
+        <ul class="exec-checks">${checkList([
+          { ok: true, text: `Written from <b>${opinion.train.n}</b> interviews; <b>${opinion.test.n}</b> kept back` },
+          { ok: opinion.test.stanceCorrect > opinion.baseline.correct, text: `Predicts <b>${opinion.test.stanceCorrect}/${opinion.test.n}</b> kept-back residents right, against <b>${opinion.baseline.correct}/${opinion.test.n}</b> for always guessing “${esc(opinion.baseline.stance)}”` },
+          { ok: !opinion.runtimeErrors, text: opinion.runtimeErrors ? `${opinion.runtimeErrors.toLocaleString()} crashes` : 'No crashes on any resident' },
+          { ok: true, text: `Ran on <b>${n.toLocaleString()}</b> residents in <b>${execMs.toLocaleString()} ms</b> ${WHERE} (${micros} µs each)` },
+        ])}</ul>
+        <div class="exec-sub-hd">Residents, as their results are drawn</div>
         <div class="exec-ticker"></div>
       </div>
       <div class="exec-col exec-rules-col">
@@ -730,12 +702,11 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
           <div class="exec-op-row" data-k="m"><div class="exec-bar-top"><span class="exec-bar-id op-m">Mixed</span><span class="exec-bar-cnt">0</span></div><div class="exec-bar-track"><div class="exec-bar-fill op-m"></div></div></div>
           <div class="exec-op-row" data-k="o"><div class="exec-bar-top"><span class="exec-bar-id op-o">Oppose</span><span class="exec-bar-cnt">0</span></div><div class="exec-bar-track"><div class="exec-bar-fill op-o"></div></div></div>
           <div class="exec-op-row" data-k="nc"><div class="exec-bar-top"><span class="exec-bar-id op-nc">Won't comply</span><span class="exec-bar-cnt">0</span></div><div class="exec-bar-track"><div class="exec-bar-fill op-nc"></div></div></div>
-          <div class="exec-op-note">Held-out test: <strong>${opinion.test.stanceCorrect}/${opinion.test.n}</strong> (${accPct}%) vs <strong>${opinion.baseline.correct}/${opinion.test.n}</strong> always guessing “${esc(opinion.baseline.stance)}”.</div>
         </div>
       </div>
     </div>
     <footer class="exec-ft">
-      <span class="exec-ft-msg">Scored on <strong>${opinion.test.n}</strong> held-out interviews, then executed on all <strong>${n.toLocaleString()}</strong> residents in <strong>${execMs.toLocaleString()} ms</strong> (<strong>${micros} µs</strong>/resident).</span>
+      <span class="exec-ft-msg">The run took ${execMs.toLocaleString()} ms. The map now draws its ${n.toLocaleString()} results, west to east.</span>
       <span class="exec-ft-ver">${opinion.train.n} interviews → ${n.toLocaleString()}</span>
     </footer>
   `;
@@ -784,21 +755,6 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
   let targetScrollTop: number | null = null;
   let lineTick = 0;
 
-  function highlightStance(st: string, wontComply: boolean) {
-    const pool = wontComply && lineIdx.nc.length ? lineIdx.nc : (lineIdx[st]?.length ? lineIdx[st] : lineIdx.o);
-    if (!pool || !pool.length) return;
-    const ln = pool[lineTick++ % pool.length];
-    if (activeCodeLine >= 0 && codeLineEls[activeCodeLine]) {
-      codeLineEls[activeCodeLine].classList.remove('is-hit', 'is-flash-a', 'is-flash-b');
-    }
-    flashToggle = !flashToggle;
-    codeLineEls[ln].classList.add('is-hit', flashToggle ? 'is-flash-a' : 'is-flash-b');
-    activeCodeLine = ln;
-    const viewH = codeScrollEl.clientHeight || 220;
-    const maxScroll = Math.max(0, codeScrollEl.scrollHeight - viewH);
-    targetScrollTop = Math.min(maxScroll, Math.max(0, ln * CODE_LINE_H - viewH / 2 + CODE_LINE_H / 2));
-  }
-
   function pushSample(idx: number) {
     const p = crowd[idx];
     const st = stances[idx] || 'm';
@@ -815,7 +771,6 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
       `<div class="exec-c3"><span class="exec-arrow">→</span><span class="exec-st ${meta.cls}">${meta.label}</span>${work ? `<span class="exec-rc">${esc(work)}</span>` : ''}${wont ? `<span class="exec-chg">won't comply</span>` : ''}</div>`;
     tickerEl.appendChild(el);
     while (tickerEl.children.length > MAX_TICKER) tickerEl.firstElementChild?.remove();
-    highlightStance(st, wont);
     opts.onSample?.(idx, meta.color);
   }
 
@@ -828,16 +783,6 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
   const cleanup = () => {
     if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
     if (timerId) { clearTimeout(timerId); timerId = null; }
-  };
-
-  const scrollLoop = () => {
-    rafId = 0;
-    if (cancelled) return;
-    if (targetScrollTop !== null) {
-      const diff = targetScrollTop - codeScrollEl.scrollTop;
-      if (Math.abs(diff) <= 1.5) { codeScrollEl.scrollTop = targetScrollTop; targetScrollTop = null; }
-      else { codeScrollEl.scrollTop += diff * 0.3; rafId = requestAnimationFrame(scrollLoop); }
-    }
   };
 
   const done = new Promise<void>((resolve) => {
@@ -858,6 +803,7 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
         card.classList.add('is-done');
         const c = opinion.crowd.counts;
         resultTextEl.textContent = `${c.support.toLocaleString()} support · ${c.mixed.toLocaleString()} mixed · ${c.oppose.toLocaleString()} oppose${c.wontComply ? ` · ${c.wontComply.toLocaleString()} won't comply` : ''}`;
+        const ft = card.querySelector<HTMLElement>('.exec-ft-msg'); if (ft) ft.textContent = `All ${n.toLocaleString()} results drawn. The map and charts now show predicted stance.`;
         timerId = setTimeout(() => {
           if (cancelled || settled) return;
           settled = true;
@@ -891,7 +837,6 @@ export function runOpinionExecution(opts: OpinionExecOptions): { done: Promise<v
       });
 
       pushSample(pick);
-      if (!rafId) rafId = requestAnimationFrame(scrollLoop);
       opts.onBatch?.(idxs, doneN, n);
 
       const nextWall = t0 + (batchIdx / batches.length) * paceMs;

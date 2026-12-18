@@ -1,9 +1,37 @@
-import vm from 'node:vm';
-import { performance } from 'node:perf_hooks';
 import { scenarioById } from '../shared/scenarios/index';
 import type { OutcomeStatus, Persona } from '../shared/types';
 import type { RunEvent, RunRule, Sample } from '../shared/run-types';
 import { getCompiled } from './compile';
+import { runSandboxed } from './sandbox';
+
+/** Old and new program on every resident; fns[1] is absent when both versions share one program. */
+const RUN_DRIVER = `(a, fns) => {
+  const evalB = fns[0], evalT = fns[1] || fns[0];
+  const cr = a.crowd, c = a.ctx, vB = a.vB, vT = a.vT;
+  const out = new Array(cr.length);
+  const sameObj = (x, y) => {
+    const kx = Object.keys(x || {}), ky = Object.keys(y || {});
+    if (kx.length !== ky.length) return false;
+    for (let j = 0; j < kx.length; j++) if (x[kx[j]] !== y[kx[j]]) return false;
+    return true;
+  };
+  const t0 = Date.now();
+  for (let i = 0; i < cr.length; i++) {
+    let ob, ot;
+    try { ob = evalB(cr[i], c, vB) || {}; } catch { ob = {}; }
+    try { ot = evalT(cr[i], c, vT) || {}; } catch { ot = {}; }
+    const bSt = ob.status || 'unaffected', tSt = ot.status || 'unaffected';
+    const changed = bSt !== tSt || !sameObj(ob.flags, ot.flags) || !sameObj(ob.amounts, ot.amounts);
+    const effs = Array.isArray(ot.effects) ? ot.effects : [];
+    const rids = [];
+    for (let j = 0; j < effs.length; j++) {
+      const rid = effs[j] && effs[j].ruleId;
+      if (typeof rid === 'string' && rids.indexOf(rid) === -1) rids.push(rid);
+    }
+    out[i] = { before: bSt, after: tSt, changed, ruleIds: rids, text: (effs[0] && effs[0].text) || '' };
+  }
+  return { rows: out, ms: Date.now() - t0 };
+}`;
 
 interface EvalRow {
   before: OutcomeStatus;
@@ -218,49 +246,12 @@ export async function handleRun(body: any, emit: (e: RunEvent) => void): Promise
   const ruleIdx = new Map<string, number>();
   rules.forEach((r, i) => ruleIdx.set(r.id, i));
 
-  // 1. Execute for real, unpaced, on every resident inside one V8 sandbox call (no per-resident JSON crossings).
-  const context = vm.createContext({});
-  new vm.Script(`${target.code}\n;globalThis.__evalT = evaluate;`).runInContext(context, { timeout: 1000 });
-  if (base.code === target.code) {
-    new vm.Script(`globalThis.__evalB = __evalT;`).runInContext(context, { timeout: 500 });
-  } else {
-    new vm.Script(`${base.code}\n;globalThis.__evalB = evaluate;`).runInContext(context, { timeout: 1000 });
-  }
-  context.__crowdJson = JSON.stringify(crowd);
-  context.__ctxJson = JSON.stringify(ctx);
-  context.__vB = base.versionId;
-  context.__vT = target.versionId;
-  new vm.Script(`globalThis.__crowd = JSON.parse(__crowdJson); globalThis.__ctx = JSON.parse(__ctxJson); delete globalThis.__crowdJson; delete globalThis.__ctxJson;`).runInContext(context, { timeout: 5000 });
-
-  const batchScript = new vm.Script(`(() => {
-    const cr = __crowd, c = __ctx, vB = __vB, vT = __vT;
-    const out = new Array(cr.length);
-    const sameObj = (a, b) => {
-      const ka = Object.keys(a || {}), kb = Object.keys(b || {});
-      if (ka.length !== kb.length) return false;
-      for (let j = 0; j < ka.length; j++) if (a[ka[j]] !== b[ka[j]]) return false;
-      return true;
-    };
-    for (let i = 0; i < cr.length; i++) {
-      let ob, ot;
-      try { ob = __evalB(cr[i], c, vB) || {}; } catch { ob = {}; }
-      try { ot = __evalT(cr[i], c, vT) || {}; } catch { ot = {}; }
-      const bSt = ob.status || 'unaffected', tSt = ot.status || 'unaffected';
-      const changed = bSt !== tSt || !sameObj(ob.flags, ot.flags) || !sameObj(ob.amounts, ot.amounts);
-      const effs = Array.isArray(ot.effects) ? ot.effects : [];
-      const rids = [];
-      for (let j = 0; j < effs.length; j++) {
-        const rid = effs[j] && effs[j].ruleId;
-        if (typeof rid === 'string' && rids.indexOf(rid) === -1) rids.push(rid);
-      }
-      out[i] = { before: bSt, after: tSt, changed, ruleIds: rids, text: (effs[0] && effs[0].text) || '' };
-    }
-    return JSON.stringify(out);
-  })()`);
-
+  // 1. Execute for real, unpaced, on every resident inside one sandbox call (no per-resident boundary crossings).
+  const programs = [{ code: base.code, name: 'evaluate' }, ...(base.code === target.code ? [] : [{ code: target.code, name: 'evaluate' }])];
   const t0 = performance.now();
-  const rows = JSON.parse(batchScript.runInContext(context, { timeout: 10000 }) as string) as EvalRow[];
-  const rawExecMs = performance.now() - t0;
+  const ran = await runSandboxed<{ rows: EvalRow[]; ms: number }>(programs, RUN_DRIVER, { crowd, ctx, vB: base.versionId, vT: target.versionId });
+  const rows = ran.rows;
+  const rawExecMs = ran.ms || performance.now() - t0;
   const execMs = Math.max(1, Math.round(rawExecMs));
   const microsPerResident = n > 0 ? Math.max(1, Math.round((rawExecMs * 1000) / n)) : 0;
 

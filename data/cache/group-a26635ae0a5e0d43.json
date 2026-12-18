@@ -1,0 +1,47 @@
+{
+ "lines": [
+  {
+   "id": "s118",
+   "text": "Honestly, I'll just drive my own car like always. My CD-plate car falls in the Schedule, so the odd-even ban doesn't apply to me."
+  },
+  {
+   "id": "s132",
+   "text": "Same here, yaar. My MoD-plate car is a Schedule category too, so even on a Wednesday evening in a banned slot I'm exempt and I just drive."
+  },
+  {
+   "id": "s139",
+   "text": "Mine is also exempt through the Schedule with the MoD plate. I had a child in school uniform in the car as well, and that gives a separate exemption."
+  },
+  {
+   "id": "s118",
+   "text": "Geeta, so you're covered two ways. I only have the one, the Schedule, but that's enough for me."
+  },
+  {
+   "id": "s132",
+   "text": "Haan, double cover! I'm only on the Schedule, so no fine and no problem for me. Before the notification none of us had any restriction anyway."
+  },
+  {
+   "id": "s139",
+   "text": "Right, the old rules didn't touch us at all. Now there's a ban for everyone else, and we're exempt, so we're sorted."
+  },
+  {
+   "id": "s118",
+   "text": "The ones with ordinary plates are the ones who'll have to pool or take the Metro. We don't need any tricks."
+  },
+  {
+   "id": "s132",
+   "text": "Bilkul. I still wouldn't brag about it, because the neighbours on the ban will be taking the Metro."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "sector": "Diplomat or defence",
+ "personaIds": [
+  "s118",
+  "s132",
+  "s139"
+ ],
+ "question": "How will you get to work on your restricted days?",
+ "at": "2026-12-18T06:06:10.037Z"
+}

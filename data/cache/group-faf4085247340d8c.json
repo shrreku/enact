@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "p083",
+   "text": "Main toh bus se hi school jaunga, bas staggered timing se ghante badlenge. Chhota wala Class 4 mein hai, uski class hybrid chalegi, toh ghar pe online ka jugaad bhi dekhna padega."
+  },
+  {
+   "id": "p084",
+   "text": "Same scene, Naveen ji: Mayur Vihar se 20 km bus, aur timing alag. Stage IV pe mera Class 7 wala bhi hybrid ho jayega, online choose kar sakte hain, toh ek phone uske naam pakka."
+  },
+  {
+   "id": "p087",
+   "text": "Main Dwarka se two-wheeler pe aati hoon, parking mehngi padegi, aur sarkar chahe toh odd-even bhi laga sakti hai. Bete ya beti ko online rakhungi Class 7 mein, subah ki bhaag-daud thodi kam hogi."
+  },
+  {
+   "id": "p163",
+   "text": "Gurugram mein bhi wahi haal hai, Class 8 hybrid aur parking ka extra kharcha. Meri trick: jis din zaroori na ho, do chakkar ke bajay ek hi trip mein saara kaam nipta do."
+  },
+  {
+   "id": "p085",
+   "text": "Mere liye toh kuch nahi badalta, Saket se metro pakdo aur school pahuncho. Neha ji, parking se pareshan ho toh metro try karke dekhiye."
+  },
+  {
+   "id": "p086",
+   "text": "Meri apni routine pe bhi koi asar nahi, 5 km ka raasta hai, roz ki tarah aaungi. Lekin jin teachers ke bachche hybrid pe hain, unki dikkat main samajhti hoon."
+  },
+  {
+   "id": "p084",
+   "text": "Aap dono ka sahi hai, Meena ji aur Geeta ma'am, na bachchon ki class ka chakkar na timing ka. Humein toh ghar aur school dono ka timetable jodna padta hai!"
+  },
+  {
+   "id": "p083",
+   "text": "Aur purane aur naye revision mein humare liye koi farak bhi nahi hai. Toh naya kuch seekhne ki zarurat nahi, wahi purana jugaad chalega."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "sector": "Schools",
+ "personaIds": [
+  "p083",
+  "p084",
+  "p085",
+  "p086",
+  "p087",
+  "p163"
+ ],
+ "question": "How will you keep working on Stage IV days?",
+ "at": "2026-12-17T17:39:56.737Z"
+}

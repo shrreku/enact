@@ -1,0 +1,844 @@
+{
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "question": "If parking fees doubled, would you take the metro instead?",
+ "answers": {
+  "p002": {
+   "id": "p002",
+   "answer": "no",
+   "reason": "Auto hi meri rozi hai, metro mein sawari thodi bitha sakta hoon."
+  },
+  "p008": {
+   "id": "p008",
+   "answer": "no",
+   "reason": "E-rickshaw se hi kamai hai, usse chhodke metro kaise loon?"
+  },
+  "p048": {
+   "id": "p048",
+   "answer": "no",
+   "reason": "Main paidal jaata hoon, gaadi hi nahi, parking ka kya?"
+  },
+  "p080": {
+   "id": "p080",
+   "answer": "unsure",
+   "reason": "Scooter ki parking sasti hai; metro tabhi jab raasta aur time theek baithe."
+  },
+  "p104": {
+   "id": "p104",
+   "answer": "no",
+   "reason": "Cycle se jaata hoon, parking ka mujhe koi kharcha nahi."
+  },
+  "p135": {
+   "id": "p135",
+   "answer": "unsure",
+   "reason": "Purani diesel car waise bhi band hai; metro duty timings par depend karega."
+  },
+  "p142": {
+   "id": "p142",
+   "answer": "no",
+   "reason": "Ghar ke paas kaam hai, paidal jaati hoon; parking se kya lena."
+  },
+  "p001": {
+   "id": "p001",
+   "answer": "no",
+   "reason": "Auto hi meri rozi hai, metro mein sawari kaise bithaun?"
+  },
+  "p018": {
+   "id": "p018",
+   "answer": "no",
+   "reason": "Cab chalana hi kaam hai, metro se kamai nahi hogi."
+  },
+  "p022": {
+   "id": "p022",
+   "answer": "no",
+   "reason": "Taxi chhod ke metro loon toh kamaunga kya?"
+  },
+  "p059": {
+   "id": "p059",
+   "answer": "no",
+   "reason": "Sites pe saman aur bhaag-daud hai, gaadi chahiye, parking de dunga."
+  },
+  "p064": {
+   "id": "p064",
+   "answer": "unsure",
+   "reason": "Parking I can afford, but metro might work some office days."
+  },
+  "p070": {
+   "id": "p070",
+   "answer": "unsure",
+   "reason": "Main toh pehle se metro leti hoon, parking ka sawaal hi nahi."
+  },
+  "p084": {
+   "id": "p084",
+   "answer": "no",
+   "reason": "Main bus se jaata hoon, parking se mujhe khaas farak nahi."
+  },
+  "p093": {
+   "id": "p093",
+   "answer": "no",
+   "reason": "Sirf 7 km hai aur asthma wale bachche ke liye gaadi zaroori."
+  },
+  "p099": {
+   "id": "p099",
+   "answer": "unsure",
+   "reason": "Main already metro se jaati hoon, gaadi hai hi nahi."
+  },
+  "p124": {
+   "id": "p124",
+   "answer": "no",
+   "reason": "Delivery bike se hi hoti hai, metro se order kaise pahunchaun?"
+  },
+  "p140": {
+   "id": "p140",
+   "answer": "no",
+   "reason": "Main paidal hi jaati hoon, metro ki zaroorat nahi padti."
+  },
+  "p147": {
+   "id": "p147",
+   "answer": "unsure",
+   "reason": "Duty bus chalana hai; depot tak metro ka timing dekhna padega."
+  },
+  "p151": {
+   "id": "p151",
+   "answer": "no",
+   "reason": "Meri adapted car zaroori hai, metro mere liye mushkil hai."
+  },
+  "p005": {
+   "id": "p005",
+   "answer": "no",
+   "reason": "Auto hi meri rozi hai, metro mein sawari thodi milegi."
+  },
+  "p009": {
+   "id": "p009",
+   "answer": "no",
+   "reason": "E-rickshaw chalana hi kaam hai, metro se kamaai nahi hogi."
+  },
+  "p033": {
+   "id": "p033",
+   "answer": "no",
+   "reason": "Doodh-sabzi metro mein kaise le jaunga? Gaadi toh chahiye hi."
+  },
+  "p078": {
+   "id": "p078",
+   "answer": "unsure",
+   "reason": "Sirf 8 km hai; scooter ki parking dekh kar metro soch sakta hoon."
+  },
+  "p086": {
+   "id": "p086",
+   "answer": "no",
+   "reason": "Mere paas gaadi hi nahi, parking fees se farak nahi padta."
+  },
+  "p101": {
+   "id": "p101",
+   "answer": "no",
+   "reason": "Main paidal stall jaata hoon, parking ka mujhe kya."
+  },
+  "p103": {
+   "id": "p103",
+   "answer": "no",
+   "reason": "Stall bas ek kilometre hai, paidal hi jaata hoon."
+  },
+  "p106": {
+   "id": "p106",
+   "answer": "no",
+   "reason": "Gaadi nahi hai, bus se jaati hoon; parking se kya lena."
+  },
+  "p107": {
+   "id": "p107",
+   "answer": "no",
+   "reason": "Hardware ka maal metro mein nahi jaata, LGV zaroori hai."
+  },
+  "p108": {
+   "id": "p108",
+   "answer": "unsure",
+   "reason": "Khud kabhi metro le loon, par mandi ke maal ko gaadi chahiye."
+  },
+  "p003": {
+   "id": "p003",
+   "answer": "no",
+   "reason": "Auto hi meri rozi hai, metro mein sawari thodi milegi."
+  },
+  "p020": {
+   "id": "p020",
+   "answer": "no",
+   "reason": "Cab chalana hi kaam hai, metro se kamaai nahi hogi."
+  },
+  "p024": {
+   "id": "p024",
+   "answer": "no",
+   "reason": "Building material metro mein nahi jaata, tempo chahiye."
+  },
+  "p042": {
+   "id": "p042",
+   "answer": "no",
+   "reason": "Truck hi mera dhandha hai, metro mein maal nahi dhota."
+  },
+  "p052": {
+   "id": "p052",
+   "answer": "no",
+   "reason": "Gaadi hi nahi hai, bus se jaata hoon; parking se kya lena."
+  },
+  "p065": {
+   "id": "p065",
+   "answer": "yes",
+   "reason": "My old diesel is barred anyway, so metro makes sense now."
+  },
+  "p071": {
+   "id": "p071",
+   "answer": "no",
+   "reason": "I already ride the metro and don't own a vehicle, so nothing changes."
+  },
+  "p072": {
+   "id": "p072",
+   "answer": "no",
+   "reason": "I already commute by metro; parking fees don't affect me."
+  },
+  "p081": {
+   "id": "p081",
+   "answer": "unsure",
+   "reason": "Scooter parking is small; depends on my new staggered office timings."
+  },
+  "p091": {
+   "id": "p091",
+   "answer": "unsure",
+   "reason": "My diesel's barred, but with my asthmatic child I might prefer cabs."
+  },
+  "p117": {
+   "id": "p117",
+   "answer": "no",
+   "reason": "Mundka press ke kaam mein gaadi chahiye; parking main afford kar lunga."
+  },
+  "p122": {
+   "id": "p122",
+   "answer": "no",
+   "reason": "Main bus se jaata hoon, gaadi hi nahi hai."
+  },
+  "p126": {
+   "id": "p126",
+   "answer": "no",
+   "reason": "Delivery bike se hoti hai, parcel leke metro mein kaise ghoomun?"
+  },
+  "p138": {
+   "id": "p138",
+   "answer": "no",
+   "reason": "I only walk nearby; I have no vehicle to park."
+  },
+  "p145": {
+   "id": "p145",
+   "answer": "no",
+   "reason": "Meri gaadi nahi hai, bus sasti padti hai metro se."
+  },
+  "p157": {
+   "id": "p157",
+   "answer": "no",
+   "reason": "Anaaj aur dawai ka maal metro mein nahi ja sakta."
+  },
+  "p004": {
+   "id": "p004",
+   "answer": "no",
+   "reason": "Auto hi meri rozi hai, metro mein sawari kaise bithaunga?"
+  },
+  "p006": {
+   "id": "p006",
+   "answer": "no",
+   "reason": "Main auto chalata hoon, use chhod kar metro se kamai nahi hogi."
+  },
+  "p021": {
+   "id": "p021",
+   "answer": "no",
+   "reason": "Cab chalana hi kaam hai, metro lene se earning zero."
+  },
+  "p029": {
+   "id": "p029",
+   "answer": "no",
+   "reason": "Building material metro mein nahi jaata, tempo chahiye hi chahiye."
+  },
+  "p032": {
+   "id": "p032",
+   "answer": "no",
+   "reason": "Doodh-sabzi ki supply metro se nahi ho sakti, bhai."
+  },
+  "p037": {
+   "id": "p037",
+   "answer": "no",
+   "reason": "Sabzi ke crate metro mein kaun le jaane dega?"
+  },
+  "p047": {
+   "id": "p047",
+   "answer": "no",
+   "reason": "Meri koi gaadi nahi, site tak paidal jaata hoon."
+  },
+  "p053": {
+   "id": "p053",
+   "answer": "no",
+   "reason": "Cycle se jaata hoon, parking fees se mujhe kya."
+  },
+  "p062": {
+   "id": "p062",
+   "answer": "unsure",
+   "reason": "Metro try kar sakta hoon, ya WFH; route aur last mile dekhna padega."
+  },
+  "p069": {
+   "id": "p069",
+   "answer": "unsure",
+   "reason": "Parking pinches a bit, but 32 km door-to-door comfort matters too."
+  },
+  "p073": {
+   "id": "p073",
+   "answer": "yes",
+   "reason": "Main already metro se jaata hoon, gaadi hai hi nahi."
+  },
+  "p075": {
+   "id": "p075",
+   "answer": "yes",
+   "reason": "I already take the metro daily, so nothing changes for me."
+  },
+  "p085": {
+   "id": "p085",
+   "answer": "yes",
+   "reason": "Main pehle se metro leti hoon school jaane ke liye."
+  },
+  "p092": {
+   "id": "p092",
+   "answer": "no",
+   "reason": "Just 11 km, and my asthmatic child needs the car; I'll pay."
+  },
+  "p097": {
+   "id": "p097",
+   "answer": "no",
+   "reason": "I walk and own no vehicle, so parking doesn't touch me."
+  },
+  "p098": {
+   "id": "p098",
+   "answer": "no",
+   "reason": "Main paidal jaati hoon, parking ka mera koi kharcha nahi."
+  },
+  "p102": {
+   "id": "p102",
+   "answer": "no",
+   "reason": "Stall tak paidal jaata hoon, gaadi hi nahi hai."
+  },
+  "p105": {
+   "id": "p105",
+   "answer": "no",
+   "reason": "Bas se jaata hoon, 3 km ke liye parking ka sawaal nahi."
+  },
+  "p110": {
+   "id": "p110",
+   "answer": "no",
+   "reason": "Mandi ka maal gaadi se jaata hai, parking de dunga."
+  },
+  "p111": {
+   "id": "p111",
+   "answer": "no",
+   "reason": "Electronics ka stock metro mein nahi dhoya jaata, doosri gaadi dekhunga."
+  },
+  "p113": {
+   "id": "p113",
+   "answer": "unsure",
+   "reason": "Purani diesel car chal nahi sakti; metro ya nayi gaadi, sochna padega."
+  },
+  "p118": {
+   "id": "p118",
+   "answer": "no",
+   "reason": "Cycle se jaati hoon, metro ka kiraya kyun doon?"
+  },
+  "p125": {
+   "id": "p125",
+   "answer": "no",
+   "reason": "Delivery bike se hi hoti hai, metro se order nahi pahunchenge."
+  },
+  "p128": {
+   "id": "p128",
+   "answer": "no",
+   "reason": "Courier ke liye din bhar scooter chahiye, metro se nahi chalega."
+  },
+  "p132": {
+   "id": "p132",
+   "answer": "unsure",
+   "reason": "Only 7 km, but shift timings decide whether metro works for me."
+  },
+  "p139": {
+   "id": "p139",
+   "answer": "no",
+   "reason": "I'm retired, walk nearby and own no vehicle to park."
+  },
+  "p141": {
+   "id": "p141",
+   "answer": "no",
+   "reason": "Main paidal kaam pe jaati hoon, parking se kya lena."
+  },
+  "p143": {
+   "id": "p143",
+   "answer": "no",
+   "reason": "Bas se chaar kilometre jaati hoon, gaadi hi nahi hai."
+  },
+  "p154": {
+   "id": "p154",
+   "answer": "no",
+   "reason": "Furniture aur hardware metro mein load nahi hota, sahab."
+  },
+  "p010": {
+   "id": "p010",
+   "answer": "no",
+   "reason": "E-rickshaw hi meri rozi hai, metro mein sawari thodi milegi."
+  },
+  "p050": {
+   "id": "p050",
+   "answer": "no",
+   "reason": "Meri koi gaadi hi nahi, bus se jaata hoon, parking kaisi?"
+  },
+  "p074": {
+   "id": "p074",
+   "answer": "no",
+   "reason": "I already take the metro; I don't own a vehicle to park."
+  },
+  "p079": {
+   "id": "p079",
+   "answer": "unsure",
+   "reason": "Scooter ki parking sasti hai, 10 km ke liye shayad hi badlun."
+  },
+  "p082": {
+   "id": "p082",
+   "answer": "unsure",
+   "reason": "21 km hai; metro connection Burari se theek mila toh soch sakti hoon."
+  },
+  "p095": {
+   "id": "p095",
+   "answer": "no",
+   "reason": "Main paidal jaati hoon, meri koi gaadi hi nahi hai."
+  },
+  "p096": {
+   "id": "p096",
+   "answer": "no",
+   "reason": "Bus se sirf 5 km, parking ka mujhe koi lena-dena nahi."
+  },
+  "p100": {
+   "id": "p100",
+   "answer": "yes",
+   "reason": "Main toh pehle se metro leta hoon, pocket money mein wahi theek."
+  },
+  "p112": {
+   "id": "p112",
+   "answer": "no",
+   "reason": "Maal gaadi metro mein nahi jaata, parking dena hi padega."
+  },
+  "p133": {
+   "id": "p133",
+   "answer": "unsure",
+   "reason": "My old diesel car can't run anyway; metro depends on duty hours."
+  },
+  "p137": {
+   "id": "p137",
+   "answer": "no",
+   "reason": "I have no vehicle; I just walk nearby and mostly stay home."
+  },
+  "p146": {
+   "id": "p146",
+   "answer": "no",
+   "reason": "Duty bus chalana hai; itna lamba route metro se nahi hoga."
+  },
+  "p007": {
+   "id": "p007",
+   "answer": "no",
+   "reason": "Auto hi meri rozi hai, metro mein sawari kaise bithaun?"
+  },
+  "p019": {
+   "id": "p019",
+   "answer": "no",
+   "reason": "Cab chalana hi kaam hai, metro se kamai nahi hogi."
+  },
+  "p025": {
+   "id": "p025",
+   "answer": "no",
+   "reason": "Building material metro mein nahi jaata, tempo chahiye hi."
+  },
+  "p030": {
+   "id": "p030",
+   "answer": "no",
+   "reason": "Doodh-sabzi ki supply metro mein kaise le jaun?"
+  },
+  "p035": {
+   "id": "p035",
+   "answer": "no",
+   "reason": "Sabzi aur doodh ke crates metro mein allowed hi nahi."
+  },
+  "p041": {
+   "id": "p041",
+   "answer": "no",
+   "reason": "Truck chalana mera dhandha hai, metro usko replace nahi karti."
+  },
+  "p043": {
+   "id": "p043",
+   "answer": "no",
+   "reason": "Freight truck se hi jaata hai, metro ka sawaal hi nahi."
+  },
+  "p044": {
+   "id": "p044",
+   "answer": "no",
+   "reason": "Maal dhona hai, parking mehengi ho toh bhi truck chalega."
+  },
+  "p049": {
+   "id": "p049",
+   "answer": "no",
+   "reason": "Main cycle se jaata hoon, parking fee mera kharcha hi nahi."
+  },
+  "p051": {
+   "id": "p051",
+   "answer": "no",
+   "reason": "Paidal site jaata hoon, na gaadi hai na parking."
+  },
+  "p057": {
+   "id": "p057",
+   "answer": "no",
+   "reason": "Sites pe ghoomna padta hai; double parking meri kamai mein chhoti baat."
+  },
+  "p063": {
+   "id": "p063",
+   "answer": "unsure",
+   "reason": "Purani diesel waise hi barred hai; metro last-mile theek ho toh shayad."
+  },
+  "p068": {
+   "id": "p068",
+   "answer": "unsure",
+   "reason": "Metro route sahi baitha toh le sakta hoon, especially jab gaadi barred ho."
+  },
+  "p083": {
+   "id": "p083",
+   "answer": "no",
+   "reason": "Main bus se jaata hoon, parking se mujhe farak nahi padta."
+  },
+  "p090": {
+   "id": "p090",
+   "answer": "no",
+   "reason": "Asthma wale bachche ke saath car hi chahiye, parking de dunga."
+  },
+  "p094": {
+   "id": "p094",
+   "answer": "no",
+   "reason": "Sirf 12 km hai aur bachche ki health; car hi theek hai."
+  },
+  "p109": {
+   "id": "p109",
+   "answer": "no",
+   "reason": "Electronics ka maal metro mein nahi jaata, gaadi zaroori hai."
+  },
+  "p114": {
+   "id": "p114",
+   "answer": "no",
+   "reason": "Bawana factory paas hai, double parking se mujhe farak nahi."
+  },
+  "p115": {
+   "id": "p115",
+   "answer": "no",
+   "reason": "Itni si parking ke liye car chhodne wala nahi hoon."
+  },
+  "p116": {
+   "id": "p116",
+   "answer": "no",
+   "reason": "Narela se metro convenient nahi, factory ke kaam ko car chahiye."
+  },
+  "p119": {
+   "id": "p119",
+   "answer": "no",
+   "reason": "Do km paidal jaata hoon, gaadi hi nahi hai."
+  },
+  "p120": {
+   "id": "p120",
+   "answer": "no",
+   "reason": "Cycle free hai, metro ka kiraya kyun doon?"
+  },
+  "p121": {
+   "id": "p121",
+   "answer": "no",
+   "reason": "Do km cycle se, parking ya metro dono ki zaroorat nahi."
+  },
+  "p123": {
+   "id": "p123",
+   "answer": "no",
+   "reason": "Cycle se do minute ka raasta, metro afford bhi nahi."
+  },
+  "p127": {
+   "id": "p127",
+   "answer": "no",
+   "reason": "Courier delivery bike se hi hoti hai, metro se nahi."
+  },
+  "p144": {
+   "id": "p144",
+   "answer": "no",
+   "reason": "Paidal jaati hoon, meri koi gaadi nahi hai."
+  },
+  "p150": {
+   "id": "p150",
+   "answer": "no",
+   "reason": "Disability ke saath adapted car hi mere liye practical hai."
+  },
+  "p152": {
+   "id": "p152",
+   "answer": "no",
+   "reason": "Anaaj aur dawai metro mein nahi le ja sakta."
+  },
+  "p158": {
+   "id": "p158",
+   "answer": "no",
+   "reason": "Supply ka maal gaadi mein hi jaata hai, metro mein nahi."
+  },
+  "p011": {
+   "id": "p011",
+   "answer": "no",
+   "reason": "E-rickshaw hi meri rozi hai, usko chhod ke metro kaise?"
+  },
+  "p012": {
+   "id": "p012",
+   "answer": "no",
+   "reason": "Cab chalana hi kaam hai, metro mein sawari nahi bitha sakta."
+  },
+  "p016": {
+   "id": "p016",
+   "answer": "no",
+   "reason": "Taxi se kamata hoon, parking badhe ya na badhe, gaadi chalegi."
+  },
+  "p027": {
+   "id": "p027",
+   "answer": "no",
+   "reason": "Tempo mein maal dhona hai, metro mein building material nahi jaata."
+  },
+  "p034": {
+   "id": "p034",
+   "answer": "no",
+   "reason": "Doodh-sabzi metro mein nahi pahunchti, gaadi le jaani padegi."
+  },
+  "p054": {
+   "id": "p054",
+   "answer": "no",
+   "reason": "Main paidal jaati hoon, parking se mera koi lena-dena nahi."
+  },
+  "p056": {
+   "id": "p056",
+   "answer": "no",
+   "reason": "Sites ghoomni padti hain, parking ka kharcha main jhel lunga."
+  },
+  "p058": {
+   "id": "p058",
+   "answer": "no",
+   "reason": "Multiple sites aur saamaan ke liye gaadi chahiye, metro se nahi chalega."
+  },
+  "p060": {
+   "id": "p060",
+   "answer": "no",
+   "reason": "Sirf 12 km hai aur salary achhi hai, car hi comfortable hai."
+  },
+  "p061": {
+   "id": "p061",
+   "answer": "unsure",
+   "reason": "Depends on metro connectivity from Vasant Kunj; parking cost pinches a bit."
+  },
+  "p076": {
+   "id": "p076",
+   "answer": "unsure",
+   "reason": "Two-wheeler parking sasti hai; double hone par dekhna padega, metro bhi theek."
+  },
+  "p087": {
+   "id": "p087",
+   "answer": "no",
+   "reason": "Scooter se 14 km aasaan hai, school mein parking ka kharcha nahi badhta zyada."
+  },
+  "p088": {
+   "id": "p088",
+   "answer": "unsure",
+   "reason": "Bachchi ko asthma hai, gaadi suvidha deti hai, par metro soch sakti hoon."
+  },
+  "p089": {
+   "id": "p089",
+   "answer": "no",
+   "reason": "Parking double bhi afford ho jaayegi, bachchon ke saath car zaroori hai."
+  },
+  "p130": {
+   "id": "p130",
+   "answer": "no",
+   "reason": "Delivery scooter se hoti hai, metro mein order kaise pahunchaun?"
+  },
+  "p134": {
+   "id": "p134",
+   "answer": "unsure",
+   "reason": "Stage III mein waise bhi car band, metro route theek ho toh shayad."
+  },
+  "p148": {
+   "id": "p148",
+   "answer": "unsure",
+   "reason": "Door aana-jaana hai; parking zyada lagi toh metro dekh sakta hoon."
+  },
+  "p149": {
+   "id": "p149",
+   "answer": "no",
+   "reason": "Meri adapted car hi mere liye practical hai, metro mushkil hai."
+  },
+  "p077": {
+   "id": "p077",
+   "answer": "unsure",
+   "reason": "Lodhi se metro theek hai, par double parking scooter pe kitni hi lagegi?"
+  },
+  "p129": {
+   "id": "p129",
+   "answer": "no",
+   "reason": "Delivery bike se hi hoti hai, metro mein parcel lekar 132 km nahi."
+  },
+  "p131": {
+   "id": "p131",
+   "answer": "unsure",
+   "reason": "Sirf 10 km hai, par shift timing aur station access dekhna padega."
+  },
+  "p136": {
+   "id": "p136",
+   "answer": "no",
+   "reason": "Beta, meri gaadi hi nahi hai, main paas mein paidal jaati hoon."
+  },
+  "p013": {
+   "id": "p013",
+   "answer": "no",
+   "reason": "Taxi hi meri rozi hai, metro mein sawari thodi bithaunga."
+  },
+  "p014": {
+   "id": "p014",
+   "answer": "no",
+   "reason": "Cab chhod ke metro loonga toh kamaunga kya?"
+  },
+  "p015": {
+   "id": "p015",
+   "answer": "no",
+   "reason": "Gaadi hi dhandha hai, parking mehngi ho ya sasti."
+  },
+  "p017": {
+   "id": "p017",
+   "answer": "no",
+   "reason": "Cab chalana kaam hai, metro se ghar ka kharcha nahi chalega."
+  },
+  "p023": {
+   "id": "p023",
+   "answer": "no",
+   "reason": "Meri CNG taxi hi meri kamai hai, metro option nahi."
+  },
+  "p026": {
+   "id": "p026",
+   "answer": "no",
+   "reason": "Tempo ka maal metro mein kaun le jaane dega?"
+  },
+  "p028": {
+   "id": "p028",
+   "answer": "no",
+   "reason": "Building material metro mein nahi jaata, bhai."
+  },
+  "p031": {
+   "id": "p031",
+   "answer": "no",
+   "reason": "Doodh-sabzi ke crate metro mein kaise le jaaun?"
+  },
+  "p036": {
+   "id": "p036",
+   "answer": "no",
+   "reason": "Supply gaadi se hi hoti hai, metro se nahi."
+  },
+  "p038": {
+   "id": "p038",
+   "answer": "no",
+   "reason": "Truck ka kaam hai mera, metro se freight nahi dhulta."
+  },
+  "p039": {
+   "id": "p039",
+   "answer": "no",
+   "reason": "Truck chhod ke metro pakdu toh maal kaun pahunchayega?"
+  },
+  "p040": {
+   "id": "p040",
+   "answer": "no",
+   "reason": "Lambi inter-state duty hai, metro kisi kaam ki nahi."
+  },
+  "p045": {
+   "id": "p045",
+   "answer": "no",
+   "reason": "Mera truck hi rozgaar hai, metro ka sawaal hi nahi."
+  },
+  "p046": {
+   "id": "p046",
+   "answer": "no",
+   "reason": "Freight metro mein nahi jaata, truck chalana hi padega."
+  },
+  "p055": {
+   "id": "p055",
+   "answer": "no",
+   "reason": "Main toh cycle se jaata hoon, parking ka kya lena."
+  },
+  "p066": {
+   "id": "p066",
+   "answer": "unsure",
+   "reason": "Short commute hai; metro station paas pada toh soch sakti hoon."
+  },
+  "p067": {
+   "id": "p067",
+   "answer": "yes",
+   "reason": "Noida se metro theek hai, aur diesel car waise bhi atakti hai."
+  },
+  "p153": {
+   "id": "p153",
+   "answer": "no",
+   "reason": "Anaaj aur dawai metro mein nahi le ja sakta."
+  },
+  "p155": {
+   "id": "p155",
+   "answer": "no",
+   "reason": "Furniture metro mein chadhega kya? Gaadi hi chahiye."
+  },
+  "p156": {
+   "id": "p156",
+   "answer": "no",
+   "reason": "Saamaan dhona hai, metro se kaam nahi chalega."
+  },
+  "p159": {
+   "id": "p159",
+   "answer": "no",
+   "reason": "Supply ki gaadi hai, metro mein maal nahi jaata."
+  },
+  "p160": {
+   "id": "p160",
+   "answer": "no",
+   "reason": "Sonipat mein clients ke paas metro nahi pahunchati."
+  },
+  "p161": {
+   "id": "p161",
+   "answer": "no",
+   "reason": "Sonipat ke andar school jaane ko metro hai hi nahi."
+  },
+  "p162": {
+   "id": "p162",
+   "answer": "no",
+   "reason": "Factory 12 km hai, yahan Sonipat mein metro nahi."
+  },
+  "p163": {
+   "id": "p163",
+   "answer": "no",
+   "reason": "Gurugram mein mere route pe metro suvidhajanak nahi padti."
+  },
+  "p164": {
+   "id": "p164",
+   "answer": "no",
+   "reason": "Dukaan local hai, Sonipat mein metro kahan hai?"
+  },
+  "p165": {
+   "id": "p165",
+   "answer": "unsure",
+   "reason": "Noida metro hai, par dukaan paas hai; route dekhna padega."
+  },
+  "p166": {
+   "id": "p166",
+   "answer": "no",
+   "reason": "Property dikhane ghoomna padta hai, metro se nahi hota."
+  },
+  "p167": {
+   "id": "p167",
+   "answer": "no",
+   "reason": "Sonipat mein factory tak koi metro nahi jaati."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 19048
+}

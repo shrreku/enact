@@ -1,0 +1,844 @@
+{
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "question": "Would you buy a CNG or electric vehicle in the next year?",
+ "answers": {
+  "p002": {
+   "id": "p002",
+   "answer": "no",
+   "reason": "Mera auto already CNG hai aur sirf do saal purana, naya kyun loon?"
+  },
+  "p008": {
+   "id": "p008",
+   "answer": "no",
+   "reason": "Meri e-rickshaw pehle se electric hai, naya kharidne ka paisa nahi."
+  },
+  "p048": {
+   "id": "p048",
+   "answer": "no",
+   "reason": "Kaam band hai, 13 hazaar mein gaadi kahan se loon?"
+  },
+  "p080": {
+   "id": "p080",
+   "answer": "unsure",
+   "reason": "Scooter das saal ka ho gaya, electric soch sakti hoon, pakka nahi."
+  },
+  "p104": {
+   "id": "p104",
+   "answer": "no",
+   "reason": "Teen bachche aur momo stall, cycle se hi kaam chalta hai."
+  },
+  "p135": {
+   "id": "p135",
+   "answer": "yes",
+   "reason": "My old diesel car is barred, so I need an EV or CNG soon."
+  },
+  "p142": {
+   "id": "p142",
+   "answer": "no",
+   "reason": "Pandrah hazaar mein ghar chalta hai, main toh paidal jaati hoon."
+  },
+  "p005": {
+   "id": "p005",
+   "answer": "no",
+   "reason": "Mera auto pehle se CNG hai, naya kharidne ka paisa nahi."
+  },
+  "p009": {
+   "id": "p009",
+   "answer": "no",
+   "reason": "E-rickshaw toh already electric hai, aur gaadi kyun loon?"
+  },
+  "p033": {
+   "id": "p033",
+   "answer": "no",
+   "reason": "Gaadi CNG hi hai, nayi lene ki himmat nahi abhi."
+  },
+  "p078": {
+   "id": "p078",
+   "answer": "unsure",
+   "reason": "Electric scooter ka soch sakta hoon, par sirf 8 km ke liye pakka nahi."
+  },
+  "p086": {
+   "id": "p086",
+   "answer": "no",
+   "reason": "Ghar paas hai, mujhe gaadi ki zaroorat hi nahi lagti."
+  },
+  "p101": {
+   "id": "p101",
+   "answer": "no",
+   "reason": "Paidal jaata hoon, pandrah hazaar mein gaadi kahan se aayegi?"
+  },
+  "p103": {
+   "id": "p103",
+   "answer": "no",
+   "reason": "Stall ghar ke paas hai, gaadi lene ke paise nahi."
+  },
+  "p106": {
+   "id": "p106",
+   "answer": "no",
+   "reason": "Teen bachche hain, bus se kaam chal jaata hai."
+  },
+  "p107": {
+   "id": "p107",
+   "answer": "unsure",
+   "reason": "Diesel BS6 gaadi abhi chal rahi hai; CNG ka hisaab dekhna padega."
+  },
+  "p108": {
+   "id": "p108",
+   "answer": "unsure",
+   "reason": "BS4 diesel purani padegi, CNG soch raha hoon, faisla nahi kiya."
+  },
+  "p001": {
+   "id": "p001",
+   "answer": "no",
+   "reason": "Mera auto pehle se CNG hai, naya lene ki zaroorat nahi."
+  },
+  "p018": {
+   "id": "p018",
+   "answer": "unsure",
+   "reason": "Diesel cab band hoti hai, CNG chahiye, par EMI ka jugaad mushkil hai."
+  },
+  "p022": {
+   "id": "p022",
+   "answer": "no",
+   "reason": "Meri taxi CNG BS6 hai, abhi badalne ka koi matlab nahi."
+  },
+  "p059": {
+   "id": "p059",
+   "answer": "no",
+   "reason": "BS6 diesel car theek chal rahi hai, kaam waise hi ruka rehta hai."
+  },
+  "p064": {
+   "id": "p064",
+   "answer": "yes",
+   "reason": "My BS4 diesel gets banned every winter, so I'll likely switch to electric."
+  },
+  "p070": {
+   "id": "p070",
+   "answer": "no",
+   "reason": "Metro se aati-jaati hoon, gaadi kharidne ka plan nahi hai."
+  },
+  "p084": {
+   "id": "p084",
+   "answer": "no",
+   "reason": "Scooter BS6 hai aur bus se jaata hoon, abhi zaroorat nahi."
+  },
+  "p093": {
+   "id": "p093",
+   "answer": "unsure",
+   "reason": "Purani diesel car band hoti hai, par budget tight hai, sochna padega."
+  },
+  "p099": {
+   "id": "p099",
+   "answer": "no",
+   "reason": "Do hazaar mein gaadi kahan se loon, metro hi theek hai."
+  },
+  "p124": {
+   "id": "p124",
+   "answer": "no",
+   "reason": "Satrah hazaar kamaata hoon, electric bike abhi bas ke bahar hai."
+  },
+  "p140": {
+   "id": "p140",
+   "answer": "no",
+   "reason": "Is umar mein nayi gaadi nahi, main zyada paidal hi chalti hoon."
+  },
+  "p147": {
+   "id": "p147",
+   "answer": "no",
+   "reason": "Bus sarkari electric hai, apni nayi gaadi ka koi plan nahi."
+  },
+  "p151": {
+   "id": "p151",
+   "answer": "no",
+   "reason": "My adapted petrol car works fine; replacing and re-adapting it costs too much."
+  },
+  "p003": {
+   "id": "p003",
+   "answer": "no",
+   "reason": "Meri auto already CNG hai, naya kharidne ka paisa nahi."
+  },
+  "p020": {
+   "id": "p020",
+   "answer": "no",
+   "reason": "Do saal purani CNG taxi hai, abhi nayi kyun loon?"
+  },
+  "p024": {
+   "id": "p024",
+   "answer": "no",
+   "reason": "19 hazaar mein nayi gaadi? Tempo band hai, par paisa kahan."
+  },
+  "p042": {
+   "id": "p042",
+   "answer": "no",
+   "reason": "Mera truck already CNG BS6 hai, aur kuch badla bhi nahi."
+  },
+  "p052": {
+   "id": "p052",
+   "answer": "no",
+   "reason": "Kaam hi ruk jaata hai, gaadi kahan se loon? Bus theek hai."
+  },
+  "p065": {
+   "id": "p065",
+   "answer": "yes",
+   "reason": "My old BS3 diesel can't legally run, so I'll likely go electric."
+  },
+  "p071": {
+   "id": "p071",
+   "answer": "no",
+   "reason": "Metro works fine for me, I don't need a car."
+  },
+  "p072": {
+   "id": "p072",
+   "answer": "no",
+   "reason": "My commute is short by metro, so no vehicle needed."
+  },
+  "p081": {
+   "id": "p081",
+   "answer": "unsure",
+   "reason": "Scooter purana hai, electric soch sakta hoon, par bachchon ka kharcha hai."
+  },
+  "p091": {
+   "id": "p091",
+   "answer": "yes",
+   "reason": "My diesel car is barred and my child has asthma; going electric."
+  },
+  "p117": {
+   "id": "p117",
+   "answer": "unsure",
+   "reason": "Petrol car chal rahi hai; EV dekhunga, pehle generator ka jhanjhat hai."
+  },
+  "p122": {
+   "id": "p122",
+   "answer": "no",
+   "reason": "17 hazaar mein ghar chalta hai, gaadi ka sawaal hi nahi."
+  },
+  "p126": {
+   "id": "p126",
+   "answer": "unsure",
+   "reason": "Electric bike se petrol bachega, par down payment ka jugaad mushkil hai."
+  },
+  "p138": {
+   "id": "p138",
+   "answer": "no",
+   "reason": "At 78 I only walk nearby; I have no need for a vehicle."
+  },
+  "p145": {
+   "id": "p145",
+   "answer": "no",
+   "reason": "Main bus se jaati hoon, gaadi lene ki haisiyat nahi."
+  },
+  "p157": {
+   "id": "p157",
+   "answer": "unsure",
+   "reason": "BS3 gaadi Delhi mein band, CNG leni padegi par loan bhaari hai."
+  },
+  "p077": {
+   "id": "p077",
+   "answer": "no",
+   "reason": "Mera scooter chal raha hai, naye rules se mere liye kuch badla nahi."
+  },
+  "p129": {
+   "id": "p129",
+   "answer": "no",
+   "reason": "17 hazaar mein nayi electric bike kahan se loon, koi majboori bhi nahi."
+  },
+  "p131": {
+   "id": "p131",
+   "answer": "no",
+   "reason": "Meri BS6 diesel car sirf do saal purani hai, abhi kyun badlun?"
+  },
+  "p136": {
+   "id": "p136",
+   "answer": "no",
+   "reason": "Is umar mein gaadi kya karungi, bas paas tak paidal jaati hoon."
+  },
+  "p007": {
+   "id": "p007",
+   "answer": "no",
+   "reason": "Mera auto pehle se CNG hai, naya lene ke paise nahi."
+  },
+  "p019": {
+   "id": "p019",
+   "answer": "no",
+   "reason": "Meri cab already CNG BS6 hai, abhi badalne ki zarurat nahi."
+  },
+  "p025": {
+   "id": "p025",
+   "answer": "unsure",
+   "reason": "BS3 tempo band hai, CNG lena padega par loan mile tabhi."
+  },
+  "p030": {
+   "id": "p030",
+   "answer": "unsure",
+   "reason": "Purani diesel gaadi band hai, CNG chahiye par EMI bhaari padegi."
+  },
+  "p035": {
+   "id": "p035",
+   "answer": "yes",
+   "reason": "Delhi entry band ho gayi, CNG gaadi nahi li toh kaam khatam."
+  },
+  "p041": {
+   "id": "p041",
+   "answer": "no",
+   "reason": "LNG truck chal raha hai, naya lene ka koi fayda nahi."
+  },
+  "p043": {
+   "id": "p043",
+   "answer": "unsure",
+   "reason": "Truck Stage IV mein rukta hai, par CNG truck bahut mehenga hai."
+  },
+  "p044": {
+   "id": "p044",
+   "answer": "no",
+   "reason": "Truck already CNG BS6 hai, aur kya kharidun."
+  },
+  "p049": {
+   "id": "p049",
+   "answer": "no",
+   "reason": "Cycle se jaata hoon, gaadi lene ke paise kahan."
+  },
+  "p051": {
+   "id": "p051",
+   "answer": "no",
+   "reason": "Teen bachche, solah hazaar kamai, gaadi ka sawaal hi nahi."
+  },
+  "p057": {
+   "id": "p057",
+   "answer": "yes",
+   "reason": "BS4 diesel baar baar band hoti hai, ab CNG ya EV lunga."
+  },
+  "p063": {
+   "id": "p063",
+   "answer": "yes",
+   "reason": "My 12-year-old diesel can't ply anyway, so an EV makes sense."
+  },
+  "p068": {
+   "id": "p068",
+   "answer": "yes",
+   "reason": "BS3 diesel now gets barred, and I can afford an EV."
+  },
+  "p083": {
+   "id": "p083",
+   "answer": "no",
+   "reason": "Bus se jaata hoon, teacher ki salary mein gaadi nahi."
+  },
+  "p090": {
+   "id": "p090",
+   "answer": "yes",
+   "reason": "Diesel barred at Stage III, and my child's asthma; EV it is."
+  },
+  "p094": {
+   "id": "p094",
+   "answer": "unsure",
+   "reason": "Our BS6 diesel still runs, though an EV is tempting."
+  },
+  "p109": {
+   "id": "p109",
+   "answer": "unsure",
+   "reason": "Goods gaadi abhi nayi hai, EV ka hisaab dekhna padega."
+  },
+  "p114": {
+   "id": "p114",
+   "answer": "no",
+   "reason": "Petrol car theek chal rahi hai, badalne ki wajah nahi."
+  },
+  "p115": {
+   "id": "p115",
+   "answer": "unsure",
+   "reason": "Paisa hai, par BS6 petrol car par koi rok nahi."
+  },
+  "p116": {
+   "id": "p116",
+   "answer": "no",
+   "reason": "BS6 diesel sirf paanch saal purani hai, abhi nahi badlunga."
+  },
+  "p119": {
+   "id": "p119",
+   "answer": "no",
+   "reason": "Paidal kaam pe jaata hoon, gaadi ke paise nahi."
+  },
+  "p120": {
+   "id": "p120",
+   "answer": "no",
+   "reason": "Unnees hazaar mein cycle hi theek hai."
+  },
+  "p121": {
+   "id": "p121",
+   "answer": "no",
+   "reason": "Do kilometre cycle se, gaadi kyun lun?"
+  },
+  "p123": {
+   "id": "p123",
+   "answer": "no",
+   "reason": "Terah hazaar mein ghar chalana mushkil, gaadi kahan se."
+  },
+  "p127": {
+   "id": "p127",
+   "answer": "unsure",
+   "reason": "Purani bike hai, electric scooter sasta pade toh soch sakta hoon."
+  },
+  "p144": {
+   "id": "p144",
+   "answer": "no",
+   "reason": "Main paidal jaati hoon, gaadi ke paise nahi hain."
+  },
+  "p150": {
+   "id": "p150",
+   "answer": "no",
+   "reason": "My adapted car is still allowed, and adapting another is hard."
+  },
+  "p152": {
+   "id": "p152",
+   "answer": "unsure",
+   "reason": "Gaadi purani hone se band hai, par naya CNG MGV mehenga."
+  },
+  "p158": {
+   "id": "p158",
+   "answer": "unsure",
+   "reason": "Entry band hui, par CNG gaadi ke liye loan chahiye."
+  },
+  "p010": {
+   "id": "p010",
+   "answer": "no",
+   "reason": "Mera e-rickshaw already electric hai, naya kyun loon abhi?"
+  },
+  "p050": {
+   "id": "p050",
+   "answer": "no",
+   "reason": "Pandrah hazaar mein teen bachche, gaadi kahan se loon? Bus hi theek."
+  },
+  "p074": {
+   "id": "p074",
+   "answer": "no",
+   "reason": "Metro works fine for me, so I don't need a car right now."
+  },
+  "p079": {
+   "id": "p079",
+   "answer": "unsure",
+   "reason": "Scooter barah saal purana hai, electric soch raha hoon, pakka nahi."
+  },
+  "p082": {
+   "id": "p082",
+   "answer": "no",
+   "reason": "My BS6 scooter is only six years old; no need to change."
+  },
+  "p095": {
+   "id": "p095",
+   "answer": "no",
+   "reason": "Main student hoon, teen hazaar mein gaadi ka sawaal hi nahi."
+  },
+  "p096": {
+   "id": "p096",
+   "answer": "no",
+   "reason": "Bus se kaam chal jaata hai, gaadi afford nahi kar sakti."
+  },
+  "p100": {
+   "id": "p100",
+   "answer": "no",
+   "reason": "Char hazaar mahine mein nayi gaadi? Metro se hi chalunga."
+  },
+  "p112": {
+   "id": "p112",
+   "answer": "unsure",
+   "reason": "CNG tempo pe socha hai, par BS4 abhi chal raha, hisaab dekhunga."
+  },
+  "p133": {
+   "id": "p133",
+   "answer": "yes",
+   "reason": "My diesel car is barred already, so I need an EV or CNG."
+  },
+  "p137": {
+   "id": "p137",
+   "answer": "no",
+   "reason": "At 78 with bad lungs, I hardly go out; no vehicle needed."
+  },
+  "p146": {
+   "id": "p146",
+   "answer": "no",
+   "reason": "Duty pe electric bus chalata hoon, apni gaadi lene ka plan nahi."
+  },
+  "p004": {
+   "id": "p004",
+   "answer": "no",
+   "reason": "Mera auto pehle se CNG hai, naya kyun loon?"
+  },
+  "p006": {
+   "id": "p006",
+   "answer": "no",
+   "reason": "Auto CNG hi hai bhai, aur paise bhi nahi hain."
+  },
+  "p021": {
+   "id": "p021",
+   "answer": "no",
+   "reason": "Meri cab CNG BS6 hai, abhi theek chal rahi hai."
+  },
+  "p029": {
+   "id": "p029",
+   "answer": "unsure",
+   "reason": "Delhi mein entry band hai, CNG tempo chahiye par loan mushkil hai."
+  },
+  "p032": {
+   "id": "p032",
+   "answer": "unsure",
+   "reason": "Gaadi overage ho gayi, CNG lena padega, par EMI ka dar hai."
+  },
+  "p037": {
+   "id": "p037",
+   "answer": "unsure",
+   "reason": "Purana tempo ab nahi chalega, CNG ke liye loan mila toh lunga."
+  },
+  "p047": {
+   "id": "p047",
+   "answer": "no",
+   "reason": "14 hazaar kamata hoon, gaadi kahan se loon?"
+  },
+  "p053": {
+   "id": "p053",
+   "answer": "no",
+   "reason": "Cycle se kaam chal jaata hai, gaadi ka sawaal hi nahi."
+  },
+  "p062": {
+   "id": "p062",
+   "answer": "yes",
+   "reason": "BS4 diesel keeps getting barred, so I'll likely switch to CNG or EV."
+  },
+  "p069": {
+   "id": "p069",
+   "answer": "unsure",
+   "reason": "My petrol car still runs legally; an EV is tempting but not urgent."
+  },
+  "p073": {
+   "id": "p073",
+   "answer": "no",
+   "reason": "Metro works fine for me, and a car isn't in my budget."
+  },
+  "p075": {
+   "id": "p075",
+   "answer": "no",
+   "reason": "I take the metro, so I don't need any vehicle."
+  },
+  "p085": {
+   "id": "p085",
+   "answer": "no",
+   "reason": "Metro se school jaati hoon, scooter bhi theek hai."
+  },
+  "p092": {
+   "id": "p092",
+   "answer": "unsure",
+   "reason": "My BS6 diesel is allowed, but my child's asthma makes me consider EV."
+  },
+  "p097": {
+   "id": "p097",
+   "answer": "no",
+   "reason": "I have no income, so buying a vehicle is impossible."
+  },
+  "p098": {
+   "id": "p098",
+   "answer": "no",
+   "reason": "Student hoon, 8 hazaar mein gaadi nahi aati."
+  },
+  "p102": {
+   "id": "p102",
+   "answer": "no",
+   "reason": "Stall paas hi hai, gaadi ke paise nahi hain."
+  },
+  "p105": {
+   "id": "p105",
+   "answer": "no",
+   "reason": "Teen bachche hain, 17 hazaar mein gaadi nahi le sakta."
+  },
+  "p110": {
+   "id": "p110",
+   "answer": "no",
+   "reason": "Meri BS6 goods gaadi chal rahi hai, badalne ki zaroorat nahi."
+  },
+  "p111": {
+   "id": "p111",
+   "answer": "yes",
+   "reason": "Purana tempo band hai, business ke liye CNG ya electric lena padega."
+  },
+  "p113": {
+   "id": "p113",
+   "answer": "yes",
+   "reason": "Diesel car overage ho gayi, ab CNG ya EV hi lunga."
+  },
+  "p118": {
+   "id": "p118",
+   "answer": "no",
+   "reason": "Cycle se factory jaati hoon, gaadi ke paise kahan?"
+  },
+  "p125": {
+   "id": "p125",
+   "answer": "unsure",
+   "reason": "Electric scooter se petrol bachega, par down payment jodna padega."
+  },
+  "p128": {
+   "id": "p128",
+   "answer": "no",
+   "reason": "Electric scooter toh mere paas already hai."
+  },
+  "p132": {
+   "id": "p132",
+   "answer": "no",
+   "reason": "My petrol car is only three years old and runs fine."
+  },
+  "p139": {
+   "id": "p139",
+   "answer": "no",
+   "reason": "I'm retired and hardly go out, so I don't need one."
+  },
+  "p141": {
+   "id": "p141",
+   "answer": "no",
+   "reason": "Ghar ka kharcha hi mushkil se chalta hai, gaadi kahan se?"
+  },
+  "p143": {
+   "id": "p143",
+   "answer": "no",
+   "reason": "Bus se chali jaati hoon, gaadi lene ke paise nahi."
+  },
+  "p154": {
+   "id": "p154",
+   "answer": "unsure",
+   "reason": "BS3 truck band hai, CNG wala chahiye par bahut mehenga hai."
+  },
+  "p011": {
+   "id": "p011",
+   "answer": "no",
+   "reason": "Mera e-rickshaw already electric hai, doosri gaadi ka paisa nahi."
+  },
+  "p012": {
+   "id": "p012",
+   "answer": "unsure",
+   "reason": "BS4 diesel band hota hai, CNG chahiye par EMI bhaari padegi."
+  },
+  "p016": {
+   "id": "p016",
+   "answer": "no",
+   "reason": "BS6 taxi sirf teen saal purani hai, bachchon ke saath nayi nahi."
+  },
+  "p027": {
+   "id": "p027",
+   "answer": "no",
+   "reason": "19 hazaar kamata hoon, nayi CNG tempo kahan se loon?"
+  },
+  "p034": {
+   "id": "p034",
+   "answer": "no",
+   "reason": "Meri BS6 gaadi chal rahi hai, badalne ki zaroorat nahi."
+  },
+  "p054": {
+   "id": "p054",
+   "answer": "no",
+   "reason": "Kaam band ho jaata hai, gaadi kharidne ka sawaal hi nahi."
+  },
+  "p056": {
+   "id": "p056",
+   "answer": "no",
+   "reason": "My petrol car runs fine; my worries are site work and the generator."
+  },
+  "p058": {
+   "id": "p058",
+   "answer": "no",
+   "reason": "My BS6 diesel is only three years old, no reason to change."
+  },
+  "p060": {
+   "id": "p060",
+   "answer": "unsure",
+   "reason": "CNG already hai, par BS3 purani hai; EV shayad dekhungi."
+  },
+  "p061": {
+   "id": "p061",
+   "answer": "no",
+   "reason": "I already drive an electric car, so no need for another."
+  },
+  "p076": {
+   "id": "p076",
+   "answer": "unsure",
+   "reason": "Scooter 12 saal purana hai, electric ka soch raha hoon."
+  },
+  "p087": {
+   "id": "p087",
+   "answer": "no",
+   "reason": "My scooter works fine and retirement is near, so no."
+  },
+  "p088": {
+   "id": "p088",
+   "answer": "unsure",
+   "reason": "Diesel car gets barred, but a new one is a big expense."
+  },
+  "p089": {
+   "id": "p089",
+   "answer": "yes",
+   "reason": "My BS4 diesel gets barred and my child has asthma; switching."
+  },
+  "p130": {
+   "id": "p130",
+   "answer": "no",
+   "reason": "Electric scooter already hai mere paas, kaam chal raha hai."
+  },
+  "p134": {
+   "id": "p134",
+   "answer": "unsure",
+   "reason": "Car sirf do saal purani hai, par Stage III mein band hoti hai."
+  },
+  "p148": {
+   "id": "p148",
+   "answer": "no",
+   "reason": "Bus already electric hai, apni gaadi lene ka plan nahi."
+  },
+  "p149": {
+   "id": "p149",
+   "answer": "unsure",
+   "reason": "Car is old, but adapting a new one costs a lot."
+  },
+  "p013": {
+   "id": "p013",
+   "answer": "no",
+   "reason": "Meri BS6 diesel taxi teen saal purani hai, EMI ke beech nayi nahi."
+  },
+  "p014": {
+   "id": "p014",
+   "answer": "unsure",
+   "reason": "Gaadi nau saal ki ho gayi, CNG sochunga, par 29 hazaar mein mushkil."
+  },
+  "p015": {
+   "id": "p015",
+   "answer": "unsure",
+   "reason": "BS4 taxi Stage III mein band hoti hai, CNG chahiye par paisa kahan?"
+  },
+  "p017": {
+   "id": "p017",
+   "answer": "unsure",
+   "reason": "Diesel taxi purani ho rahi hai, par do bachchon ke saath loan bhaari hai."
+  },
+  "p023": {
+   "id": "p023",
+   "answer": "no",
+   "reason": "Meri taxi pehle se CNG hai, nayi kyun loon?"
+  },
+  "p026": {
+   "id": "p026",
+   "answer": "unsure",
+   "reason": "Purana tempo band hai, CNG lena padega, par loan milega tabhi."
+  },
+  "p028": {
+   "id": "p028",
+   "answer": "no",
+   "reason": "BS6 tempo chal raha hai, abhi badalne ki zaroorat nahi."
+  },
+  "p031": {
+   "id": "p031",
+   "answer": "no",
+   "reason": "Gaadi chaar saal ki hai aur chal rahi hai, 24 hazaar mein nayi nahi."
+  },
+  "p036": {
+   "id": "p036",
+   "answer": "unsure",
+   "reason": "Ab essential saamaan pe bhi entry band, CNG tempo sochna padega."
+  },
+  "p038": {
+   "id": "p038",
+   "answer": "no",
+   "reason": "58 ki umar mein naye truck ka bada loan nahi lunga."
+  },
+  "p039": {
+   "id": "p039",
+   "answer": "no",
+   "reason": "Mera truck CNG hai, Delhi mein chal hi raha hai."
+  },
+  "p040": {
+   "id": "p040",
+   "answer": "no",
+   "reason": "BS6 truck Delhi ja sakta hai, badalne ki koi wajah nahi."
+  },
+  "p045": {
+   "id": "p045",
+   "answer": "no",
+   "reason": "Truck pehle se CNG hai, aur kuch nahi lena."
+  },
+  "p046": {
+   "id": "p046",
+   "answer": "unsure",
+   "reason": "Stage IV mein truck rukta hai, par teen saal purana bech kaise doon?"
+  },
+  "p055": {
+   "id": "p055",
+   "answer": "no",
+   "reason": "Cycle se jaata hoon, baarah hazaar mein gaadi kahan se?"
+  },
+  "p066": {
+   "id": "p066",
+   "answer": "no",
+   "reason": "I already drive an electric car, so no need."
+  },
+  "p067": {
+   "id": "p067",
+   "answer": "yes",
+   "reason": "My BS4 diesel keeps getting barred; I can afford an EV now."
+  },
+  "p153": {
+   "id": "p153",
+   "answer": "unsure",
+   "reason": "Ab BS4 MGV band hogi, CNG chahiye par bada kharcha hai."
+  },
+  "p155": {
+   "id": "p155",
+   "answer": "no",
+   "reason": "BS6 gaadi hai, mujhe koi naya rok nahi laga."
+  },
+  "p156": {
+   "id": "p156",
+   "answer": "unsure",
+   "reason": "BS3 gaadi ab Delhi nahi jaayegi, CNG ya BS6, loan dekhna padega."
+  },
+  "p159": {
+   "id": "p159",
+   "answer": "no",
+   "reason": "22 hazaar kamaata hoon, nayi CNG gaadi mere bas ki nahi."
+  },
+  "p160": {
+   "id": "p160",
+   "answer": "yes",
+   "reason": "Diesel car overage hai, property kaam ke liye CNG leni hi padegi."
+  },
+  "p161": {
+   "id": "p161",
+   "answer": "yes",
+   "reason": "Chaudah saal purani diesel chala nahi sakta, nayi CNG ya EV lunga."
+  },
+  "p162": {
+   "id": "p162",
+   "answer": "yes",
+   "reason": "Pandrah saal purani BS3 diesel band hai, ab EV ya CNG lena hai."
+  },
+  "p163": {
+   "id": "p163",
+   "answer": "no",
+   "reason": "Petrol car theek chal rahi hai, do bachchon ke kharche pehle."
+  },
+  "p164": {
+   "id": "p164",
+   "answer": "no",
+   "reason": "Meri petrol car pe koi rok nahi, kyun badlun?"
+  },
+  "p165": {
+   "id": "p165",
+   "answer": "unsure",
+   "reason": "Purani diesel band hai, par 36 hazaar mein nayi gaadi mushkil hai."
+  },
+  "p166": {
+   "id": "p166",
+   "answer": "yes",
+   "reason": "Pandrah saal purani BS3 car band hai, nayi CNG le lunga."
+  },
+  "p167": {
+   "id": "p167",
+   "answer": "no",
+   "reason": "Meri petrol car pe abhi rok nahi, budget bhi tight hai."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 18239
+}

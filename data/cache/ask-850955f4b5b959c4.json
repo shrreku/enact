@@ -1,0 +1,9 @@
+{
+ "answer": "Mere liye ye tabhi fair hoga jab sach mein double overtime ka paisa milega, kyunki main hafte mein 65 ghante kaam karta hoon aur contractor abhi bhi bolta hai \"sab barabar hai\". Appointment letter likhit mein mile aur ESIC card bane, taaki haath ya pair toot jaye to ilaaj ke liye contractor ke peeche na bhaagna pade. Bas dar ye hai ki company overtime hi kaat de ya mujhe hata de, to kaam ke ghante kam hone par bhi ghar ka kharcha chalna chahiye, isliye minimum wage pakka aur time par, har 9 tarikh ko, milna chahiye.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-c5c938f68df0",
+ "ctxKey": "default",
+ "personaId": "s47",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:00:20.203Z"
+}

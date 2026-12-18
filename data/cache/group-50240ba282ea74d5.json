@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "id": "s102",
+   "text": "Mujhe toh tenants ke liye sahi lagta hai, kyunki kheti wahi karte hain. Waise meri apni baat alag hai: new rules mein succession wali land ko cut-off nahi lagta, toh mujhe Rs.6000 saal ka milta hai, jabki pehle zero tha."
+  },
+  {
+   "id": "s2",
+   "text": "Tenant ko dena theek hai, par mere jaise log ko nahi. Main NRI family hoon aur income tax bhi bharta hoon, toh new rules mein bhi excluded hoon."
+  },
+  {
+   "id": "s3",
+   "text": "Main bhi excluded hoon, kyunki family mein constitutional post rahi hai, aur rule change se kuch nahi badla. Mera point yeh hai ki scheme ke paise zarooratmand tenants ko jaane chahiye, aur higher-status wale bahar hi rahein."
+  },
+  {
+   "id": "s52",
+   "text": "Lakshmi ji, sahi hai, par tenant ko verify kaun karega? Mere case mein income tax aur practising professional dono lagte hain, aur ab NRI wala naya exclusion bhi hai, toh mujhe kuch nahi milega."
+  },
+  {
+   "id": "s99",
+   "text": "Verification ka jhanjhat bada hai, kyunki yahan toh institution ki land hi bahar hai. Meri cooperative wali land pehle bhi excluded thi aur ab bhi hai, toh tenant ka record banana aur mushkil hoga."
+  },
+  {
+   "id": "s105",
+   "text": "Main toh Sarpanch hoon, meri koi land nahi hai, aur income tax ki wajah se main bahar hoon. Phir bhi gaon mein dekha hai ki tenant ka kisi record mein naam nahi hota, toh unhe Aadhaar aur land papers dono ke bina kaise jodenge?"
+  },
+  {
+   "id": "s102",
+   "text": "Debashish ji, record ki problem sach mein hai. Mere Assam mein Aadhaar ki chhoot 31.3.2021 tak hi hai, toh tenants ke liye bhi time limit lagayenge toh woh phir phas jayenge."
+  },
+  {
+   "id": "s2",
+   "text": "Haan, aur landowner se likhwana padega toh bahut tenants darenge. Isse behtar hai ki village ka certificate chale."
+  },
+  {
+   "id": "s3",
+   "text": "Theek hai, par us certificate mein galat declaration hua toh recovery ka risk bhi rahega. Isliye rules saaf aur seedhe hone chahiye."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "sector": "Other",
+ "personaIds": [
+  "s102",
+  "s2",
+  "s3",
+  "s52",
+  "s99",
+  "s105"
+ ],
+ "question": "Should PM-KISAN reach tenant farmers too?",
+ "at": "2026-12-18T06:34:48.886Z"
+}

@@ -1,0 +1,844 @@
+{
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "question": "Would you buy a second car to get around odd-even?",
+ "answers": {
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Do gaadi kharidna bahut mehnga, carpool ya metro kar lunga, second car nahi."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "Mere paas car hi nahi, metro-bus se chalta hoon, second car sawaal hi nahi."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "no",
+   "reason": "Car khareedne ke paise nahi, metro bus theek hai."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Mujhe chhoot hai aur night shift hai, doosri car ki zarurat nahi."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "unsure",
+   "reason": "Paisa hai, par sirf 15 din ke liye doosri car? Shayad cab le lunga."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Bike chalti hai, car kharidne ka sawaal hi nahi."
+  },
+  "s141": {
+   "id": "s141",
+   "answer": "no",
+   "reason": "Meri car ka number aaj chal sakta hai, aur second car faltu kharcha hai."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi lagta, aur second car ka kharcha bekaar hai."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Main sirf weekend pe chalata hoon, Sunday free hai. Doosri car kyun lunga?"
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Meri CNG car exempt hai, doosri gaadi ki zaroorat nahi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Police vehicle exempt hai, second car ka sawal hi nahi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "unsure",
+   "reason": "Business ke liye dikkat hai, par second car mehenga hai; pehle carpool dekhungi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Women-only car exempt hai, doosri car kyun kharidun?"
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Election commission gaadi exempt hai, aur meri tankhwah mein second car nahi aayegi."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Do-pahiya chalata hoon, mujhe rule se farak nahi, car kharidne ke paise nahi."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "Bike pe rule nahi lagta, car lene ka koi kaaran nahi."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Metro-bus se jaata hoon, 12500 kamaata hoon, car sapne jaisa hai."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Auto chalata hoon, mujhe car kyun chahiye? Paisa bhi nahi hai."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "no",
+   "reason": "Meri car hi nahi hai, metro bus se kaam chal jaata hai."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "Main scooter se jaata hoon, odd-even mujhe rokta nahi, car kyun lun."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Bike pe chalta hoon, second car ka koi sawal hi nahi."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "Student hoon, income zero hai. Second car kharidna mumkin nahi, metro le lunga."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Subah 7 baje trip hai, rule lagta nahi. Doosri car ki zaroorat nahi."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Meri plate us din allowed hai, aur second car bahut mehengi padegi."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "no",
+   "reason": "Do hafte ke liye car kharidna bekaar hai, cab ya carpool kar lunga."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Meri tankhwah kam hai, car ka sochna bhi nahi, metro bus theek hai."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Meri gaadi disabled person ki wajah se exempt hai, doosri kyun lun."
+  },
+  "s139": {
+   "id": "s139",
+   "answer": "no",
+   "reason": "Bachche ki school uniform wali exemption hai, second car ki zaroorat nahi."
+  },
+  "s146": {
+   "id": "s146",
+   "answer": "no",
+   "reason": "Sirf do hafte ke rule ke liye nayi car? Metro ya cab le lunga."
+  },
+  "s150": {
+   "id": "s150",
+   "answer": "no",
+   "reason": "Delivery bike se karta hoon, odd-even bike pe nahi lagta."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Doosri car lena bahut mehenga hai, metro aur carpool se kaam chalega."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Mere paas car hi nahi, metro bus se jata hoon, doosri kyun lunga."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Meri cab CNG commercial hai, mujhe rule se farak nahi, doosri car ka kya karoon."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Itni salary mein car kahan, metro bus hi theek hai."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Auto chalata hoon, 16000 kamata hoon, doosri gaadi ka sawal hi nahi."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Ek car kaafi hai, odd-even mein metro ya cab le lunga."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "no",
+   "reason": "Guard ki naukri hai, car kharidne ke paise nahi hain."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Scooter chalata hoon, odd-even mujhe rokta nahi, car ki zaroorat nahi."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Odd-even sirf do hafte ka hai, doosri car ka kharcha bekaar hai."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Sirf weekend pe chalata hoon, Sunday ko chhoot hai, kyun kharidun."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Do hafte ke liye doosri gaadi nahi lunga, kisi se lift le lunga."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Thodi der ki pareshani hai, doosri car mein paisa phasana theek nahi."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Student hoon, income zero, car khareedna mumkin hi nahi."
+  },
+  "s137": {
+   "id": "s137",
+   "answer": "no",
+   "reason": "Mahila car hone se chhoot hai, doosri car ki zaroorat nahi."
+  },
+  "s144": {
+   "id": "s144",
+   "answer": "no",
+   "reason": "Bachche ki school uniform aur mahila hone se chhoot hai, zaroorat nahi."
+  },
+  "s156": {
+   "id": "s156",
+   "answer": "no",
+   "reason": "Bike chalata hoon, 17000 kamata hoon, car lena mere bas mein nahi."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "no",
+   "reason": "Meri tankhwah 12500 hai, car kharidne ka sawal hi nahi, metro se jaata hoon."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "no",
+   "reason": "Meri CNG cab pe rule nahi lagta, doosri gaadi ki zaroorat nahi."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Student hoon, paise nahi hain, bus metro se kaam chal jaata hai."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "no",
+   "reason": "Meri CNG sticker wali car exempt hai, doosri kyun kharidun?"
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Saturday ko meri plate allowed hai, aur sticker lagwa lunga, car kyun kharidun."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "Medical emergency aur women-only car exempt hai, doosri car ki zaroorat nahi."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Student hoon, 7500 income mein car sapna hai, metro use karunga."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Women aur bachche ke saath exempt hoon, doosri car bekaar kharcha hai."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Disability ki wajah se exempt hoon, doosri car ki zaroorat nahi."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "CNG sticker aur women-only, double exempt hoon, kyun kharidun."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "no",
+   "reason": "Main Delhi ke bahar jaata hoon, rule se farak nahi, doosri car faltu."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Rs 2000 fine se sasta hai kabhi cab lena ya adjust karna, car nahi kharidungi."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Bachche ke school trip exempt hai, doosri car ki zaroorat nahi."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "Do hafte ke liye doosri car mehngi padegi, cab ya metro le lunga."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "CNG sticker hai, exempt hoon, doosri car ka koi matlab nahi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Main cab driver hoon, mujhpe rule nahi, aur paise bhi nahi."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Meri electric car exempt hai, doosri kharidne ka kya fayda."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Hearse van exempt hai, meri kamai mein doosri car mumkin nahi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Emergency mein exempt hoon, aur do hafte ke liye car nahi kharidunga."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Guard ki naukri hai, metro se jaata hoon, car ka sawal nahi."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "no",
+   "reason": "Schedule mein exempt hoon, doosri gaadi ki koi zaroorat nahi."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Auto chalata hoon, rule nahi lagta, car kharidne ke paise kahan."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Teacher hoon, bus metro se jaata hoon, car nahi kharidunga."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Meri CNG cab pe rule nahi, doosri gaadi kyun lunga."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Auto pe rule nahi hai, aur car ke paise nahi hain."
+  },
+  "s138": {
+   "id": "s138",
+   "answer": "no",
+   "reason": "Judge ki gaadi exempt hai, doosri car ki zaroorat nahi."
+  },
+  "s140": {
+   "id": "s140",
+   "answer": "no",
+   "reason": "School uniform bachche ke saath exempt hoon, doosri car nahi chahiye."
+  },
+  "s142": {
+   "id": "s142",
+   "answer": "no",
+   "reason": "Sirf weekend chalati hoon, women-bachche ke saath exempt, car nahi kharidungi."
+  },
+  "s153": {
+   "id": "s153",
+   "answer": "no",
+   "reason": "Do hafte ke liye doosri car nahi, cab ya carpool kar lunga."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Mere paas gaadi hi nahi, income 5500 hai. Doosri car kahan se kharidungi?"
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Meri car disabled person aur school child ki wajah se exempt hai, zaroorat nahi."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Main bike chalata hoon, odd-even mujhe rokta nahi. Car kyun kharidun?"
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Women-only car exempt hai, doosri car ki zaroorat nahi, paisa kyun phenkun."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "no",
+   "reason": "Mera trip 7:30 baje hai, restriction se pehle. Doosri car ka kya faayda."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Sunday hai aur bachche ke saath exempt, doosri car kyun kharidun?"
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Sirf mahilayein hain gaadi mein, exempt hain. Doosri car ki zaroorat nahi."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Main akeli mahila driver hoon, exempt hoon. Extra car bekaar kharcha hai."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Main scooter chalata hoon, car kharidne ke paise nahi, rule mujhpe lagta nahi."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Meri plate aaj allowed hai, aur subah jaldi nikalta hoon. Second car faltu."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Plate sahi din hai; Ola ya metro le lunga, doosri car nahi kharidunga."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Delhi ke bahar ka trip hai aur bachcha saath, doosri car nahi chahiye."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi lagta, doosri gaadi kharidne ka sawaal hi nahi."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Defence vehicle exempt hai, mujhe doosri car ki zaroorat nahi."
+  },
+  "s136": {
+   "id": "s136",
+   "answer": "no",
+   "reason": "Mahila driver ke liye chhoot hai, doosri car kyun kharidun?"
+  },
+  "s145": {
+   "id": "s145",
+   "answer": "no",
+   "reason": "Gaadi mein sirf mahila aur chhota bachcha, exempt hain. Second car nahi lungi."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Ek din ki dikkat hai, doosri car kyun? Cab ya metro se kaam chal jayega."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Main scooter chalati hoon, mujhe odd-even se matlab nahi, car kyun kharidun."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Auto CNG hai, mujhe koi rok nahi. Second car ke paise kahan se laun?"
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Meri CNG cab pe rule lagta nahi, second car ka sawaal hi nahi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Bacche ki school uniform wali gaadi exempt hai, doosri car ki zarurat nahi."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Ek-do din cab le lunga, doosri car kharidna bekar kharcha hai."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Sunday ko rule hi nahi, aur baaki din manage ho jayega."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Meri to car hi nahi hai, student hoon, bus metro se jata hoon."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "CNG sticker aur disabled member ki wajah se exempt hoon, kyun kharidun."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Metro-bus se jata hoon, car kharidne ka paisa nahi hai."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Hybrid hai, exempt hai. Second car ki koi zarurat nahi."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "no",
+   "reason": "Meri plate aaj allowed hai, aur baaki din carpool ya cab kar lunga."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "Sunday ko chalta hai, baaki din cab ya carpool se kaam chalega."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Sirf mahilayein hain gaadi mein to exempt hoon, doosri car kyun lun."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Medical emergency mein exempt hoon, second car lena paise ki barbaadi hai."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Paise hain par 15 din ke liye doosri car? Cab ya carpool theek hai."
+  },
+  "s147": {
+   "id": "s147",
+   "answer": "no",
+   "reason": "Main metro se school jati hoon, car lene ka sawaal nahi."
+  },
+  "s148": {
+   "id": "s148",
+   "answer": "no",
+   "reason": "CNG cab hai, rule mujhpe nahi lagta. Doosri gaadi kyun kharidun?"
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Mere gaadi ka parity theek hai aur subah jaata hoon, doosri car kyun kharidun?"
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Judge hone se meri gaadi exempt hai, doosri car ki zaroorat nahi."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Meri trip Delhi ke bahar hai, second car ka kya karna."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "no",
+   "reason": "Ek din ka fine ya metro chalega, doosri car mehngi padegi."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Main bike chalata hoon, mujhe odd-even se koi farak nahi."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "CNG cab hai, rule mujh par lagta nahi, aur paisa bhi nahi hai."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Student hoon, paisa nahi, aur Sunday ko exempt hai."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Meri car aaj chal sakti hai, sirf 15 din ke liye doosri kyun lun?"
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi lagta, aur government clerk ki salary mein second car nahi."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Mere paas car hi nahi, bus metro se kaam chalta hai."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "no",
+   "reason": "Main metro bus se jaata hoon, car ki zaroorat nahi."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "no",
+   "reason": "Student hoon, car kharidne ke paise nahi, bus se jaata hoon."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Metro se jaati hoon, car kharidne ka sawaal hi nahi."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Meri salary kam hai, metro se hi jaungi."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Scooter chalati hoon, odd-even mujhe rokta nahi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "no",
+   "reason": "Bus metro se jaata hoon, car kharidna mere bas ka nahi."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Main sirf mahilaon wali car mein hoon, exempt hoon, doosri nahi chahiye."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Meri income itni nahi, bus metro se hi jaunga."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Subah ki trip free hai, sirf 15 din ke liye second car nahi lunga."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Mahila car exempt hai, doosri kharidne ki zaroorat nahi."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "Diplomatic plate hai, exempt hoon, doosri car bekaar hai."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "no",
+   "reason": "Disabled member ki wajah se exempt hai, doosri car nahi chahiye."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Mere pad ki gaadi exempt hai, doosri kyun kharidun."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Hybrid car exempt hai, doosri car ka koi matlab nahi."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi, baaki din manage kar lunga, doosri car nahi."
+  },
+  "s143": {
+   "id": "s143",
+   "answer": "no",
+   "reason": "Bike se kaam chalta hai, car kharidna zaroori nahi."
+  },
+  "s149": {
+   "id": "s149",
+   "answer": "no",
+   "reason": "Meri car aaj chal sakti hai, doosri kharidna fizool kharcha hai."
+  },
+  "s151": {
+   "id": "s151",
+   "answer": "no",
+   "reason": "Medical emergency aur mahila car, dono se exempt hoon, doosri nahi chahiye."
+  },
+  "s157": {
+   "id": "s157",
+   "answer": "no",
+   "reason": "Student hoon, paise nahi, aur subah ki trip allowed hai."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Guard hoon, 12000 kamata hoon, car kharidna door ki baat hai."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Mere paas already car hai, doosri kyun? Odd-even ke din metro le lunga."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "no",
+   "reason": "Bike chalata hoon, car ka sawal hi nahi, paisa nahi hai."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "unsure",
+   "reason": "Fine aur ban irritating hai, par do hafte ke liye second car mehngi hai."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Meri plate allowed hai us din, aur alternate din cab le lunga."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Mera Delhi trip nahi hai, second car ki zarurat nahi."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Cab driver hoon, meri CNG taxi pe rule nahi lagta, aur paisa kam hai."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi lagta, second car ka koi faayda nahi."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Delhi nahi ja raha, aur kamai itni nahi ki doosri car loon."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Is trip pe Delhi nahi jana, doosri gaadi fizool kharcha hai."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Bus metro se jaati hoon, car kharidne ke paise nahi."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "unsure",
+   "reason": "Paisa hai, par sirf 15 din ke liye car lena bekaar lagta hai."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "no",
+   "reason": "Student hoon, car kharidna mumkin hi nahi."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Meri CNG cab pe ban nahi, aur kamai kam hai."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "Student hoon, paisa nahi, car ka sawal hi nahi."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "12500 mein ghar chalana mushkil, car kharidna sapna hai."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "no",
+   "reason": "CNG car hai, Delhi nahi ja raha, doosri kyun loon."
+  },
+  "s152": {
+   "id": "s152",
+   "answer": "no",
+   "reason": "Mere liye exempt hai, doosri car ki zarurat nahi."
+  },
+  "s154": {
+   "id": "s154",
+   "answer": "no",
+   "reason": "Auto chalata hoon, rule mujhpe nahi, car kharidne ka paisa nahi."
+  },
+  "s155": {
+   "id": "s155",
+   "answer": "no",
+   "reason": "Bachche school uniform mein hain to exempt hoon, kyun kharidun."
+  },
+  "s158": {
+   "id": "s158",
+   "answer": "no",
+   "reason": "Sunday ko chalata hoon, rule nahi lagta, second car bekaar hai."
+  },
+  "s159": {
+   "id": "s159",
+   "answer": "no",
+   "reason": "Meri electric car exempt hai, doosri ki zarurat nahi."
+  },
+  "s160": {
+   "id": "s160",
+   "answer": "no",
+   "reason": "Meri plate us din allowed hai, alternate din cab se kaam chalega."
+  },
+  "s161": {
+   "id": "s161",
+   "answer": "no",
+   "reason": "Bus se jaata hoon, car kharidne ki aukat nahi."
+  },
+  "s162": {
+   "id": "s162",
+   "answer": "no",
+   "reason": "Us din rule khatam ho chuka tha, car kharidne ka sawal nahi."
+  },
+  "s163": {
+   "id": "s163",
+   "answer": "no",
+   "reason": "School uniform wale bachche ki wajah se exempt hoon, zarurat nahi."
+  },
+  "s164": {
+   "id": "s164",
+   "answer": "no",
+   "reason": "Sunday hai aur meri plate theek hai, doosri car kyun loon."
+  },
+  "s165": {
+   "id": "s165",
+   "answer": "no",
+   "reason": "Student hoon, income zero, car kharidna possible nahi."
+  },
+  "s166": {
+   "id": "s166",
+   "answer": "no",
+   "reason": "Meri CNG sticker wali gaadi exempt hai, doosri kyun."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 24175
+}

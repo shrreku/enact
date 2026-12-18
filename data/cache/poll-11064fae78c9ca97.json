@@ -1,0 +1,689 @@
+{
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "question": "Do you think the new slabs are fair to people like you?",
+ "answers": {
+  "t013": {
+   "id": "t013",
+   "answer": "yes",
+   "reason": "Tax ₹97,760 se ₹72,800 ho gaya, traders jaise mere liye kaafi theek hai."
+  },
+  "t014": {
+   "id": "t014",
+   "answer": "no",
+   "reason": "Main old regime mein hoon, mera ₹4.5 lakh tax bilkul waisa hi raha."
+  },
+  "t015": {
+   "id": "t015",
+   "answer": "yes",
+   "reason": "Mera tax pehle bhi zero tha, ab ₹12 lakh tak chhoot achhi hai."
+  },
+  "t016": {
+   "id": "t016",
+   "answer": "yes",
+   "reason": "About ₹1.14 lakh saved, and 30% now starts at ₹24 lakh; fair enough."
+  },
+  "t017": {
+   "id": "t017",
+   "answer": "yes",
+   "reason": "My tax is zero now; earlier I paid over thirty thousand from pension."
+  },
+  "t018": {
+   "id": "t018",
+   "answer": "yes",
+   "reason": "I paid no tax before and none now, so I have no complaint."
+  },
+  "t019": {
+   "id": "t019",
+   "answer": "unsure",
+   "reason": "Saving over a lakh is nice, but I still pay seven lakh tax."
+  },
+  "t020": {
+   "id": "t020",
+   "answer": "unsure",
+   "reason": "Tax kam hua, par pension aur FD pe 94 thousand abhi bhi lagta hai."
+  },
+  "t021": {
+   "id": "t021",
+   "answer": "unsure",
+   "reason": "Main old regime mein hoon, naye slabs se mera kuch nahi badla."
+  },
+  "t022": {
+   "id": "t022",
+   "answer": "yes",
+   "reason": "Pehle 51 thousand jaata tha, ab zero tax. Middle class ko rahat mili."
+  },
+  "t023": {
+   "id": "t023",
+   "answer": "unsure",
+   "reason": "One lakh bach raha hai, but seven lakh tax abhi bhi bhaari hai."
+  },
+  "t024": {
+   "id": "t024",
+   "answer": "yes",
+   "reason": "Around 35 thousand saved every year, slabs feel more reasonable now."
+  },
+  "t025": {
+   "id": "t025",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero tha, ab bhi zero; kuch badla nahi."
+  },
+  "t026": {
+   "id": "t026",
+   "answer": "yes",
+   "reason": "₹83,200 tax se seedha zero, mere jaise salaried ke liye bahut badhiya."
+  },
+  "t027": {
+   "id": "t027",
+   "answer": "yes",
+   "reason": "My pension stays tax-free, though the bank still cuts TDS on interest."
+  },
+  "t028": {
+   "id": "t028",
+   "answer": "no",
+   "reason": "Old regime seniors got nothing; I still pay ₹47,840 and TDS."
+  },
+  "t029": {
+   "id": "t029",
+   "answer": "yes",
+   "reason": "Earlier I paid about ₹31,700; now nothing, so it feels fair."
+  },
+  "t030": {
+   "id": "t030",
+   "answer": "yes",
+   "reason": "Dukaan ki kamai par ab zero tax, ₹31,200 bach gaye."
+  },
+  "t031": {
+   "id": "t031",
+   "answer": "yes",
+   "reason": "Ab mera tax zero hai, ₹28,600 ghar kharch mein kaam aayenge."
+  },
+  "t032": {
+   "id": "t032",
+   "answer": "yes",
+   "reason": "Middle class ko relief mila, mera ₹42,000 wala tax ab zero."
+  },
+  "t033": {
+   "id": "t033",
+   "answer": "yes",
+   "reason": "Pehle 79 hazaar tax tha, ab zero; 12 lakh tak chhoot badhiya hai."
+  },
+  "t034": {
+   "id": "t034",
+   "answer": "unsure",
+   "reason": "About 1.26 lakh saved, but 30% plus surcharge still bites hard."
+  },
+  "t035": {
+   "id": "t035",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero tha, mujhe koi fark nahi pada."
+  },
+  "t036": {
+   "id": "t036",
+   "answer": "yes",
+   "reason": "Saal ka lagbhag 74 hazaar bach raha hai, slabs kaafi better hain."
+  },
+  "t037": {
+   "id": "t037",
+   "answer": "no",
+   "reason": "Old regime wale hum logon ko kuch bhi nahi mila."
+  },
+  "t038": {
+   "id": "t038",
+   "answer": "unsure",
+   "reason": "Kheti ki income pe tax nahi, naye slab se mera kuch nahi badla."
+  },
+  "t039": {
+   "id": "t039",
+   "answer": "yes",
+   "reason": "Mera tax toh zero hi hai, middle class ke liye theek lagta hai."
+  },
+  "t040": {
+   "id": "t040",
+   "answer": "yes",
+   "reason": "Dukaan ki kamai pe 71 hazaar bachenge, ab tax zero hai."
+  },
+  "t041": {
+   "id": "t041",
+   "answer": "yes",
+   "reason": "Saving about ₹1.14 lakh, and the wider slabs finally make sense."
+  },
+  "t042": {
+   "id": "t042",
+   "answer": "unsure",
+   "reason": "Some relief, but I still pay ₹14 lakh plus surcharge."
+  },
+  "t043": {
+   "id": "t043",
+   "answer": "yes",
+   "reason": "Mera tax zero ho gaya, mere jaise logon ke liye bilkul fair."
+  },
+  "t044": {
+   "id": "t044",
+   "answer": "unsure",
+   "reason": "Saved ₹1.26 lakh, but surcharge and 30% still bite hard."
+  },
+  "t045": {
+   "id": "t045",
+   "answer": "yes",
+   "reason": "Pension par ab koi tax nahi, budhape mein badi rahat hai."
+  },
+  "t046": {
+   "id": "t046",
+   "answer": "yes",
+   "reason": "Pehle bhi zero tha, ab bhi zero, theek hi hai."
+  },
+  "t047": {
+   "id": "t047",
+   "answer": "no",
+   "reason": "Old regime walon ko kuch nahi mila, mera tax wahi hai."
+  },
+  "t048": {
+   "id": "t048",
+   "answer": "unsure",
+   "reason": "Hum toh pehle bhi tax nahi dete the, farak nahi pada."
+  },
+  "t049": {
+   "id": "t049",
+   "answer": "yes",
+   "reason": "Around ₹34,000 bach rahe hain, middle class ko kuch toh mila."
+  },
+  "t050": {
+   "id": "t050",
+   "answer": "yes",
+   "reason": "Ab mera poora tax maaf hai, nurse ke liye achhi rahat."
+  },
+  "t051": {
+   "id": "t051",
+   "answer": "no",
+   "reason": "Old regime with home loan got nothing; slabs ignored us completely."
+  },
+  "t052": {
+   "id": "t052",
+   "answer": "no",
+   "reason": "Old regime slabs unchanged, and I still pay ₹17.5 lakh."
+  },
+  "t001": {
+   "id": "t001",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero tha, ab bhi zero, farak nahi padta."
+  },
+  "t002": {
+   "id": "t002",
+   "answer": "unsure",
+   "reason": "26 hazaar bache, par 12 lakh se thoda upar walon ko poora tax."
+  },
+  "t003": {
+   "id": "t003",
+   "answer": "unsure",
+   "reason": "Mujhe tax lagta hi nahi, toh slab se kya lena."
+  },
+  "t004": {
+   "id": "t004",
+   "answer": "yes",
+   "reason": "Ab mera tax zero, 32 hazaar bach gaye, bilkul sahi hai."
+  },
+  "t005": {
+   "id": "t005",
+   "answer": "yes",
+   "reason": "Tax pehle bhi nahi tha, par 4 lakh tak nil achha hai."
+  },
+  "t006": {
+   "id": "t006",
+   "answer": "no",
+   "reason": "Old regime mein kuch nahi badla, mujhe koi raahat nahi mili."
+  },
+  "t007": {
+   "id": "t007",
+   "answer": "unsure",
+   "reason": "Over a lakh saved, but I still pay more than ten lakh."
+  },
+  "t008": {
+   "id": "t008",
+   "answer": "yes",
+   "reason": "Zero tax now, 56k bach gaya, first job mein bada help."
+  },
+  "t009": {
+   "id": "t009",
+   "answer": "yes",
+   "reason": "1.14 lakh bach rahe hain, 30% ab 24 lakh ke baad, fair."
+  },
+  "t010": {
+   "id": "t010",
+   "answer": "no",
+   "reason": "Senior citizen hoon, old regime wale slabs bilkul nahi badle."
+  },
+  "t011": {
+   "id": "t011",
+   "answer": "yes",
+   "reason": "Tax zero hi hai, aur 4 lakh tak nil hona achha hai."
+  },
+  "t012": {
+   "id": "t012",
+   "answer": "yes",
+   "reason": "Pehle 52 hazaar dete the, ab kuch nahi, bahut badhiya."
+  },
+  "t077": {
+   "id": "t077",
+   "answer": "unsure",
+   "reason": "Thoda tax bacha, but surcharge ke saath abhi bhi lagbhag 18 lakh jaata hai."
+  },
+  "t078": {
+   "id": "t078",
+   "answer": "yes",
+   "reason": "Ab mera tax zero hai, pehle sixty thousand jaata tha. Bahut badhiya."
+  },
+  "t079": {
+   "id": "t079",
+   "answer": "unsure",
+   "reason": "Saving is nice, but 30% plus surcharge still bites quite hard."
+  },
+  "t080": {
+   "id": "t080",
+   "answer": "yes",
+   "reason": "Mera tax pehle bhi zero tha, ab bhi zero, so theek hai."
+  },
+  "t061": {
+   "id": "t061",
+   "answer": "yes",
+   "reason": "Mera tax 2.08 lakh se 1.46 lakh ho gaya, kaafi rahat hai."
+  },
+  "t062": {
+   "id": "t062",
+   "answer": "yes",
+   "reason": "Pehle bhi tax zero tha, ab bhi zero, aur TDS bhi nahi katega."
+  },
+  "t063": {
+   "id": "t063",
+   "answer": "yes",
+   "reason": "76 hazaar ka tax zero ho gaya, FD wale senior ko badi rahat."
+  },
+  "t064": {
+   "id": "t064",
+   "answer": "unsure",
+   "reason": "About 1.14 lakh saved, but I still pay over ten lakh in tax."
+  },
+  "t065": {
+   "id": "t065",
+   "answer": "yes",
+   "reason": "Ab meri dukaan ki kamai par tax zero, bilkul sahi hai."
+  },
+  "t066": {
+   "id": "t066",
+   "answer": "yes",
+   "reason": "39 hazaar bach gaye, mere jaise salary walon ke liye accha hai."
+  },
+  "t067": {
+   "id": "t067",
+   "answer": "yes",
+   "reason": "Mera tax pehle bhi zero tha, ab aur gunjaish mil gayi, theek hai."
+  },
+  "t068": {
+   "id": "t068",
+   "answer": "no",
+   "reason": "Old regime waalon ko kuch nahi mila, mera tax wahi 7 lakh."
+  },
+  "t069": {
+   "id": "t069",
+   "answer": "unsure",
+   "reason": "Saves me about ₹1.3 lakh, but I still pay over ₹35 lakh."
+  },
+  "t070": {
+   "id": "t070",
+   "answer": "yes",
+   "reason": "Mera tax pehle bhi zero tha, ab bhi zero, theek hai."
+  },
+  "t071": {
+   "id": "t071",
+   "answer": "yes",
+   "reason": "Around ₹54,000 bach raha hai, middle class ko finally kuch mila."
+  },
+  "t072": {
+   "id": "t072",
+   "answer": "unsure",
+   "reason": "I'm on the old regime; nothing changes for me, tax still nil."
+  },
+  "t073": {
+   "id": "t073",
+   "answer": "unsure",
+   "reason": "Mujhe koi tax nahi lagta, slabs se farak nahi padta."
+  },
+  "t074": {
+   "id": "t074",
+   "answer": "no",
+   "reason": "Old regime walon ko kuch nahi mila, abhi bhi ₹23,400 bharta hoon."
+  },
+  "t075": {
+   "id": "t075",
+   "answer": "yes",
+   "reason": "Pehle ₹78,520 dena padta tha, ab zero. Bahut badhiya."
+  },
+  "t076": {
+   "id": "t076",
+   "answer": "unsure",
+   "reason": "I stay in old regime and pay nothing, so no difference for me."
+  },
+  "t081": {
+   "id": "t081",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero tha, abhi bhi zero; slabs se farak nahi."
+  },
+  "t082": {
+   "id": "t082",
+   "answer": "yes",
+   "reason": "Tax 2.09 lakh se 1.46 lakh hua, middle class ko achhi raahat hai."
+  },
+  "t083": {
+   "id": "t083",
+   "answer": "unsure",
+   "reason": "Humko tax lagta hi nahi, naye slab se kuch badla nahi."
+  },
+  "t084": {
+   "id": "t084",
+   "answer": "no",
+   "reason": "Sab fayda new regime ko, old wale teacher ko kuch nahi mila."
+  },
+  "t053": {
+   "id": "t053",
+   "answer": "no",
+   "reason": "Naye slab se mera kya? Meri FD wali income par tax wahi ₹39,520."
+  },
+  "t054": {
+   "id": "t054",
+   "answer": "yes",
+   "reason": "Saves me over a lakh a year, 30% now starts at ₹24 lakh."
+  },
+  "t055": {
+   "id": "t055",
+   "answer": "no",
+   "reason": "Senior citizens in old regime got nothing, still paying ₹92,560."
+  },
+  "t056": {
+   "id": "t056",
+   "answer": "yes",
+   "reason": "Mera tax pehle bhi zero tha, ab bhi zero, koi shikayat nahi."
+  },
+  "t057": {
+   "id": "t057",
+   "answer": "yes",
+   "reason": "₹12 lakh tak zero tax, mere jaise salary walon ke liye achha hai."
+  },
+  "t058": {
+   "id": "t058",
+   "answer": "no",
+   "reason": "Old regime wale traders ko kuch nahi mila, tax same ₹1.4 lakh."
+  },
+  "t059": {
+   "id": "t059",
+   "answer": "yes",
+   "reason": "Over a lakh saved yearly, though 30% still bites above ₹24 lakh."
+  },
+  "t060": {
+   "id": "t060",
+   "answer": "yes",
+   "reason": "Ab mera tax zero ho gaya, ₹20,800 bachenge, bilkul fair hai."
+  },
+  "t085": {
+   "id": "t085",
+   "answer": "yes",
+   "reason": "Pehle bhi zero tax tha, ab bhi zero, slabs theek lagte hain."
+  },
+  "t086": {
+   "id": "t086",
+   "answer": "yes",
+   "reason": "Mera tax kaafi kam hua, 1.95 lakh se 1.37 lakh, fair hai."
+  },
+  "t087": {
+   "id": "t087",
+   "answer": "unsure",
+   "reason": "Thoda relief mila, par surcharge ke saath 17 lakh tax abhi bhi bhaari hai."
+  },
+  "t088": {
+   "id": "t088",
+   "answer": "no",
+   "reason": "Old regime mein kuch nahi badla, meri savings wale slabs wahi ke wahi."
+  },
+  "t089": {
+   "id": "t089",
+   "answer": "no",
+   "reason": "Old regime mein hoon, mere liye kuch nahi badla, wahi ₹8.87 lakh tax."
+  },
+  "t090": {
+   "id": "t090",
+   "answer": "no",
+   "reason": "Naye slabs se mujh pensioner ko kuch nahi mila, old regime wahi hai."
+  },
+  "t091": {
+   "id": "t091",
+   "answer": "yes",
+   "reason": "Pehle bhi tax zero tha, ab bhi zero, ₹12 lakh tak chhoot achhi hai."
+  },
+  "t092": {
+   "id": "t092",
+   "answer": "yes",
+   "reason": "Mera tax ₹1.83 lakh se ₹1.29 lakh ho gaya, kaafi rahat hai."
+  },
+  "t105": {
+   "id": "t105",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero tha, ab bhi zero, koi farak nahi."
+  },
+  "t106": {
+   "id": "t106",
+   "answer": "yes",
+   "reason": "Lagbhag 25 hazaar bachenge, though 12 lakh ke just upar phir bhi chubhta hai."
+  },
+  "t107": {
+   "id": "t107",
+   "answer": "yes",
+   "reason": "Ab pension aur interest par tax zero hai, mere liye bahut achha."
+  },
+  "t108": {
+   "id": "t108",
+   "answer": "yes",
+   "reason": "Tax aadhe se kam hua, par FD par TDS abhi bhi katega."
+  },
+  "t101": {
+   "id": "t101",
+   "answer": "yes",
+   "reason": "Mera tax ab zero hai, 24 hazaar ke aas-paas bach gaye. Badhiya hai."
+  },
+  "t102": {
+   "id": "t102",
+   "answer": "yes",
+   "reason": "Zero tax on my salary now; middle class ko finally kuch relief mila."
+  },
+  "t103": {
+   "id": "t103",
+   "answer": "yes",
+   "reason": "Lakh se zyada bacha, 30% ab 24 lakh ke baad, theek hai."
+  },
+  "t104": {
+   "id": "t104",
+   "answer": "unsure",
+   "reason": "Main old regime mein hoon, mera tax same raha; new slabs compare karne padenge."
+  },
+  "t093": {
+   "id": "t093",
+   "answer": "no",
+   "reason": "Main old regime mein hoon, mera ₹10 lakh tax bilkul waisa hi raha."
+  },
+  "t094": {
+   "id": "t094",
+   "answer": "yes",
+   "reason": "Mera tax kaafi kam hua, ₹1.81 lakh se ₹1.28 lakh, achha hai."
+  },
+  "t095": {
+   "id": "t095",
+   "answer": "yes",
+   "reason": "Ab mera income tax zero hai, nurse ki salary ke liye sahi hai."
+  },
+  "t096": {
+   "id": "t096",
+   "answer": "yes",
+   "reason": "Around ₹66,000 bach rahe hain, slabs ab zyada reasonable lagte hain."
+  },
+  "t097": {
+   "id": "t097",
+   "answer": "yes",
+   "reason": "Tax pehle bhi nahi tha, ab FD par TDS bhi nahi katega."
+  },
+  "t098": {
+   "id": "t098",
+   "answer": "no",
+   "reason": "Old regime wale seniors ko kuch nahi mila, tax utna hi hai."
+  },
+  "t099": {
+   "id": "t099",
+   "answer": "unsure",
+   "reason": "Around ₹1.14 lakh bache, par 30% plus surcharge ab bhi bhaari hai."
+  },
+  "t100": {
+   "id": "t100",
+   "answer": "yes",
+   "reason": "Pension par ₹58,000 tax lagta tha, ab kuch nahi, bahut raahat."
+  },
+  "t113": {
+   "id": "t113",
+   "answer": "yes",
+   "reason": "Mera tax ₹55,000 se seedha zero ho gaya, bilkul fair hai."
+  },
+  "t114": {
+   "id": "t114",
+   "answer": "unsure",
+   "reason": "Thoda bacha, par ₹20 lakh se zyada tax phir bhi bahut lagta hai."
+  },
+  "t115": {
+   "id": "t115",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero tha, abhi bhi zero, khaas farak nahi."
+  },
+  "t116": {
+   "id": "t116",
+   "answer": "yes",
+   "reason": "Lagbhag ₹27,000 bach rahe hain, ₹46,000 rent ke saath madad hai."
+  },
+  "t109": {
+   "id": "t109",
+   "answer": "yes",
+   "reason": "Pehle ₹32,760 katta tha, ab zero tax; teacher ke liye badhiya hai."
+  },
+  "t110": {
+   "id": "t110",
+   "answer": "unsure",
+   "reason": "₹27,300 bache, par ₹13 lakh kamaake bhi ₹82 hazaar dena padta hai."
+  },
+  "t111": {
+   "id": "t111",
+   "answer": "yes",
+   "reason": "Ab mera tax zero hai, ₹26,000 seedha bach gaye."
+  },
+  "t112": {
+   "id": "t112",
+   "answer": "yes",
+   "reason": "₹46,800 se zero tax, Gurugram ke kiraye mein badi raahat hai."
+  },
+  "t117": {
+   "id": "t117",
+   "answer": "yes",
+   "reason": "Barah lakh taxable pe ab zero tax, pehle ₹83,200 jaata tha. Badhiya hai."
+  },
+  "t118": {
+   "id": "t118",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero tha, ab bhi zero; kuch farak nahi."
+  },
+  "t119": {
+   "id": "t119",
+   "answer": "yes",
+   "reason": "Mera tax pehle bhi nil tha, par middle class ko raahat milna sahi hai."
+  },
+  "t120": {
+   "id": "t120",
+   "answer": "no",
+   "reason": "Old regime waalon ko kuch nahi mila, mera ₹1.34 lakh tax wahi hai."
+  },
+  "t121": {
+   "id": "t121",
+   "answer": "yes",
+   "reason": "Mera tax lagbhag 1.14 lakh kam hua, 24 lakh tak slabs kaafi behtar hain."
+  },
+  "t122": {
+   "id": "t122",
+   "answer": "no",
+   "reason": "Old regime wale hum jaison ko kuch nahi mila, tax bilkul wahi hai."
+  },
+  "t123": {
+   "id": "t123",
+   "answer": "no",
+   "reason": "Old regime mein mera 65,000 tax same raha, fayda sirf new regime walon ko."
+  },
+  "t124": {
+   "id": "t124",
+   "answer": "unsure",
+   "reason": "About 1.3 lakh saved, but 30% plus surcharge still takes a huge chunk."
+  },
+  "t125": {
+   "id": "t125",
+   "answer": "no",
+   "reason": "Old regime mein mere liye kuch nahi badla, still ₹1,05,040 tax bharti hoon."
+  },
+  "t126": {
+   "id": "t126",
+   "answer": "yes",
+   "reason": "Pehle bhi tax zero tha, ab bhi zero; ₹4 lakh tak nil theek hai."
+  },
+  "t127": {
+   "id": "t127",
+   "answer": "no",
+   "reason": "Naye slabs sirf new regime ke liye; mera old regime tax wahi ₹3,63,480."
+  },
+  "t128": {
+   "id": "t128",
+   "answer": "unsure",
+   "reason": "Mera tax pehle bhi zero, ab bhi zero; slabs se farak nahi padta."
+  },
+  "t129": {
+   "id": "t129",
+   "answer": "yes",
+   "reason": "Tax ₹4.67 lakh se ₹3.53 lakh ho gaya, mere liye kaafi fair hai."
+  },
+  "t130": {
+   "id": "t130",
+   "answer": "yes",
+   "reason": "Mera tax pehle bhi zero tha, ab bhi zero, slabs theek lagte hain."
+  },
+  "t131": {
+   "id": "t131",
+   "answer": "yes",
+   "reason": "Saving of nearly ₹90k, and 30% only above ₹24 lakh feels reasonable."
+  },
+  "t132": {
+   "id": "t132",
+   "answer": "unsure",
+   "reason": "Some relief, but with surcharge I still pay over ₹18 lakh."
+  },
+  "t133": {
+   "id": "t133",
+   "answer": "no",
+   "reason": "Mere liye kuch nahi badla, old regime mein senior ko koi raahat nahi."
+  },
+  "t134": {
+   "id": "t134",
+   "answer": "yes",
+   "reason": "About a lakh saved is welcome, though 30% plus surcharge still pinches."
+  },
+  "t135": {
+   "id": "t135",
+   "answer": "no",
+   "reason": "Old regime slabs wahi ke wahi, hum pensioners ko kuch nahi mila."
+  },
+  "t136": {
+   "id": "t136",
+   "answer": "yes",
+   "reason": "Meri kamai pe zero tax, 4 lakh tak chhoot achhi baat hai."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 18679
+}

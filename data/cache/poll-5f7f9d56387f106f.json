@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "question": "Should tenant farmers get it too?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "yes",
+   "reason": "Haan, jo zameen jotte hain unhe bhi milna chahiye; mujhe toh portal upload ka intezaar hai."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "yes",
+   "reason": "Haan, tenant kisan mehnat karte hain, unhe bhi madad milni chahiye, bas sahi verification ho."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "Haan, tenant kisan ke paas zameen nahi par kheti wohi karta hai, usse bhi do."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "unsure",
+   "reason": "Kheti se mera lena-dena nahi, mujhe iska pata nahi."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "yes",
+   "reason": "Jo kheti karte hain par zameen nahi hai, unko bhi madad milni chahiye."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "yes",
+   "reason": "Tenant bhi mehnat karta hai, unko bhi Rs.6000 milna chahiye."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "yes",
+   "reason": "Bina zameen wale kisan sabse zyada gareeb hain, unko bhi milna chahiye."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "yes",
+   "reason": "Jo zameen jotta hai usko madad milni chahiye, malik ho ya tenant."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "yes",
+   "reason": "Asli kheti karne wale tenant ko milna theek hai, par sahi jaanch ho."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Hum bina zameen ke kaam karte hain, tenant kisan ko zaroor milna chahiye."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "unsure",
+   "reason": "Tenant ko dena theek lagta hai, par record aur fraud ka dar hai."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "yes",
+   "reason": "Kheti mein mehnat hum karte hain, tenant aur mazdoor ko bhi madad chahiye."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "yes",
+   "reason": "Tenant farmers bhi mehnat karte hain, unko bhi madad milni chahiye."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "unsure",
+   "reason": "Mera khet nahi hai, tenant ka haal pata nahi, kuch keh nahi sakti."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "yes",
+   "reason": "Jo zameen jotte hain unhe milna chahiye, tenant bhi garib hote hain."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "yes",
+   "reason": "Bataidar bhi kheti karta hai, usko bhi Rs.6000 milna theek hai."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Tenant ke paas zameen nahi, kharcha zyada; unhe bhi milna chahiye."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai usko milna chahiye, tenant ho ya malik."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "yes",
+   "reason": "Batai pe kheti karne wale zyada gareeb hain, unhe bhi do."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Actual kisan to wahi hai jo kheti karta hai, tenant ko bhi milna chahiye."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "yes",
+   "reason": "Zameen bech di, ab paisa band. Jo kheti karte hain unko milna chahiye, tenant ko bhi."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "unsure",
+   "reason": "Mera is se lena-dena nahi, tenant ko milna chahiye ya nahi pata nahi."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "yes",
+   "reason": "Hum mazdoor-kisan ke paas zameen nahi, tenant ko bhi madad milni chahiye."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "unsure",
+   "reason": "Student hoon, kheti ke baare mein zyada nahi pata, soch nahi paya."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "unsure",
+   "reason": "Meri family ko income tax ki wajah se nahi milta, tenant ka sawal alag hai."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "yes",
+   "reason": "Jo asli mein kheti karta hai, tenant ho ya malik, usko Rs.6000 milne chahiye."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "yes",
+   "reason": "Gareeb tenant kisan ko bhi madad chahiye, hamari tarah zameen nahi hoti."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "yes",
+   "reason": "Tenant bhi mehnat karta hai, unko bhi milna chahiye, kharcha to unka hi hota hai."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai usse milna chahiye, tenant ko bhi madad chahiye."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "yes",
+   "reason": "Hum bina zameen wale mazdoor hain, tenant kisan ko to milna hi chahiye."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "unsure",
+   "reason": "Main Gulf mein kaam karta hoon, tenant ke baare mein pata nahi."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "unsure",
+   "reason": "Tenant ko dena theek lagta hai, par verification kaise hoga, yeh dekhna padega."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Asli kheti karne wale tenant ko bhi madad milni chahiye."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Tenant zameen jotta hai, mehnat karta hai, to usko bhi milna chahiye."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "yes",
+   "reason": "Tenant kisan bhi mehnat karta hai, unko bhi paisa milna chahiye."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "yes",
+   "reason": "Batai pe kheti karne wale gareeb hain, unko bhi milna chahiye."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "yes",
+   "reason": "Tenant kisan ko zyada zarurat hai, usko bhi Rs.6000 milne chahiye."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Zameen jotne wale tenant ko bhi milna chahiye, wo bhi kisan hai."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "yes",
+   "reason": "Kheti karne wale tenant ko madad milni chahiye, bahut kamzor hote hain."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "yes",
+   "reason": "Tenant bhi kheti karta hai, unko bhi yojana ka fayda milna chahiye."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Main khud tax bharta hoon, mujhe to yojana milti hi nahi, tenant ka alag sawal."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "unsure",
+   "reason": "Mujhe Aadhaar nahi hai, paisa nahi aata; tenant ke baare mein pata nahi."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "unsure",
+   "reason": "Meri zameen hai, 6000 milta hai; tenant ko dena theek lagta par malik ka hak na jaye."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "unsure",
+   "reason": "Mera kheti se lena-dena nahi, dukaan chalata hoon, kuch kah nahi sakta."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "Mujhe ab milega; jo zameen jote unko bhi madad milni chahiye."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "unsure",
+   "reason": "Pehle meri portal entry ho jaye, tenant wala sawal baad mein sochungi."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "yes",
+   "reason": "Bina zameen ke mazdoor aur batai wale kisan ko bhi madad milni chahiye."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "unsure",
+   "reason": "Mera Aadhaar seeding pending hai, pehle wahi theek ho; tenant par dviddha hai."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "unsure",
+   "reason": "Mujhe ab milega; tenant ko dena theek, par zameen malik ke saath jhagda na ho."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "unsure",
+   "reason": "Meri pension hai, kheti nahi; tenant ke baare mein meri raay pakki nahi."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "yes",
+   "reason": "Jo asli kheti karta hai usko madad milni chahiye, zameen chahe kiski ho."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "unsure",
+   "reason": "Main sarkari afsar hoon; tenant ko dena sahi par records mushkil honge."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "unsure",
+   "reason": "Main sales job karti hoon, income tax bhi deti hoon. Tenant farmers ka mujhe pata nahi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "yes",
+   "reason": "Haan, tenant kisan bhi mehnat karte hain. Mujhe zameen kharidne ke baad bhi nahi mila."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "yes",
+   "reason": "Haan, batai pe kheti karne wale bahut hain, unko bhi 6000 milna chahiye."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Haan, hum jaise bina zameen wale gareeb kisan ko bhi madad milni chahiye."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Hum already tax dete hain, NRI hain; hamein nahi milta, tenant ko dena theek hai."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "Hum zameen nahi rakhte, kheti mehnat karte hain; tenant aur mazdoor ko bhi madad milni chahiye."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "unsure",
+   "reason": "Mujhe to milta hai; tenant ko dena theek lagta hai par record kaise banega?"
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "unsure",
+   "reason": "Kheti se mera lena-dena nahi, tenant ko dena chahiye ya nahi, pata nahi."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Kheti karne wale ko paisa milna chahiye, tenant ko bhi, zameen na ho tab bhi."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "unsure",
+   "reason": "Main mason hoon, kheti nahi karti; tenant ko milna chahiye shayad, pata nahi."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "yes",
+   "reason": "Jo asli mein kheti karta hai usse milna chahiye, tenant ko bhi."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "unsure",
+   "reason": "Tenant ko dena sahi lagta hai, par malik aur tenant ka jhagda na ho."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "unsure",
+   "reason": "Mere liye seedha fark nahi, par kheti karne wale ko madad mile to theek."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "yes",
+   "reason": "Hum doosron ke khet mein kaam karte hain, zameen nahi; tenant ko bhi milna chahiye."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "unsure",
+   "reason": "Main mason hoon, is yojana se mera lena-dena nahi, farmers jaanein."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "unsure",
+   "reason": "Meri zameen hai to mujhe mil raha hai; tenant ko dena sarkar ka faisla."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "unsure",
+   "reason": "Pension wale ko yeh nahi milta, tenant par meri koi pakki raay nahi."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "yes",
+   "reason": "Asli kheti karne wale tenant ko madad milni chahiye, zameen malik ko hi kyun."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai usko milna chahiye; mujhe to Aadhaar ki dikkat hai."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "yes",
+   "reason": "Bhatai par kheti karne wale gareeb hain, unko bhi Rs.6000 milna chahiye."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "yes",
+   "reason": "Main kheti ke kaam karta hoon, zameen thodi hai. Tenant aur chhote kisan ko bhi milna chahiye."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "unsure",
+   "reason": "Mera kheti se lena-dena nahi, tenant ke baare mein pata nahi."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "unsure",
+   "reason": "Bank clerk hoon, kheti nahi karta; tenant ko dena theek lagta hai par details nahi pata."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "yes",
+   "reason": "Kheti karne wale ko madad milni chahiye, tenant bhi mehnat karte hain."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Meri zameen nahi hai, tenant jaise logon ko bhi paisa milna chahiye."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "unsure",
+   "reason": "Pension wala hoon, mujhe nahi milta; tenant ke liye jaanch zaroori hogi."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "unsure",
+   "reason": "Tenant ko dena theek hai, par asli kisan pehchanna mushkil hoga."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai usse milna chahiye, tenant bhi kisan hi hain."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Meri zameen hai, mujhe mil raha hai. Tenant ko dene se mera kya, par zameen malik ka haq rahe."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "yes",
+   "reason": "Hum tenant zameen jotte hain, kharcha uthate hain. Hamein bhi paisa milna chahiye, Aadhaar seeding bhi karwaunga."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai usko milna chahiye, hum mazdoor ko bhi kuch madad mile."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "yes",
+   "reason": "Jo kisan kheti karte hain, tenant ho ya malik, unko madad milni chahiye."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "yes",
+   "reason": "Hum mazdoor log bhi khet pe kaam karte hain, tenant kisan ko madad milni chahiye."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai par zameen uski nahi, usko bhi paisa milna chahiye."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "unsure",
+   "reason": "Mere liye kuch nahi badla, tenant ka record kaun banayega, pata nahi."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Tenant kisan sabse zyada mushkil mein hain, unko bhi Rs.6000 milna chahiye."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "yes",
+   "reason": "Hum bhi khet mein kaam karte hain, zameen nahi hai; batai walon ko bhi milna chahiye."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "unsure",
+   "reason": "Mujhe ab Rs.6000 mil raha hai, tenant ka madad theek lagta hai par record kaise banega?"
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "unsure",
+   "reason": "Mera apna koi lena-dena nahi, par tenant ko denge to fake claims ka dar hai."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "yes",
+   "reason": "Bina zameen wale kheti karne walon ko bhi madad mile to accha hoga."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "yes",
+   "reason": "Jo zameen jotta hai usko bhi madad milni chahiye, tenant ko bhi milna chahiye."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "yes",
+   "reason": "Hum khet mein mehnat karte hain, zameen nahi hai; kisano ko bhi sahara milna chahiye."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "unsure",
+   "reason": "Mujhe to ab milega, tenant ka record kaise banega, yeh samajh nahi aata."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai usko paisa milna chahiye, zameen ho ya na ho."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "unsure",
+   "reason": "Main khet nahi karti, pension par hoon. Tenant kisano ko madad mile toh theek lagta hai."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "yes",
+   "reason": "Jo kisan dusron ki zameen jotte hain, unko bhi madad milni chahiye, sarpanch hone ke nate bolta hoon."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "Mujhe mil raha hai, par batai wale kisan bhi mehnat karte hain, unhe bhi milna chahiye."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "yes",
+   "reason": "Zameen jotne wale gareeb kisan ko madad chahiye, owner ho ya tenant."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "yes",
+   "reason": "Hum khet mazdoor hain, zameen nahi. Batai walon ko bhi madad milni chahiye."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "yes",
+   "reason": "Main farmhand hoon, par tenant kisan zameen jotte hain, unhe bhi paisa milna chahiye."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "yes",
+   "reason": "Mujhe mil raha hai, par jo kheti karte hain unhe bhi milna chahiye."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "yes",
+   "reason": "Jo asli mein kheti karta hai, usko madad milni chahiye, malik ho ya tenant."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "unsure",
+   "reason": "Meri zameen hai, mujhe mil raha hai. Tenant ko dena theek lagta hai, par records kaise honge?"
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Haan, jo kheti karta hai usे milna chahiye, bas sahi verification ho."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "yes",
+   "reason": "Haan, tenant kisan bhi mehnat karte hain, unko bhi madad milni chahiye."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "yes",
+   "reason": "Bina zameen wale kheti walon ko bhi paisa mile to accha hoga."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "yes",
+   "reason": "Haan, batai pe kheti karne wale gareeb hain, unhe milna chahiye."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "yes",
+   "reason": "Haan, tenant aur mazdoor bhi kheti se jude hain, unko bhi do."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "unsure",
+   "reason": "Mera kheti se lena-dena nahi, par asli kheti karne walon ko dena theek lagta hai."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "unsure",
+   "reason": "Tenant ko dena theek hai, par proof aur malik ke saath jhagda na ho."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai par zameen nahi, usko bhi madad milni chahiye."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "yes",
+   "reason": "Hum khet mein mehnat karte hain, zameen nahi hai; batai walon ko bhi milna chahiye."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "unsure",
+   "reason": "Mujhe ab mil raha hai; tenant ko dena theek, par malik aur tenant ka jhagda na ho."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "yes",
+   "reason": "Jo asli kheti karta hai usko bhi paisa milna chahiye, gareeb hota hai."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "unsure",
+   "reason": "Student hoon, kheti se lena-dena nahi. Tenant ko milna chahiye ya nahi, pata nahi."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "yes",
+   "reason": "Mere jaise chhote kisan aur batai wale mazdoor ko bhi madad milni chahiye, haan."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "unsure",
+   "reason": "Bank job karti hoon, kheti ka kuch pata nahi, kehna mushkil hai."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "unsure",
+   "reason": "Factory mein kaam karta hoon, tenant farmers ke baare mein itna nahi jaanta."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "yes",
+   "reason": "Mere paas zameen nahi hai, mazdoori karta hoon. Batai walon ko bhi madad milni chahiye."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "unsure",
+   "reason": "Mujhe toh mil raha hai. Kiraye walon ko bhi mile, par zameen malik ka hisaab dekhna padega."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "yes",
+   "reason": "Hum chhote log hain, jo kheti karta hai usko madad milni chahiye, zameen kiski bhi ho."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "unsure",
+   "reason": "Mujhe toh yojana se bahar kar diya, tenant ka mujhe pata nahi, sarkar jaane."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "yes",
+   "reason": "Hum jaise gareeb kisan bhi kheti karte hain, tenant ko bhi madad milni chahiye."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "yes",
+   "reason": "Zameen nahi hai meri, jo asli kheti karta hai usse paisa milna chahiye."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "unsure",
+   "reason": "Tenant ko madad theek lagti hai, par sahi pehchaan aur land record kaise honge?"
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "yes",
+   "reason": "Gaon mein tenant kisan mehnat karte hain, unko bhi 6000 milna chahiye."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "unsure",
+   "reason": "Mere khet nahi hai, pata nahi tenant ke baare mein; main ITI kar rahi hoon."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "yes",
+   "reason": "Hum khet mein kaam karte hain, zameen nahi hai; tenant kisan ko bhi milna chahiye."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai usko madad milni chahiye, malik ho ya tenant."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "unsure",
+   "reason": "Mujhe ab Rs.6000 mil raha hai; tenant ko dena theek hai, par records ka dhyan rahe."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "Jo kheti karta hai usse milna chahiye, tenant ko bhi madad chahiye, meri tarah."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "yes",
+   "reason": "Ab mujhe milega, accha hai. Tenant kisan bhi mehnat karte hain, unko bhi milna chahiye."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "unsure",
+   "reason": "Tenant ko dena theek lagta hai, par zameen malik ke saath jhagda na ho."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "unsure",
+   "reason": "Main kisan nahi hoon; gareeb tenant ko mile toh theek, par verification mushkil hai."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 26717
+}

@@ -1,0 +1,844 @@
+{
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "question": "Will you work from home on Stage IV days?",
+ "answers": {
+  "p002": {
+   "id": "p002",
+   "answer": "no",
+   "reason": "Auto ghar se thodi chalega, sawari ke liye sadak pe jaana padega."
+  },
+  "p008": {
+   "id": "p008",
+   "answer": "no",
+   "reason": "E-rickshaw ghar baithe nahi chalta, roz ki kamai bahar hi hai."
+  },
+  "p048": {
+   "id": "p048",
+   "answer": "no",
+   "reason": "Mazdoori ghar se nahi hoti; kaam band hua toh bas dihaadi gayi."
+  },
+  "p080": {
+   "id": "p080",
+   "answer": "unsure",
+   "reason": "Depends if government orders 50% WFH and my name comes in roster."
+  },
+  "p104": {
+   "id": "p104",
+   "answer": "no",
+   "reason": "Momo stall ghar se nahi chalta, bachche online padhein toh bhi jaana hai."
+  },
+  "p135": {
+   "id": "p135",
+   "answer": "no",
+   "reason": "I'm a resident doctor; patients need me in the hospital."
+  },
+  "p142": {
+   "id": "p142",
+   "answer": "no",
+   "reason": "Jhaadu-bartan ghar se nahi hota, madam ke ghar jaana hi padega."
+  },
+  "p001": {
+   "id": "p001",
+   "answer": "no",
+   "reason": "Auto ghar se thodi chalega, bahar niklunga tabhi kamaai hogi."
+  },
+  "p018": {
+   "id": "p018",
+   "answer": "no",
+   "reason": "Cab driving ghar se nahi hoti, gaadi band ho toh kamaai band."
+  },
+  "p022": {
+   "id": "p022",
+   "answer": "no",
+   "reason": "Meri CNG cab chal sakti hai, toh road par hi rahunga."
+  },
+  "p059": {
+   "id": "p059",
+   "answer": "no",
+   "reason": "Site ka kaam ghar se nahi hota, chahe kaam ruka ho."
+  },
+  "p064": {
+   "id": "p064",
+   "answer": "yes",
+   "reason": "I can work remotely, and my diesel car is barred anyway."
+  },
+  "p070": {
+   "id": "p070",
+   "answer": "unsure",
+   "reason": "Depends on whether government orders 50% WFH and my bank picks me."
+  },
+  "p084": {
+   "id": "p084",
+   "answer": "no",
+   "reason": "School jaana padega; timings badal sakte hain, ghar se kaam nahi."
+  },
+  "p093": {
+   "id": "p093",
+   "answer": "no",
+   "reason": "Kaam ghar se nahi ho sakta; 7 km ka koi aur jugaad karunga."
+  },
+  "p099": {
+   "id": "p099",
+   "answer": "no",
+   "reason": "Main student hoon, job nahi hai; college band hua toh alag baat."
+  },
+  "p124": {
+   "id": "p124",
+   "answer": "no",
+   "reason": "Delivery ghar baithe nahi hoti, ride nahi toh paisa nahi."
+  },
+  "p140": {
+   "id": "p140",
+   "answer": "no",
+   "reason": "Main retired hoon, koi kaam nahi; bas ghar ke andar rahungi."
+  },
+  "p147": {
+   "id": "p147",
+   "answer": "no",
+   "reason": "Bus ghar se nahi chalti, duty par jaana hi padega."
+  },
+  "p151": {
+   "id": "p151",
+   "answer": "unsure",
+   "reason": "I can work from home, but my office decides if government orders it."
+  },
+  "p005": {
+   "id": "p005",
+   "answer": "no",
+   "reason": "Auto ghar se thodi chalega, sawari sadak pe milti hai."
+  },
+  "p009": {
+   "id": "p009",
+   "answer": "no",
+   "reason": "E-rickshaw chalaunga tabhi kamai hogi, ghar baithke nahi."
+  },
+  "p033": {
+   "id": "p033",
+   "answer": "no",
+   "reason": "Doodh-sabzi ghar tak pahunchani hai, gaadi chalani hi padegi."
+  },
+  "p078": {
+   "id": "p078",
+   "answer": "no",
+   "reason": "Mera kaam office ka hai, timing badlegi par ghar se nahi hoga."
+  },
+  "p086": {
+   "id": "p086",
+   "answer": "no",
+   "reason": "I run a school; my job needs me there in person."
+  },
+  "p101": {
+   "id": "p101",
+   "answer": "no",
+   "reason": "Momo stall ghar se nahi chalta, roz lagana padta hai."
+  },
+  "p103": {
+   "id": "p103",
+   "answer": "no",
+   "reason": "Chaat bechni hai toh stall pe hi khada rehna padega."
+  },
+  "p106": {
+   "id": "p106",
+   "answer": "no",
+   "reason": "Chai ki dukaan ghar se nahi chalti, bachche online padh lenge."
+  },
+  "p107": {
+   "id": "p107",
+   "answer": "no",
+   "reason": "Hardware ki dukaan aur maal ghar se nahi sambhalta."
+  },
+  "p108": {
+   "id": "p108",
+   "answer": "no",
+   "reason": "Mandi ka sauda saamne hota hai, ghar se aadhat nahi chalti."
+  },
+  "p003": {
+   "id": "p003",
+   "answer": "no",
+   "reason": "Auto ghar se thodi chalega, sadak pe hi kamai hai."
+  },
+  "p020": {
+   "id": "p020",
+   "answer": "no",
+   "reason": "Cab chalaunga tabhi paisa aayega, ghar baithke nahi."
+  },
+  "p024": {
+   "id": "p024",
+   "answer": "no",
+   "reason": "Tempo ka kaam ghar se nahi hota, gaadi band ho toh bhi."
+  },
+  "p042": {
+   "id": "p042",
+   "answer": "no",
+   "reason": "Truck ghar se nahi chalta, bhai."
+  },
+  "p052": {
+   "id": "p052",
+   "answer": "no",
+   "reason": "Mistri ka kaam ghar se kaise hoga? Site band toh kamai band."
+  },
+  "p065": {
+   "id": "p065",
+   "answer": "yes",
+   "reason": "My car's barred anyway and I can work remotely, so I'll stay home."
+  },
+  "p071": {
+   "id": "p071",
+   "answer": "no",
+   "reason": "My job isn't set up for home; I'll take the metro as usual."
+  },
+  "p072": {
+   "id": "p072",
+   "answer": "unsure",
+   "reason": "Depends on whether the government orders 50% WFH and my office follows."
+  },
+  "p081": {
+   "id": "p081",
+   "answer": "unsure",
+   "reason": "Sarkari order aaya aur meri baari lagi, tabhi ghar se karunga."
+  },
+  "p091": {
+   "id": "p091",
+   "answer": "yes",
+   "reason": "I'm self-employed, have asthma and can't drive the diesel, so home it is."
+  },
+  "p117": {
+   "id": "p117",
+   "answer": "no",
+   "reason": "Printing press ghar se nahi chalti, factory jaana hi padega."
+  },
+  "p122": {
+   "id": "p122",
+   "answer": "no",
+   "reason": "Loading ka kaam ghar se nahi hota, dihadi chahiye."
+  },
+  "p126": {
+   "id": "p126",
+   "answer": "no",
+   "reason": "Parcel ghar baithe deliver nahi hote."
+  },
+  "p138": {
+   "id": "p138",
+   "answer": "no",
+   "reason": "Main retired hoon, kaam hi nahi; bas ghar ke andar rahunga."
+  },
+  "p145": {
+   "id": "p145",
+   "answer": "no",
+   "reason": "Logon ke ghar jaake hi kaam hota hai, apne ghar se nahi."
+  },
+  "p157": {
+   "id": "p157",
+   "answer": "no",
+   "reason": "Driver hoon, ghar se supply nahi pahunchti, gaadi band ho tab bhi."
+  },
+  "p010": {
+   "id": "p010",
+   "answer": "no",
+   "reason": "E-rickshaw ghar se nahi chalta, roz sadak pe hi kamai hai."
+  },
+  "p050": {
+   "id": "p050",
+   "answer": "no",
+   "reason": "Sariya ghar se nahi mudta; kaam band hua toh bas khaali baithunga."
+  },
+  "p074": {
+   "id": "p074",
+   "answer": "yes",
+   "reason": "My design work runs fine from home, so I'd skip the commute."
+  },
+  "p079": {
+   "id": "p079",
+   "answer": "no",
+   "reason": "DDA ka kaam office mein hi hota hai, ghar se possible nahi."
+  },
+  "p082": {
+   "id": "p082",
+   "answer": "unsure",
+   "reason": "Ghar se kar sakti hoon, par sarkar 50% WFH lagaye tabhi."
+  },
+  "p095": {
+   "id": "p095",
+   "answer": "no",
+   "reason": "Main student hoon, job hi nahi; college khula toh paidal jaungi."
+  },
+  "p096": {
+   "id": "p096",
+   "answer": "no",
+   "reason": "Student hoon, WFH wali koi job nahi; classes chali toh jaungi."
+  },
+  "p100": {
+   "id": "p100",
+   "answer": "no",
+   "reason": "Koi office nahi hai mera, college khula toh metro se jaunga."
+  },
+  "p112": {
+   "id": "p112",
+   "answer": "no",
+   "reason": "Hardware ki dukaan ghar se nahi chalti, jaana hi padega."
+  },
+  "p133": {
+   "id": "p133",
+   "answer": "no",
+   "reason": "Patients ghar nahi aa sakte; hospital duty toh karni hi hai."
+  },
+  "p137": {
+   "id": "p137",
+   "answer": "no",
+   "reason": "Retired hoon beta, kaam hi nahi; bas ghar ke andar rahunga."
+  },
+  "p146": {
+   "id": "p146",
+   "answer": "no",
+   "reason": "Bus ghar se thodi chalegi, duty pe aana hi padega."
+  },
+  "p077": {
+   "id": "p077",
+   "answer": "no",
+   "reason": "Mera kaam ghar se nahi hota, scooter se office jaana hi padega."
+  },
+  "p129": {
+   "id": "p129",
+   "answer": "no",
+   "reason": "Courier ghar baithe deliver nahi hota, bike chalegi toh hi kamai hogi."
+  },
+  "p131": {
+   "id": "p131",
+   "answer": "no",
+   "reason": "Lab ke samples ghar nahi aate, hospital jaana zaroori hai."
+  },
+  "p136": {
+   "id": "p136",
+   "answer": "no",
+   "reason": "Main retired hoon, koi kaam hi nahi; bas ghar ke andar rahungi."
+  },
+  "p007": {
+   "id": "p007",
+   "answer": "no",
+   "reason": "Auto ghar se thodi chalega, sadak pe hi kamai hai."
+  },
+  "p019": {
+   "id": "p019",
+   "answer": "no",
+   "reason": "Cab ghar baithe nahi chalti, roz nikalna padta hai."
+  },
+  "p025": {
+   "id": "p025",
+   "answer": "no",
+   "reason": "Tempo ka kaam ghar se nahi hota, gaadi band toh kamai band."
+  },
+  "p030": {
+   "id": "p030",
+   "answer": "no",
+   "reason": "Doodh-sabzi ghar se deliver nahi hoti, koi aur jugaad karna padega."
+  },
+  "p035": {
+   "id": "p035",
+   "answer": "no",
+   "reason": "Driver hoon, work from home ka option hi nahi hai."
+  },
+  "p041": {
+   "id": "p041",
+   "answer": "no",
+   "reason": "Truck chalana hai toh bahar hi jaana padega."
+  },
+  "p043": {
+   "id": "p043",
+   "answer": "no",
+   "reason": "Truck band ho sakta hai, par ghar se kaam koi nahi."
+  },
+  "p044": {
+   "id": "p044",
+   "answer": "no",
+   "reason": "CNG truck chalta rahega, ghar se transport ka kaam nahi hota."
+  },
+  "p049": {
+   "id": "p049",
+   "answer": "no",
+   "reason": "Painting ghar se nahi hoti; site band toh bas baithna padega."
+  },
+  "p051": {
+   "id": "p051",
+   "answer": "no",
+   "reason": "Mistri ka kaam site pe hota hai, aur site chalu hai."
+  },
+  "p057": {
+   "id": "p057",
+   "answer": "no",
+   "reason": "Contractor hoon, site aur labour ghar se sambhal nahi sakta."
+  },
+  "p063": {
+   "id": "p063",
+   "answer": "yes",
+   "reason": "Meri car waise bhi band hai, laptop se ghar se kaam karungi."
+  },
+  "p068": {
+   "id": "p068",
+   "answer": "no",
+   "reason": "Office ne WFH nahi diya, metro ya cab se jaunga."
+  },
+  "p083": {
+   "id": "p083",
+   "answer": "no",
+   "reason": "School mein duty hai, bas se jaana hi padega."
+  },
+  "p090": {
+   "id": "p090",
+   "answer": "yes",
+   "reason": "Bachche ko asthma hai aur car band, ghar se boutique sambhalunga."
+  },
+  "p094": {
+   "id": "p094",
+   "answer": "yes",
+   "reason": "Bachcha online padhega, asthma bhi hai, toh ghar se hi kaam."
+  },
+  "p109": {
+   "id": "p109",
+   "answer": "no",
+   "reason": "Dukaan aur maal ghar se nahi chalta."
+  },
+  "p114": {
+   "id": "p114",
+   "answer": "no",
+   "reason": "Factory chalani hai, mujhe wahan rehna hi padta hai."
+  },
+  "p115": {
+   "id": "p115",
+   "answer": "no",
+   "reason": "Printing press ghar se nahi chalti."
+  },
+  "p116": {
+   "id": "p116",
+   "answer": "no",
+   "reason": "Press pe khud khade rehna padta hai, ghar se nahi hoga."
+  },
+  "p119": {
+   "id": "p119",
+   "answer": "no",
+   "reason": "Loading ghar se kaise karunga, dihadi chali jayegi."
+  },
+  "p120": {
+   "id": "p120",
+   "answer": "no",
+   "reason": "Loader hoon, factory jaana hi padega."
+  },
+  "p121": {
+   "id": "p121",
+   "answer": "no",
+   "reason": "Packing factory mein hoti hai, cycle se jaunga."
+  },
+  "p123": {
+   "id": "p123",
+   "answer": "no",
+   "reason": "Machine ghar pe nahi hai, factory jaana padega."
+  },
+  "p127": {
+   "id": "p127",
+   "answer": "no",
+   "reason": "Courier ghar baithe deliver nahi hota."
+  },
+  "p144": {
+   "id": "p144",
+   "answer": "no",
+   "reason": "Madam ke ghar jaake hi safai-bartan hota hai."
+  },
+  "p150": {
+   "id": "p150",
+   "answer": "no",
+   "reason": "Office paas hai aur adapted car chala sakti hoon, WFH option nahi."
+  },
+  "p152": {
+   "id": "p152",
+   "answer": "no",
+   "reason": "Driver ka kaam ghar se nahi hota, gaadi ruki toh nuksaan."
+  },
+  "p158": {
+   "id": "p158",
+   "answer": "no",
+   "reason": "Ghar se supply nahi pahunchti; gaadi roki toh kamai gayi."
+  },
+  "p004": {
+   "id": "p004",
+   "answer": "no",
+   "reason": "Auto ghar se thodi chalega, sawari toh sadak pe milti hai."
+  },
+  "p006": {
+   "id": "p006",
+   "answer": "no",
+   "reason": "Ghar baithunga toh kamai zero, auto chalana hi padega."
+  },
+  "p021": {
+   "id": "p021",
+   "answer": "no",
+   "reason": "Cab chalani hai, ghar se koi ride nahi hoti."
+  },
+  "p029": {
+   "id": "p029",
+   "answer": "no",
+   "reason": "Tempo driver ka kaam ghar se nahi hota, bhai."
+  },
+  "p032": {
+   "id": "p032",
+   "answer": "no",
+   "reason": "Doodh-sabzi ghar baithe nahi pahunchti, koi aur jugaad karna padega."
+  },
+  "p037": {
+   "id": "p037",
+   "answer": "no",
+   "reason": "Supply ka kaam road pe hai, ghar se nahi ho sakta."
+  },
+  "p047": {
+   "id": "p047",
+   "answer": "no",
+   "reason": "Sariya ghar se nahi mudta; kaam band toh dusra kaam dhoondhunga."
+  },
+  "p053": {
+   "id": "p053",
+   "answer": "no",
+   "reason": "Mistri ka kaam ghar se nahi hota, bas khaali baithna padta hai."
+  },
+  "p062": {
+   "id": "p062",
+   "answer": "yes",
+   "reason": "Meri diesel car barred hai, toh ghar se hi kaam karunga."
+  },
+  "p069": {
+   "id": "p069",
+   "answer": "unsure",
+   "reason": "Depends if government orders 50% WFH and my company picks me."
+  },
+  "p075": {
+   "id": "p075",
+   "answer": "unsure",
+   "reason": "If office gives WFH I'll take it, otherwise metro as usual."
+  },
+  "p073": {
+   "id": "p073",
+   "answer": "no",
+   "reason": "I don't have a WFH option; metro se office jaunga."
+  },
+  "p085": {
+   "id": "p085",
+   "answer": "no",
+   "reason": "School mein padhana hai, metro se jaati rahungi."
+  },
+  "p092": {
+   "id": "p092",
+   "answer": "unsure",
+   "reason": "Site visits can't move home, but bachche ke asthma ke liye try karunga."
+  },
+  "p097": {
+   "id": "p097",
+   "answer": "no",
+   "reason": "I'm a student, koi job hi nahi hai ghar se karne ko."
+  },
+  "p098": {
+   "id": "p098",
+   "answer": "no",
+   "reason": "Student hoon; WFH wala koi kaam mera hai nahi."
+  },
+  "p102": {
+   "id": "p102",
+   "answer": "no",
+   "reason": "Momo stall ghar se nahi chalta, customer bahar hai."
+  },
+  "p105": {
+   "id": "p105",
+   "answer": "no",
+   "reason": "Stall pe nahi gaya toh ghar ka kharcha kaise chalega?"
+  },
+  "p110": {
+   "id": "p110",
+   "answer": "no",
+   "reason": "Mandi ka sauda mandi mein hi hota hai."
+  },
+  "p111": {
+   "id": "p111",
+   "answer": "no",
+   "reason": "Dukaan kholni padegi, electronics ghar se nahi bikta."
+  },
+  "p113": {
+   "id": "p113",
+   "answer": "no",
+   "reason": "Factory chal rahi hai toh mujhe wahan hona padega."
+  },
+  "p118": {
+   "id": "p118",
+   "answer": "no",
+   "reason": "Packing factory mein hoti hai, ghar se nahi."
+  },
+  "p125": {
+   "id": "p125",
+   "answer": "no",
+   "reason": "Delivery ghar se nahi hoti, ride karunga tabhi paisa milega."
+  },
+  "p128": {
+   "id": "p128",
+   "answer": "no",
+   "reason": "Mera scooter electric hai, courier dene nikalna hi padega."
+  },
+  "p132": {
+   "id": "p132",
+   "answer": "no",
+   "reason": "Nurse hoon, patients ko ghar se nahi sambhal sakti."
+  },
+  "p139": {
+   "id": "p139",
+   "answer": "no",
+   "reason": "Retired hoon beta, kaam hi nahi; bas ghar ke andar rahunga."
+  },
+  "p141": {
+   "id": "p141",
+   "answer": "no",
+   "reason": "Jhaadu-bartan ghar baithe nahi hota, memsaab ke yahan jaana padega."
+  },
+  "p143": {
+   "id": "p143",
+   "answer": "no",
+   "reason": "Doosron ke ghar kaam karti hoon, apne ghar se kaise karungi?"
+  },
+  "p154": {
+   "id": "p154",
+   "answer": "no",
+   "reason": "Freight driver hoon, WFH jaisa kuch hota hi nahi."
+  },
+  "p011": {
+   "id": "p011",
+   "answer": "no",
+   "reason": "E-rickshaw ghar se nahi chalta, sawari bahar hi milti hai."
+  },
+  "p012": {
+   "id": "p012",
+   "answer": "no",
+   "reason": "Cab ghar baithe nahi chalti; gaadi band hui toh kamai band."
+  },
+  "p016": {
+   "id": "p016",
+   "answer": "no",
+   "reason": "Driving ghar se nahi hoti, bachche online padh lenge, main road pe."
+  },
+  "p027": {
+   "id": "p027",
+   "answer": "no",
+   "reason": "Tempo chalana hai toh bahar jaana hi padega, WFH kahan."
+  },
+  "p034": {
+   "id": "p034",
+   "answer": "no",
+   "reason": "Doodh-sabzi roz pahunchani hai, ghar se kaise hoga?"
+  },
+  "p054": {
+   "id": "p054",
+   "answer": "no",
+   "reason": "Sariya ghar se nahi mudta; site band toh dihadi gayi."
+  },
+  "p056": {
+   "id": "p056",
+   "answer": "no",
+   "reason": "Site ka kaam ghar se nahi hota, labour aur payments dekhne padenge."
+  },
+  "p058": {
+   "id": "p058",
+   "answer": "no",
+   "reason": "Contractor hoon, kaam ruke tab bhi site aur client sambhalne padte hain."
+  },
+  "p060": {
+   "id": "p060",
+   "answer": "yes",
+   "reason": "I can code from home, and my kid may be online too."
+  },
+  "p061": {
+   "id": "p061",
+   "answer": "yes",
+   "reason": "My job works remotely, so I'll stay home if the office allows."
+  },
+  "p076": {
+   "id": "p076",
+   "answer": "no",
+   "reason": "Section ka kaam office se hi hota hai; bas timing badlegi."
+  },
+  "p087": {
+   "id": "p087",
+   "answer": "unsure",
+   "reason": "Hybrid classes hongi, par school teachers ko bula bhi sakta hai."
+  },
+  "p088": {
+   "id": "p088",
+   "answer": "yes",
+   "reason": "Bachche ko asthma hai aur gaadi band, toh ghar se hi kaam."
+  },
+  "p089": {
+   "id": "p089",
+   "answer": "yes",
+   "reason": "Apna kaam hai, asthma wala bachcha ghar pe, diesel car bhi band."
+  },
+  "p130": {
+   "id": "p130",
+   "answer": "no",
+   "reason": "Delivery ghar se nahi hoti; order pahunchaunga tabhi paisa milega."
+  },
+  "p134": {
+   "id": "p134",
+   "answer": "no",
+   "reason": "Lab samples ghar nahi aa sakte; hospital jaana hi padega."
+  },
+  "p148": {
+   "id": "p148",
+   "answer": "no",
+   "reason": "Bus ghar se nahi chala sakta, duty pe jaana hai."
+  },
+  "p149": {
+   "id": "p149",
+   "answer": "no",
+   "reason": "My job isn't set up for home, and my adapted car still runs."
+  },
+  "p013": {
+   "id": "p013",
+   "answer": "no",
+   "reason": "Cab ghar se thodi chalti hai, sadak pe rahunga tabhi kamai."
+  },
+  "p014": {
+   "id": "p014",
+   "answer": "no",
+   "reason": "Driving ka kaam ghar se nahi hota, gaadi chalani padegi."
+  },
+  "p015": {
+   "id": "p015",
+   "answer": "no",
+   "reason": "WFH ka option hi nahi; gaadi band hui toh kamai band."
+  },
+  "p017": {
+   "id": "p017",
+   "answer": "no",
+   "reason": "Bacche online padhenge, par mujhe toh cab chalani hi padegi."
+  },
+  "p023": {
+   "id": "p023",
+   "answer": "no",
+   "reason": "CNG cab hai, chalti rahegi; ghar baithke paisa nahi aata."
+  },
+  "p026": {
+   "id": "p026",
+   "answer": "no",
+   "reason": "Tempo chalana ghar se nahi hota, gaadi band ho toh aur dikkat."
+  },
+  "p028": {
+   "id": "p028",
+   "answer": "no",
+   "reason": "Maal dhona hai bhai, ghar se kaise hoga?"
+  },
+  "p031": {
+   "id": "p031",
+   "answer": "no",
+   "reason": "Doodh-sabzi roz pahunchani hai, ghar se kaam nahi hota."
+  },
+  "p036": {
+   "id": "p036",
+   "answer": "no",
+   "reason": "Ghar se sabzi deliver nahi hoti; koi aur raasta dhoondhna padega."
+  },
+  "p038": {
+   "id": "p038",
+   "answer": "no",
+   "reason": "Truck wale ka work from home kahan; Delhi nahi toh bahar ke trip."
+  },
+  "p039": {
+   "id": "p039",
+   "answer": "no",
+   "reason": "CNG truck chal sakta hai, toh kaam pe niklunga."
+  },
+  "p040": {
+   "id": "p040",
+   "answer": "no",
+   "reason": "BS6 truck allowed hai, ghar baithne ka sawaal nahi."
+  },
+  "p045": {
+   "id": "p045",
+   "answer": "no",
+   "reason": "Truck chalana ghar se nahi hota, CNG hai toh chalega."
+  },
+  "p046": {
+   "id": "p046",
+   "answer": "no",
+   "reason": "Delhi entry band ho sakti hai, par ghar se kaam hota nahi."
+  },
+  "p055": {
+   "id": "p055",
+   "answer": "no",
+   "reason": "Mistri ghar se chinai kaise karega? Doosra kaam dhoondhunga."
+  },
+  "p066": {
+   "id": "p066",
+   "answer": "yes",
+   "reason": "Office allow kare toh pakka ghar se kaam karungi, laptop kaafi hai."
+  },
+  "p067": {
+   "id": "p067",
+   "answer": "yes",
+   "reason": "Car barred hai aur bachcha online, toh ghar se hi kaam."
+  },
+  "p153": {
+   "id": "p153",
+   "answer": "no",
+   "reason": "Driver hoon, ghar se ration-dawai supply nahi hoti."
+  },
+  "p155": {
+   "id": "p155",
+   "answer": "no",
+   "reason": "Freight ghar se nahi pahunchta, gaadi lekar nikalna hi hai."
+  },
+  "p156": {
+   "id": "p156",
+   "answer": "no",
+   "reason": "WFH mere kaam mein hai hi nahi, bahar ka kaam dekhunga."
+  },
+  "p159": {
+   "id": "p159",
+   "answer": "no",
+   "reason": "Ghar se driving nahi hoti; gaadi band toh kamai ki tension."
+  },
+  "p160": {
+   "id": "p160",
+   "answer": "no",
+   "reason": "Property dikhane site pe jaana padta hai, ghar se nahi hota."
+  },
+  "p161": {
+   "id": "p161",
+   "answer": "no",
+   "reason": "School ka admin kaam campus se hi hota hai, koi aur sawaari lunga."
+  },
+  "p162": {
+   "id": "p162",
+   "answer": "no",
+   "reason": "Factory supervision ghar se nahi hota, floor pe rehna padta hai."
+  },
+  "p163": {
+   "id": "p163",
+   "answer": "no",
+   "reason": "Classes hybrid hon, par mujhe school jaana hi padega."
+  },
+  "p164": {
+   "id": "p164",
+   "answer": "no",
+   "reason": "Dukaan ghar se nahi chalti, shutter kholna padega."
+  },
+  "p165": {
+   "id": "p165",
+   "answer": "no",
+   "reason": "Dukaan pe baithna zaroori hai, auto se chala jaunga."
+  },
+  "p166": {
+   "id": "p166",
+   "answer": "unsure",
+   "reason": "Kuch deals phone pe ho jaati hain, par site visit bhi padti hai."
+  },
+  "p167": {
+   "id": "p167",
+   "answer": "no",
+   "reason": "Factory ka kaam ghar se nahi hota, jaana hi padega."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 19707
+}

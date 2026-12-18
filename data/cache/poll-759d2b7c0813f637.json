@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "question": "Is ₹6,000 a year enough to change how you farm?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Do hectare paddy hai, ₹6000 se kheti nahi badlegi, aur paisa mil bhi nahi raha."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Ghar mein sarkari naukri hai, yojana milti nahi; ₹6000 se kheti nahi badlegi."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "no",
+   "reason": "Chhoti zameen hai, ₹6000 se bahut fark nahi, waise bhi registered nahi hoon."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Main kisan nahi, ITI student hoon; mera kheti se lena-dena nahi."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Chhoti zameen hai, ₹6000 se khaad-beej ka thoda kharcha niklega, kheti nahi badlegi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Main kheti nahi karti, Class IV job hai; mujhpe iska koi asar nahi."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "₹6000 saal ka kam hai, bas thoda beej-khaad ka kharcha nikalta hai."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Umar ho gayi, ₹6000 se kheti ka tareeka nahi badlega, bas ghar chalega."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "Sabzi ke liye thoda madad milti hai, par tareeka badalne layak nahi."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "₹6000 se bas beej aur dawai ka kharcha niklega, kheti wahi rahegi."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Itne paise se sirf thoda input kharid sakti hoon, kheti nahi badlegi."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "no",
+   "reason": "Mujhe paisa mil hi nahi raha, aur ₹6000 mere bagan ke liye bahut kam hai."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Zameen bech di, ab paisa bhi band. Kheti hi nahi bachi, 6000 se kya badlega."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "no",
+   "reason": "Main kheti nahi karti, Class IV job hai. Mujhpe koi asar nahi."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Meri zameen nahi, mazdoori karta hoon. 6000 ka kheti se lena dena nahi."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Student hoon, kheti nahi karta. Yeh sawal mere liye nahi hai."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Dukaan chalati hoon, income tax bharti hoon. 6000 se kheti nahi badlegi."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "Main mason hoon, thodi zameen hai. 6000 se kheti ka tareeka nahi badlega."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Zameen nahi hai, MGNREGA karti hoon. Kheti badalne ka sawal hi nahi."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "0.22 hectare mein 6000 se thoda beej-khaad aayega, tareeka wahi rahega."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Mujhe toh paisa mil hi nahi raha, aur 6000 se kheti nahi badlegi."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti badalne ka sawal hi nahi."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Gulf ki kamai bahut hai, 6000 se kheti mein kuch farak nahi."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "no",
+   "reason": "Itni income mein 6000 ka kya asar, kheti par farak nahi padega."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Pension hai, 6000 se kheti ka tareeka nahi badlega, waise bhi nahi milta."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "no",
+   "reason": "Job meri main kamai hai, 6000 se kheti mein koi badlaav nahi."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Mujhe yojana ka paisa mila hi nahi, 6000 se zyada farak nahi hota."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "6000 saal ka bahut kam hai, bas bij-khad mein thoda sahara milta hai."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "unsure",
+   "reason": "Chhoti zameen hai, 6000 se khad-bij aa jata hai, par badlaav bada nahi."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "no",
+   "reason": "Cotton ka kharcha lakhon mein hai, 6000 se tareeka nahi badlega."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Meri koi kheti nahi hai, mujhe isse matlab nahi."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Mujhe yeh paisa milta hi nahi, aur itne se kheti nahi badlegi."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Main anaaj trader hoon, kheti se zyada kamai hai; ₹6000 se farming nahi badlegi."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "₹6000 mile hi nahi rahe, Aadhaar nahi hai; thoda bhi madad hoti to bas khaad ke liye."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "₹6000 se bas beej aur khaad ka thoda kharcha niklega, kheti ka tareeka nahi badlega."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kirana dukaan chalata hoon; kheti ka sawal mujhpe lagu nahi."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "unsure",
+   "reason": "Ab paisa milega, shayad beej le lun, par mason kaam hi mukhya hai."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Chhoti zameen hai, paisa abhi mila nahi; ₹6000 se tareeka nahi badlega."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Zameen nahi hai, MGNREGA mazdoor hoon; kheti badalne ka sawal hi nahi."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "no",
+   "reason": "Paisa aata hi nahi, Aadhaar seeding pending; ₹6000 se kapas ki kheti nahi badlegi."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "4 hectare baagwani hai, ₹6000 bahut chhota hai; kharcha lakhon mein hota hai."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Kheti nahi karti, pension par hoon; yeh sawal mere liye nahi hai."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Student hoon, kheti nahi karta; ₹6000 se kuch nahi badlega."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Sarkari naukri hai, kheti side mein; ₹6000 se farming par asar nahi padta."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Main kheti nahi karti, zameen nahi hai. Mere liye ye sawaal lagu nahi hota."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Itni chhoti zameen, umar 81. 6000 se kheti ka tareeka nahi badlega."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Zameen nahi hai, MGNREGA karti hoon. 6000 se kheti badalne ka sawaal hi nahi."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "2 hectare cotton mein 6000 bahut kam hai, bas thoda kharcha nikalta hai."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "no",
+   "reason": "Pension achhi hai, 6000 se kheti mein koi farak nahi padega."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "no",
+   "reason": "Meri apni zameen nahi, mazdoori karta hoon. Kheti ka tareeka kaise badlega?"
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "no",
+   "reason": "Main dukaan chalata hoon, kheti nahi. 6000 mere liye kuch nahi."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Khet mera nahi, farmhand hoon. 6000 se kheti nahi badalti."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti nahi karti, mujhe isse farming mein koi fark nahi."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Main khet mazdoor hoon, apni kheti nahi; ₹6000 se kaam nahi badlega."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "no",
+   "reason": "Main mason hoon, kheti nahi karta; ye paisa mere liye matlab nahi rakhta."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "2 hectare mein ₹6000 bahut kam hai, bas thoda beej-khaad ka kharcha niklega."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Pension wala hoon, kheti nahi karta, aur mujhe ye yojana milti bhi nahi."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Main teacher hoon, kheti nahi karti; ₹6000 se farming par asar nahi."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "no",
+   "reason": "Aadhaar ke bina paisa aata hi nahi, aur ₹6000 se kheti nahi badlegi."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Zameen bahut chhoti hai, ₹6000 se bas ghar ka kharcha chalega, kheti nahi badlegi."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Mere kheti ka kaam nahi hota, aur family ko yojana milti bhi nahi."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, mazdoori se chalta hai; ₹6000 se kheti nahi badlegi."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "₹6000 saal ka thoda hai, bas beej-khad mein thodi madad milti hai."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Main bank clerk hoon, kheti nahi karta; mujhpe koi asar nahi."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "no",
+   "reason": "₹6000 se thodi madad hogi, par kheti ka tareeka nahi badlega."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Main mason hoon, kheti nahi karti; ₹6000 ka sawal mere liye nahi."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Zameen bahut chhoti hai aur paisa bhi nahi milta, kheti nahi badlegi."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "3.5 hectare mein ₹6000 bahut kam hai, kheti ke kharche ke saamne."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Meri zameen bahut kam hai, paisa bhi nahi milta; 6000 se kheti nahi badlegi."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Mere paas kheti hi nahi hai, to ye sawal mujhpe lagu nahi hota."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "no",
+   "reason": "Main bank clerk hoon, kheti nahi karta; 6000 se koi fark nahi."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "unsure",
+   "reason": "Thoda beej-khaad mein madad hogi, par half hectare mein badi tabdeeli mushkil hai."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "no",
+   "reason": "Zameen nahi hai, MGNREGA pe kaam karta hoon; kheti ka sawal hi nahi."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Main pensioner hoon, kheti nahi karta; 6000 mere liye matlab nahi rakhta."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Pension achhi hai, kheti is paise pe nirbhar nahi; 6000 se kuch nahi badlega."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Aadhaar nahi hai to paisa aayega hi nahi; 6000 se kheti kaise badlegi."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Main sales job karti hoon, kheti nahi. 6000 se mere kaam par farak nahi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Chhoti zameen hai, 6000 se bas thoda kharcha chalega, kheti ka tareeka nahi badlega."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Bahut kam zameen hai, 6000 mein bas beej-khaad ka thoda sahara, tareeka wahi rahega."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Main mazdoor hoon, meri zameen nahi, to kheti ka tareeka badalne ka sawal nahi."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Chhoti madad hai, beej-khad mein kaam aati hai, kheti ka tarika nahi badalta."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Mujhe paisa mil hi nahi raha, Aadhaar seeding nahi hai, to kya badlega."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti badalne ka sawal hi nahi uthta."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Main kheti nahi karti, ghar sambhalti hoon; is paise ka mujhse lena-dena nahi."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti nahi karta; ₹6000 se kheti pe farak nahi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Main ITI student hoon, kheti nahi karti; yeh sawaal mujhpe lagta hi nahi."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "no",
+   "reason": "Dukaan meri main kamai hai, thodi zameen hai; ₹6000 se kheti nahi badlegi."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "₹6000 saal ke bahut kam hain, aur mujhe milta bhi nahi, kheti wahi rahegi."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti hi nahi karta. Mujhe ye paisa milta bhi nahi."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Chhe hazaar saal bhar mein thoda sa hai, beej-khad mein madad hogi, kheti nahi badlegi."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Main dukandaar hoon, mujhe 6000 se farq nahi padta, kheti bhi nahi karta."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "Mere paas khet nahi hai, 6000 se kheti ka tareeka kya badlega."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Main retired hoon, 6000 saal ka bas dawai aur ghar kharch mein jaata hai."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti nahi badalti; mazdoori hi karta hoon."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "7 hectare hai, 6000 mere liye bahut kam hai, kheti par asar nahi."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "Kheti nahi karta, mere liye ye sawaal lagu nahi hota."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Mujhe pension milti hai, kheti nahi karti; ₹6,000 se kheti pe farak nahi."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Main sarpanch hoon, kheti nahi; ₹6,000 se kuch nahi badlega."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "1.31 hectare mein ₹6,000 bas thoda sahara hai, kheti ka tareeka nahi badlega."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, to kheti badalne ka sawal hi nahi."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "no",
+   "reason": "Do hazaar mein kya hoga, bas beej-khaad ka thoda kharcha nikalta hai."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "no",
+   "reason": "Chhoti zameen hai, 6000 se kheti ka tareeka nahi badlega, bas thodi madad."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "0.17 hectare mein 6000 se kuch bada change nahi, bas khaad-beej mein kaam aata hai."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti badalne ka sawaal hi nahi."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "Zameen nahi hai, mazdoori karti hoon, kheti ka koi sawaal nahi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Main khet mazdoor hoon, apni kheti nahi, ye paisa mujhe milta hi nahi."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Main auto chalata hoon, kheti nahi karta, mujhse iska kya lena."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Itni zameen ke liye 6000 bahut kam hai, aur mujhe milta bhi nahi."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti nahi karti; ye paisa mujhe milta hi nahi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Main khet mazdoor hoon, apni kheti nahi; 6000 ka sawaal hi nahi uthta."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Zameen sirf 0.17 hectare hai, 6000 se kheti ka tareeka nahi badlega."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Main ITI padh rahi hoon, kheti nahi karti, mujhe isse matlab nahi."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti nahi karti; 6000 se kheti pe koi farak nahi."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Main khet mazdoor hoon, apni zameen nahi; 6000 se kheti ka tareeka nahi badlega."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "4 hectare kheti hai, 6000 saal ke bahut kam hain; bas thoda beej-khaad ka sahara."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Thodi zameen hai, 6000 se bas khaad-beej ka kharcha nikalta hai, kheti nahi badlegi."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Main kheti nahi karta, student hoon. Is paise se mere farming par koi asar nahi."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Zameen bahut kam hai, aur yojana ka paisa mujhe milta hi nahi. Farming nahi badlegi."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "Bank clerk hoon, kheti nahi karti. ₹6,000 se mere liye kuch nahi badlega."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "no",
+   "reason": "Factory mein kaam karta hoon, zameen nahi hai. Kheti par iska koi asar nahi."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti nahi karta; yeh yojana mujhe milti hi nahi."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Chhoti zameen hai, 6000 se bas beej-khaad ka thoda kharcha nikalta hai, kheti nahi badlegi."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Zameen bahut kam hai, 6000 se roz ka ghar chalta hai, kheti ka tareeka nahi badlega."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Gulf se kamai achhi hai, 6000 mere liye kuch nahi, aur mujhe milta bhi nahi."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Do hazaar rupaye saal mein thoda sahara hai, par kheti badalne ke liye kam hai."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Main ab kheti nahi karti, zameen nahi hai; mujhe yeh paisa milta hi nahi."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Teacher ki salary hai, ₹6,000 se kheti mein koi farak nahi padega."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Main darzi hoon, kheti nahi karti; ₹6,000 mere kaam ka sawaal nahi."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Meri zameen nahi hai, kheti nahi karti, toh ye sawal mere liye lagu nahi."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Main khet mazdoor hoon, ₹6000 se kheti ka tareeka nahi badlega."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Ab kheti nahi karta, itne paise se kuch nahi badalta mere liye."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "4 hectare dairy-fasal chalata hoon, ₹6000 saal ka bahut chhota hai, thoda khaad-beej ka kharcha niklega."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Chhoti kheti hai, 6000 se thodi madad hoti hai, kheti ka tareeka nahi badlega."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Ab paisa milega, achha hai, par 6000 mein kheti ka dhang nahi badalta."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Umar zyada hai, 6000 sirf kharche mein kaam aata hai, kheti nahi badlegi."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Main kheti nahi karti, mere liye 6000 koi matlab nahi rakhta."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 27887
+}

@@ -1,0 +1,844 @@
+{
+ "scenarioId": "studio-7f3718fd51af",
+ "ctxKey": "default",
+ "question": "Is ending new petrol two-wheeler registrations from 2028 fair?",
+ "answers": {
+  "s1": {
+   "id": "s1",
+   "answer": "yes",
+   "reason": "Hawa saaf hogi, aur meri electric auto pe road tax maaf hai, theek hai."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "yes",
+   "reason": "Pollution bahut hai Delhi mein, naye petrol scooter band hon to theek."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "yes",
+   "reason": "Pradushan kam karna zaroori hai, 2028 tak time kaafi hai, sahi faisla."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Mujhe EV pe ₹1 lakh mila, toh petrol band karna theek lagta hai."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek, par charger aur garib logon ki dikkat dekhni padegi."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Meri kamai kam hai, EV scooter mehngi hai, petrol wali hi sasti padti."
+  },
+  "s141": {
+   "id": "s141",
+   "answer": "yes",
+   "reason": "Main already electric chalati hoon, sabko badalna chahiye, saaf hawa milegi."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Main already EV chala raha hoon, pollution kam ho toh theek hai, bas incentive miss ho gaya."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "yes",
+   "reason": "Delhi ki hawa kharab hai, EV ki taraf jaana theek lagta hai."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "unsure",
+   "reason": "Main car chalata hoon, two-wheeler ban se seedha farak nahi, par middle-class ke liye mushkil ho sakta."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Garib log ke liye EV scooter mehengi hai, ban se humein dikkat hogi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "unsure",
+   "reason": "Pollution kam ho achha hai, par EV mehngi aur charging ki dikkat hai."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "unsure",
+   "reason": "Hawa saaf chahiye, lekin 2028 tak charging aur daam theek honge ya nahi, pata nahi."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "yes",
+   "reason": "Dhuan kam hoga toh bachchon ke liye achha hai, main support karti hoon."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek hai, par ghar ke budget pe bojh na pade."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Petrol bike sasti padti hai, EV khareedna meri kamai mein mushkil hai."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "unsure",
+   "reason": "Two-wheeler ban mujhe seedha nahi lagta, par sab par bojh na daalein."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Mere jaisi gareeb driver ke liye CNG band, EV mehngi hai. Unfair lagta hai."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Pollution kam hoga, main already electric scooter chalati hoon, theek hai."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "unsure",
+   "reason": "Delivery ke liye bike chahiye, EV chalegi toh theek, charging ka tension hai."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "unsure",
+   "reason": "Mere paas gaadi nahi hai, par petrol bike sasti hoti hai, pata nahi."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Main electric auto chalati hoon, hawa saaf hogi, sahi hai."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "yes",
+   "reason": "Pollution bahut hai Delhi mein, 2028 tak time hai, theek lagta hai."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "yes",
+   "reason": "Delhi ki hawa ke liye zaroori hai, EV ka option ab achha hai."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "EV sahi direction hai, charging mil jaye toh mujhe koi dikkat nahi."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Gareeb log sasti petrol bike hi kharid paate hain, EV mehngi padegi."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Petrol bike sasti hai, EV garib ke bas ki nahi, galat hai."
+  },
+  "s139": {
+   "id": "s139",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek, par petrol bike ka option chhinna thoda akharta hai."
+  },
+  "s146": {
+   "id": "s146",
+   "answer": "yes",
+   "reason": "Main e-rickshaw chalata hoon, EV ko badhava milna theek hai."
+  },
+  "s150": {
+   "id": "s150",
+   "answer": "yes",
+   "reason": "Colony mein charger lagwaya hai, pollution ghatega, main support karta hoon."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "unsure",
+   "reason": "Mera kaam trucks ka hai, two-wheeler se seedha lena-dena nahi, keh nahi sakta."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "unsure",
+   "reason": "Main auto chalata hoon, petrol scooter band hona mere liye bada mudda nahi."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "unsure",
+   "reason": "Ghar ka scooter lena ho to dikkat hogi, par pollution ki baat sahi hai."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "yes",
+   "reason": "Main already electric scooter chalata hoon, pollution kam hona chahiye, theek hai."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "yes",
+   "reason": "Hawa saaf honi chahiye, main toh electric hi chalata hoon, theek lagta hai."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "unsure",
+   "reason": "Scooter lene ki aukaat nahi abhi, electric mehnga hua to dikkat hogi."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Pollution bachchon ke liye bura hai, 2028 tak taiyari ka time hai."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Mere petrol-diesel gaadi par bhi rok lag rahi hai, ye zabardasti lagti hai."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "unsure",
+   "reason": "Garib ko electric scooter mehnga padega, par hawa to kharab hai."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "yes",
+   "reason": "Delivery ke liye main electric chalati hoon, petrol band hona theek hai."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "unsure",
+   "reason": "Mujhe seedha asar nahi, par mehnge electric scooter gareeb ke liye mushkil hain."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Meri kamai kam hai, sasta petrol scooter hi le sakta hoon."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "unsure",
+   "reason": "Meri gaadi car hai, scooter par rai nahi, pollution to sach mein problem hai."
+  },
+  "s137": {
+   "id": "s137",
+   "answer": "yes",
+   "reason": "Pollution rokna zaroori hai, electric ka option kaafi hai, 2028 theek hai."
+  },
+  "s144": {
+   "id": "s144",
+   "answer": "yes",
+   "reason": "Main electric scooter chalati hoon, petrol band karna sahi kadam hai."
+  },
+  "s156": {
+   "id": "s156",
+   "answer": "yes",
+   "reason": "Dilli ki hawa bahut kharab hai, petrol scooter band hone chahiye."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "unsure",
+   "reason": "Mera petrol bike hai, 2028 ke baad naya lena mushkil hoga, EV bhi mehngi."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "yes",
+   "reason": "Pollution kam karna zaroori hai, EV transition theek hai, meri gaadi pe asar nahi."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek, par bike lena chahta hoon, EV charging ka tension hai."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "yes",
+   "reason": "Hawa saaf honi chahiye, main khud electric auto chalata hoon, theek lagta hai."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "unsure",
+   "reason": "Gaadi lene ka paisa nahi, bas sasta saadhan chahiye, pata nahi fair hai ya nahi."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Ghar ke kaam ke liye petrol scooty chahiye, EV mehngi aur charging mushkil."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "unsure",
+   "reason": "Do-pahiya mera mamla nahi, par garib ko sasta petrol bike chahiye hota hai."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "yes",
+   "reason": "Pollution kam hoga, mera e-rickshaw chalta hai, EV ko badhava milna chahiye."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "unsure",
+   "reason": "Hawa saaf ho to achha, par ghar ke log mehngi EV kaise lenge."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek, par dukaan ke kaam ke liye petrol bike sasti padti hai."
+  },
+  "s136": {
+   "id": "s136",
+   "answer": "no",
+   "reason": "Kam tankhwah mein EV mehngi padegi, petrol bike hi sasti hai mere liye."
+  },
+  "s145": {
+   "id": "s145",
+   "answer": "yes",
+   "reason": "Delhi ki hawa kharab hai, 2028 tak EV options kaafi ho jayenge."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "yes",
+   "reason": "Pollution bahut hai Sangam Vihar mein, EV ki taraf jaana theek hai."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "EV le chuka hoon, petrol band karna theek hai, bas subsidy mili hoti."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "yes",
+   "reason": "Hawa saaf honi chahiye, par chhote logon ko madad bhi milni chahiye."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "yes",
+   "reason": "Air quality ke liye zaroori hai, EV options ab kaafi achhe hain."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "yes",
+   "reason": "Dhuan kam hoga toh bachchon ki sehat ke liye achha hai."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Pollution se saans ki dikkat hoti hai, 2028 tak time kaafi hai."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "unsure",
+   "reason": "Mere paas gaadi nahi, par EV mehngi hui toh garib ko dikkat."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "yes",
+   "reason": "Delhi ki hawa kharab hai, petrol scooter band hone chahiye."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "yes",
+   "reason": "EV ki taraf badhna sahi hai, mera truck bhi electric hai."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "yes",
+   "reason": "Policy theek hai, mujhe bhi EV par incentive mil raha hai."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Hum EV le rahe hain, petrol band hona sahi hai."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "yes",
+   "reason": "Saaf hawa sabko chahiye, naye petrol scooter band ho jayein."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Meri scooter petrol hai, EV mehngi aur charging ki dikkat hai."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "Petrol scooter sasta aur bharosemand hai, zabardasti theek nahi."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "yes",
+   "reason": "Pollution kam karna zaroori hai, 2028 tak EV sasti hongi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "yes",
+   "reason": "Hawa saaf hogi toh sabko fayda, main support karti hoon."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "unsure",
+   "reason": "Pollution ke liye achha hai, par EV ki keemat aur charging chinta hai."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "yes",
+   "reason": "EV future hai, petrol two-wheeler band karna fair lagta hai."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "unsure",
+   "reason": "Dukaan ki kamai kam hai, EV mehngi padegi, par pollution bhi problem hai."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "yes",
+   "reason": "Delhi ka dhuan bahut hai, band karna sahi hai."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "yes",
+   "reason": "School ke bachchon ke liye saaf hawa chahiye, EV sahi hai."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "unsure",
+   "reason": "Delivery ke liye bike chahiye, EV sasti aur charging mile toh theek."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "yes",
+   "reason": "Bachchon ki sehat ke liye pollution kam hona chahiye."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "yes",
+   "reason": "Hawa kharab hai, petrol scooter band hon toh achha hai."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "unsure",
+   "reason": "Student hoon, petrol bike sasti padti hai, EV ka kharcha zyada."
+  },
+  "s138": {
+   "id": "s138",
+   "answer": "yes",
+   "reason": "Pollution se hum driver sabse zyada jhelte hain, theek hai."
+  },
+  "s140": {
+   "id": "s140",
+   "answer": "yes",
+   "reason": "Main khud e-cart chalati hoon, EV hi sahi hai."
+  },
+  "s142": {
+   "id": "s142",
+   "answer": "no",
+   "reason": "Delivery rider hoon, petrol bike sasti hai, EV lena mushkil hai."
+  },
+  "s153": {
+   "id": "s153",
+   "answer": "no",
+   "reason": "Courier ke liye petrol bike chahiye, EV ka paisa nahi hai."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "yes",
+   "reason": "Delhi's pollution is bad; I drive an EV, so phasing out petrol scooters seems fair."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "Air quality is terrible, 2028 gives enough time. Fair, as RWA we support it."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "unsure",
+   "reason": "Main scooter nahi chalata, but poor families ko EV mehengi padegi, pata nahi."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "unsure",
+   "reason": "Pollution kam hona chahiye, but student ke liye EV scooter abhi mehenga hai."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Petrol bike band hone se gareeb riders ko dikkat hogi, EV mehngi hai."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek hai, par meri petrol scooter ka kya hoga, pata nahi."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "yes",
+   "reason": "Main already EV chalata hoon, pollution kam hona chahiye, theek hai."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Delhi ki hawa bahut kharab hai, bachchon ke liye yeh sahi hai."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "unsure",
+   "reason": "Hawa saaf ho achha hai, par students ke liye EV bike mehngi padegi."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek, par charging aur daam ki chinta hai."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "yes",
+   "reason": "Dhuan kam hoga, saans ki bimari wale logon ko rahat milegi."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "unsure",
+   "reason": "Hum jaise gareeb logon ko EV khareedna mushkil, par pollution toh hai."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "unsure",
+   "reason": "Pollution kam ho achha, par middle class ke liye EV ka kharcha zyada."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Rider ke liye petrol bike sasti hai, EV lena mushkil hoga."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "unsure",
+   "reason": "Mera kaam auto ka hai, bike pe sochna padega, mixed feeling hai."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Air quality ke liye zaroori hai, EV options ab kaafi achhe hain."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "yes",
+   "reason": "Pollution rokna zaroori hai, 2028 tak tayyari ka time hai."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Meri tankhwah kam hai, EV scooter lena mere bas ka nahi."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Gareeb ko sasti petrol bike chahiye, EV ke paise kahan se laayein."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek, par mere jaise log ko EV mehngi lagti hai."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "yes",
+   "reason": "EV already use karta hoon, petrol band karna sahi direction hai."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "unsure",
+   "reason": "Bike mera kaam nahi, par gareeb ke liye mehnga na ho bas."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "yes",
+   "reason": "Delhi ka pollution dekho, naye petrol scooter band hone chahiye."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "yes",
+   "reason": "Paise ki dikkat nahi, pollution ke liye theek hai, EV adopt karna chahiye."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "unsure",
+   "reason": "Hawa ke liye achha, par salary mein EV bike kharidna bhaari padega."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "unsure",
+   "reason": "Idea theek hai, par charging ki suvidha aur daam dekhne honge."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "yes",
+   "reason": "School ke bachchon ki sehat ke liye saaf hawa zaroori hai."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "yes",
+   "reason": "Delhi ko saaf hawa chahiye, EV ab practical hain."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "unsure",
+   "reason": "Pollution toh hai, par dukaan ke kaam mein sabko EV afford nahi."
+  },
+  "s143": {
+   "id": "s143",
+   "answer": "yes",
+   "reason": "Dhuan kam ho, buzurgon ko saans mein aaram mile, theek hai."
+  },
+  "s149": {
+   "id": "s149",
+   "answer": "unsure",
+   "reason": "Ghar ke bachche scooter lenge, EV ka daam dekhna padega."
+  },
+  "s151": {
+   "id": "s151",
+   "answer": "unsure",
+   "reason": "Mera kaam alag vehicle ka hai, scooter par zyada nahi soch paya."
+  },
+  "s157": {
+   "id": "s157",
+   "answer": "yes",
+   "reason": "Pollution ghatana zaroori hai, saalon ka time mil raha hai."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "unsure",
+   "reason": "Pollution kam hona chahiye, par petrol scooter wale middle class ke liye mushkil hoga."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "yes",
+   "reason": "Delhi ki hawa kharab hai, EV zaroori hai. Mujhe farak nahi padta."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Meri delivery fleet petrol bikes pe chalti hai, ban se kharcha aur dikkat badhegi."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "unsure",
+   "reason": "Mere paas gaadi nahi, par EV mehngi hui to garib ko dikkat hogi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "yes",
+   "reason": "Two-wheeler ban theek hai, pollution kam ho. Meri car pe asar nahi."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "Main already electric chalati hoon, baaki log bhi badlein to theek hai."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek, par chhote dukandaar ke staff ko scooter mehngi padegi."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Petrol bike sasti aur chalu hai, EV mehngi aur charging ka jhanjhat."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "Garib ke liye petrol scooter hi sasta hai, EV kahan se layenge."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "unsure",
+   "reason": "Hawa saaf ho to achha, par ghar ka budget dekhna padta hai."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "yes",
+   "reason": "Pollution se saans ki dikkat hoti hai, 2028 tak time kaafi hai."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Main EV chalati hoon, pollution kam karne ko ban sahi hai."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "Fleet ke liye ICE rok doge to lagat badhegi, charging bhi kam hai."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek, par EV scooter ki keemat aur charging dekhni hogi."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "unsure",
+   "reason": "Hawa ke liye achha hai, par sabko EV afford karna aasan nahi."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "yes",
+   "reason": "Main EV le chuki hoon, baaki ko bhi badalna chahiye."
+  },
+  "s147": {
+   "id": "s147",
+   "answer": "no",
+   "reason": "Meri tankhwah kam hai, EV scooter lena mushkil, petrol hi sasta padta hai."
+  },
+  "s148": {
+   "id": "s148",
+   "answer": "yes",
+   "reason": "Main khud electric auto chalata hoon, two-wheeler bhi electric ho to theek."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Petrol bike hi sasti padti hai, hum garib log kahan se EV layenge."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "unsure",
+   "reason": "Pollution ke liye theek hai, par EV mehngi aur charging ka kya hoga."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "unsure",
+   "reason": "Delivery bikes ka kharcha badhega, par pollution kam hona chahiye, mixed feeling hai."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "yes",
+   "reason": "E-vehicle se meri roji chalti hai, pollution kam ho to achha hai."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "yes",
+   "reason": "Hawa bahut kharab hai, bachchon ke liye petrol bike band hon to theek."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "yes",
+   "reason": "Delhi ka pollution dekho, 2028 tak EV options bhi aa jayenge."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "unsure",
+   "reason": "Goods gaadi meri hai, bike ka seedha asar nahi, par dam badhenge."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "Main khud EV chalata hoon, pollution ke liye ye sahi kadam hai."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "yes",
+   "reason": "Air quality ke liye zaruri hai, EV two-wheelers ab achhe mil rahe hain."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "yes",
+   "reason": "EV bike practical hain, ghar par charger bhi hai, phase-out theek hai."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "unsure",
+   "reason": "Pollution ka masla sach hai, par EV bike mehngi aur range ka darr."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Main e-rickshaw chalata hoon, EV hi bhavishya hai, pollution kam hoga."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "no",
+   "reason": "Student hoon, petrol bike sasti hai, EV mere budget se bahar."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "unsure",
+   "reason": "Pollution ke liye achha, par middle class ko EV mehngi padegi."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "EV bikes ab achhi hain, saaf hawa ke liye ye sahi hai."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Kam tankhwah mein EV bike kahan se lungi, petrol hi sasta hai."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "yes",
+   "reason": "Main electric bike chalata hoon, petrol band karna theek hai."
+  },
+  "s152": {
+   "id": "s152",
+   "answer": "yes",
+   "reason": "Hum young log saaf hawa chahte hain, EV ka daur aa gaya."
+  },
+  "s154": {
+   "id": "s154",
+   "answer": "yes",
+   "reason": "Bachchon ki sehat ke liye pollution kam karna zaruri hai."
+  },
+  "s155": {
+   "id": "s155",
+   "answer": "unsure",
+   "reason": "Pollution to bura hai, par gareeb ghar ke liye EV mehngi hogi."
+  },
+  "s158": {
+   "id": "s158",
+   "answer": "yes",
+   "reason": "Meri apni electric scooter hai, achhi chal rahi hai, band karna theek."
+  },
+  "s159": {
+   "id": "s159",
+   "answer": "yes",
+   "reason": "School ke bachchon ki hawa saaf honi chahiye, EV ki taraf jana theek."
+  },
+  "s160": {
+   "id": "s160",
+   "answer": "yes",
+   "reason": "Pollution se bujurgon ko dikkat hoti hai, EV transition zaruri hai."
+  },
+  "s161": {
+   "id": "s161",
+   "answer": "no",
+   "reason": "Mere fleet ko petrol bikes chahiye, ye rule mera kharcha badhayega."
+  },
+  "s162": {
+   "id": "s162",
+   "answer": "unsure",
+   "reason": "Mera kaam goods EV se chalta hai, par bike par seedha asar nahi."
+  },
+  "s163": {
+   "id": "s163",
+   "answer": "unsure",
+   "reason": "Dukaan chhoti hai, EV bike mehngi lagti hai, par pollution bhi bura."
+  },
+  "s164": {
+   "id": "s164",
+   "answer": "yes",
+   "reason": "Main e-rickshaw chalata hoon, EV ko badhava milna chahiye."
+  },
+  "s165": {
+   "id": "s165",
+   "answer": "yes",
+   "reason": "Main EV truck chalata hoon, pollution kam karna sabki zimmedari hai."
+  },
+  "s166": {
+   "id": "s166",
+   "answer": "unsure",
+   "reason": "Pollution kam ho achha hai, par kaam ke liye sasti bike chahiye."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 26996
+}

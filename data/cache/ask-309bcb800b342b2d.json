@@ -1,0 +1,9 @@
+{
+ "answer": "Mere liye toh naya rule theek hi hai, beta. Meri zameen mere pitaji ke guzar jaane ke baad, 2021 mein, succession se aayi, aur purane rule mein cut-off 2019 ke baad naam chadhne se mujhe kuch nahi milta tha, jabki ab saal ke Rs.6000 milenge. Main 81 saal ka hoon, mahine ki income sirf Rs.5500 hai, toh ye teen kisht Rs.2000 wali dawai aur ghar ke kharche mein seedha kaam aati hai.\n\nFair tab lagega jab zameen virasat mein aane wale aise bujurgon ko cut-off ki wajah se rok na diya jaye, aur paisa time par seedha bank mein aaye bina kisi chakkar ke. Bas ye bhi chahiye ki papers aur Aadhaar ke naam par koi chhoti galti ho toh gaon ya office ke chakkar na lagwaye jayein, kyunki is umar mein bar-bar daudna mushkil hai.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-a6feb45ccc28",
+ "ctxKey": "default",
+ "personaId": "s25",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:34:26.084Z"
+}

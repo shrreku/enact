@@ -1,0 +1,9 @@
+{
+ "answer": "Mere liye toh ye naya rule achha hai, ₹1,00,000 ka incentive mil raha hai jabki purane mein queue 20515 pe hone ki wajah se kuch nahi milta tha, aur meri e-carrier ka loan chal raha hai toh ye kaafi raahat hai. Fair tab lagega jab ye 30 din wali application ki shart thodi narm ho, kyunki hum packers ka kaam shaadi-season mein din-raat chalta hai aur kaagaz jama karna 9-10 din mein hi nikal jaata hai, kisi ka thoda late ho gaya toh paisa gaya. Aur teen saal tak out-of-state NoC na milna thoda khatakta hai, kyunki hamare kaam mein kabhi Noida-Gurgaon se aage shift hone ka mauka aa sakta hai, toh kam se kam commercial gaadi wale ke liye koi chhoot ya process ho toh theek rahega.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-7f3718fd51af",
+ "ctxKey": "default",
+ "personaId": "s79",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:10:07.487Z"
+}

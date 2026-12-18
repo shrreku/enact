@@ -3,6 +3,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 
+// One object for every read and write: bundlers may replace each `process.env` in a browser build with its own {}.
+const env: Record<string, string | undefined> = process.env;
+
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 // Load .env from project root without overwriting already-exported env vars.
@@ -16,25 +19,45 @@ try {
       if (eq <= 0) continue;
       const k = line.slice(0, eq).trim();
       const v = line.slice(eq + 1).trim().replace(/^(['"])(.*)\1$/, '$2');
-      if (!(k in process.env)) process.env[k] = v;
+      if (!(k in env)) env[k] = v;
     }
   }
 } catch { /* optional .env */ }
 
-// Credentials resolve from the environment or the `ant auth login` profile.
-export const client = new Anthropic();
+// Credentials resolve from the environment or the `ant auth login` profile. In the static site the visitor's own key is
+// set with configureLive(), and calls go straight from their browser to the provider.
+const IN_BROWSER = typeof window !== 'undefined';
+let anthropic: Anthropic | null = null;
+const client = () => (anthropic ??= IN_BROWSER ? new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, dangerouslyAllowBrowser: true }) : new Anthropic());
 
 const FABLE = 'claude-fable-5-2';
-export const LEAD = process.env.LEAD_MODEL ?? 'claude-opus-5-5';
-export const WORKER = process.env.WORKER_MODEL ?? 'claude-sonnet-5-5';
+export const LEAD = env.LEAD_MODEL ?? 'claude-opus-5-5';
+export const WORKER = env.WORKER_MODEL ?? 'claude-sonnet-5-5';
 /** Models the scoreboard compares the lead against, on the same prompt and documents. */
 export const BASELINES = [FABLE, 'claude-sonnet-4-6', 'claude-haiku-4-5'].filter((m) => m !== LEAD);
 
 /** OpenAI model used for live website calls when OPENAI_API_KEY is configured (saved Claude runs still replay from cache). */
-export const OPENAI_MODEL = process.env.OPENAI_LIVE_MODEL ?? 'gpt-6.2-sol';
-export const OPENAI_EFFORT = (process.env.OPENAI_EFFORT as 'low' | 'medium' | 'high' | undefined) ?? 'low';
-export const USE_OPENAI_LIVE = Boolean(process.env.OPENAI_API_KEY) && process.env.LIVE_PROVIDER !== 'anthropic';
-export const LIVE_MODEL = USE_OPENAI_LIVE ? OPENAI_MODEL : LEAD;
+export const OPENAI_MODEL = env.OPENAI_LIVE_MODEL ?? 'gpt-6.2-sol';
+export const OPENAI_EFFORT = (env.OPENAI_EFFORT as 'low' | 'medium' | 'high' | undefined) ?? 'low';
+const openaiLive = () => Boolean(env.OPENAI_API_KEY) && env.LIVE_PROVIDER !== 'anthropic';
+// Live bindings: configureLive() updates them for every module that imports them.
+export let USE_OPENAI_LIVE = openaiLive();
+export let LIVE_MODEL = USE_OPENAI_LIVE ? OPENAI_MODEL : LEAD;
+
+/** True when this host must not call a model: NO_LIVE on a server, or a static page with no visitor key. */
+export const liveDisabled = () => Boolean(env.NO_LIVE) || (IN_BROWSER && !env.ANTHROPIC_API_KEY && !env.OPENAI_API_KEY);
+
+/** Static site only: use the visitor's own key (sk-ant-… for Anthropic, anything else for OpenAI), or none. */
+export function configureLive(key: string | null): void {
+  delete env.ANTHROPIC_API_KEY; delete env.OPENAI_API_KEY; delete env.LIVE_PROVIDER;
+  if (key) {
+    if (key.startsWith('sk-ant-')) { env.ANTHROPIC_API_KEY = key; env.LIVE_PROVIDER = 'anthropic'; }
+    else env.OPENAI_API_KEY = key;
+  }
+  anthropic = null;
+  USE_OPENAI_LIVE = openaiLive();
+  LIVE_MODEL = USE_OPENAI_LIVE ? OPENAI_MODEL : LEAD;
+}
 
 // Every live call is appended here, so spend can be read off after a session.
 const USAGE = path.join(ROOT, 'data', 'usage.jsonl');
@@ -75,7 +98,7 @@ function normalizeOpenAISchema(node: unknown): unknown {
 }
 
 async function callOpenAI(c: TextCall, model: string): Promise<{ text: string; inputTokens: number; outputTokens: number; model: string }> {
-  const apiKey = process.env.OPENAI_API_KEY;
+  const apiKey = env.OPENAI_API_KEY;
   if (!apiKey) throw new Error('OPENAI_API_KEY is not set');
 
   const body: Record<string, unknown> = {
@@ -184,8 +207,16 @@ async function callOpenAI(c: TextCall, model: string): Promise<{ text: string; i
 
 export async function callText(c: TextCall): Promise<{ text: string; inputTokens: number; outputTokens: number; model: string }> {
   // Development servers run with NO_LIVE=1: saved runs replay, and anything that would spend API credit fails loudly.
-  if (process.env.NO_LIVE) throw new Error(`live model calls are disabled on this server (NO_LIVE=1); ${c.model} was not called`);
+  if (env.NO_LIVE) throw new Error(`live model calls are disabled on this server (NO_LIVE=1); ${c.model} was not called`);
+  if (liveDisabled()) throw new Error(`NEEDS_KEY: this answer is not saved yet, and running it live needs your own API key; ${c.model} was not called`);
 
+  if (env.LIVE_PROVIDER === 'claude-cli' && !IN_BROWSER) {
+    const { callClaudeCli } = await import(/* @vite-ignore */ `./claude-cli${'.ts'}`) as typeof import('./claude-cli');
+    const r = await callClaudeCli({ model: c.model, system: c.system, user: c.user, effort: c.effort, format: c.format });
+    c.onDelta?.(r.text);
+    try { fs.appendFileSync(USAGE, JSON.stringify({ at: new Date().toISOString(), model: r.model, in: r.inputTokens, out: r.outputTokens, via: 'claude-cli' }) + '\n'); } catch { /* best-effort */ }
+    return r;
+  }
   if (isOpenAIModel(c.model)) {
     return callOpenAI(c, c.model);
   }
@@ -212,10 +243,10 @@ export async function callText(c: TextCall): Promise<{ text: string; inputTokens
   if (c.model === FABLE || c.model === 'claude-opus-5-5') {
     params.betas = ['server-side-fallback-2026-07-01'];
     params.fallbacks = 'default';
-    if ((c.fast || process.env.FAST_MODE) && !process.env.NO_FAST) params.speed = 'fast';
-    stream = client.beta.messages.stream(params);
+    if ((c.fast || env.FAST_MODE) && !env.NO_FAST) params.speed = 'fast';
+    stream = client().beta.messages.stream(params);
   } else {
-    stream = client.messages.stream(params);
+    stream = client().messages.stream(params);
   }
   if (c.onDelta) stream.on('text', (d: string) => c.onDelta!(d));
   const msg = await stream.finalMessage();

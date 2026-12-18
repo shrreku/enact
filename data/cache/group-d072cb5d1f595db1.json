@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s0",
+   "text": "Mere liye toh kuch nahi badla, bhai. Meri bike 2010 ki hai par abhi pump pe fuel nahi maang raha tha, toh old aur new rules mein mujhe koi farak nahi dikha."
+  },
+  {
+   "id": "s55",
+   "text": "Same here, Naveen bol raha hoon, Dwarka se. Mujhe bhi kuch farak nahi, main bas road pe chalta hoon aur fuel ka issue mere case mein nahi tha."
+  },
+  {
+   "id": "s57",
+   "text": "Main Vasant Kunj mein fuel lene jaata hoon aur pump pe ANPR hai. Rules ke hisaab se station ki technology deadline aa chuki hai, par mere liye result dono rules mein same hai, unaffected."
+  },
+  {
+   "id": "s38",
+   "text": "Mera bhi Rakesh bhai jaisa hi hai, Ghazipur side pe ANPR wala pump. Technology due dikhta hai, par old aur new mein mere liye koi change nahi."
+  },
+  {
+   "id": "s71",
+   "text": "Mera case alag hai yaar. Main Sonipat mein fuel maangta hoon aur pump ANPR se pakad leta hai, toh fuel mana hoga aur legal action bhi hoga. Ye dono versions mein same hai."
+  },
+  {
+   "id": "s0",
+   "text": "Faizan, tera sunke tension hui. Delhi ki date 1 Nov ho gayi, par tere liye Sonipat ka rule pehle jaisa hi laga."
+  },
+  {
+   "id": "s27",
+   "text": "Main Ghaziabad mein chalta hoon, fuel nahi maang raha tha. Mujhe bhi koi farak nahi, but pump wale ANPR lagayenge toh dhyan rakhna padega."
+  },
+  {
+   "id": "s71",
+   "text": "Haan Bunty, tum log ko aasaan hai kyunki tum fuel nahi maang rahe the. Mujhe toh pump pe hi rok diya jaata hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-24b4c8131ef4",
+ "ctxKey": "default",
+ "sector": "DeliveryRider",
+ "personaIds": [
+  "s0",
+  "s27",
+  "s38",
+  "s55",
+  "s57",
+  "s71"
+ ],
+ "question": "How does this change things for people like you?",
+ "at": "2026-12-18T06:44:06.461Z"
+}

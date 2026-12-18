@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s12",
+   "text": "Haan, kaafi cheezein sasti hui hain mere liye: paratha aur dairy NIL, personal care 18 se 5%, health premium bhi NIL. Par lodge pe ab 5% bina ITC ke charge karna padega, toh woh side thodi tight hai."
+  },
+  {
+   "id": "s22",
+   "text": "Meri grocery aur personal care sasti hui, life insurance premium bhi NIL ho gaya, that's real relief. But cigarette 28 se 40% ho gayi, aur parlour pe bhi 5% without ITC lag gaya."
+  },
+  {
+   "id": "s24",
+   "text": "Lakshmi ji, mera bhi parlour ab 5% bina ITC ke hai, par beauty service 18 se 5% hui toh customers ke liye rate neeche aaya. Shopping mein paratha, dairy, packaged food sab sasta laga."
+  },
+  {
+   "id": "s39",
+   "text": "Mere ghar ka kharcha toh kam hua, dairy, personal care, insurance sab sasta. Lekin 2,500 se upar ke apparel pe 12 se 18% ho gaya aur betting pe 40%, so not everything is cheaper."
+  },
+  {
+   "id": "s74",
+   "text": "Rohan, same yaar, mera 2,550 wala apparel ab 18% pe gaya. Pan masala bhi 28 se 40% ho gaya, aur transport agency 12 se 18% with ITC ho gayi."
+  },
+  {
+   "id": "s69",
+   "text": "Mera toys, stationery aur packaged food sab sasta hua, health premium NIL. Par soft drinks aur gaming pe 40% laga, aur job work 12 se 18% ho gaya, though ITC milta hai."
+  },
+  {
+   "id": "s12",
+   "text": "Suresh, tumhe at least ITC toh mil raha hai! Humein hotel pe 5% ka option hi fix hai, ITC nahi, that's the tough part."
+  },
+  {
+   "id": "s39",
+   "text": "Sahi hai, ghar ka bill kam hua par business side pe sabka apna jhamela hai. Mere liye goods vehicle aur cement bhi 28 se 18% hua, woh bada fayda hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-87c4f9b8e21d",
+ "ctxKey": "default",
+ "sector": "Other",
+ "personaIds": [
+  "s12",
+  "s22",
+  "s24",
+  "s39",
+  "s69",
+  "s74"
+ ],
+ "question": "Are prices really lower where you shop?",
+ "at": "2026-12-18T05:54:10.307Z"
+}

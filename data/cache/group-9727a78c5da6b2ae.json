@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "id": "s4",
+   "text": "Mere liye toh kuch nahi badla yaar. Main Faridabad mein fuel dhoondh raha tha, wahan ka rule same hai, aur mera status unaffected hi hai."
+  },
+  {
+   "id": "s23",
+   "text": "Same here, Delhi ka 1 July se 1 November wala shift mere liye matter nahi karta. Mera assessment 29 June ka hai aur mujhe koi effect nahi hai, old aur new dono mein."
+  },
+  {
+   "id": "s39",
+   "text": "Main toh Faridabad se Badarpur border pe fuel le raha hu, outside NCR. Mujhe bhi koi farak nahi pada, unaffected hu."
+  },
+  {
+   "id": "s48",
+   "text": "Mera bhi unaffected hai, Narela mein. Bas itna hai ki station technology ka deadline aa chuka hai, toh ab wahan identification system lagna chahiye."
+  },
+  {
+   "id": "s62",
+   "text": "Mera case almost same hai, Rohini mein. Mere paas pumpANPR wala station hai aur technology due flag hai, par mujhe fuel denial nahi hai, status unaffected hai."
+  },
+  {
+   "id": "s124",
+   "text": "Mere liye alag hai yaar. Main Sonipat mein fuel maang raha tha, wahan pumpANPR hai, toh station ko fuel refuse karna padega aur legal action bhi required hai, old aur new dono rules mein same."
+  },
+  {
+   "id": "s4",
+   "text": "Naveen, ye toh tough hai. Tumhare liye rule change se kuch nahi badla, wahi restriction rehta hai."
+  },
+  {
+   "id": "s48",
+   "text": "Sahi hai, Delhi walon ke liye date shift se humein kuch nahi mila. Naveen ka case Delhi ke bahar ka hai, isliye wahan koi relief nahi."
+  },
+  {
+   "id": "s124",
+   "text": "Haan, mujhe toh koi relief nahi mila. Aap logon ka unaffected rehna better hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-24b4c8131ef4",
+ "ctxKey": "default",
+ "sector": "ItWorker",
+ "personaIds": [
+  "s4",
+  "s23",
+  "s39",
+  "s48",
+  "s62",
+  "s124"
+ ],
+ "question": "How does this change things for people like you?",
+ "at": "2026-12-18T06:43:54.576Z"
+}

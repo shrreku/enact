@@ -1,0 +1,9 @@
+{
+ "answer": "Bhai, raat ko sabzi aur doodh mandi nahi pahunchega toh Delhi khayegi kya? Meri gaadi UP ki BS4 diesel hai, sirf 6 saal purani, toh essential saaman wali chhoot wapas do, ya kam se kam pollution check pass gaadi ko raat ke fixed time mein entry do. Nayi gaadi ya CNG chahiye toh sarkar sasta loan aur ek-do saal ka time de, kyunki 29 hazaar kamane wala achanak gaadi nahi badal sakta. Abhi toh upar se parking bhi mehengi aur gaadi band, lagbhag 1,100 rupaye ka nuksaan aur dihaadi ka darr alag.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "personaId": "p035",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-17T17:39:08.271Z"
+}

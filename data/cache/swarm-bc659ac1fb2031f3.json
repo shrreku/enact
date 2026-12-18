@@ -1,0 +1,1355 @@
+{
+ "key": "bc659ac1fb2031f3",
+ "reactions": {
+  "s12": {
+   "id": "s12",
+   "bubble": "Not my scheme, no change",
+   "stance": "mixed",
+   "quote": "I'm a government clerk in Delhi and I'm not looking for unskilled manual work, so this Act doesn't touch me. Nothing changes in my life.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "Finally allowance mile, rate toh batao",
+   "stance": "support",
+   "quote": "Humein 26 din wait karna pada, ab State ko allowance dena padega, ye sahi hai. Par rate abhi fixed nahi hai, toh dekhna padega kitna milta hai; 125 din ki guarantee bhi achhi hai.",
+   "willComply": true,
+   "workaround": "Apply again in writing, keep the receipt, and ask the block office what allowance rate has been notified.",
+   "workaroundType": "compliance"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "125 din ka kaam, thoda sahara",
+   "stance": "support",
+   "quote": "100 se 125 din ho gaye, toh ghar ka kharcha thoda aur nikal jayega. Bas kaam time pe mile aur paisa fortnight mein aa jaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "134 din kaam kiya, ab bhi guarantee",
+   "stance": "support",
+   "quote": "Pehle 100 din the, ab 125 ka guarantee hai, ye achha hai. Par mera ghar pehle hi 134 din kaam kar chuka hai, toh bas dekhna hai aage kaam kaise milta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Not my world, no impact",
+   "stance": "mixed",
+   "quote": "I'm in IT in Bengaluru and don't do manual work, so this scheme doesn't touch me. Good for rural households, I guess.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "25 more days, helps a little",
+   "stance": "support",
+   "quote": "Pehle 100 din pe ruk jaate the, ab 125 din milenge, ye theek hai. Par paisa abhi bhi 8 din late aaya, uska kuch nahi bola.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "More days, no allowance block",
+   "stance": "support",
+   "quote": "125 din ho gaye toh ghar ka kharcha thoda aur nikal jayega. Pehle allowance ruk gaya tha, ab woh rok nahi dikh rahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s19": {
+   "id": "s19",
+   "bubble": "Farming first, scheme not mine",
+   "stance": "mixed",
+   "quote": "Hum apni zameen pe kaam karte hain, job card nahi hai aur manual kaam ke liye nahi jaate. Mujhe isse kuch farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Not for us, carry on",
+   "stance": "mixed",
+   "quote": "I have my own farm and no job card, so this doesn't change anything for me. I'll just carry on.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Delivery chalta rahega, mera nahi",
+   "stance": "mixed",
+   "quote": "Main delivery karta hoon, ye gaon ki scheme mujhe lagti nahi. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Allowance kitna? Kuch pata nahi",
+   "stance": "mixed",
+   "quote": "125 din accha hai, par 74 din kaam ke liye ruka tha. Allowance ab kitna milega ye toh abhi tay hi nahi hai, rules ka wait karna padega.",
+   "willComply": true,
+   "workaround": "Ask the gram panchayat office in writing what the allowance rate will be, and keep a copy of my application.",
+   "workaroundType": "compliance"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Ab 125 din, application theek",
+   "stance": "support",
+   "quote": "Pehle meri application 14 din se kam ki thi toh dikkat thi, ab woh issue nahi dikha. 125 din ka guarantee achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "Chai ki dukaan, yeh mere liye nahi",
+   "stance": "mixed",
+   "quote": "I run a tea stall in Kolkata and don't do manual work for the scheme, so this doesn't change anything for me. Good if villagers get more days, but my daily routine stays same.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "Buddhi hoon, kaam mere liye nahi",
+   "stance": "mixed",
+   "quote": "Main 83 saal ki hoon, ab khet ya mazdoori nahi kar sakti, toh mujhpe iska koi asar nahi. Parivar ke jawan logon ko kaam mile, bas yahi chahti hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "125 din mile, par registration ka darr",
+   "stance": "mixed",
+   "quote": "125 din ka guarantee sunke accha laga, aur ab mera household covered hai. Par pehle jo galat jaankari wali baat thi, uska darr abhi bhi hai, job card ko lekar dhyan se rehna padega.",
+   "willComply": true,
+   "workaround": "Go to the panchayat office, get the registration details corrected, and keep the job card papers ready.",
+   "workaroundType": "compliance"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "Main bacha hoon, school jaata hoon",
+   "stance": "mixed",
+   "quote": "Main toh 13 saal ka hoon, padhai karta hoon. Yeh sab bade logon ka kaam hai, mujhe kuch nahi karna.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "125 din theek, par pause mein kaam band",
+   "stance": "mixed",
+   "quote": "125 din ka guarantee accha hai, par jis time kaam maanga woh pause season mein aata hai, toh kaam nahi milega. Us time ghar chalana mushkil hoga, toh dusre khet mein dihadi dhoondhni padegi.",
+   "willComply": true,
+   "workaround": "Ask for scheme work outside the notified pause period, and look for casual farm wage work in the pause weeks.",
+   "workaroundType": "substitution"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Clerk hoon, meri koi zimmedari nahi",
+   "stance": "support",
+   "quote": "I'm a panchayat clerk, so I'm not a scheme worker and nothing changes for me personally. More days for job card holders in the village is fine by me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Ghar sambhalti hoon, asar nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon aur yeh kaam nahi karti, toh mujhpe seedha asar nahi hai. Padosi ko zyada din mile toh accha hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "Apni zameen hai, scheme nahi",
+   "stance": "mixed",
+   "quote": "Mera apna chhota khet hai aur main yeh scheme wala kaam nahi karta, toh mujhe koi farak nahi padta. Job card walon ko 125 din mile toh theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s24": {
+   "id": "s24",
+   "bubble": "125 din, thoda sukoon mila",
+   "stance": "support",
+   "quote": "Ab household ko 125 din ka kaam guaranteed hai, ye accha hai. Allowance ka restriction ab nahi hai, par kaam milna asli baat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "Mere liye kuch change nahi hota",
+   "stance": "mixed",
+   "quote": "I'm a nurse in Chennai, this scheme doesn't touch my life either way. Good if rural families get more days, that's all I can say.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Ab 125 din tak kaam milega",
+   "stance": "support",
+   "quote": "Pehle 100 din pe hamara kaam band ho jata tha, ab 125 din ka guarantee hai. Hamare ghar mein 124 din ho chuke hain, toh ab bhi kaam mil sakta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "Shehar mein hoon, mujhe kuch nahi",
+   "stance": "mixed",
+   "quote": "Main Chennai mein thela lagata hoon, hamare paas job card nahi hai. Ye scheme gaon walon ke liye hai, mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "25 din extra, achha hai",
+   "stance": "support",
+   "quote": "125 din ka kaam ho gaya, ghar ke liye helpful hai. Worksite door hai aur bachche saath le jaane padte hain, par kaam chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Allowance ka amount toh batao",
+   "stance": "mixed",
+   "quote": "125 din aur allowance ka haq mila, ye achha hai, par rate abhi fix nahi hai toh pata nahi kitna milega. Late payment ka compensation bhi claim karunga.",
+   "willComply": true,
+   "workaround": "Will file a claim for compensation for the delayed wages with the gram panchayat and follow up on the allowance once the rules fix the rate.",
+   "workaroundType": "compliance"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Job card ke bina kuch nahi",
+   "stance": "mixed",
+   "quote": "125 din ki guarantee sunne mein achhi hai, par mere ghar ka job card hi nahi bana hai. Pehle card banwana padega.",
+   "willComply": true,
+   "workaround": "Will go to the panchayat office and apply for a job card for the household.",
+   "workaroundType": "compliance"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Chalo, 25 din aur mile",
+   "stance": "support",
+   "quote": "Ab 125 din ka kaam guaranteed hai, kheti ke saath ye sahara rahega. Mazdoori time pe mil jaye bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Not my scheme, no impact",
+   "stance": "mixed",
+   "quote": "I'm in IT in Mumbai, this NREGA thing doesn't touch me or my household. Good if rural folks get more days, but nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s1": {
+   "id": "s1",
+   "bubble": "Not for us, carry on",
+   "stance": "mixed",
+   "quote": "I work as a bank mitra and we don't do manual work under this scheme, so it doesn't change anything for me. Gaon mein logon ko 125 din mile toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "Carpentry kaam chalta hai, no change",
+   "stance": "mixed",
+   "quote": "Main carpenter hoon aur humare paas job card nahi hai, toh mere liye kuch nahi badla. Apna kaam hi chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Ab 125 din, thoda aaram",
+   "stance": "support",
+   "quote": "Pehle 100 din pe ruk jaata tha, ab 125 din ka guarantee mil gaya, yeh theek hai. Paisa time pe aur poora milna chahiye, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "25 din extra, bahut kaam aayega",
+   "stance": "support",
+   "quote": "125 din ka kaam matlab ghar ko zyada sahara, mujhe achha laga. Bas mazdoori hafte-do hafte mein mil jaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Zyada din, kaam milna chahiye",
+   "stance": "support",
+   "quote": "Carpentry ka kaam kam hota hai, toh 125 din ka guarantee kaam aayega. Job card purana hai, dekhna padega chalta hai ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Mere liye koi farak nahi",
+   "stance": "mixed",
+   "quote": "I'm a government clerk in Pune, so this doesn't apply to me. Fine by me if the guarantee goes up to 125 days.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Mujhe toh khet se fursat nahi",
+   "stance": "mixed",
+   "quote": "Main batai pe khet karta hoon, manual kaam ke liye job card nahi banaya. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Achha hai, 125 din milenge",
+   "stance": "support",
+   "quote": "Mere paas job card hai aur ab 125 din ka guarantee hai, khet ke saath achha sahara hai. Bas ab kaam maangna padega likhke.",
+   "willComply": true,
+   "workaround": "Submit a written application for work at the gram panchayat office and keep the receipt.",
+   "workaroundType": "compliance"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Job card banwana padega ab",
+   "stance": "support",
+   "quote": "125 din ka kaam achha hai, par mere paas abhi job card nahi hai. Panchayat jaake banwaunga.",
+   "willComply": true,
+   "workaround": "Go to the gram panchayat and apply for a job card for the household.",
+   "workaroundType": "compliance"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "Shehri hoon, mere liye nahi",
+   "stance": "mixed",
+   "quote": "Main sheher mein thela lagati hoon, yeh gaon ki scheme hai. Mujhe koi fark nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Mujhe manual kaam nahi karna",
+   "stance": "mixed",
+   "quote": "Mujhe manual kaam nahi chahiye, toh yeh mere liye nahi hai. Main kuch aur dhoondh raha hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Not my scheme, carry on",
+   "stance": "mixed",
+   "quote": "This is a rural job scheme, and it doesn't touch my life in Lucknow. I'm not a job card household, so nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Doesn't affect me, duty continues",
+   "stance": "mixed",
+   "quote": "I work as a nurse here in Lucknow and have no job card, so this rule change doesn't apply to me. I'll just carry on with my shifts.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Ghar sambhalna hai, mujhse matlab nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, hamare yahan job card nahi hai aur kaam ke liye apply bhi nahi kiya. Toh mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Apni kheti hi dekhni hai",
+   "stance": "mixed",
+   "quote": "Humare paas job card nahi hai, aur is umar mein main mazdoori wala kaam nahi karunga. Apni kheti dekhta rahunga, is kanoon se mujhe farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "125 din ka kaam, chalo achha",
+   "stance": "support",
+   "quote": "Pehle mera naam kat raha tha, ab likha hai ki ghar ko 125 din ka kaam guaranteed hai. Ye mere liye badi rahat hai, bas kaam time pe milna chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "125 din hai, par season mein kaam band",
+   "stance": "mixed",
+   "quote": "125 din ka guarantee badhiya hai, aur der se mili mazdoori ka muavza bhi banta hai. Par jis time maine kaam maanga wo pause mein aa gaya, toh us time kaam nahi milega.",
+   "willComply": true,
+   "workaround": "Claim the compensation for the late wages at the gram panchayat or block office, and look for other farm work during the pause period.",
+   "workaroundType": "compliance"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Mera is se koi lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Hamara job card nahi bana hai, toh is naye kanoon se mujhe kuch nahi milta ya katta. Main apni zameen ka kaam dekhta rahunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Bhatta milega, par kitna? Pata nahi",
+   "stance": "mixed",
+   "quote": "17 din ho gaye kaam nahi mila, toh State ko bhatta dena padega, ye sahi hai. Par kitna milega ye abhi likha hi nahi, pehle ₹126 roz bata rahe the.",
+   "willComply": true,
+   "workaround": "Go to the gram panchayat/block office to ask what allowance rate applies and file the allowance claim in writing.",
+   "workaroundType": "compliance"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "Meri pension se kaam chalta hai",
+   "stance": "mixed",
+   "quote": "Meri umar mein mazdoori nahi hoti, bas pension milti hai. Is kanoon se mujhe kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "Ab 125 din, par phir bhi band",
+   "stance": "mixed",
+   "quote": "72 din intezaar kiya, kaam nahi mila. Ab 125 din ho gaye toh aage guarantee nahi, par kam se kam bhatta band hone wali baat to nahi rahi.",
+   "willComply": true,
+   "workaround": "Keep asking the gram rozgar sevak for work, and take casual daily labour elsewhere meanwhile.",
+   "workaroundType": "substitution"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "Pension hai, is scheme se door",
+   "stance": "mixed",
+   "quote": "I'm retired and living in Noida, so this rural guarantee scheme has no bearing on me. No change in my routine.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "Auto chalana hai, wahi theek",
+   "stance": "mixed",
+   "quote": "Main shehar mein auto chalata hoon, aur mera job card nahi hai. Ye rule mujhpe lagu nahi hota, toh main apna kaam karta rahunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "125 din bhi poore ho gaye",
+   "stance": "mixed",
+   "quote": "Guarantee 125 din ho gayi, par humare ghar ke 131 din toh already ho chuke, ab aur kaam ki guarantee nahi hai. Thoda fayda hua, par kaam phir bhi dhoondhna padega.",
+   "willComply": true,
+   "workaround": "Look for private construction labour work in Ahmedabad since the household guarantee is used up.",
+   "workaroundType": "substitution"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Season mein kaam band, paisa late",
+   "stance": "mixed",
+   "quote": "125 din mile, accha hai, but jis time maine kaam maanga wo agri pause mein aa gaya, toh scheme ka kaam nahi milega. Wage late hua uska compensation toh banta hai, woh follow up karungi.",
+   "willComply": true,
+   "workaround": "Follow up on the late-wage compensation claim and ask for scheme work after the pause ends.",
+   "workaroundType": "compliance"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Mujhe koi farak nahi padta",
+   "stance": "mixed",
+   "quote": "I'm a government clerk in the city, so this doesn't touch me directly. Good if rural families get more days, that's all.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Mera thela, mera kaam, same",
+   "stance": "mixed",
+   "quote": "Main Ahmedabad mein thela lagata hoon, ye yojana gaon ki hai. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Abhi padhai pe dhyaan, bas",
+   "stance": "mixed",
+   "quote": "I'm a student and under 18, so this isn't something I can apply for. Nothing changes for me right now.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Chalo, ab job card chalega",
+   "stance": "support",
+   "quote": "Ab humare ghar ko 125 din ki guarantee mil rahi hai, strike-off ka darr bhi nahi raha. Pehle jaisa dar tha ki card wapas karna padega.",
+   "willComply": true,
+   "workaround": "Apply in writing for work at the nearby site and keep a receipt.",
+   "workaroundType": "compliance"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Delivery chalti rahe, bas",
+   "stance": "mixed",
+   "quote": "Main city mein delivery karti hoon, mujhe ye scheme use nahi karni. Mere liye koi change nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "Gaon ke liye theek hai",
+   "stance": "mixed",
+   "quote": "I'm an anganwadi worker with a salary, so I'm not in this scheme. I'm glad the villagers I work with get more days, though.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "Not my scheme, auto chalao",
+   "stance": "mixed",
+   "quote": "I drive an auto in Kochi and my household has no job card, so this doesn't touch me. I'll just keep running my auto as before.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Weaving is my work, not this",
+   "stance": "mixed",
+   "quote": "I'm a weaver and I'm not looking for unskilled manual work, so this changes nothing for me. My loom keeps me busy enough.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Doesn't concern me, hospital duty continues",
+   "stance": "mixed",
+   "quote": "As a nurse in Kochi I'm not in this scheme at all, so nothing changes for me. Good if rural families get more days, though.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "125 days good, allowance amount unclear",
+   "stance": "mixed",
+   "quote": "125 days instead of 100 is good for our household. But I waited 17 days for work, and now nobody says how much allowance I'll get, so I'm worried.",
+   "willComply": true,
+   "workaround": "Ask the panchayat office and the mate in writing what the allowance rate will be, and keep my application receipt safe in case I have to claim it.",
+   "workaroundType": "compliance"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Too old, this isn't for me",
+   "stance": "mixed",
+   "quote": "I'm 78 and retired, I can't do manual work, so this doesn't affect me. Let the young ones get the benefit.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Shop sambhalna hai, bas",
+   "stance": "mixed",
+   "quote": "I run a shop in the cantonment and have no job card, so this law doesn't change anything for me. I'll just carry on with the shop.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Willing, but no card, no application",
+   "stance": "mixed",
+   "quote": "I'm willing to do manual work, but I haven't applied and have no job card. The shop takes up my time anyway, so nothing changes for me now.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Ghar ka kaam hi bahut hai",
+   "stance": "mixed",
+   "quote": "I'm a homemaker and I don't want manual labour, so this doesn't change anything for us. I'll carry on at home.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I weave for a living and don't do unskilled manual work, so this Act doesn't touch me. Fine by me if it helps others.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Not my scheme, no impact",
+   "stance": "mixed",
+   "quote": "I'm a government clerk in Jaipur city, so this doesn't affect me directly. I only note the 125 days as a policy change.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "125 din achha, paisa time pe do",
+   "stance": "support",
+   "quote": "125 din ka kaam mil raha hai, ye ghar ke liye badi baat hai. Par meri mazdoori 16 din late aayi thi, uska compensation milna chahiye.",
+   "willComply": true,
+   "workaround": "Ask the gram panchayat / rozgar sahayak in writing for the late-wage compensation, keeping her job card and payment dates handy.",
+   "workaroundType": "compliance"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "125 din mile, par 131 ho chuke",
+   "stance": "mixed",
+   "quote": "125 din ki guarantee achhi hai, par hamare ghar ke 131 din toh ho chuke hain. Ab is saal aur kaam ki guarantee nahi bachi.",
+   "willComply": true,
+   "workaround": "Go back to casual farm labour for the rest of the year and ask the sarpanch about work next financial year.",
+   "workaroundType": "substitution"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Shehar mein rider hoon, farak nahi",
+   "stance": "mixed",
+   "quote": "Main Jodhpur mein delivery chalata hoon, mere paas job card bhi nahi hai. Mujhe is kanoon se kuch nahi milta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Padhai chal rahi, mujhse matlab nahi",
+   "stance": "mixed",
+   "quote": "I'm a student and not looking for manual work, so this doesn't change anything for me right now.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "Job card nahi, par 125 din achha",
+   "stance": "support",
+   "quote": "Chai ki dukaan se kaafi nahi hota, toh 125 din ka guarantee sunke achha laga. Pehle job card banwana padega.",
+   "willComply": true,
+   "workaround": "Apply in writing at the gram panchayat for a job card for the household.",
+   "workaroundType": "compliance"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "125 din, par season mein kaam band",
+   "stance": "mixed",
+   "quote": "125 din ka sunke achha laga, aur meri mazdoori bhi 16 din late aayi thi toh compensation banta hai. Par jo samay maine maanga woh kheti ke pause mein aata hai, us waqt kaam nahi milega.",
+   "willComply": true,
+   "workaround": "Ask the rozgar sahayak to give her work dates just outside the notified 60-day pause, and claim the late-wage compensation.",
+   "workaroundType": "compliance"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "125 din, par humare toh pure",
+   "stance": "mixed",
+   "quote": "Ab 125 din ka guarantee hai, but hamare ghar ke 130 din ho chuke hain, toh aur kaam ki guarantee nahi. Jo mila woh mila, ab khet ka kaam dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "Ab allowance banta hai, kitna pata nahi",
+   "stance": "support",
+   "quote": "Maine 29 din wait kiya tha, ab kehte hain allowance banta hai. Par kitna milega yeh abhi rules mein nahi hai, toh dekhte hain.",
+   "willComply": true,
+   "workaround": "Gram Panchayat jaake likhit mein arzi dunga aur allowance ke rules ke baare mein poochunga.",
+   "workaroundType": "compliance"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "125 din, job card banwana padega",
+   "stance": "support",
+   "quote": "Pehle 100 din the, ab 125 ho gaye, yeh accha hai. Mere paas job card nahi hai, toh pehle woh banwana padega.",
+   "willComply": true,
+   "workaround": "Job card ke liye Gram Panchayat mein likhit application dungi.",
+   "workaroundType": "compliance"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "25 din zyada, kaam milna chahiye",
+   "stance": "support",
+   "quote": "125 din ka guarantee sunke accha laga, kheti se itna nahi nikalta. Bas kaam time pe mile aur paisa fortnight mein aa jaye.",
+   "willComply": true,
+   "workaround": "Job card banwane ke liye Panchayat mein application dunga.",
+   "workaroundType": "compliance"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "Pachees din zyada, kaam mile bas",
+   "stance": "support",
+   "quote": "Ab 125 din ka guarantee hai, toh sau se pachees din zyada milenge. Humne abhi tak apply nahi kiya hai, pehle likhit mein arzi daalni padegi.",
+   "willComply": true,
+   "workaround": "Gram panchayat jaakar likhit mein kaam ke liye apply karunga aur receipt le lunga.",
+   "workaroundType": "compliance"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Ab allowance banta hai, rate batao",
+   "stance": "support",
+   "quote": "Pehle 100 din pure ho gaye the toh kuch nahi mila, ab 125 tak guarantee hai aur 15 din mein kaam nahi mila toh allowance banta hai. Par rate abhi rules mein tay nahi hai, wahi dekhna hai.",
+   "willComply": true,
+   "workaround": "Written application ki copy leke mandal office mein allowance ke baare mein poochhunga.",
+   "workaroundType": "compliance"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main 75 saal ka hoon, kaam karne layak nahi, mera job card bhi nahi hai. Mujhe is niyam se koi fark nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "Ab toh haq banta hai, pura",
+   "stance": "support",
+   "quote": "Kaam 65 din tak nahi mila, aur ab allowance ka haq bana hai. Par rate nahi likha, toh paisa kab aur kitna milega, yeh pata nahi.",
+   "willComply": true,
+   "workaround": "Panchayat mein jaake allowance ka form maangungi aur likhit mein shikayat bhi rakhungi.",
+   "workaroundType": "compliance"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "125 din mile, thoda sahara badha",
+   "stance": "support",
+   "quote": "Pehle 100 din the, ab 125 din ka kaam milne ka haq hai, yeh achha hai. Mera 96 din ho gaya hai, toh ab bacha hua kaam bhi zyada milega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main auto chalata hoon, mera is yojana se koi lena-dena nahi. Rules badle ya nahi, mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "125 din, par sowing mein kaam band",
+   "stance": "mixed",
+   "quote": "125 din ka guarantee badhiya hai, par jab maine kaam maanga wahi time kheti ke pause mein aa gaya, toh us time kaam nahi milega. Humein toh usi season mein paison ki zaroorat hoti hai.",
+   "willComply": true,
+   "workaround": "Ask for work in a period outside the notified 60-day pause, and do farm or daily labour during the pause.",
+   "workaroundType": "compliance"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Not relevant to me, honestly",
+   "stance": "mixed",
+   "quote": "I'm an IT professional in Patna with no job card, so this doesn't touch me. Good for rural households if the 125 days actually get delivered.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm a retired man in Ludhiana city, and this scheme isn't for me, so nothing changes in my life. Good if village households get more days, though.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Meri pottery chal rahi, farak nahi",
+   "stance": "mixed",
+   "quote": "Main kumhar ka kaam karta hoon aur manual mazdoori ke liye job card bhi nahi hai, toh mujhe is par koi asar nahi. Gaon ke doosre gharon ko fayda ho toh theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "125 din achhe, paisa time pe do",
+   "stance": "support",
+   "quote": "125 din ka kaam mil raha hai, yeh toh accha hai, par humari 23 din late payment ka muavza milna chahiye. Kiln ka kaam off-season mein kaam aayega.",
+   "willComply": true,
+   "workaround": "Will follow up at the gram panchayat and block office to claim the compensation for the late wages.",
+   "workaroundType": "compliance"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Din badhe, par haq yaad rakho",
+   "stance": "support",
+   "quote": "Pehle 100 din the, ab 125 ho gaye, toh ghar ka kharcha thoda chalega. Mere 82 din ho chuke hain, toh baaki din ka kaam maangti rahungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm a student in Bhopal and I don't do manual work, so this 125-day thing doesn't touch me. Padhai pe focus hai, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Humein toh pata hi nahi",
+   "stance": "mixed",
+   "quote": "Main khet pe mazdoori karti hoon, job card ya is kaam ke liye humne kuch nahi socha. Mere liye abhi kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "Not my concern, honestly",
+   "stance": "mixed",
+   "quote": "I work in IT in Bhopal, and this scheme doesn't apply to my household. Fine with it as policy, but nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "Job card ho toh sochu",
+   "stance": "mixed",
+   "quote": "Main willing hoon manual kaam ke liye, par abhi hamare ghar ka job card nahi hai aur shehar mein hoon. Mere liye abhi kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "Gaon ke liye theek hai",
+   "stance": "support",
+   "quote": "Bank mitra hoon, meri income alag hai, toh mujhpe asar nahi. Gaon ke mazdooron ko 125 din mile toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Mere kaam pe asar nahi",
+   "stance": "mixed",
+   "quote": "I'm an anganwadi worker, so this isn't something my household uses. I hope the village workers actually get paid on time.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "Factory job hai, chalta hai",
+   "stance": "mixed",
+   "quote": "I supervise at a factory in Indore, so this doesn't change anything for me. Rural wale benefit lein, mujhe dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Humpe koi farak nahi",
+   "stance": "mixed",
+   "quote": "I'm a teacher with a salary, so this scheme isn't for my household. Bas umeed hai ki mazdooron ko time pe paisa mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "Not my concern, doesn't touch me",
+   "stance": "mixed",
+   "quote": "I'm a salaried supervisor in Bhubaneswar and don't do manual work, so this scheme change doesn't affect me directly. Good if village families get more days, though.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Twenty-five more days, helps a bit",
+   "stance": "support",
+   "quote": "Ab 125 din ka guarantee hai, pehle 100 tha, toh thoda zyada kaam milega. Job card abhi nahi hai, pehle wo banwana padega.",
+   "willComply": true,
+   "workaround": "Would go to the gram panchayat to get the household job card made and apply for work in writing.",
+   "workaroundType": "compliance"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Allowance milega, but kitna? Pata nahi",
+   "stance": "support",
+   "quote": "Kaam milne mein 28 din lag gaye, ab allowance ka haq banta hai, ye achha hai. Par rate abhi tay nahi hai, toh dekhna padega kitna aayega; 16 din late payment ka compensation bhi chahiye.",
+   "willComply": true,
+   "workaround": "Would apply in writing again, keep the receipt, and ask the panchayat/block office about the allowance amount and late-wage compensation.",
+   "workaroundType": "compliance"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni kheti sambhalta hoon, manual kaam ke liye job card nahi chahiye. Is kanoon se mujhe seedha koi farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main ghar ka kaam karti hoon Guwahati mein, manual work scheme mein jaana hi nahi chahta. Mujhe is niyam se koi farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "125 din, thoda sahara milega",
+   "stance": "support",
+   "quote": "Sau se sava sau din ho gaye, ye achhi baat hai, sharecropping mein income kam hi rehti hai. Ab job card banwane ki koshish karunga.",
+   "willComply": true,
+   "workaround": "Gram panchayat jaakar job card ke liye likhit application dega",
+   "workaroundType": "compliance"
+  },
+  "s102": {
+   "id": "s102",
+   "bubble": "Ab 125 din, thodi raahat",
+   "stance": "support",
+   "quote": "Pehle 118 din ho gaye the to 100 ka limit paar ho gaya tha, ab 125 mein aur kaam mil sakta hai. Bas paisa time pe aana chahiye, 4 din late hua tha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s103": {
+   "id": "s103",
+   "bubble": "Mera isse kya lena-dena",
+   "stance": "mixed",
+   "quote": "Main retired hoon, ab mazdoori nahi kar sakti. Ye 125 din mere liye nahi hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main pension pe hoon, kaam karne layak nahi hoon, toh is kanoon se mujhe seedha koi farak nahi padta. Job card bhi nahi hai humare ghar mein.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s109": {
+   "id": "s109",
+   "bubble": "Humein kya, kaam nahi karna",
+   "stance": "mixed",
+   "quote": "Meri umar 77 hai, main mazdoori nahi kar sakti. Pension chal rahi hai, is naye kanoon se mere ghar mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Main toh school jaati hoon",
+   "stance": "mixed",
+   "quote": "Main dus saal ki hoon, school mein padhti hoon. Ye kaam-dhandhe ka kanoon mere liye nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Ab kheti ka zamana gaya",
+   "stance": "mixed",
+   "quote": "Main purani kisaan hoon, ab 81 ki umar mein khet ya mazdoori nahi hoti. Job card bhi nahi banwaya, toh mujhpe is kanoon ka koi asar nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "Mujhe toh koi farak nahi padta",
+   "stance": "mixed",
+   "quote": "Main toh abhi 13 saal ki hoon, school jaati hoon. Is kaanoon se mujhpe kuch nahi badalta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Our household isn't affected, honestly",
+   "stance": "mixed",
+   "quote": "As a panchayat clerk I will see the 125-day change in the registers, but it doesn't touch my own household. I'll just carry on with my work and explain the new rules if people ask.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Not my scheme, no impact",
+   "stance": "mixed",
+   "quote": "I'm in an urban area with a salaried job, so this doesn't change anything for me. Rural employment rules are not something I deal with.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main school student hoon aur shehar mein rehti hoon, toh ye rule mujhpe lagu nahi hota. Padhai pe hi dhyan rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm a student in Raipur and not looking for manual work, so this scheme doesn't really touch me. Fine, good if it helps villages.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Main toh abhi padh rahi hoon",
+   "stance": "mixed",
+   "quote": "Main abhi school mein hoon, mere liye is kanoon se kuch nahi badalta. Ghar waale kuch kahenge toh sun lungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "125 din, thoda sahara milega",
+   "stance": "support",
+   "quote": "Pehle 100 din the, ab 125 din ka kaam guarantee mein hai, ye achha hai. Bas mera job card abhi bana nahi hai, woh pehle banwana padega.",
+   "willComply": true,
+   "workaround": "Gram panchayat jaake job card ke liye likhit mein apply karunga, taaki 125 din ka kaam mil sake.",
+   "workaroundType": "compliance"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Pachees din zyada, theek hai",
+   "stance": "support",
+   "quote": "125 din ka kaam mil sakta hai, 100 se kaafi behtar hai. Par paisa time pe aana chahiye, pichhli baar 6 din late aaya tha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "Not my scheme, carry on",
+   "stance": "mixed",
+   "quote": "I run my orchard and don't do unskilled manual work, so this doesn't touch me. Good if it helps the labourers around here.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Allowance owed, but how much?",
+   "stance": "support",
+   "quote": "I waited 27 days with no work, so the State now owes me the unemployment allowance. 125 days is good, but they haven't said the rate, so I'll believe it when it's paid.",
+   "willComply": true,
+   "workaround": "Go to the Panaji block office with my written application and job card. Ask for the allowance in writing and for the rate once it's notified.",
+   "workaroundType": "compliance"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Not for me, I'm studying",
+   "stance": "mixed",
+   "quote": "I'm 14 and in school, so this has nothing to do with me. I just hope people in the village get work.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Rural scheme, not for city workers",
+   "stance": "mixed",
+   "quote": "I do domestic work in the city and have no job card, so nothing changes for me. 125 days sounds good for village people.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s120": {
+   "id": "s120",
+   "bubble": "Ab shayad kuch allowance mil jaye",
+   "stance": "support",
+   "quote": "Pehle meri arzi likhit nahi thi to sab reject ho gaya tha. Ab 17 din ruka hoon to allowance banta hai, par rate abhi pata nahi hai, Panchayat se poochhunga.",
+   "willComply": true,
+   "workaround": "Gram Panchayat jaake allowance ka form bharunga aur likhit receipt loonga, rate ke baare mein poochhunga.",
+   "workaroundType": "compliance"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Mere liye is mein kuch nahi",
+   "stance": "mixed",
+   "quote": "I'm not looking for manual work, so this Act doesn't really touch me. Good for those who need it, I guess.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Humara job card hi nahi hai",
+   "stance": "mixed",
+   "quote": "Humare ghar mein job card nahi hai aur main is kaam ke liye ready bhi nahi hoon, to mujhe koi fark nahi padta. Khet ka kaam chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "125 din, par allowance ka rate?",
+   "stance": "support",
+   "quote": "Ghar mein 122 din ho gaye the, ab 125 mein thoda aur kaam milega. Par 21 din wait karna pada, allowance kitna milega ye abhi saaf nahi hai.",
+   "willComply": true,
+   "workaround": "Block office mein allowance ke liye likhit mein claim daalungi aur baaki 3 din ka kaam maangungi.",
+   "workaroundType": "compliance"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Not my concern, I'm salaried",
+   "stance": "mixed",
+   "quote": "I'm a nurse in Srinagar and I'm not looking for manual work, so this doesn't change anything for me. I'll just carry on with my duty.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "Chai stall chal raha hai, bas",
+   "stance": "mixed",
+   "quote": "Mera toh tea stall hai aur main manual kaam nahi dhundh raha, toh mere liye kuch nahi badla. Bas dukaan chalani hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Yeh mere liye nahi abhi",
+   "stance": "mixed",
+   "quote": "I'm not willing to do unskilled manual work, so this guarantee isn't something I can use right now. Nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "Ab hume bhi kaam ki guarantee",
+   "stance": "support",
+   "quote": "Pehle yahan yeh guarantee lagu hi nahi thi, ab humare ghar ko 125 din ka kaam pakka mila hai. Mere 119 din ho chuke hain, toh bacha hua kaam jaldi le lungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Kaam milega, par season mein nahi",
+   "stance": "mixed",
+   "quote": "125 din ka guarantee achha hai, par jis time maine kaam maanga tha woh to pause mein aa gaya, to us time kaam nahi milega. Ab us period mein kheti ka kaam dhoondhna padega, aur ghar ka kharcha chalana mushkil hoga.",
+   "willComply": true,
+   "workaround": "Pause ke dauraan Shimla ke baagwano aur khet maalikon se dihaadi ka kaam dhoondhegi, aur pause ke baad ke mahino mein NREGA kaam ke liye dobara likhit arzi degi.",
+   "workaroundType": "substitution"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I sell on the street in Shimla and I'm not looking for manual work, so this doesn't touch me. Jo bhi ho, mera thela chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s130": {
+   "id": "s130",
+   "bubble": "Job card nahi, abhi dekhte hain",
+   "stance": "mixed",
+   "quote": "Main shehar mein thela lagata hoon, to abhi mere liye kuch change nahi hua. Agar kabhi kaam chahiye hua to dekhunga, par abhi ye mere liye nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s131": {
+   "id": "s131",
+   "bubble": "Apni zameen, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Main batai par kheti karta hoon aur muje manual mazdoori wala kaam nahi chahiye, to is niyam se mera kuch lena-dena nahi. Humara kaam waisa hi chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "Households hit the old 100-day ceiling can now get up to 125 days of work, and J&K is now covered, but the unemployment allowance has no rate, the 60-day farm-season pause wipes out work requested in peak season, and pay-delay compensation only reaches workers who chase it.",
+  "loopholes": [
+   {
+    "title": "Allowance is owed but has no amount, so the State can delay or pay a token sum",
+    "mechanism": "The State owes the daily allowance after 15 days, but no rate is set and no notification deadline exists. A State can leave the rate unnotified, or set a token rate, and pay nothing in the meantime. Applicants who waited 17 to 74 days hold a claim worth nothing in practice, and the State loses its reason to provide work on time.",
+    "personaIds": [
+     "s13",
+     "s22",
+     "s29",
+     "s47",
+     "s71",
+     "s77",
+     "s81",
+     "s83",
+     "s106",
+     "s120",
+     "s123",
+     "s125"
+    ],
+    "clauseGap": "R10 (Benefits, labourers): 'fixes no allowance rate and no allowance conditions; they are left to rules', read with R8, which fixes no time limit for making those rules.",
+    "severity": "high",
+    "patch": "Until rules are notified, and in any case as a floor, the allowance shall be not less than one-fourth of the notified wage rate for the first thirty days and one-half after that, payable from the sixteenth day."
+   },
+   {
+    "title": "The farm-season pause wipes out work requested in peak season, and the allowance with it",
+    "mechanism": "A request that falls in the notified pause gets no work and no allowance, and the request is not carried over to a later date. Workers must reapply after the pause and the 15-day clock starts again. The State sets the pause window with no limits on how it is split up or timed, so the poorest labourers lose income in the weeks they need it most.",
+    "personaIds": [
+     "s36",
+     "s45",
+     "s53",
+     "s67",
+     "s90",
+     "s128"
+    ],
+    "clauseGap": "R18 (Key Features, para 1): 'no scheme work is given and no allowance is due for that period'. It is silent on carrying requests forward, on notice before a pause, and on whether the 60 days must run in one stretch.",
+    "severity": "high",
+    "patch": "A request falling within the pause shall stand as made on the first day after the pause, the 15-day period shall run from that day, and the pause shall be notified at least thirty days ahead as one continuous period per district."
+   },
+   {
+    "title": "Pay-delay compensation reaches only workers who file a claim",
+    "mechanism": "Compensation for late wages depends on the worker claiming it under the Payment of Wages Act. Workers paid 4 to 8 days late get nothing because no one tells them they are owed it. Only those who file and follow up at the block office can recover it, so paying late costs the scheme almost nothing.",
+    "personaIds": [
+     "s17",
+     "s102",
+     "s119",
+     "s29",
+     "s45",
+     "s53",
+     "s62",
+     "s67",
+     "s86",
+     "s106"
+    ],
+    "clauseGap": "R19 (A: Section 3(3) with Schedule II para 30; B: Key Features, para 1): the worker 'is entitled to compensation under the Payment of Wages Act, 1936', with no duty to work it out or pay it without a claim.",
+    "severity": "medium",
+    "patch": "Compensation for delay shall be worked out by the Programme Officer and credited with the delayed wage, without any application by the worker."
+   },
+   {
+    "title": "Rules can later bring back disentitlement and strike-off conditions",
+    "mechanism": "Version B drops Version A's disentitlement and strike-off conditions and leaves 'allowance conditions' to rules, with no limit on what those rules may say or when they take effect. Workers who believe the old penalties are gone could have them reimposed, including on past waiting periods, or face new conditions on how they apply, such as written forms or minimum request lengths.",
+    "personaIds": [
+     "s18",
+     "s23",
+     "s24",
+     "s57",
+     "s120",
+     "s34"
+    ],
+    "clauseGap": "R10 (Benefits, labourers): 'no allowance conditions; they are left to rules', with no rule against applying them backwards and no cap on their scope.",
+    "severity": "medium",
+    "patch": "No rule shall disentitle a household from allowance for any period before its notification, or on grounds other than refusing work offered within five kilometres or failing to report for allotted work."
+   },
+   {
+    "title": "The 125-day count is undefined, so workers can wait unpaid with no remedy",
+    "mechanism": "R17 does not say whether the 125 days count days actually worked, days allotted, or allowance days, or how days worked before the change are treated. One worker waited 72 days without work and was then told the 125-day cap closed off both work and allowance. The count can be used to end the State's duty while demand goes unmet.",
+    "personaIds": [
+     "s49",
+     "s52",
+     "s63",
+     "s76",
+     "s123"
+    ],
+    "clauseGap": "R17 (Key Features, para 1): 'Once the household has had 125 days of work in the year', which does not define 'had' or the year, and does not say how R17 relates to R8 allowance days.",
+    "severity": "medium",
+    "patch": "Only days actually worked and paid in the financial year shall count toward the 125 days, and an allowance already due under R8 shall not be extinguished by the household later reaching that limit."
+   }
+  ],
+  "amendmentText": "AMENDMENT TO KEY FEATURES, PARA 1 AND BENEFITS (LABOURERS)\n\n1. Allowance floor. Until rules are notified, the daily unemployment allowance shall be not less than one-fourth of the notified wage rate for the first thirty days and one-half after that, payable from the sixteenth day after the application is received. Rules may raise this rate but shall not lower it.\n\n2. Limits on conditions. No rule shall disentitle a household from allowance for any period before the rule's notification, or on grounds other than refusing work offered within five kilometres or failing to report for allotted work.\n\n3. Agricultural pause. The pause shall be notified at least thirty days ahead, as one continuous period per district. A request falling within the pause shall stand as made on the first day after it, and the fifteen-day period shall run from that day.\n\n4. Counting days. Only days actually worked and paid in the financial year shall count toward the 125 days. An allowance already due shall not lapse because the household later reaches that limit.\n\n5. Compensation for delay. The Programme Officer shall work out compensation for delayed wages and credit it with the delayed wage, without any application by the worker.",
+  "townhall": {
+   "group": "Uttar Pradesh",
+   "lines": [
+    {
+     "personaId": "s44",
+     "text": "My name was about to be struck off. Now it's written down: 125 days for my household. Honestly, that's a big relief. Why are you two complaining?"
+    },
+    {
+     "personaId": "s45",
+     "text": "Because I asked for work in the sowing months and that falls in the pause. No work, no bhatta. The 125 days mean nothing in the weeks I'm actually hungry."
+    },
+    {
+     "personaId": "s49",
+     "text": "I waited 72 days and got no work. Now they say our household has hit 125, so no guarantee and no bhatta. What's the count even based on?"
+    },
+    {
+     "personaId": "s44",
+     "text": "At least nobody can cut you off for refusing work anymore. That was real. And the job card counts now."
+    },
+    {
+     "personaId": "s45",
+     "text": "My wages also came late. The compensation is owed to me, but I have to keep running to the block office for it. You only get rights here by chasing them."
+    },
+    {
+     "personaId": "s49",
+     "text": "Even the Varanasi people who are owed bhatta don't know the rate. Earlier it was ₹126. Now nothing is written. A right with no number pays nothing."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 84043,
+  "workers": 23,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 219174
+ }
+}

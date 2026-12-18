@@ -1,0 +1,9 @@
+{
+ "answer": "Dekhiye, mera RJ plate hai aur main roz Faridabad se Badarpur border hoke Delhi aati hoon, toh 22 April ko Friday shaam saade saat baje ka trip mera banned slot mein aa raha hai aur Rs 2000 ka challan lag sakta hai. Mere liye fair tab hota jab Delhi ke bahar ke plates ko pehle se saaf bataya jaata aur Badarpur side metro/bus ki frequency badhai jaati, kyunki meri field visits aur doctors ki appointments aise hi shift nahi hoti. Aur shaam 7-8 baje wali slot ya to thodi kam hoti ya mujhe ek-do din ka grace milta, kyunki office se nikalte hi 8 baj jaate hain.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "personaId": "s16",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:05:51.857Z"
+}

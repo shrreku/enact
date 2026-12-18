@@ -1,0 +1,49 @@
+{
+ "lines": [
+  {
+   "id": "s30",
+   "text": "Honestly, I think the money-game payments just get blocked at our end, and people move to whatever stays legal. But for me it's scary, because processing those payments is now an offence under section 7, up to 3 years and Rs 1 crore, non-bailable."
+  },
+  {
+   "id": "s43",
+   "text": "Same here, Sanjay. I'm a manager-in-charge on a UPI app and I was involved in the decisions, so I can't say 'I just worked there'. Up to Rs 1 crore fine on a Rs 45,800 salary is a joke."
+  },
+  {
+   "id": "s60",
+   "text": "Yaar, I'm in the same boat, and I do the compliance work myself. Players will probably shift to social games or recognised e-sports, and I already play a social game for free. Our job is to make sure no money-game payment gets through."
+  },
+  {
+   "id": "s134",
+   "text": "I used to deposit around Rs 6,400 a month in money games, and that door is closed now. I can't deposit anymore, and the platforms can be blocked. The good part is I don't process those payments, and I can prove due diligence, so I'm not facing what you three are."
+  },
+  {
+   "id": "s42",
+   "text": "Nothing changes for me directly. I'm staff, I don't handle money-game payments, and I don't play. I guess people will just drift to other apps and free games."
+  },
+  {
+   "id": "s30",
+   "text": "Lakshmi, you're lucky that nothing lands on you. We're the ones the law actually goes after, since payments are one of the offences. Aarav, at least you can prove due diligence."
+  },
+  {
+   "id": "s134",
+   "text": "Yes, Sanjay, documentation matters a lot. Keep your records of checks and escalations clean. It's the only thing that helps if someone asks questions later."
+  },
+  {
+   "id": "s43",
+   "text": "Records help, but I'm still worried. Offshore apps will keep trying, and the law covers services run from outside India too, so we'll be blocking payments all day."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-27596e3a76a6",
+ "ctxKey": "default",
+ "sector": "Bank payments staff",
+ "personaIds": [
+  "s30",
+  "s43",
+  "s60",
+  "s134",
+  "s42"
+ ],
+ "question": "What will people do now that money gaming is banned?",
+ "at": "2026-12-17T22:29:48.184Z"
+}

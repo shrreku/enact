@@ -1,0 +1,1332 @@
+{
+ "key": "ceec23036e453197",
+ "reactions": {
+  "s12": {
+   "id": "s12",
+   "bubble": "Cap hata, par portal pe nahi hoon",
+   "stance": "mixed",
+   "quote": "Ab 2 hectare ki limit nahi rahi, toh main eligible ho sakti hoon. But mera naam portal pe upload hi nahi hai, toh paisa tab tak nahi aayega.",
+   "willComply": true,
+   "workaround": "Go to the local agriculture/revenue office or CSC to get the family registered on the PM-KISAN portal with land record and Aadhaar-seeded bank details.",
+   "workaroundType": "compliance"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "Sarkari naukri ki wajah se bahar",
+   "stance": "oppose",
+   "quote": "Land mere naam ho gayi hai, par ghar mein ek sarkari naukri wala hai toh hum bahar hi rahenge. Ye rule pehle bhi tha, ab bhi wahi hai, kya kar sakte hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "Eligible hoon, bas upload baaki hai",
+   "stance": "mixed",
+   "quote": "Meri zameen chhoti hai aur kisi exclusion mein nahi aati, par portal pe naam hi nahi chadha. Pehle ye karwana padega, tab jaake kuch milega.",
+   "willComply": true,
+   "workaround": "Get registered on the PM-KISAN portal through the local agriculture office or a CSC, with land papers and Aadhaar.",
+   "workaroundType": "compliance"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "Mere liye isme kuch nahi hai",
+   "stance": "mixed",
+   "quote": "Main ITI kar raha hoon, meri koi zameen nahi hai. Is scheme se mera kuch lena-dena nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s24": {
+   "id": "s24",
+   "bubble": "Zameen illai, scheme enakku illai",
+   "stance": "mixed",
+   "quote": "Naan homemaker, enga family-kku vivasaya nilam illai, so this PM-KISAN doesn't touch me. Nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "Ippo dhaan enakku paisa varum",
+   "stance": "support",
+   "quote": "Appa passed away in 2021 and the land came to me by succession, so earlier I was told I was too late for the cut-off. Now that succession is allowed, the Rs.6000 a year will really help at my age.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Nilam illai, enakku onnum illai",
+   "stance": "mixed",
+   "quote": "Naan MGNREGA-la velai seiren, land illai, so this scheme is not for me. Rules maariyum enakku edhuvum maaralai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "Kadaisiyaa en nilathukku help kidaichadhu",
+   "stance": "support",
+   "quote": "My father-in-law died in 2006 and the land records got updated only in 2021, so I thought I was out. Now Rs.6000 a year is coming for my cotton land, and it is a big relief.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "Pension, tax irukku, naan excluded",
+   "stance": "oppose",
+   "quote": "I'm a retired teacher on pension and I pay income tax, so I'm excluded under both old and new rules. It's fair enough, I can't complain, though the Aadhaar seeding doesn't matter now.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Nilam illai, scheme enakku illai",
+   "stance": "mixed",
+   "quote": "Naan koolie velai pannuren, own land illa. This PM-KISAN is for land owners, so nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Tax katturen, so nahi milega",
+   "stance": "mixed",
+   "quote": "I have no farmland and I pay income tax, so I'm out under either set of rules. I never expected this scheme anyway.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Nilam illa, namakku onnum maaralai",
+   "stance": "mixed",
+   "quote": "Naan farmhand, nilam enakku illai, so PM-KISAN varadhu. Rules maarina enakku same dhaan.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Land gone, so payment gone too",
+   "stance": "mixed",
+   "quote": "Maine zameen bech di, ab mere paas kheti ka land hi nahi hai, toh 2000 wali kist band hona samajh aata hai. Thoda dukh hai, kyunki budhape mein yeh paisa kaam aata tha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "Not for me, carry on duty",
+   "stance": "mixed",
+   "quote": "I don't own any land, so PM-KISAN was never meant for me anyway. Nothing changes in my life with this rule.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "Zameen nahi, mujhe kuch nahi",
+   "stance": "mixed",
+   "quote": "Mere paas zameen nahi hai, toh yeh yojana mere liye hai hi nahi. Mazdoori chalti rahegi, bas NREGA ka kaam milta rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s19": {
+   "id": "s19",
+   "bubble": "Not relevant to me, honestly",
+   "stance": "mixed",
+   "quote": "I'm a student with no land, so this scheme doesn't touch me. Fine either way.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Income tax pays, so no PM-KISAN",
+   "stance": "mixed",
+   "quote": "We pay income tax in the family, so we're excluded, same as before. I understand it; the scheme is for those who need it more.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Good, my 2000 kist continues",
+   "stance": "support",
+   "quote": "Mera naam record mein hai aur kist aati rahegi, mere liye kuch nahi badla. Mistri ke kaam mein kabhi kabhi gap aata hai, toh yeh 6000 madad karta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Mere liye kuch nahi hai",
+   "stance": "mixed",
+   "quote": "Meri zameen nahi hai, toh PM-KISAN mujhe nahi milta. Mazdoori hi sahara hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Thank God, kist still coming",
+   "stance": "support",
+   "quote": "Meri chhoti zameen hai aur naam record mein hai, toh paisa milta rahega. Khaad aur beej ke time yeh 2000 bahut kaam aate hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "Paisa aata rahega, theek hai",
+   "stance": "mixed",
+   "quote": "My name is in the records and Aadhaar is seeded, so the Rs.2000 installments keep coming as before. Nothing changed for me, so I just carry on.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "Zameen hi nahi, mujhe kya",
+   "stance": "mixed",
+   "quote": "Main Class IV mein serving hoon aur humare paas zameen nahi hai, toh PM-KISAN ka mujhse koi lena-dena nahi. Rules badle ya nahi, mere liye same hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "Dhaan ka sahara, kuch nahi badla",
+   "stance": "support",
+   "quote": "Meri zameen ka record mere naam hai aur kisht aati rahegi, Rs.2000 teen baar. Khet ke kharche mein kaam aata hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "Succession wali zameen, paisa safe",
+   "stance": "support",
+   "quote": "Zameen mujhe baap-dada se mili thi, naam record mein chadh gaya aur kisht chalu hai. Rules badalne se mujhe farak nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "Sabzi ke beej ka kharcha nikalta",
+   "stance": "support",
+   "quote": "Meri chhoti zameen hai aur kisht regular aa rahi hai. Rs.6000 se beej aur khaad ka thoda kharcha nikal jaata hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Naam chadh gaya, kisht chalu",
+   "stance": "support",
+   "quote": "Zameen mere naam 2019 ki shuruat mein chadhi thi aur paisa aa raha hai. Mujhe bas record aur Aadhaar theek rakhna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Purani zameen, paisa aata rahega",
+   "stance": "support",
+   "quote": "Humari zameen kaafi purani hai, record mein naam hai, aur kisht time se aati hai. Mere liye wahi purana system theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "Ab Aadhaar seeding karwana padega",
+   "stance": "mixed",
+   "quote": "2 hectare ki limit hat gayi, yeh achha hai. Par abhi portal pe naam nahi hai aur account Aadhaar se seeded nahi hai, toh paisa nahi aayega.",
+   "willComply": true,
+   "workaround": "Go to the bank to get the account seeded with Aadhaar, then get registered on the PM-KISAN portal through the block agriculture office or a CSC.",
+   "workaroundType": "compliance"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Tax bhara hai, toh kuch nahi",
+   "stance": "oppose",
+   "quote": "Income tax main bharta hoon, toh family exclude hai, ye samajh aata hai. Par form mein galat declaration ho gaya tha, ab recovery ka darr hai.",
+   "willComply": true,
+   "workaround": "Stop claiming PM-KISAN and ask a CA or the tehsil office how to handle the recovery notice, repaying if it comes.",
+   "workaroundType": "compliance"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Aadhaar nahi, paisa ruka hua",
+   "stance": "oppose",
+   "quote": "Zameen mere naam hai aur portal pe naam bhi hai, par Aadhaar nahi hai toh paisa nahi aata. Ab budhapa mein kitne chakkar lagaun.",
+   "willComply": true,
+   "workaround": "Go to the Aadhaar enrolment centre with a family member, get the Aadhaar made, then seed it to the bank account.",
+   "workaroundType": "compliance"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Chalo, 6000 milte rahenge",
+   "stance": "support",
+   "quote": "Mera naam portal pe hai aur har kisht aa rahi hai. Chhoti zameen hai, ye paisa beej-khaad mein kaam aata hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Mera isse koi lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Meri toh sirf dukaan hai, zameen nahi hai, toh is yojana se mujhe kuch nahi milta. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "Finally, virasat ki zameen pe haq",
+   "stance": "support",
+   "quote": "Zameen mere naam ab chadhi hai, par wo pehle hi gujre hue vaalid ki thi. Ab naye rule se succession wali zameen pe bhi paisa milega, bahut raahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "Portal pe naam chadhwana padega",
+   "stance": "mixed",
+   "quote": "Zameen mere naam hai aur Aadhaar bhi seeded hai, bas portal pe upload nahi hua. Lekhpal ya CSC ke chakkar lagane padenge.",
+   "willComply": true,
+   "workaround": "Meet the lekhpal and the local CSC centre to get her family uploaded on the PM-KISAN portal.",
+   "workaroundType": "compliance"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Sarkari naukri ki wajah se bahar",
+   "stance": "oppose",
+   "quote": "Ghar mein koi sarkari naukri mein hai toh hamara naam kat gaya. Hum toh MGNREGA pe din kaat rahe hain, par rule rule hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Bank seeding ki wajah se atka",
+   "stance": "oppose",
+   "quote": "Zameen mere naam hai aur portal pe bhi hoon, par bank account Aadhaar se link nahi hai. Isliye kisht nahi aa rahi.",
+   "willComply": true,
+   "workaround": "Visit the bank branch with Aadhaar and passbook to get the account seeded with Aadhaar.",
+   "workaroundType": "compliance"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "Ab 4 hectare par bhi milega",
+   "stance": "support",
+   "quote": "Pehle 2 hectare se zyada thi toh kuch nahi milta tha. Ab limit hat gayi aur 6000 aa rahe hain, thoda sahara hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "Mere liye ye yojana nahi hai",
+   "stance": "mixed",
+   "quote": "Meri zameen nahi hai, pension par guzara hai. PM-KISAN se mera koi lena-dena nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "Padhai pehle, ye mere liye nahi",
+   "stance": "mixed",
+   "quote": "Main student hoon, zameen nahi hai, toh mujhpe iska koi asar nahi. Bas padhai poori karni hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "Officer hoon, mujhe nahi milega",
+   "stance": "mixed",
+   "quote": "Main sarkari officer hoon aur tax bhi bharta hoon, toh exclusion theek hai. Mera upload bhi nahi chalega, isliye main isse aage nahi badhunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Aadhaar seeding karo, tabhi paisa aayega",
+   "stance": "mixed",
+   "quote": "2 hectare ki limit hat gayi, par mera bank account Aadhaar se seed nahi hai, isliye paisa ruka hua hai. Pehle bank jaakar seeding karwani padegi.",
+   "willComply": true,
+   "workaround": "Bank branch jaakar account ko Aadhaar se seed karwayega aur phir portal par status check karega.",
+   "workaroundType": "compliance"
+  },
+  "s1": {
+   "id": "s1",
+   "bubble": "Zameen nahi, toh scheme mein kuch nahi",
+   "stance": "oppose",
+   "quote": "Mere paas zameen hi nahi hai, toh is yojana se mujhe kuch nahi milta. Mazdoori pe hi chalna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "Income tax bhara, ab NRI bhi bahar",
+   "stance": "oppose",
+   "quote": "Income tax toh pehle se hi exclusion tha, ab NRI wali rule bhi lag gayi. Honestly I wasn't expecting PM-KISAN anyway, family land is small.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Constitutional post ki wajah se family excluded",
+   "stance": "mixed",
+   "quote": "As a retired judge's family, we are excluded, and I understand the logic. The rule is the same as before, so nothing changes for us.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "Pension aur sarkari naukri, dono mein excluded",
+   "stance": "oppose",
+   "quote": "Mera PSU pension 12,000 hai aur wahi exclusion laga deta hai, jabki yeh zameen sirf 0.51 hectare ki hai. Succession se mili zameen ka bhi fayda nahi mila.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Rs.6000 milte rahe, koi badlav nahi",
+   "stance": "support",
+   "quote": "Hamari 2 hectare zameen hai, toh nayi rules mein bhi payment chalta rahega. Kuch alag karna nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Group D pension hai, portal pe chadhwana hai",
+   "stance": "mixed",
+   "quote": "Pension Group D ka hai, toh exclusion nahi lagta, par hum portal pe upload hi nahi hue hain. Talathi ya tehsil office jaakar naam chadhwana padega.",
+   "willComply": true,
+   "workaround": "Talathi/tehsil office jaakar apni zameen ke kagaz aur Aadhaar dekar portal par registration karwayega.",
+   "workaroundType": "compliance"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Paisa aa raha hai, sab theek hai",
+   "stance": "support",
+   "quote": "Meri 1.95 hectare zameen hai aur Rs.2000 ki kist aati rehti hai. Kheti ke kharche mein kaam aata hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Chhoti zameen, kist time pe milti hai",
+   "stance": "support",
+   "quote": "Dhaan ki kheti mein yeh Rs.6000 bahut madad karte hain. Mere liye kuch nahi badla, bas paisa aata rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Do hectare, kist chalu, no tension",
+   "stance": "support",
+   "quote": "Kapas ki kheti mein beej aur khaad ke time yeh paisa kaam aata hai. Hamari zameen purani hai, toh koi dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "Zameen nahi, scheme mere liye nahi",
+   "stance": "oppose",
+   "quote": "Mere naam pe koi zameen nahi hai, toh PM-KISAN mujhe lagu hi nahi hota. Mujhe naukri chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Zameen kharidi, ab bhi paisa nahi",
+   "stance": "oppose",
+   "quote": "Maine Feb 2019 mein zameen kharidi thi, aur ab rules mein saaf likha hai ki kharidne wale ko nahi milega. Dukh hota hai, par kya kar sakte hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "Not my scheme, no issue",
+   "stance": "mixed",
+   "quote": "I'm a salaried person and I pay income tax, so PM-KISAN was never meant for my family. Nothing changes for me, honestly.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "Bought land late, now excluded",
+   "stance": "oppose",
+   "quote": "Maine zameen 2019 ke baad kharidi, aur ab rule saaf bol raha hai ki kharidne waale ko paisa nahi milega. Purane aur naye dono rules mein mera naam kat gaya, bahut bura lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "Rs.6000 still coming, good",
+   "stance": "support",
+   "quote": "Meri zameen ka record purana hai aur portal pe naam bhi hai, toh saal ke 6000 milte rahenge. Mere liye kuch badla nahi, yeh madad kaam aati hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "No land, no scheme anyway",
+   "stance": "mixed",
+   "quote": "Mere paas zameen nahi hai, toh yeh scheme mere liye hai hi nahi. Naye rules se bhi mujhe kuch farak nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "Tax-payer, NRI, nurse — no chance",
+   "stance": "oppose",
+   "quote": "I pay tax and I'm a practising nurse abroad, so honestly the family was never going to get PM-KISAN. The new NRI clause just adds one more reason; I'll leave it and let the land stay with the family cultivation.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mere paas zameen hi nahi hai, toh mujhe is yojana se kuch milta nahi, na pehle na ab. Bas mazdoori chalti rahe, wahi kaafi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Do hazaar ki kisht aati rahe",
+   "stance": "support",
+   "quote": "Mere naam par zameen hai aur portal mein naam bhi hai, toh Rs.6000 saal ke aate rahenge. Mere liye kuch nahi badla, bas paisa time pe aata rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Kheti nahi, toh yojana nahi",
+   "stance": "mixed",
+   "quote": "I don't own any farmland, so this scheme was never meant for me. Doesn't change anything in my life.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Finally, dada ki zameen ka haq mila",
+   "stance": "support",
+   "quote": "Dada ki zameen meri naam par 2021 mein chadhi, pehle cut-off ki wajah se nahi milta tha. Ab succession wala rule hai toh Rs.6000 saal ke milenge, bahut madad hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Zameen nahi, mujhe kya milega",
+   "stance": "mixed",
+   "quote": "Hum mason ka kaam karte hain, apni zameen nahi hai. Is yojana se mera koi lena-dena nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Portal mein naam kab chadhega?",
+   "stance": "mixed",
+   "quote": "Zameen mere naam hai, par portal pe upload nahi hua toh paisa nahi aata. Mujhe patwari ya gram panchayat office jaake naam chadhwana padega.",
+   "willComply": true,
+   "workaround": "Go to the village talati/panchayat office with Aadhaar, 7/12 land record and bank passbook to get the family uploaded on the PM-KISAN portal.",
+   "workaroundType": "compliance"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "Ab 3.5 hectare pe bhi milega",
+   "stance": "support",
+   "quote": "Pehle 2 hectare se zyada hone ki wajah se kuch nahi milta tha. Ab cap hat gaya, toh Rs.6000 saal ke aayenge, achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "Gift ki zameen, phir bhi nahi",
+   "stance": "oppose",
+   "quote": "Zameen mere naam hai, thodi si hi sahi, par gift se mili toh kehte hain paisa nahi milega. Pehle bhi nahi mil raha tha, ab bhi wahi haal hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Mere liye isme kuch nahi",
+   "stance": "mixed",
+   "quote": "Meri toh zameen hi nahi hai, toh is scheme se mera koi lena-dena nahi. Rules badle ya nahi, mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Not relevant to me, carry on",
+   "stance": "mixed",
+   "quote": "I'm a bank clerk with no agricultural land, so this scheme doesn't touch me. I've no view on the change.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "Finally, achan's land ka haq mila",
+   "stance": "support",
+   "quote": "Achan ke jaane ke baad zameen mere naam hui, aur ab succession ki wajah se mujhe Rs.6000 saal ke milenge. Bahut raahat hai, kheti ka kharcha nikal jaayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Zameen nahi, toh kuch nahi",
+   "stance": "mixed",
+   "quote": "Mere paas zameen nahi hai, bas MGNREGA ka kaam hai. Ye scheme mere liye hai hi nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Pension waalon ko nahi milta",
+   "stance": "mixed",
+   "quote": "I'm a retired government servant with a good pension and I pay income tax, so I know I'm outside this scheme. I have no complaint, and it's fair enough.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Pension hai, isliye zameen par bhi nahi",
+   "stance": "oppose",
+   "quote": "I have 1.61 hectares in my own name, but my government pension puts the family in the excluded group. Nothing changes for me, so I'll carry on without it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Aadhaar seeding karwana padega",
+   "stance": "mixed",
+   "quote": "Meri zameen purani hai aur portal par naam bhi aa gaya, par Aadhaar aur seeded account ke bina paisa nahi aayega. Ab Akshaya centre jaake Aadhaar banwana padega.",
+   "willComply": true,
+   "workaround": "Go to the Akshaya centre to get Aadhaar made, then seed it to the bank account so installments can start.",
+   "workaroundType": "compliance"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I don't own any land, so PM-KISAN was never meant for me. Nothing changes in my life with these rules.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Zameen nahi, toh yojana nahi",
+   "stance": "mixed",
+   "quote": "Main khet mein mazdoori karta hoon, apni zameen nahi hai, toh is yojana mein mera kuch nahi. Rules badle ya nahi, mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "Raj-mistri hoon, kisan nahi",
+   "stance": "mixed",
+   "quote": "Main mason ka kaam karta hoon, mere paas khet nahi hai. Ye scheme mere liye hai hi nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "Chalo, 6000 pehle jaise aate rahenge",
+   "stance": "support",
+   "quote": "Mera naam record mein hai aur portal pe bhi hai, toh Rs.2000 ki kisht aati rahegi. Mere liye kuch nahi badla, theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Pension ne rok diya, kya karein",
+   "stance": "oppose",
+   "quote": "I have no land anyway, and as a retired PSU employee my family is excluded under both versions. I won't apply, no point.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Teacher hoon, mujhe expect nahi tha",
+   "stance": "mixed",
+   "quote": "I'm a serving government teacher and pay income tax, so we're excluded, and we own no land anyway. It's fair enough, I'm not going to try claiming it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "Aadhaar ke bina paisa atka hua",
+   "stance": "mixed",
+   "quote": "Naye rules mein viraasat wali zameen ab maan li gayi, par mere paas Aadhaar aur seeded account nahi hai, isliye paisa nahi aayega. Pehle Aadhaar banwana padega, phir bank mein seed karwaungi.",
+   "willComply": true,
+   "workaround": "Get an Aadhaar made at the nearest enrolment centre, seed it to her bank account, then ask the patwari or tehsil office to get her payments started.",
+   "workaroundType": "compliance"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "Chhoti zameen, phir bhi 6000 milenge",
+   "stance": "support",
+   "quote": "Meri zameen sirf 0.08 hectare hai, par naam record mein hai aur upload ho gaya hai. Rs.2000 ki kisht mazdoori ke beech badi madad hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "Paisa aa raha hai, theek hai",
+   "stance": "support",
+   "quote": "Meri zameen chhoti hai, naam record mein hai, aur Rs.2000 ki kisht aati rehti hai. Mere liye kuch badla nahi, bas chalta rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Aadhaar seeding bina paisa atka",
+   "stance": "oppose",
+   "quote": "Zameen mere naam hai aur portal pe bhi hoon, phir bhi bank account Aadhaar se seed nahi hai to paisa nahi aa raha. Bank jaake seeding karwani padegi, tab jaake kisht milegi.",
+   "willComply": true,
+   "workaround": "Go to the bank branch with Aadhaar card and passbook and get the account seeded with Aadhaar so installments can be paid.",
+   "workaroundType": "compliance"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Zameen nahi, scheme mein kuch nahi",
+   "stance": "mixed",
+   "quote": "Meri to zameen hi nahi hai, to is yojana se mujhe kuch nahi milta. Mere liye na pehle kuch tha, na ab.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "Humare ghar pe asar nahi",
+   "stance": "mixed",
+   "quote": "We don't own any farmland, so this PM-KISAN change doesn't touch us. Ghar ka kharcha pehle jaisa hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Zameen hi nahi, mera kya lena",
+   "stance": "mixed",
+   "quote": "Mere paas toh khet hi nahi hai, mistri ka kaam karta hoon. Is scheme se mujhe kuch milne wala nahi, na pehle na ab.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Ye scheme mere liye nahi hai",
+   "stance": "mixed",
+   "quote": "I'm just an ITI trainee and my family has no farmland that I know of, so this doesn't touch me. Nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "Income tax bharta hoon, nahi milega",
+   "stance": "mixed",
+   "quote": "Dukaan ki income pe tax bharta hoon, toh family excluded hai, ye theek hi hai. Thodi si zameen hai, but Rs.6000 ke liye jhanjhat nahi chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Galat declaration, ab recovery ka darr",
+   "stance": "oppose",
+   "quote": "Hamare ghar mein income tax bharta hai, ye maine form mein chhupaya tha, ab recovery aur action ka darr hai. Naye rules mein bhi kuch nahi badla, mujhe paisa nahi milega.",
+   "willComply": true,
+   "workaround": "Stop claiming installments, go to the local patwari/agriculture office to ask how to settle any recovery, and avoid further false declarations.",
+   "workaroundType": "compliance"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "Zameen nahi, toh yojana mein jagah nahi",
+   "stance": "mixed",
+   "quote": "Mere paas khet hi nahi hai, toh PM-KISAN se mujhe kuch nahi milta, pehle bhi nahi milta tha. Mazdoori aur MGNREGA ka kaam hi sahara hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Ab 2 hectare ki rok hat gayi",
+   "stance": "support",
+   "quote": "Pehle 2.05 hectare hone se mera naam kat gaya tha, ab niyam badla toh Rs.6000 saal ke milenge. Teen kisht mein Rs.2000 aayenge, sabzi ke kharche mein kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "Income tax bharta hoon, yojana mere liye nahi",
+   "stance": "mixed",
+   "quote": "I pay income tax and have no farmland, so PM-KISAN was never meant for me, and nothing changes. Mujhe isse koi shikayat nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Humare paas zameen nahi hai, toh is yojana se mujhe kuch nahi milta. Mazdoori karke hi ghar chalta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Paisa aata rahega, theek hai",
+   "stance": "mixed",
+   "quote": "Mere liye toh kuch nahi badla, 2000 ki kisht aati rahegi. Bas budhapa hai, bank ka kaam beta dekh leta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "Zameen nahi, mujhe kuch nahi",
+   "stance": "oppose",
+   "quote": "Hamare paas zameen hi nahi hai, toh is yojana se humein kya milega. Mazdoori se hi ghar chalta hai, wahi rehega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s102": {
+   "id": "s102",
+   "bubble": "Finally, inheritance ka haq mila",
+   "stance": "support",
+   "quote": "The land came to us by succession, so it is only fair that the cut-off no longer blocks us. I will keep receiving the Rs.2000 installments, but I need to get Aadhaar done before March 2021.",
+   "willComply": true,
+   "workaround": "Apply for Aadhaar and get the bank account seeded before 31.3.2021 so payments continue after the exemption ends.",
+   "workaroundType": "compliance"
+  },
+  "s103": {
+   "id": "s103",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I don't own any land, so this scheme doesn't touch me at all. Bas naukri chahiye, yeh sab mere liye nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "Pension hai, toh yojana mere liye nahi",
+   "stance": "mixed",
+   "quote": "I retired from government service and draw a pension of around Rs.20,000, so I know this scheme is not meant for our family. Nothing has changed for me, and I have no complaint.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Income tax bharta hoon, yojana bahar",
+   "stance": "mixed",
+   "quote": "As Sarpanch I pay income tax, so our family stays excluded under both old and new rules. I have no land anyway, so I won't apply.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Rs.6000 milte rahenge, theek hai",
+   "stance": "support",
+   "quote": "Hamari 1.31 hectare zameen mere naam par hai, aur portal par upload bhi ho gaya. Rs.6000 saal ke milte rahenge, ghar ke kharche mein kaam aayenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Zameen nahi, mujhe kuch nahi milta",
+   "stance": "mixed",
+   "quote": "Hamare paas khet nahi hai, toh is yojana se mujhe kuch nahi milta. Naye niyam se mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Paisa aata rahe, bas yahi chahiye",
+   "stance": "support",
+   "quote": "Meri 0.64 hectare zameen hai, kisaan samman ke 2000 har kisht aate hain. Mere liye kuch nahi badla, bas aata rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Ab jaakar haq mila, der se sahi",
+   "stance": "support",
+   "quote": "Maa-baap ki zameen mere naam hui, pehle kehte the cutoff ke baad naam chadha to nahi milega. Ab naye rule se 6000 saal ke milenge, accha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "Mera to pehle jaisa hi chalega",
+   "stance": "support",
+   "quote": "Meri zameen ka naam December 2018 mein chadha tha, pehle bhi paisa mil raha tha. Ab bhi wahi hai, koi dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "Zameen hi nahi, yojana kya karegi",
+   "stance": "mixed",
+   "quote": "Meri to zameen hi nahi hai, to is yojana se mujhe kuch nahi milta. Mere liye MGNREGA ka kaam hi sahara hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "Zameen nahi, to hamara kya",
+   "stance": "mixed",
+   "quote": "Hum to mazdoori karte hain, zameen nahi hai, isliye kisaan yojana ka paisa hamare liye nahi. Kuch badla nahi mere liye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Bina zameen ke kuch nahi milta",
+   "stance": "mixed",
+   "quote": "Main khet mein mazdoori karti hoon, apni zameen nahi hai. Ye paisa hum jaison ko nahi milta, to mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "Mera isse koi lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Main auto chalata hoon, zameen nahi hai, to PM-KISAN se mera koi lena-dena nahi. Rules badle ya nahi, mujhe farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Society ki zameen, paisa nahi milega",
+   "stance": "oppose",
+   "quote": "As secretary, the land sits with the institution, so the rules exclude it from PM-KISAN, and that hasn't changed. I can't claim it, and I won't try to push it through as a personal holding.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "Zameen nahi, toh kuch nahi",
+   "stance": "mixed",
+   "quote": "Meri apni zameen toh hai nahi, isliye is yojana se mujhe kuch nahi milta. Purane aur naye niyam mein mere liye koi farak nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Mazdoori hi apna sahara hai",
+   "stance": "mixed",
+   "quote": "Main khet mein mazdoori karti hoon, zameen apne naam nahi hai. Toh PM-KISAN ka mujhe koi fayda nahi, bas mazdoori pe hi chalna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Ab jaake hamara bhi mila",
+   "stance": "support",
+   "quote": "Pehle 2 hectare se zyada hone ki wajah se humein kuch nahi milta tha, ab Rs.6000 saal ke mil rahe hain. Khaad-beej mein thoda sahara ho jayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Pehle jaisa hi chal raha hai",
+   "stance": "support",
+   "quote": "Mere liye toh kuch badla nahi, Rs.2000 ki kisht aati rehti hai. Isse ghar ke chhote kharche nikal jaate hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Meri toh zameen hi nahi hai, MGNREGA ki mazdoori se ghar chalta hai. Is yojana se mujhe pehle bhi kuch nahi mila, ab bhi nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s109": {
+   "id": "s109",
+   "bubble": "Zameen nahi, toh yojana nahi",
+   "stance": "mixed",
+   "quote": "Main kheton mein dihadi karta hoon, apni zameen nahi hai. Toh PM-KISAN se mujhe koi fark nahi padta, jaisa pehle tha waisa hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Chhoti zameen, paisa milta rahega",
+   "stance": "support",
+   "quote": "Meri thodi si zameen hai aur mere naam hi chadhi hui hai, aur Rs.6000 saal ke aate rahenge. Naye niyam se mere liye kuch nahi badla, theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Mera isse kya lena-dena",
+   "stance": "mixed",
+   "quote": "Main ITI kar rahi hoon, hamari zameen ka koi record nahi hai. Ye niyam mujh par lagu hi nahi hota.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "Mera isse koi lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Main student hoon, mere paas zameen nahi hai, toh PM-KISAN mujhe lagta hi nahi. Mere liye kuch change nahi hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Income tax? Galti se likha gaya shayad",
+   "stance": "oppose",
+   "quote": "Meri thodi si zameen hai aur main khet mazdoori karta hoon, par family ka income tax bhara hua dikh raha hai, isliye exclude ho gaye. Upar se false declaration ka recovery aur penal action ka darr hai, bahut tension hai.",
+   "willComply": true,
+   "workaround": "Check karega ki income tax record kiska hai (PAN galat use hua ya nahi) aur block office/CSC jaakar correction ya clarification maangega. Recovery notice aaye toh paisa wapas karne ki baat karega.",
+   "workaroundType": "compliance"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "Mere paas zameen hi nahi hai",
+   "stance": "mixed",
+   "quote": "Main bank mein kaam karti hoon, income tax bharti hoon aur hamari zameen nahi hai. PM-KISAN mere liye relevant nahi hai, toh rule se farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Zameen nahi, scheme se kya matlab",
+   "stance": "mixed",
+   "quote": "Hamare paas khet nahi hai, main factory mein supervisor hoon. Ye scheme humare liye hai hi nahi, toh koi asar nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Meri zameen hi nahi hai, toh is yojana se mujhe kuch lena-dena nahi. Abhi ITI khatam karke kaam dhundhna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Zameen nahi, toh yojana nahi",
+   "stance": "mixed",
+   "quote": "Main doosron ke khet mein kaam karta hoon, apni zameen nahi hai. Yeh PM-KISAN wala paisa mere jaise ke liye nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Ab zameen hi nahi bachi",
+   "stance": "mixed",
+   "quote": "Meri ab koi zameen nahi hai, aadhaar bhi nahi bana. Is niyam se mujhe kuch farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Finally, 4.48 hectare par bhi milega",
+   "stance": "support",
+   "quote": "Pehle 2 hectare ki limit ki wajah se mera naam kat jaata tha, ab Rs.6000 saal ke milenge. Chhota sahi, but dairy ke kharche mein kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s120": {
+   "id": "s120",
+   "bubble": "Zameen nahi, toh yojana bhi nahi",
+   "stance": "mixed",
+   "quote": "Mere paas khet hi nahi hai, toh PM-KISAN ka sawaal hi nahi uthta. Mistri ka kaam chal raha hai, usi pe dhyan hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Paisa milta rahega, tasalli hai",
+   "stance": "support",
+   "quote": "Meri zameen choti hai aur naam record mein hai, toh Rs.2000 ki kisht aati rahegi. Dhaan ke kharche mein thodi madad ho jaati hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Chhoti zameen, kisht ka sahara",
+   "stance": "support",
+   "quote": "Meri 0.22 hectare zameen hai aur MGNREGA ki kamai kam hai, toh ye Rs.6000 saal ka bada sahara hai. Kuch badla nahi, bas aate rahe paise.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "Income tax bhara, ab NRI bhi",
+   "stance": "oppose",
+   "quote": "Income tax main pehle bhi bharta tha, toh pehle bhi nahi milta tha; ab NRI wali line bhi lag gayi. Zameen meri hai, par is yojana ka paisa ab nahi aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Pehle jaisa hi, paisa aata rahe",
+   "stance": "support",
+   "quote": "Mere liye toh kuch nahi badla, Rs.2000 ki kist aati rahegi. Zameen mere naam hai, bas yahi sahara hai budhape mein.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Ab 2.3 hectare par bhi milega",
+   "stance": "support",
+   "quote": "Pehle 2 hectare se zyada zameen thi toh kuch nahi milta tha, ab Rs.6000 saal ke mil rahe hain. Chhoti raahat hai, par khaad-beej mein kaam aayegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s130": {
+   "id": "s130",
+   "bubble": "Mere liye same hai, theek hai",
+   "stance": "support",
+   "quote": "Wasiyat se zameen mere naam December 2018 mein chadhi thi, aur pehle bhi paisa mila, ab bhi mil raha hai. Pehli kist thodi kam aayi thi, uska koi gila nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s131": {
+   "id": "s131",
+   "bubble": "Mera case clear hai, not eligible",
+   "stance": "oppose",
+   "quote": "I own no agricultural land, I pay income tax and I practise as a CA, so I'm not in the picture for PM-KISAN anyway. Nothing changes for me and I have no complaint.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Paisa milta rahe, bas Aadhaar ka dar",
+   "stance": "mixed",
+   "quote": "Abhi toh Rs.6000 saal ke mil rahe hain, bina Aadhaar ke bhi. Par suna hai ye chhoot 31 March 2021 tak hi hai, toh Aadhaar banwana padega.",
+   "willComply": true,
+   "workaround": "Aadhaar enrolment karwa ke bank account seed karwayegi, taaki chhoot khatam hone par bhi paisa na ruke.",
+   "workaroundType": "compliance"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "Meri zameen nahi, kuch nahi milega",
+   "stance": "mixed",
+   "quote": "Ab meri apni zameen nahi hai, toh is yojana se mujhe kuch nahi milta. Rules badle ya nahi, mere liye ek jaisa hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Teacher hoon, mujhe toh milna nahi",
+   "stance": "oppose",
+   "quote": "I'm a government teacher and I pay income tax, so the family is excluded under both versions. The gifted land is in my name, but it makes no difference to me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "Silai se hi ghar chalta hai",
+   "stance": "mixed",
+   "quote": "Meri zameen nahi hai, toh is scheme mein mera koi hissa nahi. Mera kaam silai se chalta hai, aur wahi chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "Version B adds farmers who were above the 2 ha cap and heirs who inherit after the cut-off, but most of the residents still left out are stuck on portal upload or Aadhaar seeding, and a few gaps let ineligible families keep being paid.",
+  "loopholes": [
+   {
+    "title": "NRI families already registered keep getting paid",
+    "mechanism": "The NRI bar only applies at fresh upload. An NRI family that was uploaded before the revision keeps receiving installments, and so does any family that registers while the member is home on leave and moves abroad afterwards.",
+    "personaIds": [
+     "s2",
+     "s123",
+     "s52"
+    ],
+    "clauseGap": "R10 (B 4.1(c)): 'being newly uploaded' limits the exclusion to new registrations.",
+    "severity": "high",
+    "patch": "Apply 4.1(c) to every family, whether already registered or newly uploaded, from the next trimester, without recovering installments received in good faith."
+   },
+   {
+    "title": "No duty to report later changes, and recovery covers only false declarations",
+    "mechanism": "A family that later starts paying income tax, takes a government job, or sells all its land has no duty to tell anyone. Recovery covers only a false declaration made at entry, so later ineligibility is caught only if someone notices. Meanwhile, wrong PAN matches can wrongly exclude genuine farmers.",
+    "personaIds": [
+     "s16",
+     "s40",
+     "s87",
+     "s117"
+    ],
+    "clauseGap": "R11 (B 4.2) only covers a family that 'falsely declared'; R21 (B 5.3.3(ii)) sets no reporting duty.",
+    "severity": "high",
+    "patch": "Require families to report, within 30 days, any change that brings them under 4.1 or 5.3.3(ii); make benefits received after the change recoverable; and give a hearing before excluding or recovering on income-tax or PAN data."
+   },
+   {
+    "title": "Will versus succession, and the start date for late updates",
+    "mechanism": "B allows succession on death but bars a will, even though a will also takes effect on death. Transfers to non-heirs can therefore be recorded as 'succession'. For deaths before 01.12.2018 there is no time limit on updating the records and no rule on when payment starts, which invites arrears claims going back to 2018.",
+    "personaIds": [
+     "s130",
+     "s27",
+     "s25",
+     "s44",
+     "s56",
+     "s93"
+    ],
+    "clauseGap": "R19/R20 (B 5.3.3(i)-(ii), 5.3.4) list 'will' among barred transfers but leave 'succession' undefined; R18 (B 5.3.1) gives no date from which payment starts.",
+    "severity": "medium",
+    "patch": "Define succession as passing to legal heirs on death, shown by a death certificate and a mutation order; treat a bequest to anyone other than a legal heir as a barred transfer; and pay from the trimester in which the records are updated."
+   },
+   {
+    "title": "Village and block panchayat heads are not excluded",
+    "mechanism": "The exclusion stops at District Panchayat Chairperson and Municipal Corporation Mayor. A sitting Sarpanch, a Block Panchayat Chairperson or a Municipal Council chair with land qualifies unless they pay income tax.",
+    "personaIds": [
+     "s105"
+    ],
+    "clauseGap": "R5 (B 4.1(b)(ii)): the list of elected offices is closed.",
+    "severity": "medium",
+    "patch": "Add Sarpanch/Gram Pradhan, Block Panchayat Chairperson and Municipal Council Chairperson, present or former, to 4.1(b)(ii)."
+   },
+   {
+    "title": "Professionals can self-declare that they do not practise",
+    "mechanism": "A registered doctor, CA or lawyer avoids the exclusion just by saying they do not practise. Nothing is checked against the registering council.",
+    "personaIds": [
+     "s131",
+     "s52"
+    ],
+    "clauseGap": "R9 (B 4.1(b)(vi)): 'practising' rests only on self-declaration.",
+    "severity": "low",
+    "patch": "Require a registered professional who claims not to practise to submit a non-practice or suspension record from the registering council."
+   }
+  ],
+  "amendmentText": "Amendment to the PM-KISAN Operational Guidelines (as on 29.03.2020)\n\n1. In para 4.1(c), for \"being newly uploaded\" substitute \"whether already registered or newly uploaded\". Existing NRI beneficiaries shall be removed from the next trimester. Installments already received in good faith shall not be recovered.\n\n2. In para 4.1(b)(ii), after \"District Panchayat Chairperson\" insert \"Sarpanch/Gram Pradhan, Block Panchayat Chairperson, Municipal Council Chairperson\".\n\n3. In para 4.1(b)(vi), a registered professional claiming non-practice shall furnish a certificate from the registering council.\n\n4. After para 4.2 insert:\n\"4.3 A beneficiary family shall intimate, within 30 days, any change bringing it under para 4.1 or 5.3.3(ii). Benefits received after such change are recoverable.\n4.4 No exclusion or recovery based on income-tax or PAN data shall be made without verification and an opportunity of being heard.\"\n\n5. After para 5.3.4 insert:\n\"5.3.5 'Succession' means devolution on death to legal heirs, evidenced by a death certificate and a mutation order. A bequest to a person other than a legal heir is a transfer under 5.3.3(ii). Under 5.3.1, the benefit is payable from the trimester in which the land records are updated.\"",
+  "townhall": {
+   "group": "Uttar Pradesh",
+   "lines": [
+    {
+     "personaId": "s46",
+     "text": "Ghar mein ek sarkari naukri wala hai, toh hamara naam kat gaya. Main MGNREGA pe din kaat raha hoon, phir bhi bahar."
+    },
+    {
+     "personaId": "s48",
+     "text": "Meri zameen 2 hectare se zyada hai, limit hati toh 6000 aane lage. Rule toh rule hai, tumhare ghar mein naukri hai na."
+    },
+    {
+     "personaId": "s46",
+     "text": "Naukri bhai ki hai, khet main jotta hoon. Aap bade kisaan ho aur paisa le rahe ho, yeh kaisa insaaf?"
+    },
+    {
+     "personaId": "s40",
+     "text": "Main tax bharta hoon, form mein galti ki, ab recovery ka darr hai. Par jo baad mein taxpayer bane, unse koi nahi poochta."
+    },
+    {
+     "personaId": "s48",
+     "text": "Main toh tax nahi bharta, sab sahi bhara. Jinka status badla, unhe khud batana chahiye, warna seedhe log bhi shak mein aate hain."
+    },
+    {
+     "personaId": "s40",
+     "text": "Isiliye niyam chahiye ki badlaav batao, warna paisa wapas. Mujhe toh notice aa raha hai, doosre aaram se le rahe hain."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 105946,
+  "workers": 23,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 255987
+ }
+}

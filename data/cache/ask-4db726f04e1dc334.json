@@ -1,0 +1,9 @@
+{
+ "answer": "Dekhiye, meri diesel gaadi ka number 0 pe khatam hota hai, toh 29 April, jo odd date hai, us din mujhe gaadi nahi chalani, warna Rs 2000 ka challan. Mujhe Seelampur se subah 9:15 ke aas-paas nikalna hota hai, aur Metro ya bus se jaane mein extra time lagta hai, toh mere liye fair tab hoga jab Metro aur bus ki frequency sach mein badhe aur last-mile ke liye feeder bus Seelampur jaisi jagah tak aaye. Doosra, rule sab pe barabar lage, matlab jo exemption wali list hai woh chhoti aur saaf rahe, aur do-teen din pehle se clearly bataya jaye taaki main office mein WFH ya carpool pehle se set kar sakoon. Pura mahina nahi, bas kuch hafte chale aur uske baad dekha jaye ki pollution sach mein kam hua ya nahi, tab main maan lunga ki rule theek tha.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "personaId": "s1",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:05:32.103Z"
+}

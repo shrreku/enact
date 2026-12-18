@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-87c4f9b8e21d",
+ "ctxKey": "default",
+ "question": "Is the 40% rate on cigarettes and sugary drinks fair?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "yes",
+   "reason": "Hum cigarette-cold drink nahi lete, nuksaan karte hain toh 40% theek hai."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Pan masala aur cold drink pe 40% bhaari lagta hai, meri kamai kam hai."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "Sehat ko nuksaan wali cheezon pe zyada tax theek hai, main use nahi karta."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks harmful hain, high tax se consumption ghategi, sahi hai."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "yes",
+   "reason": "Cigarettes harm health, so 40% is fair. Overall I gain from other cuts anyway."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "I'm a student with tiny money; 40% on my drinks and cigarettes pinches."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "yes",
+   "reason": "Cigarettes and sugary drinks are harmful, 40% seems fine. I don't use them."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Pan masala and cold drink are my small pleasures; 40% hurts on my income."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Cigarette and sugary drink badly harm health, higher tax is fair, I don't use them."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Gareeb ka ek hi nasha hai, 40% bahut zyada hai on my small kamai."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Pan masala and cigarette already costly; 40% is too much for us."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Sin goods should be taxed heavy; I don't smoke or drink these."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Pan masala aur cigarette pe 40% zyada hai, meri kamai kam hai, bojh lagta hai."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks sehat ke liye kharab hain, high tax theek hai."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "yes",
+   "reason": "Main use nahi karta, nuksan wali cheezon pe zyada tax theek lagta hai."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "yes",
+   "reason": "Sin goods pe 40% sahi hai, health cost kam hoga."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "yes",
+   "reason": "Cigarette, cold drink sehat bigaadte hain, mehnga hona theek hai, mujhe farak nahi."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "yes",
+   "reason": "Nuksan wali cheezon pe zyada tax theek hai, main khareedta nahi."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "unsure",
+   "reason": "Cigarette mehngi hui, par sehat ke liye shayad theek. Mixed feelings hain."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "unsure",
+   "reason": "Cold drink mehnga hua, jeb pe lagta hai, par sehat ke liye theek bhi."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "yes",
+   "reason": "Main cigarette ya cold drink nahi leti, 40% theek hai, health ke liye bura hai."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Cold drink pe 28 se 40% bahut zyada hai, mujhe chubhta hai."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Pan masala pe 40% garib mazdoor pe bojh hai, bahut zyada."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Cigarette ki aadat hai, 40% se bojh badha, fair nahi lagta."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks nuksan karte hain, zyada tax theek hai."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "unsure",
+   "reason": "Thoda smoking aur drinks lete hain, par health ke liye shayad theek."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "Pan masala harmful hai, high tax se kam kharid hogi, theek hai."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "yes",
+   "reason": "Sugary drinks sehat ko bigaadte hain, 40% chalega, baaki mein bachat hai."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "yes",
+   "reason": "Cigarette peene wale ko tax lagna theek hai, baaki cheezein sasti hui hain."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "yes",
+   "reason": "Bidi ka tax kam hua, aur cold drink mehengi ho to chalega."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks sehat ke liye kharab hain, 40% theek hai."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "yes",
+   "reason": "Nuksaan wali cheezon par zyada tax theek hai, mera kharcha kam hua."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "unsure",
+   "reason": "Cigarette nahi peeti, par cold drink aur gaming mehenge lagenge, thoda dard hai."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "yes",
+   "reason": "Nasha aur meetha pe tax zyada ho, roz ki cheezein sasti hui."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "yes",
+   "reason": "Sehat ko nuksaan wali cheezon par zyada tax theek lagta hai."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "unsure",
+   "reason": "Pan masala mehenga hua, par bidi sasti; nasha chhodna mushkil hai."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks par zyada tax sahi hai, hum nahi lete."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "yes",
+   "reason": "Sehat kharab karne wali cheezon par 40% theek hai."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "unsure",
+   "reason": "Cigarette mehengi hogi, par baaki tax kam hua; sehat ke liye theek hi hai."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "unsure",
+   "reason": "Pan masala aur gaming mehenge ho gaye, jeb pe asar padta hai."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "yes",
+   "reason": "Main cigarette ya cold drink nahi leta, toh theek hai. Nuksaan karne wali cheez pe zyada tax chalega."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "unsure",
+   "reason": "Cigarette mehngi hogi mere liye, par health ke liye sahi bhi hai. Bimari ka kharcha bhi dekhna."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Garib ka thoda sa cold drink aur gaming bhi mehnga ho gaya, bojh humpe padta hai."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "unsure",
+   "reason": "Cold drink thoda mehnga hoga, par health ke liye theek lagta hai. Delivery pe tax ka darr hai."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Kamai bahut kam hai, chhoti chhoti cheezon pe 40% zyada lagta hai."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "unsure",
+   "reason": "Cold drink kabhi kabhi leti hoon, sehat ke liye theek, par kharcha badhega."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Student hoon, cold drink aur gaming pe 40% bahut zyada hai, jeb pe bojh."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "yes",
+   "reason": "Sin goods pe zyada tax sahi hai, sehat ko nuksaan hota hai, mujhe farak nahi."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drink nuksandeh hain, inpe 40% theek hai. Mujhe asar nahi."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Main ye sab nahi leta, nashe pe zyada tax lagna theek hai."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "unsure",
+   "reason": "Tax sehat ke liye sahi hai, par mera cigarette aur drinks ka kharcha badh gaya."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "yes",
+   "reason": "Cigarette aur meethe drinks sehat bigaadte hain, 40% fair hai, main use nahi karti."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "unsure",
+   "reason": "Soft drink thoda hi leta hoon, mujhe zyada farak nahi padta."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "Main na cigarette peeta hoon na cold drink, sehat ke liye theek hai."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "Nuksan wali cheezon par zyada tax theek hai, baaki sab sasta hua."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Gareeb ki aadat par 40% bahut zyada hai, pan masala cigarette mehnge ho gaye."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Cigarette aur cold drink sehat bigadte hain, tax zyada hona chahiye."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Mazdoor ke liye bidi aur cold drink ka 40% bojh lagta hai."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "yes",
+   "reason": "Sugary drinks par high tax sahi hai, sehat ke liye achha."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "unsure",
+   "reason": "Cigarette mehngi hogi, par sehat ke liye shayad theek hai."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "yes",
+   "reason": "Cold drinks aur cigarette nuksaan karte hain, 40% theek hai. Baaki cheezein sasti hui."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "unsure",
+   "reason": "Cold drink thoda mehnga hoga, par baaki sasta hua. Samajh nahi aata."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Sugary drinks par zyada tax theek hai, sehat ke liye achha hai."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Cigarette aur meetha pani nuksaan karte hain, zyada tax theek hai. Mujhe fark nahi."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Pan masala aur cigarette pehle se mehnge, ab aur 40%? Gareeb par bojh."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Pan masala aur satta par 40% bahut zyada hai, meri kamai kam hai."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "no",
+   "reason": "Cold drink aur pan masala par tax badha, hum kamane waalon par maar hai."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Cigarette aur pan masala par aur tax badha diya, jeb par bojh padta hai."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "yes",
+   "reason": "Cold drinks sugar wali hain, 40% theek hai. Baaki cheezein sasti hui, mujhe fayda."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Cigarette pe 28 se 40% zyada hai, garib ki jeb pe bojh padta hai."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "yes",
+   "reason": "Cigarette aur cold drink nuksan karte hain, unpe zyada tax theek hai. Hum nahi peete."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Nasheli cheezon pe tax zyada ho, theek hai. Mere kharche pe asar nahi."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Pan masala pe tax badh gaya, meri kamai kam hai, yeh theek nahi lagta."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "yes",
+   "reason": "Cold drink aur juye pe zyada tax theek hai, sehat ke liye achha."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Main cigarette nahi leta, nuksaan wali cheezon pe zyada tax sahi hai."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Cigarette pe 40% bahut zyada, gareeb ki jeb pe bojh padta hai."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Cigarette mehngi ho to theek, sehat ke liye buri cheez hai."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "yes",
+   "reason": "Sin goods pe high tax fair hai, sehat kharcha kam hoga."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "unsure",
+   "reason": "Pan masala mehnga hua, par nuksaan wali cheez hai, samajh nahi aata."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Pan masala aur cold drink pe 40% mere jaise mazdoor ko chubhta hai."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks harmful hain, 40% theek hai; main to use nahi karta."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "yes",
+   "reason": "Health ke liye bura hai, tax zyada hona chahiye. Bidi par kam hua, phir bhi theek."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "unsure",
+   "reason": "Cigarette ka pata nahi, par cold drinks mehngi hui toh thoda bura lagta hai."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Cigarette peeta hoon, 28 se 40% bahut zyada hai, gareeb par bojh."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "yes",
+   "reason": "Cigarette aur cold drink ka shauk nuksaan karta hai, 40% theek hai. Mujhe baaki sasta mila."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "unsure",
+   "reason": "Pan masala aur cold drink pe mehnga hua, par baaki cheezein sasti hui, samajh nahi aata."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Sin goods pe high tax sahi hai, health ke liye kharab hain. Main use nahi karta."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Nashe wali cheezon pe zyada tax theek hai, dawai sasti hui yeh achha hai."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Pan masala pe 40% bahut zyada hai, meri roz ki kharid hai, garib pe bojh."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks sehat ke liye kharab hain, high tax theek hai."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Pan masala aur cold drink pe 40% zyada lagta hai, kamai kam hai."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "unsure",
+   "reason": "Bidi to sasti hui mere liye, par sin goods pe tax theek lagta hai."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "yes",
+   "reason": "Cigarettes aur sugary drinks health ke liye kharab hain, 40% theek hai."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "yes",
+   "reason": "Sin goods par high tax fair hai, health costs kam honge."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "yes",
+   "reason": "Nuksaan wali cheezon par zyada tax theek hai, meri dawai aur insurance sasti hui."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "yes",
+   "reason": "Cigarette aur cold drink par 40% sahi hai, sehat ke liye bura hai."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "yes",
+   "reason": "Cold drinks aur pan masala pe 40% theek hai, sehat ke liye kharab hai."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "yes",
+   "reason": "Sugary drinks pe high tax sahi hai, health cost kam karne ke liye."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "unsure",
+   "reason": "Main ye cheezein kharidti nahi, mujhe iska zyada pata nahi."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Bidi aur cold drink gareeb ki aadat hai, 40% bojh lagta hai."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks par 40% theek hai, sehat ke liye kharab hain."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "unsure",
+   "reason": "Bidi aur cola leta hoon, 40% thoda zyada lagta hai, par sehat ke liye theek."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "Medical store chalata hoon, jaanta hoon nuksan; sugary drinks par zyada tax theek hai."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Gareeb ka pan masala aur bidi mehenga ho gaya, hum par bojh padta hai."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "Bidi pe rate kam hua, cold drink pe 40% theek hai, sehat ke liye kharab hai."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Cigarette aur meethe drinks nuksaan karte hain, 40% theek hai, baaki cheezein sasti hui."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Meri cigarette 28 se 40% ho gayi, gareeb ke liye bahut zyada hai."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Mere drinks aur gaming pe tax badh gaya, thodi kamai mein bojh lagta hai."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "yes",
+   "reason": "Sugary drinks sehat ke liye kharab hain, 40% chalega, insurance sasta hua."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "yes",
+   "reason": "Nasha aur sugary cheezein mehngi honi chahiye, mujhe to kaafi fayda hua."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Pan masala aur cold drink pe 40% zyada hai, meri kamai kam hai."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "unsure",
+   "reason": "Sehat ke liye theek lagta hai, par thanda peena bhi gareeb ka shauk hai."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks nuksaan karte hain, 40% theek hai. Mujhe to fayda hai."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "unsure",
+   "reason": "Cold drink thoda mehnga hoga, par baaki sab sasta hua, insurance bhi free."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "yes",
+   "reason": "Sehat ke liye kharab cheezein hain, 40% theek hai. Mera kharcha ghata hai."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "yes",
+   "reason": "Cigarette, sugary drinks par zyada tax theek hai, baaki cheezein sasti hui."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "yes",
+   "reason": "Main cigarette ya cold drink nahi leti, mere liye theek hai. Nuksan karne wali cheez par tax sahi."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Gareeb ka ek hi nasha hai, gutka cigarette par 40% bahut zyada hai."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Meri kamai kam hai, bidi cigarette mehngi hogi toh jeb par bojh padega."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "yes",
+   "reason": "Cigarette aur cold drink sehat ke liye kharab hain, 40% tax theek hai."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "yes",
+   "reason": "Cigarette aur cold drink mere liye nahi, nuksan karte hain, 40% theek hai."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "unsure",
+   "reason": "Cigarette pe theek hai, par meri cold drink mehngi hui, thoda bura lagta hai."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "unsure",
+   "reason": "Cigarette pe sahi, par cold drink pe 40% thoda zyada lagta hai."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "yes",
+   "reason": "Sehat ke liye kharab cheezein hain, inpe zyada tax theek hai."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "Cigarette sehat ke liye kharab hai, 40% theek hai; baaki cheezein sasti hui."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "yes",
+   "reason": "Cold drink thoda mehnga hua, par sehat ke liye kharab hai, theek hai."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks par zyada tax theek hai, sehat ko nuksan karte hain."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "yes",
+   "reason": "Sin goods par 40% reasonable hai; mera kharcha badhega par policy sahi hai."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "yes",
+   "reason": "Cigarettes harmful hain, 40% theek hai. Mujhe baaki items pe fayda mila, fine."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "yes",
+   "reason": "Cold drinks pe 40% chalega, sehat ke liye kharab hai; baaki cheezein sasti hui."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "yes",
+   "reason": "Sin goods pe zyada tax theek hai, main use nahi karta, mujhe farak nahi."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Garib ke liye cold drink aur tobacco ka shauk bhi mehenga ho gaya, thoda unfair."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "yes",
+   "reason": "Cigarette aur sugary drinks health ke liye kharab hain, 40% theek hai."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "yes",
+   "reason": "Nuksan wali cheezon par zyada tax theek hai, mere saaman par to sasta hua."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "unsure",
+   "reason": "Sin goods par tax theek, par pan masala meri aadat hai, jeb par bhaari."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Meri kamai kam hai, cigarette pe 40% bahut zyada lagta hai, gareeb ko maar."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 25874
+}

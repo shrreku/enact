@@ -1,0 +1,9 @@
+{
+ "answer": "Yaar, mera plate RJ number hai aur last digit 9 hai, toh odd plate ban hota hai even dates pe, aur Faridabad se Badarpur border cross karke Delhi jaana mera roz ka hai. 22 April, Friday ko shaam 7:30 baje wapas aana tha, par woh even date hai toh gaadi Delhi mein chalana Rs 2000 ke challan wala ho gaya, aur bahar ki registration hone se koi chhoot nahi milti. Toh 15 se 30 April tak har even date pe (16, 18, 20... 30) mujhe ya toh metro/cab lena padega ya kisi colleague ke saath even-plate gaadi mein jaana padega, warna client visits plan karne padenge un dates ke hisaab se. Pehle kuch farak nahi tha, ab har hafte kaafi jugaad karna padega, par Sunday free hai toh wahan dikkat nahi.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "personaId": "s16",
+ "question": "How does this change your month?",
+ "at": "2026-12-18T06:05:45.225Z"
+}

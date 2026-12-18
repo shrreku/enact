@@ -1,0 +1,1596 @@
+{
+ "key": "228d44f86a989b4d",
+ "reactions": {
+  "s1": {
+   "id": "s1",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh July ho ya November, mere roz ke kaam waise hi chalenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Aaj toh theek hai",
+   "stance": "mixed",
+   "quote": "My petrol car is exactly fifteen years old today, so I'm fine to drive it today. The November fuel date doesn't change that for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Meri shift toh waise hi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh petrol pump ki date badalne se meri shift pe jaane mein koi farq nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "Mera thela waise hi chalega",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh mere thele ke kaam par is badlav ka koi asar nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s103": {
+   "id": "s103",
+   "bubble": "Meri cab pe farq nahi",
+   "stance": "mixed",
+   "quote": "Meri cab par diesel-petrol wali umar ki limit nahi lagti, toh main apni rides waise hi lunga. Pump pe checking ka system lagwana authorities ka kaam hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Mera kaam waise hi chalega",
+   "stance": "mixed",
+   "quote": "Main apni gaadi se site nahi jaati, mere paas gaadi hai hi nahi. Mere liye is badlav se kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s141": {
+   "id": "s141",
+   "bubble": "Abhi meri gaadi theek hai",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi abhi pandrah saal ki bhi nahi hui. Main dukaan ke kaam ke liye use pehle ki tarah chala sakti hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s19": {
+   "id": "s19",
+   "bubble": "Today I can still refuel",
+   "stance": "mixed",
+   "quote": "I can still refuel before my shift today, but my car is so close to the cutoff that I need a plan for getting to work.",
+   "willComply": true,
+   "workaround": "Check the Metro and feeder options for his hospital commute.",
+   "workaroundType": "substitution"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Mere kaam pe farq nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi abhi age limit ke andar hai, toh dukaan ke kaam ke liye mera aana-jaana waise hi rahega. Delhi ki tareekh badalne se mere is chakkar pe koi farq nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump ki tareekh badalne se mere roz ke kaam pe koi farq nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "Delivery kaise karunga ab main",
+   "stance": "oppose",
+   "quote": "Sonipat mein pump ne meri gaadi pehchaan li, toh ab mujhe petrol nahi milega aur gaadi par karwai bhi hogi. Main delivery se kamata hoon, aur doosri gaadi ka kharcha uthana mere liye aasaan nahi hai.",
+   "willComply": true,
+   "workaround": "Ask his delivery dispatcher about renting an eligible vehicle by the shift.",
+   "workaroundType": "substitution"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "Ek hi tareekh, samajhna aasan",
+   "stance": "support",
+   "quote": "Mere paas gaadi nahi hai, par mujhe theek lagta hai ki Delhi aur paas ke un paanch zilon mein pump wala niyam ek hi din se laga. Alag-alag tareekh yaad nahi rakhni padti.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Mera roz ka kaam wahi",
+   "stance": "mixed",
+   "quote": "Main ghar ke kaam ke liye apni gaadi par nirbhar nahi hoon, mere paas gaadi hai hi nahi. Tareekh badli hai, par meri dincharya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s137": {
+   "id": "s137",
+   "bubble": "Tareekh badli, sadak ka niyam nahi",
+   "stance": "support",
+   "quote": "Mere paas gaadi nahi hai, par mujhe theek lagta hai ki pump ki tareekh aage karne se sadak wala niyam nahi badla. Main dono ko alag hi samajhta hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s156": {
+   "id": "s156",
+   "bubble": "Mere liye same hi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh July ho ya November, mere ghar ke kaam waise hi chalenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "Mere liye toh kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh July ho ya November, meri dukaan ki duty pe koi farq nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Same date makes more sense",
+   "stance": "support",
+   "quote": "I’d rather have Delhi and the nearby districts start fuel checks on the same date. My petrol car is only twelve years old, so nothing changes for me at the pump.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "Scan hua, ride pe chalo",
+   "stance": "mixed",
+   "quote": "Pump pe number plate scan hui, par meri cab pe fuel rokne wala rule laga nahi. Mere liye toh bas fuel bharwa ke agli ride leni hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Mera kaam waise hi chalega",
+   "stance": "mixed",
+   "quote": "Meri apni gaadi nahi hai, isliye tareekh badalne se meri service calls pe koi asar nahi. Main bas chahti hoon ki pump walon ko saaf pata ho, kab se kya karna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "Meri bike abhi theek hai",
+   "stance": "mixed",
+   "quote": "Meri petrol bike abhi pandrah saal ki nahi hui, toh Delhi ke bahar bhi fuel ko leke meri delivery nahi atkegi. Alag jagah ki alag tareekh yaad rakhna thoda confusing hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "Ek hi tareekh yaad rahegi",
+   "stance": "support",
+   "quote": "Main gaadi nahi rakhta, toh mere liye seedha koi farq nahi hai. Par Delhi aur un paanch zilon mein fuel rokne ki ek hi tareekh ho, toh mujhe samajhna aasaan lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Meri shift pe farq nahi",
+   "stance": "mixed",
+   "quote": "Meri khud ki gaadi nahi hai, toh fuel wali date badli ya nahi, mere store aane-jaane mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s144": {
+   "id": "s144",
+   "bubble": "My shift drive stays unchanged",
+   "stance": "support",
+   "quote": "My petrol car is only five years old, so I can keep driving to my shifts as usual. I think having one fuel-denial start date for Delhi and those five districts makes the change easier to follow.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Clear dates are always welcome",
+   "stance": "support",
+   "quote": "I think having the same start date in Delhi and the neighbouring districts makes the fuel rule easier to explain. It doesn't change anything for me personally.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Mera fuel toh mil jayega",
+   "stance": "mixed",
+   "quote": "Meri gaadi par umar wali rok nahi hai, toh main pehle ki tarah fuel bharwa lunga. Pump pe number check ho, bas usmein zyada waqt na lage.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "No change for my diesel",
+   "stance": "mixed",
+   "quote": "I checked my registration date, and my diesel isn't old enough for the rule to apply. I'm fine with the pump checking, as long as it reads the record correctly.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Mera aana jaana wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh meri duty pe aane-jaane mein kuch nahi badlega. July ho ya November, mere liye baat wahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Mere ghar mein kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump ki tareekh badalne se mere ghar ke kaam par koi farq nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "Mera thela waise hi chalega",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh fuel wali tareekh se meri dukandari par koi farq nahi padta. Main apna thela roz ki tarah lagaunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Meri gaadi abhi theek hai",
+   "stance": "support",
+   "quote": "Meri petrol gaadi abhi pandrah saal purani nahi hai, toh Ghaziabad mein fuel bharwane mein mujhe is rule se dikkat nahi hai. Delhi aur Ghaziabad ki tareekh ek ho gayi, yaad rakhna aasaan hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "A day over, no fuel",
+   "stance": "oppose",
+   "quote": "I'm frustrated that my car is just one day past fifteen years and the Sonipat pump has to refuse me fuel. Delhi moving its start date doesn't change anything for me here.",
+   "willComply": true,
+   "workaround": "Leave the car off public roads and book a cab for the onward trip.",
+   "workaroundType": "substitution"
+  },
+  "s138": {
+   "id": "s138",
+   "bubble": "Meri site ka safar wahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump ka rule kab shuru ho, mere site jaane mein kuch nahi badlega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s153": {
+   "id": "s153",
+   "bubble": "Mere kaam pe farq nahi",
+   "stance": "mixed",
+   "quote": "Main apne kaam ke liye gaadi nahi rakhta, toh July se November karne ka mere liye koi khaas matlab nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Pump ki mohlat, kaam ka kya?",
+   "stance": "mixed",
+   "quote": "Pump wali rok November tak tal gayi, par main apni cab sadak par ab bhi nahi chala sakta. Doosri gaadi ka kiraya niklega bhi ya nahi, pehle woh dekhunga.",
+   "willComply": true,
+   "workaround": "Ask a local fleet operator what it would cost to rent a road-legal cab by the shift.",
+   "workaroundType": "substitution"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "My shift commute stays put",
+   "stance": "support",
+   "quote": "I’m fine with Delhi and the nearby districts starting on the same date. Nothing changes for my drive to work.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Mere aane jaane mein farq nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh main kaam pe jaise jaata hoon, waise hi jaaunga. July ho ya November, mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "One date is easier to remember",
+   "stance": "support",
+   "quote": "I’d rather have one start date for Delhi and those five districts; it’s easier to keep straight. My own car is still under fifteen years old, so I’ll fill up as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Aaj toh petrol mil sakta hai",
+   "stance": "support",
+   "quote": "Pump ki machine ne meri gaadi pehchaan li, par aaj petrol dene par rok nahi hai. Mujhe theek laga ki Delhi mein pump wali rok November se shuru hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Nothing changes on this trip",
+   "stance": "mixed",
+   "quote": "I’m filling up outside the NCR in a practically new car, so the Delhi date makes no difference to this trip. I don’t have a strong view on the shift to November.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s109": {
+   "id": "s109",
+   "bubble": "Mera safar toh wahi hai",
+   "stance": "mixed",
+   "quote": "Meri apni gaadi nahi hai, toh pump ki tareekh badalne se mera roz ka safar nahi badlega. Main kaam pe waise hi jaaunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Clearer dates, same school run",
+   "stance": "support",
+   "quote": "I don’t drive, so my trip to school won’t change. I do think it’s simpler to have Delhi and the five districts start on the same day.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s131": {
+   "id": "s131",
+   "bubble": "Mujhe kuch badalna nahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump ki tareekh se mera kuch lena-dena nahi. Main site pe jaise jaati hoon, waise hi jaaungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s142": {
+   "id": "s142",
+   "bubble": "Aaj theek, aage ka sochun",
+   "stance": "mixed",
+   "quote": "Aaj pump ne gaadi pehchaan li, par pandrah saal kal poore honge, toh aaj petrol lene mein dikkat nahi hai. November wali mohlat pump ke liye hai, sadak ke liye nahi, isliye kaam pe aane-jaane ka doosra intezam dekhungi.",
+   "willComply": true,
+   "workaround": "Check Metro routes to upcoming jobs and arrange an auto for the last leg when carrying tools.",
+   "workaroundType": "substitution"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Aaj theek hai, kal ka sochun",
+   "stance": "mixed",
+   "quote": "Aaj meri bike ke registration ko theek pandrah saal hue hain, toh aaj ki deliveries kar sakta hoon. Pump wali date aage gayi hai, par sadak wala rule toh wahi hai.",
+   "willComply": true,
+   "workaround": "Call a nearby rental shop to check the daily rate for a newer delivery bike.",
+   "workaroundType": "substitution"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "Kaam ke liye gaadi chahiye",
+   "stance": "mixed",
+   "quote": "Aaj meri gaadi ke registration ko theek pandrah saal hue hain, toh tools leke site ja sakta hoon. Pump ki tareekh badalne se aage site tak jaane ka intezam toh nahi hota.",
+   "willComply": true,
+   "workaround": "Ask a fellow electrician for a lift with his tools to tomorrow’s job.",
+   "workaroundType": "substitution"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Mera petrol toh mil jayega",
+   "stance": "support",
+   "quote": "Meri gaadi abhi pandrah saal ki bhi nahi hui, toh pump pe mere liye kuch nahi badla. Mujhe theek lagta hai ki Delhi aur paas ke un paanch districts mein ek hi date rakhi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Meri shift pe farq nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh July ho ya November, meri shift pe jaane mein koi farq nahi. Mere liye toh time pe pahunchna zyada badi baat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "One date is easier",
+   "stance": "support",
+   "quote": "My car is still under fifteen years today, so I can fill up as usual. I’m glad Delhi and those five districts have the same start date; it’s one less date to keep straight.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Pump pe rule clear rakho",
+   "stance": "mixed",
+   "quote": "Meri cab ke fuel ke liye is rule mein age limit nahi di hai, toh aaj mere liye kuch nahi badla. Date jo bhi ho, main bas chahti hoon pump pe staff ko rule saaf pata ho, meri ride late na ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "Mera aaj ka kaam chalega",
+   "stance": "mixed",
+   "quote": "Meri gaadi toh nayi hai, aaj fuel leke seedha site jaunga. July se November ho gaya, par mere liye kuch badla nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Main aaram se petrol bharwaunga",
+   "stance": "support",
+   "quote": "Aaj nayi tareekh se rule shuru hai, par meri petrol gaadi toh abhi chaar saal ki hai. Main toh kahunga, Delhi aur un paanch districts ki ek date rakhna theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "The road rule hasn’t shifted",
+   "stance": "mixed",
+   "quote": "My diesel car is well under ten years old, so my drive is unaffected. I’d rather the notice make it clearer that November was a change at the pump, not on the road.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "Mere ghar ka hisaab wahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh mere ghar ke kharche mein is tareekh se kuch nahi badla. Main apne roz ke kaam waise hi karunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s139": {
+   "id": "s139",
+   "bubble": "Mujhe toh shift pe jaana hai",
+   "stance": "mixed",
+   "quote": "Meri apni gaadi nahi hai, toh pump ki date badalne se meri dukaan ki shift pe koi asar nahi. Main jaise jaati hoon, waise hi jaungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s146": {
+   "id": "s146",
+   "bubble": "Site jaana toh wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh fuel ke liye nayi tareekh se mujhe koi farq nahi. Main site pe waise hi jaunga jaise roz jaata hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s150": {
+   "id": "s150",
+   "bubble": "My hospital commute stays put",
+   "stance": "support",
+   "quote": "I’m fine with Delhi and the five districts having the same pump start date. My vehicle isn’t affected, so I’ll get to my hospital shift as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Petrol ki mohlat, par chalaun kaise?",
+   "stance": "mixed",
+   "quote": "Petrol pump par November tak is wajah se mana nahi hoga, par main gaadi sadak par toh ab bhi nahi chala sakta. Lajpat Nagar mein apne kaam ke liye ab auto le lunga.",
+   "willComply": true,
+   "workaround": "Leave the car parked and take an auto for local errands.",
+   "workaroundType": "substitution"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "Aaj toh site pahunch jaunga",
+   "stance": "mixed",
+   "quote": "Meri gaadi ke aaj pandrah saal poore hue hain, usse zyada nahi. Aaj toh main isi se site jaunga, par agli shift ke liye saathi se lift maang lunga.",
+   "willComply": true,
+   "workaround": "Ask a coworker for a lift to the next shift.",
+   "workaroundType": "substitution"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Meri shift pe farq nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump ki tareekh badalne se meri shift pe jaane mein koi farq nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Dukaan ka kaam waise hi",
+   "stance": "mixed",
+   "quote": "Faridabad mein checking hui, par meri gaadi abhi pandrah saal ki bhi nahi hai. Main dukaan ke chakkar pehle jaise hi lagaungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "No change to my routine",
+   "stance": "mixed",
+   "quote": "I don't have a vehicle, so the change in the fuel deadline doesn't affect how I get to school.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "Aaj diesel milna chahiye",
+   "stance": "mixed",
+   "quote": "Meri gaadi ke das saal kal poore honge, aaj nahi. Pump ka camera number padhe toh bhi aaj umar ki wajah se diesel rokne ki baat nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "My commute stays the same",
+   "stance": "mixed",
+   "quote": "My petrol car is still well under fifteen years, so the check doesn't change anything for me. I'll keep driving to my shifts as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Meri dukaan pe farq nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh Delhi mein pump wali tareekh aage jaane se mere roz ke kaam mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s140": {
+   "id": "s140",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Meri gaadi petrol ya diesel wali nahi hai, toh ye umar wali limit meri gaadi par nahi lagti. Main kaam par waise hi jaungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "Exactly fifteen, not over yet",
+   "stance": "support",
+   "quote": "My car turns fifteen today, so I can still fill up in Faridabad. I’m glad the cutoff is clear.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Mera toh kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh meri roz ki aane-jaane mein kuch nahi badla. Hawa saaf ho toh mere liye bhi achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "Theek hai, bas tareekh samjhao",
+   "stance": "support",
+   "quote": "Mere paas gaadi nahi hai, par Delhi aur paas ke paanch zilon mein ek hi tareekh rakhna mujhe theek lagta hai. Bas logon ko saaf bata dein ki badli tareekh petrol pump ke liye hai, sadak ke niyam ke liye nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "Meri gaadi abhi nayi hai",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi abhi nayi hai, toh camera se mujhe dikkat nahi. Bas kabhi number galat padhe toh theek karwana aasaan hona chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Abhi toh gaadi theek hai",
+   "stance": "mixed",
+   "quote": "Main Ghaziabad jaati hoon toh abhi meri petrol gaadi pandrah saal paar nahi hui. Aage jab gaadi badalni padegi, tab dukaan ka kharcha dekh ke faisla karungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Mera fill-up pehle jaisa hai",
+   "stance": "mixed",
+   "quote": "Pump pe number scan hua, par meri cab ke fuel par yeh age limit nahi lagti. July ho ya November, mere fill-up mein koi farq nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s102": {
+   "id": "s102",
+   "bubble": "My commute stays the same",
+   "stance": "support",
+   "quote": "I don’t own a vehicle, so the date change doesn’t affect my commute. Having one start date for Delhi and the five nearby districts makes sense to me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Aaj theek, par parson se?",
+   "stance": "mixed",
+   "quote": "Meri diesel cab kal das saal ki hogi, toh aaj main drive kar sakti hoon. Parson se kaam na ruke, isliye aaj hi rental cab ka rate poochhungi.",
+   "willComply": true,
+   "workaround": "Ask local cab rental operators today for rates on a compliant replacement cab for shifts starting 3 April 2026.",
+   "workaroundType": "substitution"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Mera aana jaana wahi hai",
+   "stance": "mixed",
+   "quote": "Main kaam pe apni gaadi se nahi jaata, toh mere liye tareekh badalne se kuch nahi badla. Hawa mein farq padega ya nahi, woh dekhna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Meri rehri pe farq nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump ki tareekh se meri rehri ka kaam nahi badla. Hawa behtar ho toh achha hai, par jo gaadi se kamaate hain unka kharcha bhi samajh aata hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s24": {
+   "id": "s24",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh July ho ya November, meri college ki aane-jaane mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Meri shift pe fark nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump wali tareekh badalne se meri shift pe aane-jaane ka hisaab wahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "I'm cutting it close",
+   "stance": "mixed",
+   "quote": "I can still drive and fill up on April 1, but my car turns fifteen on April 2. I'll take the Metro once it's past that date.",
+   "willComply": true,
+   "workaround": "Take the Metro instead of driving the car on public roads from April 3, 2026.",
+   "workaroundType": "substitution"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "I'm fine with the check",
+   "stance": "support",
+   "quote": "I'm fine with the pump checking my plate. My diesel car is still well under ten years old, so I can fill up as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Meri deliveries pe fark nahi",
+   "stance": "mixed",
+   "quote": "Meri petrol wali gaadi abhi paanch saal ki hai, toh July ki jagah November se pump ka rule lage, meri deliveries waise hi chalengi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Mere liye sab pehle jaisa",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh petrol pump par kab se rok lagi, usse mere roz ke kaam par koi fark nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "Meri gaadi abhi nayi hai",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi toh pichhle saal ki hai. Mujhe kaam pe jaane ke liye kuch badalna nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Number check se dikkat nahi",
+   "stance": "support",
+   "quote": "Pump pe number check ho, mujhe koi dikkat nahi. Meri petrol gaadi pandrah saal se kaafi kam purani hai, toh main pehle ki tarah petrol bharwa sakta hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s149": {
+   "id": "s149",
+   "bubble": "Fuel milega, sadak ka alag hai",
+   "stance": "mixed",
+   "quote": "Meri diesel gaadi 2 July ko abhi das saal ki nahi hui thi, toh us din dono niyamon mein diesel mil sakta tha. Pump ki tareekh November ho gayi, par das saal paar hone ke baad dukaan ka samaan lane ke liye main isi gaadi par bharosa nahi kar sakti.",
+   "willComply": true,
+   "workaround": "Arrange supplier delivery for shop stock instead of using her diesel vehicle on public roads once it is past ten years old.",
+   "workaroundType": "substitution"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "Meri routine toh wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh July ho ya November, mere roz ke kaam pe koi farq nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "Meri ride pe farq nahi",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi abhi pandrah saal ki nahi hui. Sonipat ke is trip ke liye mujhe kuch badalna nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Mere liye sab pehle jaisa",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh date badalne se meri dukaan ki shift pe aane-jaane mein koi farq nahi pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Scan hua, koi dikkat nahi",
+   "stance": "support",
+   "quote": "Pump pe meri number plate scan hui, par meri petrol gaadi abhi pandrah saal se upar nahi hai. Mujhe theek laga ki check hua aur mera kaam bhi nahi ruka.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Mera aana jaana wahi hai",
+   "stance": "mixed",
+   "quote": "Meri apni gaadi nahi hai, toh pump ka rule badla ya nahi, mujhe kaam pe waise hi jaana hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Shift pe toh jaana hai",
+   "stance": "mixed",
+   "quote": "Main gaadi nahi rakhta, toh fuel rokne ki date aage jaane se meri factory ki shift ka kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Pump check se dikkat nahi",
+   "stance": "support",
+   "quote": "Meri petrol gaadi abhi pandrah saal ki nahi hui, toh November ki pehli tareekh ko bhi pump ke check se mujhe koi dikkat nahi hui. Sahi record se check ho, toh mujhe theek lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s120": {
+   "id": "s120",
+   "bubble": "Aaj poore hue, usse zyada nahi",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi ko aaj theek pandrah saal hue hain, usse zyada nahi. Kal se main shift ke liye bus pakadunga.",
+   "willComply": true,
+   "workaround": "Take the bus to work from the day after the car’s fifteenth registration anniversary.",
+   "workaroundType": "substitution"
+  },
+  "s143": {
+   "id": "s143",
+   "bubble": "Aaj theek pandrah saal hue",
+   "stance": "mixed",
+   "quote": "Meri gaadi ko aaj theek pandrah saal hue hain, toh camera mein dikhne se aaj koi karvai nahi banti. Kal se main bazaar jaane ke liye e-rickshaw le lungi.",
+   "willComply": true,
+   "workaround": "Take an e-rickshaw to the market from the day after the car’s fifteenth registration anniversary.",
+   "workaroundType": "substitution"
+  },
+  "s157": {
+   "id": "s157",
+   "bubble": "Aaj ki shift nikal jayegi",
+   "stance": "mixed",
+   "quote": "Meri cab aaj theek pandrah saal ki hui hai, isliye pump pe scan ke baad bhi fuel nahi roka gaya. Kal ki bookings lene se pehle main kiraye ki cab ka rate poochhunga.",
+   "willComply": true,
+   "workaround": "Ask about renting an eligible cab before accepting bookings for the next day.",
+   "workaroundType": "substitution"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Meri cab ka kaam chalta rahega",
+   "stance": "support",
+   "quote": "NCR mein fuel bharwane jaaun toh meri cab par is rule se koi rok nahi hai. Bas pump pe checking jaldi ho, meri ride wait kar rahi hoti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Meri taraf se theek hai",
+   "stance": "support",
+   "quote": "Mere paas gaadi nahi hai, toh July ho ya November, mere aane-jaane mein farq nahi padta. Mujhe theek lagta hai ki Delhi aur paas ke un paanch zilon mein fuel rokne ki tareekh ek hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Mere liye toh wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh main kaam pe jaise jaata hoon waise hi jaaunga. Tareekh badalne se jinke paas purani gaadi hai unko kitni rahat milegi, mujhe nahi pata.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "Meri shift pe farq nahi",
+   "stance": "support",
+   "quote": "Mere paas gaadi nahi hai, toh factory ki shift pe jaane mein kuch nahi badlega. Delhi mein fuel rokne ki nayi tareekh saaf bata di, mujhe ye theek laga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "Meri gaadi abhi theek hai",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi abhi pandrah saal se kaafi neeche hai, toh pump pe fuel milne ki dikkat nahi hai. Par jab meri gaadi us umar ko paar karegi, tab doosri gaadi ka kharcha kaise niklega, woh sochna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Camera se meri ride nahi rukegi",
+   "stance": "mixed",
+   "quote": "Meri cab pe is rule ki age limit nahi lagti, toh camera se mere kaam pe farq nahi hai. Par main chahti hoon ki camera ki reading galat ho toh usko theek karwana aasaan ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Mera aana jaana wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, main site pe jaise jaata tha waise hi jaaunga. Fuel rokne ki tareekh badli hai, par mere liye kuch badla nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Faridabad ka chakkar pehle jaisa",
+   "stance": "support",
+   "quote": "Meri petrol gaadi abhi pandrah saal ki nahi hui, toh Faridabad jaane mein is rule se koi dikkat nahi. Delhi aur Faridabad mein fuel rokne ki tareekh ek hi ho, toh mujhe yaad rakhna aasaan lagta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Abhi delivery chalegi, aage dekhenge",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi abhi pandrah saal paar nahi hui, toh main delivery pe nikal sakta hoon. Par isi se meri kamai hai, toh aage doosri gaadi ka paisa kahan se aayega, uski fikr hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s151": {
+   "id": "s151",
+   "bubble": "Ab college bus se jaaunga",
+   "stance": "oppose",
+   "quote": "Meri petrol gaadi pandrah saal paar kar gayi, toh ab pump pe fuel nahi milega, aur gaadi par kanooni karwai bhi honi hai. Doosri gaadi mere budget mein nahi hai, toh main college bus se jaaunga.",
+   "willComply": true,
+   "workaround": "College jaane ke liye bus lega.",
+   "workaroundType": "substitution"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "No change for my drive",
+   "stance": "mixed",
+   "quote": "My diesel vehicle was registered in 2021, so the camera in Sonipat doesn't change anything for me. I'm glad the extra time for Delhi pumps doesn't change the road rule.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "Mere liye toh wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh July ho ya November, mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "Mera roz ka wahi hai",
+   "stance": "mixed",
+   "quote": "Meri apni gaadi nahi hai, toh pump par tareekh badalne se meri duty pe aane-jaane mein koi farq nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Abhi delivery pe farq nahi",
+   "stance": "mixed",
+   "quote": "Meri petrol wali gaadi abhi pandrah saal purani nahi hui, toh delivery pe koi farq nahi. Bas pump ki tareekh badli hai, sadak ka rule nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mere paas vehicle nahi hai, so pump ki date change hone se meri college routine same hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Mera thela waise hi chalega",
+   "stance": "mixed",
+   "quote": "Meri koi gaadi nahi hai, toh pump ka rule badle ya na badle, mera thele ka kaam waise hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Mujhe pump se kya lena",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai aur mujhe pump jaana nahi padta. Mere kaam par isse koi farq nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Ghar ka kaam wahi hai",
+   "stance": "mixed",
+   "quote": "Main gaadi nahi rakhta, toh pump wali tareekh aage jaane se mere ghar ke kaam mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s147": {
+   "id": "s147",
+   "bubble": "Mera diesel rukega nahi",
+   "stance": "support",
+   "quote": "Pump pe camera number padhe toh theek hai, meri diesel gaadi 2024 ki hai. Main pehle ki tarah diesel bharwa ke kaam pe jaunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Aaj toh pandrah saal hue",
+   "stance": "mixed",
+   "quote": "Aaj meri petrol gaadi ko theek pandrah saal hue hain, usse zyada nahi. Kal ki shift ke liye main bus dekh lunga.",
+   "willComply": true,
+   "workaround": "Take the bus to the next shift instead of driving the car once it is past its fifteenth anniversary.",
+   "workaroundType": "substitution"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "One date is easier",
+   "stance": "support",
+   "quote": "I find it easier to remember one start date for Delhi and Ghaziabad. My car is still below the age limit, so nothing changes for my trip.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Meri duty pe farq nahi",
+   "stance": "mixed",
+   "quote": "Meri cab toh pichhle saal ki hai, main apni rides waise hi lunga. Fuel ki tareekh badli hai, sadak wala rule nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "Mera aana jaana wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump ki tareekh se mera aana jaana nahi badla. Main bas chahta hoon ki bus waqt pe mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Mujhe toh bus chahiye",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh November se bhi mere liye kuch nahi badla. Mujhe toh bas site tak time pe pahunchna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "Tomorrow matters more to me",
+   "stance": "mixed",
+   "quote": "My car turns fifteen tomorrow, so the petrol deadline isn't what I'm watching. I'll arrange a lift for my next shift after the anniversary.",
+   "willComply": true,
+   "workaround": "Arrange a lift with a colleague for the next shift after the car's fifteenth anniversary.",
+   "workaroundType": "substitution"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "Meri gaadi abhi theek hai",
+   "stance": "support",
+   "quote": "Meri gaadi abhi pandrah saal se kaafi neeche hai, toh Faridabad jaana waise hi rahega. Delhi aur Faridabad ki fuel wali date ek hai, yaad rakhna aasaan hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Mera thela waise hi chalega",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh main apna thela roz ki tarah lagaunga. Pump pe July ho ya November, meri bikri ka hisaab usse nahi badalta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Number padha, petrol mil gaya",
+   "stance": "mixed",
+   "quote": "Pump pe machine ne number padha, par meri petrol gaadi abhi pandrah saal ki nahi hui. Main petrol bharwa ke apne kaam pe nikal gaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Meri gaadi abhi nayi hai",
+   "stance": "support",
+   "quote": "I don't mind the pump checking the registration; my car is only a couple of years old. I find the November date easier to remember now that Delhi and the nearby districts start together.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s136": {
+   "id": "s136",
+   "bubble": "Meri shift pe farq nahi",
+   "stance": "mixed",
+   "quote": "Main site pe apni gaadi se nahi jaata, mere paas gaadi hai hi nahi. Fuel ki tareekh badalne se meri shift ka kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s145": {
+   "id": "s145",
+   "bubble": "Ab auzaar kaise le jaaun",
+   "stance": "oppose",
+   "quote": "Meri petrol gaadi pandrah saal se upar ho gayi aur road camera ne pehchan liya; fuel ki date badalne se mujhe koi rahat nahi. Ab agle kaam pe auzaar le jaane ke liye auto book karunga.",
+   "willComply": true,
+   "workaround": "Stop using the car on public roads and book an auto-rickshaw to carry tools to the next job.",
+   "workaroundType": "substitution"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "Meri shift pe farq nahi",
+   "stance": "mixed",
+   "quote": "Main Ghazipur se duty jaata hoon, mere aane-jaane mein toh kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "Mera aana jaana wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh main Badarpur se kaam pe jaise jaata hoon waise hi jaaunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "One less thing to check",
+   "stance": "mixed",
+   "quote": "I don't have a car, so the new fuel date doesn't change how I get to my shift.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "No change for this trip",
+   "stance": "mixed",
+   "quote": "I filled up outside the NCR, so the Delhi date change made no difference to that trip.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Mera office jaana toh same",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh main office waise hi jaa raha hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s152": {
+   "id": "s152",
+   "bubble": "My car isn't there yet",
+   "stance": "mixed",
+   "quote": "My petrol car isn't past fifteen years yet, so nothing changes for me on the road in Ghaziabad.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s158": {
+   "id": "s158",
+   "bubble": "Camera or not, same fill-up",
+   "stance": "mixed",
+   "quote": "The pump in Gurugram reads my plate, but my petrol car is nowhere near fifteen years old. I can fill up as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s161": {
+   "id": "s161",
+   "bubble": "Mera thela waise hi lagega",
+   "stance": "mixed",
+   "quote": "Main Singhu pe apna thela lagati hoon, meri koi gaadi nahi hai. Mere kaam mein isse kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s164": {
+   "id": "s164",
+   "bubble": "Kaam pe pehle jaise jaaunga",
+   "stance": "mixed",
+   "quote": "Main Noida se kaam pe jaata hoon, par meri apni gaadi nahi hai. Pump ki tareekh badli toh mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "Meri deliveries pe farq nahi",
+   "stance": "mixed",
+   "quote": "Meri petrol bike abhi age limit ke andar hai. July ho ya November, meri delivery shifts waise hi chalengi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Aaj shift, aage ka plan",
+   "stance": "mixed",
+   "quote": "Aaj meri diesel cab ke das saal poore nahi hue, toh main shift kar sakta hoon. Lekin November wali fuel date se mujhe sadak par chalane ke liye extra time nahi milta.",
+   "willComply": true,
+   "workaround": "I'll check what a newer cab would cost to rent before taking bookings past my cab's tenth anniversary.",
+   "workaroundType": "substitution"
+  },
+  "s130": {
+   "id": "s130",
+   "bubble": "Same office commute for me",
+   "stance": "mixed",
+   "quote": "I don't have a vehicle, so the change in the fuel cutoff doesn't affect how I get to the office.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "My petrol stop stays routine",
+   "stance": "support",
+   "quote": "I'm fine with the pump checking my number plate. My petrol vehicle is well within the age limit, so I can fill up as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Meri shift, mera route wahi",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi abhi chaar saal ki hai. November se bhi factory jaane ka mera route wahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Mere liye toh sab wahi",
+   "stance": "mixed",
+   "quote": "Meri apni gaadi nahi hai, toh July ho ya November, mere office aane-jaane mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Date badli, meri fikr nahi",
+   "stance": "mixed",
+   "quote": "Aaj pump pe mujhe petrol lene mein koi rok nahi hai. Par meri gaadi kal pandrah saal ki ho jayegi, toh November wali tareekh se meri sadak wali fikr door nahi hoti.",
+   "willComply": true,
+   "workaround": "Arrange for the shop's next stock order to be delivered instead of picking it up in her car once it passes the age limit.",
+   "workaroundType": "substitution"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Aaj ka kaam toh chalega",
+   "stance": "mixed",
+   "quote": "Meri bike aaj theek pandrah saal ki hui, toh aaj petrol lene pe rok nahi hai. Par November tak pump ki rok talne se kal ki deliveries ka jugaad nahi hota.",
+   "willComply": true,
+   "workaround": "Ask a fellow rider about renting a younger bike for tomorrow's deliveries.",
+   "workaroundType": "substitution"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Meri dukaan waise hi chalegi",
+   "stance": "mixed",
+   "quote": "Meri apni gaadi nahi hai. Pump pe rok kab se lagegi, usse meri dukaan kholne ke routine mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "Meri gaadi ke kuch saal hain",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi abhi das saal ki hai, pandrah ki nahi. Main apne kaam ke liye jaise nikalti thi, waise hi niklungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "Date badli, meri shift nahi",
+   "stance": "mixed",
+   "quote": "Meri cab toh isi saal register hui hai. Pump pe camera ho ya tareekh badle, main fuel bharwa ke apni shift karungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "Mera stock ka chakkar wahi",
+   "stance": "mixed",
+   "quote": "Meri petrol gaadi abhi pandrah saal ki nahi hui. Main pehle ki tarah petrol bharwa ke dukaan ka maal lene jaungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s148": {
+   "id": "s148",
+   "bubble": "Meri bookings waise hi chalengi",
+   "stance": "mixed",
+   "quote": "November ki tareekh aa gayi, par meri cab pe is rule se fuel ki rok nahi hai. Main fuel bharwa ke agli booking le lungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s12": {
+   "id": "s12",
+   "bubble": "Mera college jaana wahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh Delhi ki date badalne se mere college ke aane-jaane mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Pump pe machine lagni chahiye",
+   "stance": "support",
+   "quote": "Faridabad mein pump pe machine lagane ki deadline toh nikal chuki hai. Mere time sirf manual check hua, toh is baar fuel rokna zaroori nahi tha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "Meri deliveries pe farq nahi",
+   "stance": "mixed",
+   "quote": "Meri petrol wali gaadi abhi pandrah saal ki nahi hui. Delhi ki date badli ho, meri Ghaziabad ki deliveries waise hi chalengi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Ab duty pe bus se",
+   "stance": "oppose",
+   "quote": "Meri petrol gaadi pandrah saal se ek din upar hui aur road pe check mein pakdi gayi. Delhi mein fuel ki date aage karne se mujhe kya rahat, jab main Gurugram mein gaadi chala hi nahi sakta?",
+   "willComply": true,
+   "workaround": "Gaadi public road par nahi le jaaunga; duty ke liye bus loonga.",
+   "workaroundType": "substitution"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "My commute stays the same",
+   "stance": "mixed",
+   "quote": "My petrol car is still under fifteen years old, so the revised Delhi date doesn't change my office commute.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Aaj ki shift toh chalegi",
+   "stance": "mixed",
+   "quote": "Faridabad ke pump pe camera ne number plate padh li, par meri cab aaj abhi pandrah saal ki nahi hui. Aaj ki shift toh chalegi, lekin pandrah saal poore hone ke baad ki fikr hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s154": {
+   "id": "s154",
+   "bubble": "Aaj theek, kal se bus",
+   "stance": "oppose",
+   "quote": "Meri gaadi aaj theek pandrah saal ki hui hai, usse upar nahi. Kal se college ke liye bus leni padegi; nayi gaadi ka kharcha main kaise uthaaun?",
+   "willComply": true,
+   "workaround": "Kal se college bus se jaaunga aur gaadi public road par nahi le jaaunga.",
+   "workaroundType": "substitution"
+  },
+  "s159": {
+   "id": "s159",
+   "bubble": "Aaj ki kamai, aage fikr",
+   "stance": "mixed",
+   "quote": "Meri cab kal pandrah saal ki hogi, toh aaj Faridabad mein fuel lene par rok nahi hai. Delhi ki date badhne se meri cab ki road wali fikr door nahi hoti.",
+   "willComply": true,
+   "workaround": "Aaj hi fleet waale se kiraye ki cab ka rate poochhungi, taaki age limit paar hone par apni cab road pe na le jaun.",
+   "workaroundType": "substitution"
+  },
+  "s162": {
+   "id": "s162",
+   "bubble": "Kaam pe jaana mushkil hoga",
+   "stance": "oppose",
+   "quote": "Meri gaadi kal pandrah saal ki hogi, toh aaj Gurugram mein fuel lene par rok nahi hai. Par Delhi ki pump wali date badhne se mujhe kaam pe jaane ke liye extra din nahi milenge.",
+   "willComply": true,
+   "workaround": "Aaj hi bus ka route dekh loonga, taaki gaadi age limit paar kare toh kaam pe bus se ja sakun.",
+   "workaroundType": "substitution"
+  },
+  "s165": {
+   "id": "s165",
+   "bubble": "Mere ghar ka kaam wahi",
+   "stance": "mixed",
+   "quote": "Main gaadi nahi chalata, toh Delhi mein pump ki date badalne se mera ghar ka routine nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "Mera aana jaana wahi hai",
+   "stance": "mixed",
+   "quote": "Main Noida se kaam pe jaise aata hoon, waise hi aaunga. Delhi mein pump ki tareekh badli hai, mere aane jaane mein kuch nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Thele ka saaman kaise laaun?",
+   "stance": "oppose",
+   "quote": "Meri petrol gaadi pandrah saal paar kar gayi, toh main use sadak pe nahi le jaunga. Ab thele ka saaman laane ke liye kiraye ka tempo lagana padega.",
+   "willComply": true,
+   "workaround": "Hire a tempo to carry supplies for the food stall.",
+   "workaroundType": "substitution"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Mere liye sab pehle jaisa",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh pump ki tareekh se mera koi lena dena nahi. Main apne kaam pehle ki tarah hi niptaunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Aaj toh petrol mil jayega",
+   "stance": "mixed",
+   "quote": "Aaj meri bike ke pandrah saal poore nahi hue, toh pump pe petrol rukne ki baat nahi hai. Main kal hi delivery ke liye kiraye ki doosri bike ka rate poochh lunga.",
+   "willComply": true,
+   "workaround": "Ask about renting a newer bike for delivery shifts.",
+   "workaroundType": "substitution"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "Meri shift pe fark nahi",
+   "stance": "mixed",
+   "quote": "Mujhe toh apni shift pe time se pahunchna hai. Delhi mein petrol rokne ki tareekh aage gayi, par mere roz ke aane jaane mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "My commute stays the same",
+   "stance": "support",
+   "quote": "I think having Delhi and Gurugram start fuel checks on the same date makes the rule easier to explain. My 2019 petrol car is nowhere near the age limit, so I'll drive as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s155": {
+   "id": "s155",
+   "bubble": "One date is easier to track",
+   "stance": "support",
+   "quote": "I'd rather have Delhi and Faridabad on the same fuel-denial schedule than keep track of two dates. My own car is well below the age limit, so nothing changes for me on the road.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s160": {
+   "id": "s160",
+   "bubble": "Mera office jaana wahi rahega",
+   "stance": "mixed",
+   "quote": "Main office jaane ke liye apni gaadi pe depend nahi karta. Pump ka rule kal se lage ya pehle se laga ho, mera routine wahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s163": {
+   "id": "s163",
+   "bubble": "Aaj chalegi, kal ka sochun",
+   "stance": "mixed",
+   "quote": "Meri bike ke aaj theek pandrah saal hue hain, toh aaj main petrol bharwa ke delivery kar sakta hoon. Kal ki shift ke liye main saathi se uski nayi bike maang kar dekhunga.",
+   "willComply": true,
+   "workaround": "Ask a fellow rider to lend a newer bike for the next day's shift.",
+   "workaroundType": "substitution"
+  },
+  "s166": {
+   "id": "s166",
+   "bubble": "Ab auto ka kharcha badhega",
+   "stance": "oppose",
+   "quote": "Pump ki tareekh se mujhe kya rahat, jab meri purani gaadi sadak pe chal hi nahi sakti? Main ab bazaar ke liye shared auto le lunga.",
+   "willComply": true,
+   "workaround": "Take a shared auto to the market instead of driving.",
+   "workaroundType": "substitution"
+  }
+ },
+ "synthesis": {
+  "headline": "The July amendment delays Delhi’s pump-based fuel denial to 1 November 2025, aligning it with five neighbouring districts, while leaving the NCR road ban, installation deadlines and 1 April 2026 fuel-denial start elsewhere in the NCR unchanged.",
+  "loopholes": [
+   {
+    "title": "A missed pump read can leave the denial duty untriggered",
+    "mechanism": "A manual-only check, as reported in Faridabad, does not itself satisfy the installed-system trigger; after the applicable start date, an outage or unreadable plate can leave an otherwise covered vehicle unverified.",
+    "personaIds": [
+     "s16"
+    ],
+    "clauseGap": "R2B, amended clause (ii), requires positive identification by an installed pump system but prescribes no fallback.",
+    "severity": "high",
+    "patch": "From the applicable start date, require an approved registration-and-exemption lookup when the primary system cannot confirm status, with no denial under this Direction without positive verification."
+   },
+   {
+    "title": "Installation deadlines do not ensure working checks",
+    "mechanism": "The manual-only encounter does not establish whether equipment was absent or simply not used, but either case can leave a station without an effective check even after its installation deadline.",
+    "personaIds": [
+     "s16",
+     "s65"
+    ],
+    "clauseGap": "R5, clause (i), sets installation deadlines but does not expressly require operational testing, downtime reporting or restoration.",
+    "severity": "high",
+    "patch": "Require authorities to test station systems by the existing deadlines, log outages, maintain an approved fallback and verify timely restoration."
+   },
+   {
+    "title": "A disputed match has no stated correction route",
+    "mechanism": "Residents anticipate plate or record errors; without a prompt check, a wrong match could lead to fuel denial or road action against an eligible vehicle, while an incorrect record could also let a covered vehicle pass.",
+    "personaIds": [
+     "s52",
+     "s77",
+     "s93"
+    ],
+    "clauseGap": "R2B and R3, clause (ii), and R4, clause (iii), require positive identification but do not specify how to resolve conflicting plate or registration evidence.",
+    "severity": "medium",
+    "patch": "Require prompt verification of disputed matches against authoritative records and credible exemption evidence before denial or adverse action based on the disputed match."
+   },
+   {
+    "title": "A pump transaction is not proof of lawful road use",
+    "mechanism": "Fuel bought outside the NCR or supplied before a local start date does not lift the road ban; the reactions show those transactions are possible, not that anyone used them to evade enforcement.",
+    "personaIds": [
+     "s39",
+     "s20",
+     "s84",
+     "s145"
+    ],
+    "clauseGap": "R2B, amended clause (ii), limits the pump duty by station location and date, while R3–R4 provide separate road enforcement but do not require point-of-sale notice of that distinction.",
+    "severity": "medium",
+    "patch": "Require NCR stations to post the applicable pump start date and state that fuel supply, wherever obtained, does not authorise prohibited public-road use in Delhi-NCR."
+   }
+  ],
+  "amendmentText": "(1) In clause (i), the authorities concerned shall, by the existing deadlines, verify that identification systems are operational, maintain an approved fallback, and ensure that outages are recorded and promptly remedied.\n(2) For clause (ii), on and from the applicable commencement date, where the primary system fails to confirm status, the station shall use an approved fallback to verify vehicle identity, first-registration date, fuel classification and exemption status. Fuel shall be denied only upon positive verification that the vehicle is a non-exempt end-of-life vehicle.\n(3) For clauses (ii) and (iii), disputed matches shall be promptly checked against authoritative records and credible exemption evidence before denial or adverse action is taken on that match. Clause (iv) shall continue to apply.\n(4) The authorities concerned shall ensure that NCR fuel stations display the applicable commencement date and notify users that supply of fuel does not authorise prohibited public-road use. No commencement date, installation deadline or applicable age threshold is altered.",
+  "townhall": {
+   "group": "South",
+   "lines": [
+    {
+     "personaId": "s68",
+     "text": "One start date for Delhi and the five districts is easier to remember. My car is under fifteen, so I can still fill up."
+    },
+    {
+     "personaId": "s124",
+     "text": "Easy to remember, sure. My car was one day past fifteen, and the Sonipat pump refused me fuel. Delhi’s delay didn’t help me there."
+    },
+    {
+     "personaId": "s142",
+     "text": "Pump ne meri gaadi scan ki, par pandrah saal kal poore honge. Aaj petrol mila; age limit paar hote hi kaam ke liye doosra intezam chahiye."
+    },
+    {
+     "personaId": "s68",
+     "text": "I’m not saying the date gives anyone more driving time. I’m saying it’s easier to know when the pump rule starts."
+    },
+    {
+     "personaId": "s124",
+     "text": "And once it starts, it’s not just a date on a sign. I’m leaving my car off public roads and booking a cab."
+    },
+    {
+     "personaId": "s142",
+     "text": "Haan, isliye notice pe dono baatein alag likho. Main tools ke saath Metro aur aakhri raaste ke liye auto dekh rahi hoon."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 81835,
+  "workers": 18,
+  "workerModel": "gpt-6.2-sol",
+  "leadModel": "gpt-6.2-sol",
+  "tokens": 94235
+ }
+}

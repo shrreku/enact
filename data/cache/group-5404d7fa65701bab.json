@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "p035",
+   "text": "Stage IV pe meri UP wali BS4 diesel LGV Delhi mein aa hi nahi sakti, sabzi-doodh ho tab bhi. Azadpur ke vyapariyon se baat karunga ki us din maal kisi allowed gaadi se bhijwa dein aur mujhe driving ya loading ka kaam de dein."
+  },
+  {
+   "id": "p036",
+   "text": "Pehle essential maal ke naam pe entry mil jaati thi Vikas bhai, ab woh bhi khatam. Main Ghaziabad se border paar hi nahi kar paunga, toh UP side ke local order pakadne padenge, warna dihaadi gayi."
+  },
+  {
+   "id": "p153",
+   "text": "Tum log bahar ke number ka rona ro rahe ho, meri toh DL registered MGV hai aur dawai-anaaj le jaata hoon, phir bhi Delhi mein chala nahi sakta. Party ko pehle hi bol doonga ki urgent maal Stage IV lagne se pehle utha lo, baaki ke liye koi allowed gaadi dhoondho."
+  },
+  {
+   "id": "p158",
+   "text": "Pankaj ji, advance mein maal uthana theek hai, par har party ke paas godown thodi hai. Main Azadpur mein hi rehta hoon, lekin gaadi HR ki BS4 hai, Delhi mein entry band, toh us din kamaai ka koi pakka raasta nahi dikh raha."
+  },
+  {
+   "id": "p157",
+   "text": "Mera bhi wahi scene hai, UP ki BS3 MGV, essential maal ho tab bhi entry nahi. Kisi allowed gaadi wale ke saath trip share ya driver ki shift maangunga, apni gaadi toh nahi nikalunga."
+  },
+  {
+   "id": "p156",
+   "text": "Mera toh furniture-hardware hai, HR ki BS3 gaadi, Delhi mein ghus hi nahi sakta. Gurugram side ka kaam lunga aur Delhi wale customers se delivery date aage karwaunga."
+  },
+  {
+   "id": "p036",
+   "text": "Saini bhai, furniture do din ruk sakta hai, doodh nahi rukta. Customer ek baar doosre transporter ke paas gaya toh wapas aayega bhi ya nahi, asli dar yahi hai."
+  },
+  {
+   "id": "p035",
+   "text": "Isliye sab apni-apni party ko abhi se bata do aur allowed gaadi walon ke number saath mein rakho. Upar se apni gaadi pe parking fee bhi zyada, chhote driver ki toh dono taraf se kat rahi hai."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "sector": "Logistics & freight",
+ "personaIds": [
+  "p035",
+  "p036",
+  "p153",
+  "p156",
+  "p157",
+  "p158"
+ ],
+ "question": "How will you keep working on Stage IV days?",
+ "at": "2026-12-17T17:39:34.582Z"
+}

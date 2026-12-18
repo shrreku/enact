@@ -1,0 +1,9 @@
+{
+ "answer": "Arre, monthly almost ₹6,933 bach raha hai, kyunki pehle saal ka ₹83,200 tax katta tha aur ab ₹12 lakh taxable pe rebate lag ke zero ho gaya. Salary slip mein TDS nahi katega toh ₹20,000 rent dene ke baad haath thoda khula rahega; main soch raha hoon ₹5,000 ki SIP badha doon aur baaki ghar ke kharche aur is winter mein family trip ke liye side mein rakhun.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "personaId": "t117",
+ "question": "How does this change your month?",
+ "at": "2026-12-17T17:49:43.124Z"
+}

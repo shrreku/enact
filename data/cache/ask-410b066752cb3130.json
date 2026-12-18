@@ -1,0 +1,9 @@
+{
+ "answer": "Bhai, pehle meri Haryana number wali BS4 diesel gaadi sabzi-doodh leke Delhi mein ghus jaati thi, ab naye rule mein essential maal ho tab bhi entry band, toh Ghazipur border pe hi atak jaunga. Mera hisaab se lagbhag ₹962 ka seedha nuksaan hai, aur parking ka badha hua kharcha toh pehle bhi tha, ab bhi rahega, ₹25,000 ki kamai mein yeh chubhta hai. Is hafte hi maalik aur party se baat karni padegi ki Delhi wala maal kisi aisi gaadi mein jaaye jise entry mil sake, warna ghar se kaam toh hota nahi apna, trip gayi matlab dihaadi gayi.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "personaId": "p036",
+ "question": "How does this change your month?",
+ "at": "2026-12-17T17:39:17.450Z"
+}

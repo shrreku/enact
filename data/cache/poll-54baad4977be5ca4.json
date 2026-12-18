@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "question": "Would you rather work your own field or build a village asset?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Main sarkari clerk hoon, na khet hai na mazdoori; yeh mere liye hai hi nahi."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "yes",
+   "reason": "Apna khet pehle, par gaon ka kaam bhi chahiye; paisa time par mile."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "Khet nahi hai mere paas, gaon mein asset banane ka kaam theek hai, mazdoori mile."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "yes",
+   "reason": "Apna khet nahi, mazdoor hoon; gaon ka kaam hi roti deta hai."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Main IT job karta hu Bengaluru mein, na khet hai na gaon ka kaam."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Village asset banana theek hai, mazdoori pakki milti hai, 125 din aur achha."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "yes",
+   "reason": "Gaon ka kaam bhi karungi, par apna orchard pehle; extra 25 din kaam aayenge."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Apna khet hi karunga, manual mazdoori nahi chahiye, job card bhi nahi hai."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Apna khet sambhalunga, mazdoori wala kaam mera nahi, aamdani theek hai."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "Khet hai hi nahi, delivery se kamata hu, gaon ka asset kaam nahi karunga."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "yes",
+   "reason": "Mere paas apna khet nahi, asset ka kaam chahiye, bas samay par kaam mile."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "yes",
+   "reason": "Khet nahi mera, village kaam se mazdoori milti hai, 125 din achha hai."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "unsure",
+   "reason": "Khet bhi dekhna hai, par sarkari kaam ka paisa pakka milta hai."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Main nurse hoon, mera kaam hospital mein hai, gaon ka kaam nahi."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "yes",
+   "reason": "Mere paas apna khet nahi, village kaam se pakka wage milta hai."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Mera thela hai, wahi chhodkar gaon ka kaam nahi karunga."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "yes",
+   "reason": "Ghar ki income nahi hai, village kaam se wage milta hai, theek hai."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Mere paas zameen nahi, village asset ka kaam hi sahara hai."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "Khet nahi hai mere paas, kaam chahiye, asset banane mein koi dikkat nahi."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "unsure",
+   "reason": "Apna khet pehle, par income kam hai to village kaam bhi karta hoon."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Meri chai ki dukaan hai, na khet na asset banana, wahi chalega."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Main 83 saal ki hoon, ab na khet na majdoori ho paayegi."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "yes",
+   "reason": "Gaon ka kaam mil jaye toh theek, mazdoori ka paisa pakka chahiye."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Main bachha hoon, school jaata hoon, kaam ka sawaal nahi."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Gaon ka asset banana pasand, par fasal ke time apna khet pehle."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Main panchayat mein clerk hoon, khet ya asset ka kaam nahi karta."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, khet ya asset ka kaam mera nahi."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "no",
+   "reason": "Apna khet pehle, wahi meri kamai hai; asset ka kaam baad mein."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Main IT job karta hoon, na khet hai na gaon ka kaam chahiye."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Bank mitra hoon, salary theek hai; khet ya asset ka kaam nahi karungi."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Carpenter hoon, apna hunar ka kaam karti hoon, manual asset kaam nahi."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "yes",
+   "reason": "Khet mein kaam kam hai, gaon ka kaam pakka paisa deta hai, 125 din achha."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Khet ka kaam kam milta hai, gaon ka kaam theek hai, zyada din milenge."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Carpentry mein kaam kam hai, gaon ka asset banana chalega, din badhe."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Sarkari clerk hoon, mujhe na khet na gaon ka manual kaam karna."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "Batai ki kheti hi sambhalta hoon, mazdoori ka kaam karne ka mann nahi."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "unsure",
+   "reason": "Apna khet pehle, par khali waqt mein gaon ka kaam bhi kar lunga."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Chhota khet hai, umar ho gayi, gaon ka kaam extra kamai dega."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Shahar mein thela lagati hoon, na khet hai na gaon ka kaam."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Haath ka kaam nahi karna, mujhe koi aur naukri chahiye."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Main IT job karta hoon, na khet hai na gaon ka kaam."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Nurse hoon, shehar mein rehti hoon, ye choice mujhse related nahi."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, manual kaam ke liye taiyar nahi."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Meri apni zameen hai, 68 saal mein wahi sambhalna behtar."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "Apna khet nahi, gaon ka kaam milta hai to kar lungi."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "yes",
+   "reason": "Mazdoori hi sahara hai, village ka kaam chahiye, bas samay par paisa mile."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Chhota sa apna khet hai, pehle wahi dekhunga."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "yes",
+   "reason": "Gaon ka kaam chahiye, 17 din intezaar kiya, kaam nahi mila."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "Umar 74 hai, na khet na gaddha khodna mere bas ka."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "yes",
+   "reason": "Khet nahi hai, gaon ka kaam hi roti deta hai."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Retired hoon, pension se chalta hai, mujhe dono mein dilchaspi nahi."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "unsure",
+   "reason": "Auto se kamai theek hai, par kaam mile to dekhunga."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Mazdoori chahiye, village asset ka kaam theek hai; apna khet nahi hai, wahi kaam milta hai."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "Apna khet pehle, harvest time pe wahi zaroori hai; baad mein gaon ka kaam kar lungi."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "Main clerk hoon, dono nahi karta; agar chuno to apna khet hi sahi."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "yes",
+   "reason": "Mera thela hai, manual asset kaam mera nahi; apna dhandha hi pasand."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Abhi padhai kar rahi hoon; chuna to ghar ka khet, gaon ka kaam nahi."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Khet mazdoori kam paisa deti hai; gaon ka kaam steady mile to behtar."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "yes",
+   "reason": "Delivery chalati hoon, gaon ka kaam nahi karna; apna kaam hi theek."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "yes",
+   "reason": "Meri anganwadi ki naukri hai; dono mein se apna khet hi dekhungi."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Apna khet pehle, par khet chhote hain; 125 din kaam ka paisa bhi chahiye."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "yes",
+   "reason": "Mere paas khet nahi, gaon ka kaam hi sahara hai; zyada din mile toh accha."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Batai ka khet sambhalna pehle, par job card nahi hai, kaam milna mushkil."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Apna khet pehle jab season ho, baaki time gaon ka kaam theek hai."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Main bunkar hoon, loom ka kaam karta hoon, mitti ka kaam nahi karunga."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Sarkari clerk hoon, na khet hai na manual kaam ka mann."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Mera khet nahi hai, gaon ka kaam milta hai to wahi karungi."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Khet apna nahi, gaon ka kaam 125 din mile to theek hai."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "yes",
+   "reason": "Delivery se kam kamai hai, gaon ka kaam pakka paisa dega."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Padhai kar raha hoon, manual kaam mera iraada nahi hai."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "unsure",
+   "reason": "Chai dukaan chalani hai, par khali time mein gaon ka kaam dekh sakta hoon."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "yes",
+   "reason": "Umar ho gayi, par paas ka gaon ka kaam mil jaye to karungi."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "yes",
+   "reason": "Sharecropping mein kamai kam hai, gaon ka kaam 125 din mile toh theek, wahi karunga."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Apna khet pehle, par 48 din wait karaya; kaam tabhi karunga jab khet khali ho."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Main 75 saal ka hoon, kaam nahi kar sakta, na khet na asset."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "yes",
+   "reason": "Mere paas apna khet nahi, gaon ka kaam hi rozi hai, time par mile."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Auto chalana mera kaam hai, khet nahi hai; village kaam ke liye time nahi."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Main bunkar hoon, haath ka kaam loom pe; mitti ka kaam nahi karunga."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "no",
+   "reason": "Nurse hoon, hospital duty hai; manual asset work mera nahi."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "yes",
+   "reason": "Job card hai, village kaam chahiye; paisa milta hai, bas time pe kaam mile."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "no",
+   "reason": "Umar 78 hai, ab na khet na gaon ka bhaari kaam hoga."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Meri dukaan hai, na khet na asset-building ka kaam karna hai."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "unsure",
+   "reason": "Kaam kar sakta hoon, par dukaan chhod ke jaana mushkil lagta hai."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, manual kaam ke liye taiyaar nahi hoon."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Retired, city mein rehta hoon; na khet hai na manual kaam, mujhe fark nahi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Main kumhar hoon, apna mitti ka kaam karunga; gaon ka asset banana nahi chahta."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Khet apna nahi hai, gaon ka kaam theek hai, bas mazdoori time par mile."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Apna khet nahi, asset banane ka kaam chahiye; 125 din milein to accha."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "yes",
+   "reason": "Main khet mazdoor hoon, apna khet nahi; gaon ka kaam theek hai, 125 din aur achha."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Main auto chalata hoon, na khet hai na manual kaam karna chahta hoon."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Fasal ke time apna khet dekhna padta hai; gaon ka kaam baad mein, pause ke saath."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "IT job hai, na khet hai na gaon ka kaam; mujhse poochna hi nahi banta."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Main budhapa mein hoon, na khet na gaon ka kaam kar sakta. Pension pe chalta hai."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "77 saal ki hoon, dono kaam nahi ho payenge. Pension se guzara hota hai."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Main 10 saal ki bachchi hoon, school jaati hoon, kaam nahi karti."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "81 ki umar mein khet ya gaon ka kaam, dono mere bas ke nahi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Main shehar mein ghar ka kaam karta hoon, gaon ka asset banana mere liye nahi."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "yes",
+   "reason": "Batai ki zameen se kam bachta hai, gaon ka kaam 125 din mile toh theek hai."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "yes",
+   "reason": "Khet ka kaam kam hai, gaon ka kaam pakka paisa deta hai, 125 din aur achha."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "Umar 60 hai, ab bhaari kaam nahi hota, na apna khet, na asset."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "unsure",
+   "reason": "Main abhi school mein hoon, kaam ka sochna nahi hai; dono mein se pata nahi."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "unsure",
+   "reason": "Main panchayat mein clerk hoon, mera khet ya asset kaam dono nahi karti."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "unsure",
+   "reason": "Main sheher mein sarkari clerk hoon, na khet hai na majdoori ka kaam."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "unsure",
+   "reason": "Main school student hoon, mere liye ye choice lagu nahi hoti."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Main factory supervisor hoon, manual asset kaam mera nahi, na khet hai."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "yes",
+   "reason": "Mere paas khet nahi, gaon mein asset banane ka kaam mile to karunga."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "Khet nahi hai, village kaam se hi kamai hoti hai, bas wage time pe mile."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Apna khet sambhalna pehle, manual mazdoori mujhe karni nahi."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "unsure",
+   "reason": "Main student hoon, na khet hai na kaam ka socha. Abhi padhai pe dhyan."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "no",
+   "reason": "Khet mera nahi, mazdoori karti hoon. Gaon ka kaam mil jaye toh theek, wahi karungi."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "IT job hai meri, na khet na gaon ka kaam mere liye."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Shehar mein ghar ka kaam karta hoon, mere paas khet nahi hai."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "Bank mitra ki naukri hai, khet ya manual kaam ka time nahi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Anganwadi ki job hai, dono mein se kuch nahi chunungi."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Factory supervisor hoon, khet ya gaon ka kaam mera option nahi."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Teacher hoon, padhana mera kaam hai, khet ya manual kaam nahi."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "unsure",
+   "reason": "Main school-college mein hoon, na khet hai na gaon ka kaam, soch nahi sakta."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "unsure",
+   "reason": "Abhi padhai kar rahi hoon, khet ya gaon ka kaam mera nahi hai."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "yes",
+   "reason": "Batai ka khet hai, par apna kaam pehle; gaon ka kaam bhi paise ke liye theek."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "yes",
+   "reason": "Apna khet pehle dekhunga, par khet ka kaam na ho to gaon ka kaam karunga."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Apne khet nahi hain, paisa chahiye. Gaon ka kaam theek hai, bas mazdoori time pe mile."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "yes",
+   "reason": "Main manual kaam nahi karti, apna khet hi behtar hai."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "yes",
+   "reason": "Kaam kisi ka bhi ho, apna khet hota to wahi karta, asset ka kaam nahi chahiye."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Khet se kamai kam hai, gaon ka kaam paisa deta hai, bas payment jaldi mile."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Mera apna orchard hai, usi pe kaam karungi. Village asset kaam mere liye nahi."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "yes",
+   "reason": "Khet se kam kamai hai, village asset ka kaam mile to pehle karunga, mazdoori chahiye."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Main bachchi hoon, school jaati hoon; na khet na asset ka kaam karungi."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "yes",
+   "reason": "Shehar mein ghar ka kaam karta hoon, par gaon asset ka kaam mile to karunga."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "Village asset ka kaam chahiye, wage pakka milti hai; apna khet nahi hai mere paas."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Main apna thela chalana pasand karta hoon, manual asset-building kaam mujhe nahi chahiye."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Mera thela hi theek hai, kamai wahin se hoti hai; gaon ka kaam nahi."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Main apna khet sambhalna chahta hoon, scheme ka kaam nahi karna."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Main nurse hoon, na khet hai na asset banana; mera kaam hospital mein hai."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Meri chai ki dukaan hai, wahi chalaunga, manual asset kaam mein interest nahi."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "unsure",
+   "reason": "Abhi manual kaam ke liye ready nahi hoon, kuch pakka kaam mile to sochungi."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "yes",
+   "reason": "Mera apna khet nahi, 125 din ka village kaam milega to theek hai."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 27970
+}

@@ -1,0 +1,9 @@
+{
+ "answer": "Arre bhai, ab meri diesel gaadi Delhi mein ghus hi nahi sakti, chahe usme sabzi-doodh ho, toh border pe maal kisi CNG ya allowed gaadi mein palti karwana padega, warna seth kisi aur driver ko pakad lega. Lagbhag ₹962 ka jhatka hai aur parking bhi mehngi, ₹25,000 ki kamai mein yeh chubhta hai. Aaj hi supply wale se baat karunga ki transfer ka kharcha kaun uthayega, aur kisi CNG tempo wale ke saath jugaad dekhunga.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "personaId": "p036",
+ "question": "What will you do differently now?",
+ "at": "2026-12-17T17:39:11.791Z"
+}

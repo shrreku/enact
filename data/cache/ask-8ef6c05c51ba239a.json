@@ -1,0 +1,9 @@
+{
+ "answer": "Bhai, badi dikkat ho gayi: meri UP number wali BS4 diesel gaadi ab Dilli mein ghus hi nahi sakti, chahe usme sabzi-doodh hi kyun na ho, pehle essential maal ke naam pe entry mil jaati thi. Hisaab se mahine ka kareeb ₹1,115 ka nuksaan baith raha hai, aur parking ka zyada paisa toh pehle bhi lagta tha, ab bhi lagega, ₹29,000 ki kamaai mein yeh chubhta hai. Sabse badi tension roz ki dihaadi ki hai, is hafte maalik aur mandi ke aadhtiyon se baat karni padegi ki border ke bahar se maal kisi aur allowed gaadi mein palti ho sakta hai kya, warna mere chakkar hi band.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "delhi-grap",
+ "ctxKey": "stage=4",
+ "personaId": "p035",
+ "question": "How does this change your month?",
+ "at": "2026-12-17T17:39:04.104Z"
+}

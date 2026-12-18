@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-c5c938f68df0",
+ "ctxKey": "default",
+ "question": "Would you take a fixed-term job that pays gratuity after one year?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Main abhi kaam nahi karti, ghar sambhalti hoon, job ka plan nahi hai."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Main already permanent hoon, paanch saal ho gaye; fixed-term mein kyun jaoon?"
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "Gratuity ek saal baad mile to theek hai, mujhe paisa aur letter chahiye."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Apni zameen par kheti karta hoon, fixed-term naukri mein jaana mushkil hai."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Main toh paanch saal se permanent hoon, fixed-term kyun lungi? Permanent kaam better hai."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "yes",
+   "reason": "Casual kaam mein kuch pakka nahi, gratuity wala fixed-term mil jaye toh theek hai."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Meri apni kheti hai, naukri ke liye zameen aur kaam nahi chhodunga."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Main retired hoon, 64 saal ka, ab naukri nahi karni."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "unsure",
+   "reason": "Permanent hoon abhi, fixed-term tabhi jab salary achhi ho aur renewal pakka ho."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "unsure",
+   "reason": "Padhai chal rahi hai, baad mein dekhungi; pehle experience ke liye ho sakta hai."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Bais saal se kaam kar raha hoon, fixed-term se kya faida, permanent chahiye."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "no",
+   "reason": "Saat saal se permanent hoon, fixed-term mein risk hai, kyun badlun?"
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "yes",
+   "reason": "Gratuity after one year, ESIC aur letter mile toh theek hai, le lungi."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "unsure",
+   "reason": "Abhi kaam nahi karti, ghar ki zimmedari hai; job ka sochna padega."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Apni zameen par kheti karta hoon, fixed-term naukri ki zarurat nahi."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "unsure",
+   "reason": "Permanent job hai 19 saal se, fixed-term mein jaane ka koi karan nahi."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "no",
+   "reason": "Permanent hoon, fireworks mein risk hai; fixed-term se kya faayda, nahi lunga."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Gratuity ek saal mein mile toh contract se behtar hai, le lunga."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "Gratuity jaldi milti hai aur contract mein tika nahi, toh le lunga."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "unsure",
+   "reason": "Permanent plucker hoon, fixed-term mein security kam lagti hai, sochna padega."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, job nahi dhoondh rahi, is umar mein kaam nahi karungi."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Main homemaker hoon, naukri ka plan nahi hai, gratuity se farak nahi padta."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Main 74 saal ki retired hoon, ab job nahi karni."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "unsure",
+   "reason": "Already permanent hoon das saal se; fixed-term mein risk lagta hai, permanent better."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "yes",
+   "reason": "Gratuity wali fixed job mile toh le lunga, gig se zyada stable."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Main fixed-term mein hi hoon, gratuity ek saal baad mile toh achha hai."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "unsure",
+   "reason": "Kaam ki zarurat hui toh sochungi, ghar ki zimmedari pehle dekhni hogi."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "yes",
+   "reason": "Gratuity aur pakka kaam mile toh haan, abhi kaam bahut kam hai."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Meri permanent job hai, fixed-term ke liye chhodna risky hai."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "unsure",
+   "reason": "Kheti meri apni hai; job tabhi jab income pakki aur zameen chhodni na pade."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Sarkari permanent teacher hoon, fixed-term mein kyun jaaungi."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Apni kheti se zyada kamata hoon, fixed-term job nahi chahiye."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Main 59 saal ki hoon, chhoti contract job chhodkar fixed-term kyun lun? Pehle se 6 saal ho gaye."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Meri apni dukaan hai, 15000 kama leta hoon, naukri nahi chahiye."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Main retired hoon, 60 ki umar mein ab naukri nahi karni."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, abhi naukri ka plan nahi hai."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "Student hoon, gratuity aur social security wali job mil jaye to le lungi."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "unsure",
+   "reason": "Rider ka kaam 24900 deta hai; fixed-term mein salary aur shartein dekhni padengi."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "unsure",
+   "reason": "Ghar ki zimmedari hai, achhi salary aur samay ho to sochungi."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "unsure",
+   "reason": "Abhi site pe 18300 milta hai; gratuity ek saal baad, pehle salary dekhunga."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "yes",
+   "reason": "Main already fixed-term hoon, gratuity milna achha hai, ek saal kaafi hai."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "unsure",
+   "reason": "Ghar chhodkar kaam karna hai ya nahi, salary aur timing dekhkar batungi."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "no",
+   "reason": "Apni zameen hai, kheti chhodkar fixed-term job nahi karungi."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Meri apni mobile repair dukaan hai, 21000 kamata hoon, job nahi chahiye."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Main permanent hoon 16 saal se, fixed-term kyun lunga? Gratuity mujhe already milti hai."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Student hoon, pehli job chahiye; gratuity one year baad achhi baat hai, le lungi."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "unsure",
+   "reason": "Permanent hoon, gratuity paas hai; fixed-term mein security kam, soch kar batana padega."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "yes",
+   "reason": "Already fixed-term hoon; ek saal baad gratuity milti hai toh theek hai, le lunga."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Permanent mine job hai, gratuity already milti hai; fixed-term mein risk kyun lun?"
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "unsure",
+   "reason": "Ghar sambhalti hoon; agar flexible ho aur paisa mile toh sochungi."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Apni dukaan se 34000 kamata hoon, fixed-term naukri mein kyun jaun."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "yes",
+   "reason": "Kaam pakka chahiye; gratuity aur letter mile toh fixed-term bhi le lunga."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Main 73 saal ka retired hoon, naukri nahi karni."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Permanent job hai 14 saal ki, fixed-term kyun lungi? Gratuity mere paas already hai."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "Casual kaam mein kuch nahi milta, gratuity wali fixed-term job better hai."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, 57 mein naukri ka mann nahi."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Main already fixed-term mein hoon, gratuity aur double overtime milta hai to theek hai."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "unsure",
+   "reason": "Abhi padhai kar raha hoon, par part-time ya baad mein soch sakta hoon."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "unsure",
+   "reason": "Ghar ki zimmedari hai, achhi job mile aur ghar se door na ho to sochungi."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "unsure",
+   "reason": "Ghar dekhti hoon, par gratuity wali stable job mile to sochungi."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "yes",
+   "reason": "Kaam pakka mile aur gratuity, minimum wage mile to fixed-term bhi theek hai."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "yes",
+   "reason": "Gratuity ek saal mein mil rahi hai, ESIC bhi hai, to le lunga."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "unsure",
+   "reason": "Gratuity achhi hai, par fixed-term mein pakki naukri ka bharosa nahi, soch kar batunga."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "Meri apni dukaan hai, fixed-term naukri ki zaroorat nahi."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Apni kheti hai, naukri nahi chahiye abhi."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Main 82 saal ka retired hoon, kaam nahi kar sakta."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "yes",
+   "reason": "Student hoon, gratuity aur benefits wali fixed-term job mile to le lunga."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Main 17 saal ka student hoon, abhi padhai karni hai."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Meri apni dukaan hai, 30,500 kama leti hoon. Fixed-term naukri ki zaroorat nahi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "yes",
+   "reason": "Gratuity one year mein milti hai toh achha hai, par mera kaam already permanent hai."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Apni tailoring shop se 33,600 aate hain, fixed-term job mein kyun jaaun?"
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Sirf 7000 milte hain, gratuity aur pakka letter wali job mil jaye toh le lunga."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Main 61 saal ki hoon, 20 saal se kaam kar rahi, fixed-term nahi chahiye."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "yes",
+   "reason": "Gratuity aur ESIC milta hai to theek hai, abhi kuch pakka nahi hai."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "unsure",
+   "reason": "Gratuity ek saal mein achha hai, par fixed-term mein kaam ki pakki guarantee nahi."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Main permanent railway mein hoon, fixed-term kyun lunga, risk hai."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Apni zameen hai, kheti khud karta hoon. Naukri ki zaroorat nahi lagti."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Mere paas 12 saal ki permanent naukri hai. Fixed-term kyun lun?"
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Gratuity ek saal mein mile to theek hai, beedi se income bahut kam hai."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "Main 73 saal ki retired hoon, ab naukri nahi karni."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Apni zameen hai, kheti karta hoon. Naukri ki zaroorat nahi."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "yes",
+   "reason": "Gratuity aur ESIC milta hai to fixed-term bhi theek hai, kaam toh chahiye."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Gratuity ek saal mein mil jaye to fixed-term chalega, double overtime bhi milta hai."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Meri kheti hai, fixed-term job mein jaane ka mann nahi."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "no",
+   "reason": "Main retired hoon, 71 saal ka. Job nahi chahiye."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Apni kheti se kamata hoon, fixed-term naukri nahi karunga."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "yes",
+   "reason": "Gratuity jaldi milti hai to theek hai, par permanent kaam zyada pasand hota."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "unsure",
+   "reason": "Permanent hoon 20 saal se, fixed-term mein risk hai, gratuity ke bawajood sochna padega."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Meri apni dukaan hai, 39000 kama leta hoon, fixed-term naukri kyun karun?"
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "yes",
+   "reason": "Gratuity aur ESIC milta hai to theek hai, par 13 ghante kaam bahut zyada hai."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Main 82 saal ki retired hoon, ab naukri nahi kar sakti."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "yes",
+   "reason": "Gratuity aur social security mile to fixed-term job le lunga, abhi kuch pakka nahi."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Main ghar sambhalti hoon, job nahi dhoondh rahi, gratuity se mujhe fark nahi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "unsure",
+   "reason": "Abhi permanent hoon; fixed-term tabhi sochungi jab salary aur hours behtar hon."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "yes",
+   "reason": "Main pehle se fixed-term hoon, ek saal baad gratuity milti hai to theek hai."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Main 81 saal ki retired hoon, ab naukri nahi karni."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "yes",
+   "reason": "Gratuity after one year is good; I'd take it, my work is uncertain anyway."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Meri apni kheti hai, fixed-term naukri ki zaroorat nahi lagti."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "yes",
+   "reason": "Agar gratuity aur pakka letter milta hai toh haan, kaam le lunga."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Main retired hoon, ab koi naukri nahi karni."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Already permanent with good salary; fixed-term for gratuity makes no sense for me."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Apni zameen pe kheti karta hoon, fixed-term naukri ki zaroorat nahi."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "Casual kaam mein gratuity nahi, ek saal baad milti hai toh theek hai, le lunga."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "unsure",
+   "reason": "Ghar sambhalti hoon; depends on hours and pay, abhi soch nahi rahi."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "Gratuity after one year sounds good, mujhe pakka kaam aur suraksha chahiye."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Gratuity jaldi milti hai toh theek hai, agar kaam steady ho to le lunga."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Main ghar sambhalti hoon, 60 saal mein naukri nahi chahiye."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Apni zameen hai, kheti se zyada kamata hoon, fixed-term job kyun lun."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "unsure",
+   "reason": "Abhi permanent hoon; fixed-term mein gratuity milti hai par pakka nahi rehta."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Meri dukaan se achha kamati hoon, naukri ki zaroorat nahi."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "yes",
+   "reason": "Gratuity ek saal mein mile toh fayda hai, kaam to wahi karna hai."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "unsure",
+   "reason": "Paisa achha hai already, fixed-term mein kaam ki pakki guarantee dekhni padegi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "yes",
+   "reason": "Gratuity after one year sounds good, mere paas pakka kaam nahi hai, le lunga."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Meri apni silai dukaan hai, 38,900 kamati hoon, naukri kyun karun."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "unsure",
+   "reason": "Already 17 saal se kaam kar raha hoon; fixed-term mein pay aur hours dekhunga."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "yes",
+   "reason": "Gratuity ek saal mein milti hai toh theek hai, agar tankhwah achhi rahe."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "yes",
+   "reason": "Haan, gratuity aur appointment letter mile toh beedi se behtar hai, pakka kaam chahiye."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Meri apni dukaan hai, kisi fixed-term naukri ki zaroorat nahi."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "unsure",
+   "reason": "Ghar sambhalti hoon; fixed-term job tabhi sochungi jab ghar ke saath possible ho."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "unsure",
+   "reason": "Abhi homemaker hoon, salary aur timing dekhkar hi decide karungi."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "yes",
+   "reason": "Gig work mein kuch nahi milta; gratuity after one year wali job mil jaye toh le lunga."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Main permanent sarkari clerk hoon, retirement ke paas; fixed-term job kyun lunga?"
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Main 80 saal ki retired hoon, kaam nahi kar sakti."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "70 saal ki hoon, retired. Naukri ki zarurat ya ability nahi hai."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Main permanent hai, gratuity already milega. Fixed-term mein kya faayda, permanent naukri hi behtar."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Apni zameen par kheti karta hoon, kisi fixed-term naukri ki zarurat nahi."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "yes",
+   "reason": "Student hoon, income nahi hai. Gratuity ke saath fixed-term job mil jaye to le lunga."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Main retired hoon, ab naukri nahi karni, gratuity ka koi matlab nahi."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Meri apni zameen hai, kheti chhod kar fixed-term naukri kyun lun?"
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Main 60 saal ki homemaker hoon, naukri nahi karti, na karna chahti hoon."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "yes",
+   "reason": "Gratuity ek saal mein mile to theek hai, meri abhi ki job kachchi hai."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Permanent job hai, achhi salary hai; fixed-term gratuity ke liye risk kyun lun?"
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Main permanent hoon, gratuity pehle se milti hai. Fixed-term job mein kya faayda, nahi lunga."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "unsure",
+   "reason": "Kheti meri apni hai, income kam hai. Achhi tankhwah ho to sochunga."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "unsure",
+   "reason": "Ghar sambhalti hoon, umar bhi 55 hai. Kaam aur paisa dekhkar hi sochungi."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "yes",
+   "reason": "Gratuity aur ESIC mile aur tankhwah time pe aaye to fixed-term bhi theek hai."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 25667
+}

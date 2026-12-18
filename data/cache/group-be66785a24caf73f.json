@@ -1,0 +1,54 @@
+{
+ "lines": [
+  {
+   "id": "s17",
+   "text": "Mere liye toh kuch change nahi hua yaar, old rule mein bhi unaffected tha, new mein bhi. Main fuel lene wala case bhi nahi hoon, bas gaadi leke kaam pe nikalta hoon."
+  },
+  {
+   "id": "s70",
+   "text": "Meri toh gaadi hi nahi hai, so mujhe koi farak nahi pada. Sunke bas itna laga ki date ka confusion bahut hai."
+  },
+  {
+   "id": "s83",
+   "text": "Same here, mera vehicle March 2025 ka registered hai aur fuel bhi bharwata hoon. Dono rules mein mere liye kuch nahi badla, na koi kharcha."
+  },
+  {
+   "id": "s110",
+   "text": "Main Ghaziabad mein fuel leta hoon, wahan pump pe ANPR hai. Mere liye old aur new dono mein unaffected hi raha, bas station technology due wala flag dikha."
+  },
+  {
+   "id": "s115",
+   "text": "Narela mein mera case bhi aisa hi hai, 1 November ko pump system se check hota hai. Mujhe bhi dono rules mein koi dikkat nahi, bas wahi technology due flag."
+  },
+  {
+   "id": "s142",
+   "text": "Mera bhi kuch nahi badla, Jamia Nagar side pe bhi pump system wala flag aaya, par outcome unaffected hi hai. Zero rupaya ka farak."
+  },
+  {
+   "id": "s17",
+   "text": "Matlab hum sab ke liye paper pe toh sab same hai. Delhi ki date aage jaane se bas baaki logon ko time mila hoga."
+  },
+  {
+   "id": "s110",
+   "text": "Haan, aur Delhi wale bol rahe ho toh tum log ko Ghaziabad jaisa hi 1 November ab. Mujhe toh koi shortcut ki zarurat hi nahi padi."
+  },
+  {
+   "id": "s83",
+   "text": "Sahi hai, bas apne papers saath rakho aur pump pe jhanjhat se bacho. Hum electricians ko toh waise bhi kaam se fursat nahi."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-24b4c8131ef4",
+ "ctxKey": "default",
+ "sector": "Tradesperson",
+ "personaIds": [
+  "s17",
+  "s70",
+  "s83",
+  "s110",
+  "s115",
+  "s142"
+ ],
+ "question": "How does this change things for people like you?",
+ "at": "2026-12-18T06:43:44.488Z"
+}

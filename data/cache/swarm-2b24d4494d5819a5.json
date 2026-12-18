@@ -1,0 +1,1347 @@
+{
+ "key": "2b24d4494d5819a5",
+ "reactions": {
+  "s12": {
+   "id": "s12",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm a homemaker, so these Labour Codes don't really touch me directly. Good for those who work, but my day looks the same.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "ESIC aur health check-up, achha hai",
+   "stance": "support",
+   "quote": "Ab ESIC mandatory hai aur 40 se upar hone ki wajah se free health check-up bhi milega, ye mere liye kaam ka hai. Gratuity abhi nahi bani, 5 saal me thoda sa time baaki hai, toh wahan tak toh tikna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "Letter aur ESIC mile toh badhiya",
+   "stance": "support",
+   "quote": "Site pe appointment letter kabhi mila hi nahi, ab milna chahiye aur ESIC bhi lagega. Bahar se aaya hoon toh PDS portability se bhi thodi rahat hogi.",
+   "willComply": true,
+   "workaround": "Thekedar se written appointment letter maangunga aur ESIC card ke baare me poochhunga.",
+   "workaroundType": "compliance"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "Apni zameen, mujhe kuch nahi",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kheti karti hoon, mere liye is naye kanoon me koi laabh nahi dikhta. Bas dekhna hai ki aage kuch scheme aati hai ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "Finally, gratuity aur checkup milega",
+   "stance": "support",
+   "quote": "Paanch saal se zyada ho gaya kaam karte, ab gratuity aur ESIC milega toh achha hai. Appointment letter bhi maangungi, abhi tak kuch likha hua nahi hai.",
+   "willComply": true,
+   "workaround": "Ask the estate manager for a written appointment letter and ESIC card",
+   "workaroundType": "compliance"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "Satranj saal baad kuch toh mila",
+   "stance": "support",
+   "quote": "Itne saal casual mein kaam kiya, ab ESIC aur gratuity ki baat ho rahi hai, achha lag raha hai. Letter aur checkup ke liye supervisor se baat karunga.",
+   "willComply": true,
+   "workaround": "Request appointment letter and ESIC enrolment from the factory owner",
+   "workaroundType": "compliance"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kheti karta hoon, toh ye codes mujhe touch nahi karte. Kaam ke ghante toh mausam aur fasal decide karti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "Retired hoon, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Main retire ho chuka hoon, mere liye kuch nahi badla. Bas umeed hai ki jo log abhi kaam kar rahe hain unko faayda mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "Overtime ka double paisa, theek hai",
+   "stance": "support",
+   "quote": "Hafte mein 59 ghante kaam karta hoon, ab overtime ka double milna chahiye, yahi sahi hai. Appointment letter aur ESIC bhi chahiye, malik se kahunga.",
+   "willComply": true,
+   "workaround": "Keep a record of overtime hours and ask the shop owner for double pay and a letter",
+   "workaroundType": "compliance"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Student hoon, abhi asar nahi",
+   "stance": "mixed",
+   "quote": "I'm a student, so this doesn't change anything for me right now. It will matter when I start working.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Contract mein bhi checkup milega",
+   "stance": "support",
+   "quote": "Itne saal khadaan mein kaam kiya, ab free checkup aur gratuity milegi, achha hai. Aane-jaane mein jo accident hua tha, uska bhi claim banta hai kya, dekhna padega.",
+   "willComply": true,
+   "workaround": "Ask the contractor and ESIC office whether the commuting accident can be claimed, and press for an appointment letter",
+   "workaroundType": "compliance"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "Night shift bina consent nahi chalega",
+   "stance": "support",
+   "quote": "Mujhse night shift bina likhit sahmati ke karwate hain, ab ye allowed nahi hai. Main supervisor ko bolungi ki ya toh shift badlo ya consent likh ke lo, aur mere saas-sasur ka bhi coverage dekhna hai.",
+   "willComply": true,
+   "workaround": "Tell the supervisor she will not do nights without written consent and ask for a day shift",
+   "workaroundType": "compliance"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Ab overtime bina marzi ke nahi chalega",
+   "stance": "mixed",
+   "quote": "Health check-up, gratuity aur leave milna accha hai, 16 saal ho gaye. Par 12.5 ghante aur bina consent ke night shift ab company ke liye problem hai, mujhe shift kam hone ka darr hai.",
+   "willComply": true,
+   "workaround": "Ask the supervisor in writing to cut his hours to the legal limit and to stop night shifts unless he consents, and ask for the health check-up.",
+   "workaroundType": "compliance"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "Mujhe toh abhi koi farak nahi",
+   "stance": "mixed",
+   "quote": "I'm a student, so none of this touches me directly right now. I'm glad for workers who get protection, and I'll see how it affects jobs when I start looking.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "Double overtime mila, par ghante zyada",
+   "stance": "support",
+   "quote": "ESIC aur leave milna accha hai, aur overtime ka double paisa bhi, lagbhag 254 rupaye. Par 12.5 ghante roz ka kaam ab cap se zyada hai, malik ko dikkat hogi.",
+   "willComply": true,
+   "workaround": "Ask the estate manager to cut the daily hours and to put the double overtime rate on the payslip.",
+   "workaroundType": "compliance"
+  },
+  "s19": {
+   "id": "s19",
+   "bubble": "Double overtime se kamai badhegi, shukar",
+   "stance": "support",
+   "quote": "Gratuity, ESIC aur double overtime, lagbhag 7200 rupaye mahine ka, ye sab mere liye bada hai. Main bahar se aaya hoon, toh equal wages aur PDS portability se bhi madad milegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Check-up aur gratuity, chalo accha hai",
+   "stance": "support",
+   "quote": "Free health check-up khaan mein bahut zaroori hai, aur gratuity aur ESIC bhi milenge. Safety committee ban jaye toh sahi rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Ghar ka kaam, mujhe kuch nahi",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, toh is kanoon mein mere liye kuch nahi hai. Ghar mein kisi ki naukri ho toh fayda hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Dukaan meri, kanoon mujhpe nahi",
+   "stance": "mixed",
+   "quote": "Mera apna dukaan hai aur koi employee nahi, toh mujhpe seedha asar nahi hai. Bas jab kisi ko rakhunga toh ye rules dekhne padenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Appointment letter aur double overtime, finally",
+   "stance": "support",
+   "quote": "Itne saal kaam kiya, ab gratuity, ESIC aur appointment letter ka haq hai, double overtime bhi, lagbhag 7125. Thekedaar se letter maangna padega, dekhte hain woh deta hai ya nahi.",
+   "willComply": true,
+   "workaround": "Ask the contractor for a written appointment letter and get the ESIC card made. If he refuses, ask the labour office.",
+   "workaroundType": "compliance"
+  },
+  "s24": {
+   "id": "s24",
+   "bubble": "Letter mile toh pehchaan bhi milegi",
+   "stance": "support",
+   "quote": "Mujhe contractor ne kabhi appointment letter nahi diya, ab milna chahiye aur ESIC se dawai ka kharcha bhi bachega. Main letter maangungi, bas dar hai ki contractor naraz na ho.",
+   "willComply": true,
+   "workaround": "Ask the contractor for a written appointment letter and ESIC card, and go with other women masons as a group so she is not singled out.",
+   "workaroundType": "compliance"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "Mere liye kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, naukri nahi karti, toh mujhe is se seedha kuch nahi milta. Ghar mein kisi ko kaam par fayda hua toh theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Apni zameen, apna kaam, same",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe kheti karta hoon, mera koi employer nahi hai. Ye codes mujh par lagu nahi hote, toh mere liye sab pehle jaisa hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "Gratuity, checkup mila, theek hai",
+   "stance": "support",
+   "quote": "Honestly, 19 saal ki service ke baad gratuity and the free annual health check-up are welcome, especially at 41. My salary already comes on the 7th, so day-to-day not much changes.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "Fireworks mein checkup zaroori tha",
+   "stance": "support",
+   "quote": "Patakha factory mein kaam risky hai, free checkup aur safety committee se thoda bharosa badhta hai. Gratuity bhi milegi 19 saal baad.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Letter aur ESIC, bas milta rahe",
+   "stance": "support",
+   "quote": "Contract pe hoon toh letter aur ESIC milna accha hai, aur bahar ke rajya ka hone pe barabar wage bhi. Dekhte hain mill actually deta hai ya nahi.",
+   "willComply": true,
+   "workaround": "Ask the contractor and mill office for an appointment letter and ESIC number, and keep a record of his pay slips.",
+   "workaroundType": "compliance"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Double overtime mile toh badhiya",
+   "stance": "support",
+   "quote": "Main 54 ghante kaam karta hoon, ab overtime ka double paisa banta hai, lagbhag 3475 mahina. Thekedar ghanta kam karwa de toh dikkat hogi.",
+   "willComply": true,
+   "workaround": "Ask the contractor to pay the double overtime and give a letter; if hours are cut, he will look for extra work on the side.",
+   "workaroundType": "compliance"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Gratuity ka suna, bahut der baad",
+   "stance": "support",
+   "quote": "Saat saal se patti tod rahi hoon, ab gratuity aur ESIC milega toh bhala hoga. Ye sab estate ke manager se confirm karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Finally, kuch kagaz pe milega",
+   "stance": "support",
+   "quote": "Contract pe 6 saal se kaam kar rahi hoon, ab ESIC, health check-up aur gratuity ki baat ho rahi hai, ye achha hai. Bas appointment letter aur barabar wage sach mein mile, ye dekhna padega.",
+   "willComply": true,
+   "workaround": "Will ask the contractor and company HR in writing for the appointment letter and ESIC card, and note down dates.",
+   "workaroundType": "compliance"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Dukaan mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni dukaan khud chalata hoon, mujhe is mein kuch seedha nahi dikhta. Din ke 11 ghante dukaan par hi rehna padta hai, wo to waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Retire hoon, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Main to ghar baithi hoon, retire ho chuki hoon, mujhpe iska koi asar nahi. Kaam karne waalon ko faayda ho to achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Ghar ka kaam, kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, mere liye to koi naya niyam nahi dikhta. Bachchon ko naukri milegi to ye sab kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "Abhi student, baad mein kaam aayega",
+   "stance": "mixed",
+   "quote": "Abhi main padh rahi hoon to mujhpe seedha asar nahi hai. Naukri lagne par appointment letter aur social security milni chahiye, ye jaanke theek laga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "Social security mili, baaki dekhte hain",
+   "stance": "mixed",
+   "quote": "Delivery rider hoon, social security cover milna achha hai, par ESIC ya health check-up wali baat mere liye nahi hai. Raat ko bhi kaam karta hoon, dekhna hai app company kuch badalti hai ya nahi.",
+   "willComply": true,
+   "workaround": "Will register on the e-Shram/social security portal and keep trip records as proof of work.",
+   "workaroundType": "compliance"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Mere ghar pe koi asar nahi",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, mujhe is naye niyam se seedha kuch nahi milta. Ghar mein koi kaam par ho to unko faayda ho sakta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Double overtime mile to theek hai",
+   "stance": "support",
+   "quote": "Hum 65 ghante tak kaam karte hain, overtime ka double paisa milna chahiye, wahi sabse zaroori hai. ESIC aur letter bhi mil jaaye to accha, par thekedaar tang karega.",
+   "willComply": true,
+   "workaround": "Will keep a daily diary of hours worked and ask the thekedar for the appointment letter and double overtime.",
+   "workaroundType": "compliance"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "Salary 7 tak, gratuity bhi, badhiya",
+   "stance": "support",
+   "quote": "Fixed-term pe hoon par ab gratuity, leave aur permanent jaisi benefits milengi, ye achha hai. Salary 7 tareekh tak aani chahiye, main HR se confirm karunga.",
+   "willComply": true,
+   "workaround": "Will email HR to ask for the appointment letter and confirm the new 7th-of-month payroll date.",
+   "workaroundType": "compliance"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "Mere liye kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, mujhpe seedha koi asar nahi. Dekhte hain parivaar mein kisi ko naukri mein kya milta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "Khet mera, niyam mujhpe nahi",
+   "stance": "mixed",
+   "quote": "Apni zameen par kheti karti hoon, to ye labour code mujhpe lagu nahi hota. Subah se shaam tak khet mein hi rehna padta hai, wo waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "Apni dukaan, apna hi hisaab",
+   "stance": "mixed",
+   "quote": "Mobile repair ki dukaan akela chalata hoon, mujhpe ye niyam seedha lagu nahi hote. Workers ko faayda ho to theek, mere kaam mein koi badlav nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, naukri nahi karti, toh mujhe in Codes se seedha kuch nahi milta. Bas sunke accha laga ki kaam karne waalon ko faayda hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s1": {
+   "id": "s1",
+   "bubble": "Ghar pe hoon, farak nahi",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, mujhpe ye rules lagu nahi hote. Dekhte hain aas-paas ke logon ko kya milta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "Retire hoon, mujhe kuch nahi",
+   "stance": "mixed",
+   "quote": "Main retire ho chuki hoon, mere liye kuch nahi badla. Baccho ki generation ko kaam pe suraksha mile toh accha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Finally check-up aur gratuity milegi",
+   "stance": "support",
+   "quote": "Pesticide ke kaam mein dus saal se hoon, ab ESIC, free health check-up aur gratuity milegi, ye badi baat hai. Safety committee bhi honi chahiye, dekhna hai site pe sach mein banti hai ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "Social security mili, baaki kya?",
+   "stance": "mixed",
+   "quote": "Platform worker ke liye social security cover milna accha hai, par ESIC ya check-up jaisa kuch mujhe nahi dikh raha. Raat ki shift bhi karta hoon, uska kuch clear nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Fixed-term ko bhi barabari, bahut accha",
+   "stance": "support",
+   "quote": "Do saal se zyada ho gaye, ab gratuity, ESIC aur leave milegi, aur permanent waalon jaisi tankhwah ka haq bhi. Main doosre rajya se aayi hoon toh PDS portability se ghar waalon ko bhi fayda hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Mera kaam ghar ka hai",
+   "stance": "mixed",
+   "quote": "Main ghar pe rehti hoon, mujhpe seedha asar nahi hai. Umeed hai ki job karne waali auratein surakshit rahengi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Baais saal baad gratuity? Dekhte hain",
+   "stance": "mixed",
+   "quote": "Baais saal se kaam kar rahi hoon, ab social security, gratuity aur appointment letter ka haq bana hai, accha lagta hai. Par ghar-ghar kaam mein malkin se letter maangna mushkil hai, aur accident ka claim kaise karun pata nahi.",
+   "willComply": true,
+   "workaround": "Pehle malkin se araam se appointment letter aur minimum wage ke baare mein baat karungi, aur kisi union ya mahila sanstha se poochungi.",
+   "workaroundType": "compliance"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Salary 7 tak, thik hai",
+   "stance": "support",
+   "quote": "Salary 9 ki jagah ab 7 tak aani chahiye, ye mujhe sahi lagta hai. Gratuity aur leave to pehle se hi mil rahe the, ab kanoon mein bhi likha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Kheti mere liye alag hi hai",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kheti karti hoon, toh mujhpe in Codes ka koi asar nahi dikhta. Mazdoori wale logon ko fayda ho toh accha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "Overtime ka double, ab dekhna padega",
+   "stance": "support",
+   "quote": "Hafte mein 51 ghante padhati hoon aur overtime ke liye ab double pay banta hai, lagbhag 4300 rupaye mahina. Free check-up bhi kaam aayega, par pehle dekhna hai ki school department sach mein deta hai ya nahi.",
+   "willComply": true,
+   "workaround": "Overtime ka record rakhungi aur school office se likhit mein double pay ke baare mein poochungi.",
+   "workaroundType": "compliance"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Apni zameen, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Main khud ki zameen jotta hoon, mera koi malik nahi hai, toh ye Codes mujhpe lagu nahi hote. Majdooron ko theek se milna chahiye bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main retired hoon, mujhe in Codes se seedha kuch nahi milta. Pension ke 9300 mein ghar chal raha hai, wahi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Fayda hai, par 14 ghante bhaari",
+   "stance": "mixed",
+   "quote": "ESIC, health check-up aur gratuity milna achha hai, 14 saal ki naukri ka kuch to hisaab bane. Par 14 ghante daily kaam ab cap se zyada hai, to supervisor se baat karni padegi.",
+   "willComply": true,
+   "workaround": "Raise the 14-hour days with the supervisor and the safety committee, and ask for the shift to be cut to 12 hours or less.",
+   "workaroundType": "compliance"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Finally letter aur ESIC milega",
+   "stance": "support",
+   "quote": "Casual hoon par 6 saal se kaam kar rahi hoon, ab ESIC aur gratuity ki baat ho rahi hai, achha laga. Appointment letter bhi maangungi manager se.",
+   "willComply": true,
+   "workaround": "Ask the store manager in writing for an appointment letter and her ESIC card.",
+   "workaroundType": "compliance"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Ghar ka kaam, mujhe kya",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, mere liye to koi farak nahi dikhta. Bas bacchon aur ghar ke liye achha ho to theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Overtime double mila to badhiya",
+   "stance": "support",
+   "quote": "Hum 60 ghante kaam karte hain, agar overtime double milega to lagbhag 8800 extra banega, ye kaafi hai. Letter aur ESIC bhi chahiye, malik se poochna padega.",
+   "willComply": true,
+   "workaround": "Ask the owner for an appointment letter and double-rate overtime on the payslip. Keep a personal log of hours worked as proof.",
+   "workaroundType": "compliance"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Abhi padhai, kaam nahi",
+   "stance": "mixed",
+   "quote": "Main abhi student hoon, mujhpe seedha asar nahi hai. Naukri lagegi tab dekhunga ye sab.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Mujhe seedha kuch nahi milta",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, to mere liye kuch nahi badla. Umeed hai auraton ko kaam mein barabari milegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "Ghar mein rehkar kya badla",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, is kaanoon se mujhe koi seedha laabh nahi dikhta. Dekhte hain aage kaam karna hua to kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni dukaan khud chalati hoon, toh mujhe in Codes se kuch milta nahi dikh raha. Din ke 14 ghante kaam chalta rahega, jaise pehle chalta tha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "Overtime double mile, accha hai",
+   "stance": "support",
+   "quote": "Barah saal se patakha factory mein hoon, ab ESIC, gratuity aur health check-up pakka hai, ye sahi hai. Overtime ka double paisa, around 34 sau, milna chahiye; bas dekhna hai ki malik deta hai ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "Dukaan apni, rules se bahar",
+   "stance": "mixed",
+   "quote": "Meri apni silai ki dukaan hai, toh mujhe is naye kanoon se kuch asar nahi dikhta. Kaam pehle jaisa hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "Ghante zyada, consent kisne liya?",
+   "stance": "mixed",
+   "quote": "ESIC aur chhutti milna accha hai, aur appointment letter bhi chahiye. Par hafte mein 56 ghante bina meri marzi ke karwana ab galat hai, toh thekedar se baat karni padegi.",
+   "willComply": true,
+   "workaround": "Ask the contractor for an appointment letter and refuse hours beyond 48 a week unless paid double.",
+   "workaroundType": "compliance"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "Mere liye kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kaam karta hoon, mujhe is code se kuch milta nahi dikh raha. Jaisa chal raha tha waisa hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Health check-up aur gratuity, accha hai",
+   "stance": "support",
+   "quote": "Paanch saal se pattiyan tod rahi hoon, ab ESIC, gratuity aur free check-up ki baat ho rahi hai, ye achha hai. Appointment letter aur minimum wage bhi milna chahiye, main supervisor se poochungi.",
+   "willComply": true,
+   "workaround": "Ask the estate supervisor for the written appointment letter and confirm ESIC enrolment for her and her parents-in-law",
+   "workaroundType": "compliance"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Overtime double mile toh theek",
+   "stance": "support",
+   "quote": "Main 59 ghante kaam karti hoon, toh double overtime milna chahiye, ye mujhe sahi lagta hai. Appointment letter bhi abhi tak nahi mila, HR se maangungi.",
+   "willComply": true,
+   "workaround": "Request appointment letter from HR and check that payslip shows double-rate overtime",
+   "workaroundType": "compliance"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "Kheti jaisi thi, waisi hi",
+   "stance": "mixed",
+   "quote": "Apne khet mein kaam karta hoon, is code se mera kya lena-dena. Bas umeed hai kuch scheme ka fayda mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Retired hoon, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Main retire ho chuka hoon, ye kaam wale kanoon mere liye nahi hain. Jo bachche kaam karte hain unko fayda mile toh achha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Mera khet, mera hi kaam",
+   "stance": "mixed",
+   "quote": "Khet mera apna hai, toh in codes se mujhe kuch alag nahi milta. Dekhte hain aage koi scheme aati hai kya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Overtime ka double paisa chahiye",
+   "stance": "support",
+   "quote": "Main 62 ghante kaam karta hoon, ab overtime ka double milna chahiye, aur bahar ka hoon toh PDS bhi yahan chalna chahiye. Gratuity ka bhi poochunga, 16 saal ho gaye.",
+   "willComply": true,
+   "workaround": "Ask the owner for an appointment letter and check that the next payslip shows double-rate overtime; enquire about gratuity and ESIC card",
+   "workaroundType": "compliance"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Beech mein gratuity, check-up, achha",
+   "stance": "support",
+   "quote": "Bees saal se loom pe hoon, gratuity aur free check-up ka milna theek hai. Appointment letter ab tak nahi mila, mill office se maangunga.",
+   "willComply": true,
+   "workaround": "Ask mill office for appointment letter and book the free annual health check-up",
+   "workaroundType": "compliance"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "Kaam wahi, ab thoda haq mile",
+   "stance": "mixed",
+   "quote": "Bees saal se ghar-ghar khana bana rahi hoon, gratuity aur check-up ki baat sunke accha laga. Par malkin log kaagaz dengi ya nahi, pata nahi.",
+   "willComply": true,
+   "workaround": "Employers se appointment letter aur overtime ka double paisa maangegi, local union wali didi ke saath jaakar.",
+   "workaroundType": "compliance"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Overtime ka double, ab dekhte hain",
+   "stance": "support",
+   "quote": "Hum 64 ghante kaam karte hain, double overtime milega to bahut fark padega. ESIC aur letter bhi chahiye, aur purana pending paisa bhi maangunga.",
+   "willComply": true,
+   "workaround": "Manager se appointment letter aur ESIC card maangega, aur 35 mahine purane dues ka claim file karega.",
+   "workaroundType": "compliance"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Safety aur check-up, finally kuch mila",
+   "stance": "support",
+   "quote": "Commuting accident wala hua tha, ab shayad uska claim ban sakta hai. Free check-up aur ESIC bhi achhi baat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "54 ghante, double pay milna chahiye",
+   "stance": "mixed",
+   "quote": "Overtime ka double rate sahi hai, par pata nahi department isko actually lagayega ya nahi. Dekhna padega salary slip mein kab aata hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Letter aur double overtime milega kya?",
+   "stance": "mixed",
+   "quote": "Gratuity, minimum wage aur overtime ka double paisa sunke accha laga, 19 saal se kaam kar rahi hoon. Par ghar-ghar ki memsahib log sach mein appointment letter denge ya nahi, pata nahi.",
+   "willComply": true,
+   "workaround": "Employers se politely appointment letter aur overtime ka double paisa maangegi; saath mein doosri kaam wali didiyon ko bhi batayegi.",
+   "workaroundType": "compliance"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Night shift bina consent, ab nahi chalega",
+   "stance": "support",
+   "quote": "ESIC, health check-up aur double overtime milna chahiye, kaam khatarnak hai. Night shift mujhse bina likhit consent ke karwaya ja raha hai, uspe sawal uthaunga.",
+   "willComply": true,
+   "workaround": "Malik se appointment letter aur ESIC card maangunga, aur night shift ke liye consent likhit mein dene se pehle baat karunga.",
+   "workaroundType": "compliance"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "Overtime zabardasti, ab rukna chahiye",
+   "stance": "mixed",
+   "quote": "ESIC, check-up aur gratuity milna accha hai, 9 saal ho gaye. Par 49 ghante bina meri marzi ke kaam karwana ab galat hai, thekedar se kya bolun samajh nahi aata.",
+   "willComply": true,
+   "workaround": "Thekedar ko bolunga ki 48 ghante se upar overtime nahi karunga, aur appointment letter maangunga.",
+   "workaroundType": "compliance"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "Mere liye kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Main apni dukaan ka khud malik hoon, to mujhpe in Codes ka seedha asar nahi dikhta. Kaam waise hi chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Khet ka kaam, wahi purana",
+   "stance": "mixed",
+   "quote": "Apni zameen pe kheti karta hoon, mujhe is naye kanoon se koi seedha fark nahi dikhta. Mausam aur fasal ka bhav hi meri asli chinta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Mujhe ab kya, bas pension",
+   "stance": "mixed",
+   "quote": "Main retire ho chuka hoon, to ye naye kanoon mujhpe lagu nahi hote. Naye kaam karne walon ko faayda mile to accha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "Abhi padhai, kaam baad mein",
+   "stance": "support",
+   "quote": "Abhi main student hoon, to mujhpe asar nahi hai. Par jab naukri milegi to appointment letter aur time pe salary milna accha rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "Abhi school, baad mein dekhenge",
+   "stance": "mixed",
+   "quote": "Main abhi padh raha hoon, mujhpe kuch lagu nahi hota. Bade hoke naukri mein ye sab kaam aayega shayad.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "Meri dukaan pe kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni dukaan khud chalata hoon, mujhe in codes se kuch milta nahi dikh raha. Kaam jaise chal raha hai chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Naam ka kanoon, 13 ghante abhi bhi",
+   "stance": "mixed",
+   "quote": "ESIC aur checkup mil jaye to accha hai, bees saal se kaam kar raha hoon. Par 13 ghante ki duty hai, thekedar se bolunga to kaam se na nikal de.",
+   "willComply": true,
+   "workaround": "Ask the contractor for an appointment letter and ESIC card, and quietly push to cut the 13-hour days without making an open complaint.",
+   "workaroundType": "compliance"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "Mere liye koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main to retired hoon beta, ab kaam nahi karti. Ye sab naye kanoon mere liye nahi hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Social security mili, ab dekhte hain",
+   "stance": "support",
+   "quote": "Gig worker ko bhi social security milna accha hai, aur bahar ka hone par bhi barabar welfare ki baat sahi hai. Dekhte hain app company asal mein kya deti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kheti karta hoon, mujhe in Codes se kuch milta nahi dikh raha. Kaam toh waise hi chalega, 60 ghante ho ya zyada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Checkup aur gratuity, chalo achha hai",
+   "stance": "support",
+   "quote": "Barah saal se pesticide unit mein kaam kar rahi hoon, free health check-up aur gratuity ka pakka hona badi baat hai. Safety committee bhi honi chahiye, wahan ki gas aur chemical ka darr rehta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "Appointment letter aur ESIC, ab milega?",
+   "stance": "support",
+   "quote": "Satrah saal se beedi bana rahi hoon aur aaj tak koi letter nahi mila. Ab ESIC, gratuity aur bonus ki baat hai toh main thekedar se letter maangungi.",
+   "willComply": true,
+   "workaround": "Thekedar se written appointment letter aur ESIC card maangna, aur saath ki auraton ko bhi batana.",
+   "workaroundType": "compliance"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Mujhe toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main retire ho chuki hoon, ye sab kaam karne walon ke liye hai. Bachchon ko faayda ho toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Ab ESIC aur chutti milegi",
+   "stance": "support",
+   "quote": "Ab ESIC aur health check-up milega, ye achha hai kyunki 46 ka ho gaya hoon, body ab pehle jaisi nahi. Bas thekedar sach mein kaagaz pe de to.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "Meri dukaan, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "I run my own tailoring shop, so I don't think any of this touches me directly. No employer, no change for me, I just keep stitching.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s102": {
+   "id": "s102",
+   "bubble": "Overtime bina marzi ke galat hai",
+   "stance": "support",
+   "quote": "Hafte mein 52 ghante kaam karta hoon aur meri marzi poochhi nahi gayi, ab ye rule ke khilaf hai. ESIC aur gratuity bhi milni chahiye, 17 saal ho gaye.",
+   "willComply": true,
+   "workaround": "Supervisor aur thekedar se likhit mein 48 ghante tak kaam rakhne ko bolega, aur gratuity ka hisaab maangega.",
+   "workaroundType": "compliance"
+  },
+  "s103": {
+   "id": "s103",
+   "bubble": "Check-up aur gratuity, theek hai",
+   "stance": "support",
+   "quote": "Khadaan mein kaam risky hai, free check-up aur ESIC se sukoon hai. Paanch saal ho gaye, gratuity bhi banti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm a homemaker, so these Labour Codes don't really touch me directly. Good for working women I know, but nothing changes in my own day.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s109": {
+   "id": "s109",
+   "bubble": "Double overtime milega, par 12 ghante?",
+   "stance": "mixed",
+   "quote": "Overtime ka double paisa milna accha hai, Rs 1058 mahine ka kuch toh farak padega. Par roz 12.5 ghante kaam hai, woh cap se zyada hai, aur meri salary bhi 11 ko aati hai.",
+   "willComply": true,
+   "workaround": "Will ask the manager to cut daily hours to within 12 and ask for ESIC card and overtime shown on the payslip.",
+   "workaroundType": "compliance"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Gratuity aur ESIC, chalo accha hua",
+   "stance": "support",
+   "quote": "Fixed-term hoon par ab gratuity milegi aur ESIC bhi lagega, yeh badi baat hai. Barabar salary aur benefits permanent walon jaise milenge, toh sukoon hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Ab in sab se kya lena",
+   "stance": "mixed",
+   "quote": "Main 81 saal ki hoon, retired. Yeh naye niyam mere liye nahi hain, mujhe kuch farak nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "Finally, salary by the 7th",
+   "stance": "support",
+   "quote": "Salary 9 tareekh ko aati thi, ab 7 tak deni padegi, that's fine by me. Appointment letter aur health check-up bhi milna chahiye, I'll ask HR for the letter in writing.",
+   "willComply": true,
+   "workaround": "Email HR asking for the written appointment letter and confirmation of ESIC enrolment and the 7th payday.",
+   "workaroundType": "compliance"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kheti karta hoon, mujhe in Codes se kuch milta nahi dikh raha. Kaam wahi hai, din ke 13 ghante bhi wahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Letter aur ESIC mile toh badhiya",
+   "stance": "support",
+   "quote": "Bandargah pe 12 saal se kaam kar raha hoon, par kagaz kuch nahi tha. Ab appointment letter, ESIC aur gratuity ki baat hai toh main supervisor se maangunga.",
+   "willComply": true,
+   "workaround": "Ask the contractor or supervisor for a written appointment letter and ESIC card, and keep a record of days worked.",
+   "workaroundType": "compliance"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Ghar ke kaam ka kya?",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, toh in Codes mein mere liye kuch seedha nahi hai. Achha hai ki kaam karne waalon ko suvidha mil rahi hai, par mujhe koi fark nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Coverage mila, par kaam ghatega?",
+   "stance": "mixed",
+   "quote": "ESIC, gratuity, bonus sab milna achha hai, 21 saal se beedi bana rahi hoon. Par 54 ghante bina consent ke kaam galat bataya hai, toh thekedaar kaam kam na kar de, yahi darr hai.",
+   "willComply": true,
+   "workaround": "Thekedaar se appointment letter aur ESIC card maangegi, aur ghante kam karne ko bolegi, saath mein dusri rollers ko bhi batayegi.",
+   "workaroundType": "compliance"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Double overtime mile toh badhiya",
+   "stance": "support",
+   "quote": "ESIC, health check-up aur overtime ka double paisa, teeno kaam ke hain. Bas thekedaar sach mein 2183 rupaye deta hai ya nahi, dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, mujhe toh in rules se kuch farak nahi pada. Bachchon ko faayda ho toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "Apni zameen, apna hi kaam",
+   "stance": "mixed",
+   "quote": "Main apni kheti khud karta hoon, toh ye codes mujhpe lagu nahi hote. Mazdooron ko faayda ho toh theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "Chhota bagaan, kuch nahi mila",
+   "stance": "oppose",
+   "quote": "Hamare bagaan mein sirf 9 log hain, toh ye naye kanoon hum par lagu hi nahi. ESIC ya leave jaisa kuch nahi milega, wahi purana chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Dukaan meri, rules mujhpe nahi",
+   "stance": "mixed",
+   "quote": "Main apni dukaan khud chalati hoon, 12 ghante khadi rehti hoon. Ye rules mere liye nahi hain, mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "Letter aur check-up, der se sahi",
+   "stance": "support",
+   "quote": "13 saal se pesticide unit mein kaam kar raha hoon, aur abhi tak koi letter nahi mila. Health check-up aur ESIC bahut zaroori hai, umar bhi 58 ho gayi.",
+   "willComply": true,
+   "workaround": "Malik se likhit appointment letter aur ESIC registration maangega, aur safety committee ke baare mein poochega.",
+   "workaroundType": "compliance"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Double pay? Ab hisaab karwaunga",
+   "stance": "support",
+   "quote": "64 ghante hafte ke kaam karta hoon aur night shift bhi hoti hai. Double overtime milna chahiye, aur main written letter bhi maangunga.",
+   "willComply": true,
+   "workaround": "Producer se written appointment letter aur overtime ka double rate likhwa kar maangega, aur night shift ke liye apni consent likhit mein dene se pehle sharten rakhega.",
+   "workaroundType": "compliance"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "Ab ESIC aur letter milega, shukr hai",
+   "stance": "support",
+   "quote": "Itne saal se contract pe kaam kar raha hoon, na letter mila na ESIC. Ab agar sach mein appointment letter, health check-up aur gratuity milti hai to theek hai, bas thekedar maan jaye.",
+   "willComply": true,
+   "workaround": "Thekedar se appointment letter aur ESIC card maangunga; na de to labour office mein poochhunga.",
+   "workaroundType": "compliance"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Apni zameen, mujhe kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kheti karti hoon, mere liye to koi farak nahi dikhta. Dusron ko faayda mile to achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Dus saal baad shayad gratuity banegi",
+   "stance": "support",
+   "quote": "Das saal se casual kaam kar raha hoon, kabhi koi letter nahi mila. ESIC aur gratuity ki baat sahi hai, bas company ko lagu karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main retire ho chuki hoon, ye naye niyam mujhpe lagu nahi hote. Kaam karne walon ko fayda ho to achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "Ab ESIC aur likhit letter milega",
+   "stance": "support",
+   "quote": "Ab ESIC, chhutti aur appointment letter milne ki baat hai, ye achha hai. Mere 45 mahine purane paise ka kya hoga, wo claim ho payega ya nahi, pata nahi.",
+   "willComply": true,
+   "workaround": "Thekedar se appointment letter aur ESIC card maangungi, aur purane baqaya ke baare mein union ya labour office se poochungi.",
+   "workaroundType": "compliance"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Mera toh kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Main apni dukaan khud chalata hoon, mere liye toh kuch badla nahi. Kaam wahi 10-11 ghante ka chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "Mere liye koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, job nahi karti, toh mujh par ye niyam lagu nahi hote. Sunke achha laga ki auraton ke liye kuch ho raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Ghar pe hoon, asar nahi",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, mujhe seedha kuch nahi milega in codes se. Jo kaam karte hain unke liye theek hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Overtime ka double paisa, chalo theek",
+   "stance": "support",
+   "quote": "Ab ESIC aur chhutti mil rahi hai, aur overtime ka double paisa bhi, lagbhag 1525 rupaye mahine ka. Par 12 ghante roz ki duty abhi bhi bahut hai, uspe kuch toh bolna chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Apni zameen, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kheti karta hoon, mere liye toh kuch nahi badla. Kaam waisa hi chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s130": {
+   "id": "s130",
+   "bubble": "Mere liye abhi kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I'm a student, so this doesn't touch me directly right now. Good for workers, though, and I'll see how it matters when I start working.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s131": {
+   "id": "s131",
+   "bubble": "Retired hoon, mujhe kuch nahi",
+   "stance": "mixed",
+   "quote": "I'm retired, so these codes don't change anything for me personally. I hope the young people working actually get what's written on paper.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s120": {
+   "id": "s120",
+   "bubble": "Double overtime mila, par thakan wahi hai",
+   "stance": "mixed",
+   "quote": "Overtime ka double paisa milna theek hai, mahine ka lagbhag 8,700 rupaye ka fark padta hai. Par 53 ghante kaam abhi bhi bahut hai, aur ab health check-up aur gratuity bhi milegi to accha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Apni zameen hai, hamein kya milega",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kheti karta hoon, mere liye to koi farak nahi dikh raha. Kaam wahi, kamai wahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Ghar ka kaam, kanoon se door",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, mujhe is naye kanoon se seedha kuch nahi milta. Chalo, jo kaam karne wale hain unko fayda ho to accha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "Ab 30 mahine ka bakaya milega?",
+   "stance": "support",
+   "quote": "Mera purana paisa 30 mahine se atka hai, ab claim kar sakta hoon, ye sabse badi baat hai. Appointment letter, ESIC aur check-up bhi milega to thodi suraksha lagegi.",
+   "willComply": true,
+   "workaround": "Contractor se likhit appointment letter maangega aur 30 mahine purane bakaya ka claim darj karayega.",
+   "workaroundType": "compliance"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "Coverage mila, par raat ka kya?",
+   "stance": "mixed",
+   "quote": "Social security aur migrant wale benefits mile, ye accha hai. Par main raat ko bina consent ke kaam karta hoon aur 52 ghante lagte hain, uska kya hoga?",
+   "willComply": true,
+   "workaround": "Dark store manager se likhit mein shift aur overtime ka record maangunga, aur ESIC ya social security card ke baare mein puchunga.",
+   "workaroundType": "compliance"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Pehle se theek tha, ab aur",
+   "stance": "support",
+   "quote": "Health check-up aur ESIC coverage milna achha hai, 57 saal mein kaam aayega. Salary 8 tareekh ko aati hai, usse mujhe dikkat nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main retired hoon, mujhe in naye codes se kuch farak nahi padta. Kaam karne wale bachchon ko fayda ho to achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Retired hoon, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Meri zindagi mein ye naye niyam kuch nahi badalte. Jo kaam karte hain unko fayda mile, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Mere khet pe kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main apni zameen pe khud kaam karta hoon, mere liye to koi farak nahi dikhta. Na koi malik hai na letter, bas kheti chalti rehti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "Ghar ka kaam, mujhe kya lena",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, naukri to hai nahi. Ye naye kanoon mujh par seedha lagu nahi hote.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Overtime bina consent, ab dukaan fasegi",
+   "stance": "mixed",
+   "quote": "Pichhle paanch saal se yahin kaam kar raha hoon, ab gratuity aur appointment letter ki baat ho rahi hai, ye accha hai. Par 50 ghante ka hafta meri marzi ke bina chalta hai, ab maalik ko bolna padega.",
+   "willComply": true,
+   "workaround": "Ask the shop owner for a written appointment letter and either a consent-based overtime arrangement or a reduced 48-hour week.",
+   "workaroundType": "compliance"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "Salary jaldi aayegi, ESIC bhi mila",
+   "stance": "support",
+   "quote": "Salary ab 7 tarikh tak aani chahiye, 10 tak wait nahi karna padega, that's a real help. ESIC aur leave bhi mil rahi hai, and as a migrant here the equal-benefits part matters to me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "On the ground, the Codes mostly turn excess hours into paid overtime rather than ending them: workers on 50–65-hour weeks are now flagged \"restricted\" and paid double, while gig workers, people on very long days and workers in small units stay largely outside the hours protections.",
+  "loopholes": [
+   {
+    "title": "A consent form makes any number of overtime hours legal",
+    "mechanism": "Each resident whose excess hours are 'prohibited' only for lack of consent can be moved to 'restricted' by a signature. The double-pay rule has no weekly ceiling. Workers fear losing shifts, so consent will be signed, and 64–65-hour weeks stay legal.",
+    "personaIds": [
+     "s62",
+     "s79",
+     "s92",
+     "s102",
+     "s134",
+     "s47",
+     "s99"
+    ],
+    "clauseGap": "R14/R15: 'An employee who consents to work more than 48 hours a week… the arrangement is restricted' sets no upper limit on consented hours and does not say consent must be free, written, time-limited or revocable.",
+    "severity": "high",
+    "patch": "Overtime consent must be written, valid for no more than three months, revocable without penalty, and may not authorise more than 60 hours in any week."
+   },
+   {
+    "title": "Gig and platform workers get coverage but no hours or night-work protection",
+    "mechanism": "R1 covers gig workers for social security, but the hours, consent and night-shift rules apply only to an 'employee'. Riders and pickers doing 52-hour weeks or night shifts without consent are recorded as 'benefited', not 'prohibited'. Platforms can therefore classify workers as gig to avoid the caps.",
+    "personaIds": [
+     "s124",
+     "s4",
+     "s45",
+     "s91"
+    ],
+    "clauseGap": "R1 vs R11, R12, R15, R16: the protective clauses apply only to 'an employee', so a worker covered under R1 as gig or platform falls outside them.",
+    "severity": "high",
+    "patch": "R11, R12 and R14 to R16 apply to gig and platform workers for hours logged in, or assigned through, an aggregator."
+   },
+   {
+    "title": "The daily hours cap has no consequence",
+    "mechanism": "Working more than 12 hours a day only makes a worker 'restricted', and no consequence follows. Shifts of 12.5 to 14 hours carry on, and workers try to negotiate them down quietly because they fear losing work.",
+    "personaIds": [
+     "s16",
+     "s53",
+     "s89",
+     "s18",
+     "s109",
+     "s128"
+    ],
+    "clauseGap": "R16: 'is restricted by the daily hours cap' does not say whether working beyond 12 hours is barred, needs consent or carries a penalty.",
+    "severity": "high",
+    "patch": "Work beyond 12 hours in any day is prohibited, whether or not the worker consents."
+   },
+   {
+    "title": "The appointment-letter duty has no deadline and puts the burden on the worker",
+    "mechanism": "Dozens of contract, domestic, beedi and site workers say they will 'ask' the thekedar or household employer for a letter and fear being let go if they do. Without a deadline or protection from retaliation, the employer can stall indefinitely. Without a letter, ESIC, gratuity and overtime claims cannot be proved.",
+    "personaIds": [
+     "s7",
+     "s60",
+     "s80",
+     "s14",
+     "s23",
+     "s24",
+     "s86",
+     "s89",
+     "s106",
+     "s112"
+    ],
+    "clauseGap": "R17: 'must now be given one' sets no time limit and places no burden of proof on the employer.",
+    "severity": "medium",
+    "patch": "Employers must issue appointment letters within 30 days. Until they do, the worker's own record of service, hours and dues is presumed correct, and cutting the worker's hours or dismissing them after a request is presumed to be retaliation."
+   },
+   {
+    "title": "Splitting or capping headcount to stay under the thresholds",
+    "mechanism": "A tea garden with 9 workers is wholly exempt, and units below 10 employees with no hazardous process can leave ESIC voluntary. Small shops and households already show no ESIC. An owner can keep each estate or unit at 10 or fewer workers, or split it, to stay under the line.",
+    "personaIds": [
+     "s96",
+     "s134",
+     "s7",
+     "s60"
+    ],
+    "clauseGap": "R2 '10 or fewer workers and under 5 hectares' and R3 'establishment has 10 or more employees' count each establishment separately and do not combine units under common ownership or control.",
+    "severity": "medium",
+    "patch": "Headcount and area for R2, R3 and R25 are counted across all establishments under common ownership or control, including contract labour."
+   }
+  ],
+  "amendmentText": "Amendment No. 1: Hours, Consent, Coverage and Formalisation\n\n1. Comparison table, Working Hours (amending R14, R15): Consent to work more than 48 hours a week shall be written, valid for no more than three months, and revocable without penalty. No consent shall authorise more than 60 hours in any week.\n\n2. Sector benefits, 7 (amending R16): Work beyond 12 hours in any day is prohibited, whether or not the worker consents.\n\n3. Comparison table, Social Security Coverage (amending R1): R11, R12, R14, R15 and R16 apply to gig and platform workers for hours logged in, or assigned through, an aggregator.\n\n4. Sector benefits, 8, and Comparison table, ESIC coverage (amending R2, R3, R25): Workers and area are counted across all establishments under common ownership or control, including contract labour.\n\n5. Comparison table, Formalisation of Employment (amending R17): An appointment letter shall be issued within 30 days of engagement, or of this Amendment for existing workers. Until it is issued, the worker's own record of service, hours and dues is presumed correct. If the employer dismisses the worker or cuts their hours within six months after the worker requests a letter, refuses overtime or withdraws consent, that action is presumed to be retaliation.",
+  "townhall": {
+   "group": "Madhya Pradesh",
+   "lines": [
+    {
+     "personaId": "s96",
+     "text": "Our garden has only 9 people, so none of this reaches us. No ESIC, no leave. One more worker and we'd be covered. Who decided that line?"
+    },
+    {
+     "personaId": "s93",
+     "text": "Didi, for us it works. ESIC, check-up, and the thekedar owes me about 2183 a month in double overtime. That's real money if he pays."
+    },
+    {
+     "personaId": "s92",
+     "text": "Real money only if you consent. My 54 hours were 'prohibited'. Now the thekedar just wants my signature, and the hours stay the same."
+    },
+    {
+     "personaId": "s93",
+     "text": "So sign it and take double pay. Better than working those hours for single rate like before."
+    },
+    {
+     "personaId": "s92",
+     "text": "Twenty-one years rolling beedi. If I refuse to sign, he gives my bundles to someone else. That's not consent, that's the same old system."
+    },
+    {
+     "personaId": "s96",
+     "text": "At least you have something to argue over. The owner here will make sure our headcount never touches ten."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 89925,
+  "workers": 23,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 236565
+ }
+}

@@ -1,0 +1,1605 @@
+{
+ "key": "00bd2fb9e7604c54",
+ "reactions": {
+  "s1": {
+   "id": "s1",
+   "bubble": "Road tax maaf, bas itna hi",
+   "stance": "mixed",
+   "quote": "Road tax aur registration fee maaf hai, ye theek hai. Par incentive mujhe kuch nahi mila, gaadi ki EMI to bharni hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Mere liye kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Main to gaadi le nahi raha, mujhe is policy se seedha kuch farak nahi padta. Bas hawa saaf ho jaye to accha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Charger grant gaya, afsos hai",
+   "stance": "mixed",
+   "quote": "Pehle private charger par ₹6,000 ka grant milta tha, ab nayi policy mein wo nahi hai. Society mein charger lagwane ki baat ab thodi mushkil hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "Ek lakh mila, par shartein",
+   "stance": "support",
+   "quote": "Ek lakh ka incentive mila, ye badi madad hai, pehle kuch nahi milta tha. Par no-entry ki chhoot ab nahi hai aur teen saal tak gaadi Delhi ke bahar nahi bech sakte.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Mere liye koi farak nahi",
+   "stance": "mixed",
+   "quote": "Meri scooter ka powertrain alag hai, mujhe is policy ka koi fayda ya nuksan nahi dikh raha. Dekhte hain aage EV lena hai ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s141": {
+   "id": "s141",
+   "bubble": "Scrapping ka paisa kyun nahi?",
+   "stance": "mixed",
+   "quote": "Road tax maaf hua, accha hai. Par maine purani BS-VI scooter scrap ki thi aur mujhe scrapping incentive nahi mila, ye thoda bura laga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "Haryana ka hoon, mujhe kya",
+   "stance": "mixed",
+   "quote": "Mera truck Haryana mein registered hai, toh Delhi ki policy se mujhe pehle bhi kuch nahi mila, abhi bhi nahi. Humare liye kuch nahi badla, kaam waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Ghar ka kharcha hi bhaari hai",
+   "stance": "mixed",
+   "quote": "Hamare ghar mein koi gaadi nahi hai, toh is policy se seedha kuch farak nahi padta. Bas hawa saaf ho jaye toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "Subsidy gayi, bas tax maafi bachi",
+   "stance": "oppose",
+   "quote": "Pehle mujhe e-rickshaw pe 15000 ka incentive mila tha, ab nayi policy mein wo nahi mil raha. Road tax ki maafi hai, par EMI ka bojh waisa hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Bas fleet ka target dekhna hai",
+   "stance": "mixed",
+   "quote": "We have 29 buses and only 5 are electric, so we need to plan for the 10-20-30% targets. Nothing hits us today, but I'll have to budget for the transition.",
+   "willComply": true,
+   "workaround": "Plan phased replacement of old school buses with electric ones before the year-3 deadline.",
+   "workaroundType": "compliance"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "Apni e-rickshaw kab hogi?",
+   "stance": "mixed",
+   "quote": "Abhi mere paas apni gaadi nahi hai, toh policy ka seedha asar nahi. Jab lunga tab dekhunga kya milta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "CNG auto chal rahi, dekhte hain",
+   "stance": "mixed",
+   "quote": "Mere paas abhi koi naya vehicle nahi hai, toh mujhe kuch nahi badla. Auto ka mandate aage aayega toh sochna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Diesel gaadi hai, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Meri car pehle se registered hai, toh is policy ka mujhpe koi asar nahi. Ye sab EV wale logon ka mamla hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s144": {
+   "id": "s144",
+   "bubble": "Model empanelled nahi, incentive gaya",
+   "stance": "mixed",
+   "quote": "Mera scooter empanelled model nahi hai, isliye incentive nahi mila, par road tax maafi mili. Pehle bhi incentive nahi tha, toh itna farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s19": {
+   "id": "s19",
+   "bubble": "Mujhe to koi farak nahi pada",
+   "stance": "mixed",
+   "quote": "Meri auto CNG hai aur abhi badalne ka koi plan nahi hai, to is policy se mujhe seedha kuch nahi milta. Aage chalke naya auto lena pada to dekhenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Ek mahina late, 12 hazaar gaye",
+   "stance": "mixed",
+   "quote": "Road tax to maaf hai, accha hai, par maine 56 din baad apply kiya aur ab incentive nahi milega. Pehle wale rule mein ye paisa mil jata, student ke liye bahut bada nuksaan hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Ye sab apne liye nahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, to is policy ka mujhpe kuch asar nahi. Bas hawa saaf ho jaye to accha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "Diesel-CNG wali registration band, ab kya",
+   "stance": "oppose",
+   "quote": "Naya CNG N1 gaadi register hi nahi ho sakti Delhi mein, to mera business expand kaise hoga? Electric truck mehnga hai aur charging ka bhi tension hai.",
+   "willComply": true,
+   "workaround": "Register the new goods vehicle before the 01.01.2027 cutoff, or else buy an empanelled electric N1 and apply for the incentive within 30 days of the RC.",
+   "workaroundType": "compliance"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "Mere liye policy khatam ho chuki",
+   "stance": "mixed",
+   "quote": "Meri registration policy ke baad ki hai, to mujhe koi incentive nahi milta. Delivery ke liye bike chahiye thi, apne kharche pe hi lena pada.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Mazdoori mein ye sab door ki baat",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, to is policy se mujhe kuch nahi milta. Roz ka kaam chal raha hai bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s137": {
+   "id": "s137",
+   "bubble": "Road tax chhoot gayi, ab bharna",
+   "stance": "oppose",
+   "quote": "My car is above ₹30 lakh, so the road tax and registration waiver is gone under the new rules. It's a significant extra cost, though I can afford it, and the policy clearly isn't aimed at buyers like me.",
+   "willComply": true,
+   "workaround": "Pay the road tax and registration fee as required. Next time, look at an empanelled EV priced under ₹30 lakh.",
+   "workaroundType": "compliance"
+  },
+  "s156": {
+   "id": "s156",
+   "bubble": "Mera to koi lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Main retired hoon aur meri koi nayi gaadi lene ki planning nahi hai. Policy se mujhe seedha koi fark nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main chemist hoon, meri gaadi ka koi lena dena nahi is policy se. Mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "No vehicle, not my concern",
+   "stance": "mixed",
+   "quote": "I don't own a vehicle, so this policy doesn't touch me directly. Good for air quality, I suppose, but nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Humein kya, gaadi hi nahi",
+   "stance": "mixed",
+   "quote": "Meri toh koi gaadi hi nahi hai, bus se kaam pe jaati hoon. Is niyam se mujhe kuch nahi milta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "₹16,000 mila, par NoC band",
+   "stance": "support",
+   "quote": "Mujhe ₹16,000 ka incentive mil gaya aur road tax bhi maaf hai, achha hai. Bas teen saal tak gaadi Delhi se bahar transfer nahi kar sakte, woh dhyan rakhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Meri scooty pe asar nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi is policy mein aati hi nahi, toh na faayda na nuksaan. Dekhte hain 2028 ke baad petrol wali milti hai ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Abhi gaadi nahi, bas dekh rahi",
+   "stance": "mixed",
+   "quote": "Meri abhi koi gaadi nahi hai aur licence bhi nahi. Policy se mujhe seedha kuch nahi hota.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s109": {
+   "id": "s109",
+   "bubble": "Dukaan chal rahi, gaadi nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh is policy se meri dukaan pe koi farak nahi. Jab lunga tab dekhunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Abhi mujhpe koi asar nahi",
+   "stance": "mixed",
+   "quote": "Abhi mere paas apni gaadi nahi hai, toh mujhpe seedha kuch nahi aaya. Par agar company ya fleet wale EV maangenge toh sochna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s131": {
+   "id": "s131",
+   "bubble": "Student hoon, gaadi kahan se",
+   "stance": "mixed",
+   "quote": "Meri toh gaadi hai hi nahi, aur licence bhi nahi. Is policy se abhi kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s142": {
+   "id": "s142",
+   "bubble": "Meri bike nahi, farak nahi",
+   "stance": "mixed",
+   "quote": "Mere paas abhi apni gaadi nahi hai, toh mujhe is niyam se kuch nahi mila ya gaya. Kaam wahi chal raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Teen din miss, paisa gaya yaar",
+   "stance": "oppose",
+   "quote": "Maine 33 din mein apply kiya, bas 3 din late, aur ab incentive ka ek paisa nahi mila. Road tax toh maaf hai, par pehle jo 14,000 se upar milta tha woh chala gaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Mere liye kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Humare ghar mein koi gaadi lene ka plan nahi hai, toh mujhe is policy se seedha kuch farak nahi padta. Bas hawa saaf ho jaye toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "Hawa saaf ho, bas itna",
+   "stance": "support",
+   "quote": "Main retired aadmi hoon, gaadi kharidne ka koi irada nahi hai. Agar Delhi ki hawa thodi saaf hoti hai toh theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Ten thousand mila, NoC ki shart",
+   "stance": "mixed",
+   "quote": "Mujhe ₹10,000 mil gaya aur road tax bhi maaf hai, theek hai. Par teen saal tak out-of-state NoC nahi milega, aur scrapping ka paisa nahi mila kyunki CoD ke 11 mahine baad li.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Mera petrol scooter, koi asar nahi",
+   "stance": "mixed",
+   "quote": "Mere paas petrol scooter hai aur abhi mujhe koi rok nahi raha. Par 2028 ke baad naya petrol bike register nahi hoga, toh agli baar EV hi dekhni padegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "Dukaan chalani hai, policy alag",
+   "stance": "mixed",
+   "quote": "Meri gaadi ya licence ka koi chakkar nahi hai, toh mujhe seedha farak nahi dikhta. Dukaan ka kharcha hi bahut hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Humein kya, gaadi nahi hai",
+   "stance": "mixed",
+   "quote": "Humare ghar mein gaadi ki baat hi nahi hai, toh isse mujhe kuch nahi milta ya jaata. Bas bijli ka bill na badhe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "Abhi gaadi ka plan nahi",
+   "stance": "mixed",
+   "quote": "Abhi hum koi gaadi nahi le rahe, toh mujhe is par zyada kehna nahi hai. Aage lenge toh EV ke bare mein sochenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s138": {
+   "id": "s138",
+   "bubble": "Naya auto lena door ki baat",
+   "stance": "mixed",
+   "quote": "Mere paas abhi apna auto nahi hai, kiraye pe chalata hoon. Naya petrol ya CNG auto register nahi hoga toh aage electric hi lena padega, aur uski kimat badi baat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s153": {
+   "id": "s153",
+   "bubble": "Mera kaam jaisa tha, waisa",
+   "stance": "mixed",
+   "quote": "Mere paas abhi apni gaadi nahi hai aur licence bhi nahi, toh mujhpe seedha kuch nahi aaya. Delivery wali companies petrol bike band karengi toh kaam ka dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Naya CNG auto ab nahi chalega",
+   "stance": "oppose",
+   "quote": "Mera CNG auto ab Delhi mein naya register hi nahi ho sakta, toh kya karun? Income 18 hazaar hai, e-auto ke liye paisa kahan se laun.",
+   "willComply": true,
+   "workaround": "Purani CNG auto chalate rahenge; naya lena ho toh empanelled e-auto dekhenge, ya registration ke liye aur options poochhenge.",
+   "workaroundType": "compliance"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "Incentive gaya, road tax bacha",
+   "stance": "mixed",
+   "quote": "Maine 30 din ke andar apply nahi kiya, toh incentive nahi mila. Road tax maaf hai, wahi rahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Mujhe abhi koi farak nahi",
+   "stance": "mixed",
+   "quote": "Abhi meri koi gaadi nahi hai toh mujhpe seedha asar nahi. Delivery fleet ke rules aage dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Gaadi hi nahi, kya farak",
+   "stance": "mixed",
+   "quote": "Meri toh koi gaadi nahi, license bhi nahi. Ye sab mere liye nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "Road tax maaf, subsidy nahi mili",
+   "stance": "mixed",
+   "quote": "Road tax aur registration fee maaf hua, achha hai. Par 31 din baad apply kiya toh incentive nahi mila, ek din ki der pad gayi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Dukaan chalao, policy baad mein",
+   "stance": "mixed",
+   "quote": "Mujhe seedha koi asar nahi dikh raha. Gaadi lene ka plan hua toh dekhenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Abhi meri gaadi ka koi plan nahi, toh farak nahi. Aage kabhi lena hua toh EV hi dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Abhi unaffected, aage EV sochunga",
+   "stance": "support",
+   "quote": "I don't own a vehicle right now, so no direct impact. If I buy a bike later, an EV makes sense.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "Humein koi fayda-nuksaan nahi",
+   "stance": "mixed",
+   "quote": "Hum paidal ya bus se jaate hain, humpe kya asar. Bas kiraya na badhe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "Humare liye koi baat nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi nahi hai, toh is policy se kuch lena-dena nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s139": {
+   "id": "s139",
+   "bubble": "Petrol bike abhi le li, theek",
+   "stance": "mixed",
+   "quote": "My petrol two-wheeler is already registered, so nothing changes for me now. Any future replacement will have to be electric after April 2028.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s146": {
+   "id": "s146",
+   "bubble": "Pehle 30 hazaar tha, ab nahi",
+   "stance": "oppose",
+   "quote": "Pehle e-rickshaw pe 30 hazaar milte the, ab sirf road tax maaf hai. Loan ki kisht ke saath ye kami chubhti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s150": {
+   "id": "s150",
+   "bubble": "Charger tariff ka fayda gaya",
+   "stance": "mixed",
+   "quote": "As RWA secretary, I note the concessional tariff benefit for our CMS-connected charger no longer applies. We'll have to tell residents the charging cost may go up.",
+   "willComply": true,
+   "workaround": "Raise it at the next RWA meeting and ask the discom about the tariff category.",
+   "workaroundType": "compliance"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Ab 30,000 gaye, sirf tax maaf",
+   "stance": "oppose",
+   "quote": "Pehle e-cart pe 30,000 ka incentive mil raha tha, ab wo nahi mila, sirf road tax maafi bachi hai. Mere jaise chhote vendor ke liye 30 hazaar bahut hota hai, loan ki kisht bhi chal rahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "Mujhe is sab se kya lena",
+   "stance": "mixed",
+   "quote": "Meri gaadi ya EV ka koi chakkar nahi hai, mujhpe is policy ka asar nahi. Bas hawa saaf ho jaye to accha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Tax maafi wahi, baaki same",
+   "stance": "mixed",
+   "quote": "My N2 EV truck still gets the road tax and registration waiver, same as before, so nothing changes for me in money terms. I didn't get any purchase incentive earlier either, so I can't complain much.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Humein kya, hum to ghar pe",
+   "stance": "mixed",
+   "quote": "Main to ghar pe rehti hoon, gaadi-vaadi se mera kuch lena dena nahi. Policy se mujhe koi farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "Not relevant to me right now",
+   "stance": "mixed",
+   "quote": "I don't own a vehicle or even have a licence yet, so this policy doesn't touch me directly. If I buy later, I'll check the EV benefits then.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "No vehicle, no impact for now",
+   "stance": "mixed",
+   "quote": "I don't have a vehicle or licence, so this doesn't affect me today. If I buy a two-wheeler later, I'll just have to go electric anyway.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "Bus fleet target, planning karna padega",
+   "stance": "mixed",
+   "quote": "Our school has 39 buses and 9 are electric, so we're already around the 10% mark that the rules ask for. I'll keep tracking the 20% and 30% deadlines before they sneak up on us.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Pension bhi nahi, gaadi kahan",
+   "stance": "mixed",
+   "quote": "Meri kamai kuch nahi hai, gaadi khareedne ka sawal hi nahi. Ye policy mere kisi kaam ki nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s140": {
+   "id": "s140",
+   "bubble": "E-cart lena tha, ab madad kam",
+   "stance": "oppose",
+   "quote": "Main e-cart lene ka soch rahi thi, par ab sunti hoon purani jaisi madad nahi milti. Model empanelled ho aur 30 din mein apply karna, ye sab jhanjhat alag.",
+   "willComply": true,
+   "workaround": "Delhi dealer se empanelled model aur incentive ki shartein poochkar hi e-cart lungi",
+   "workaroundType": "compliance"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "Tees din chook gaya, paisa gaya",
+   "stance": "oppose",
+   "quote": "Maine 44 din baad apply kiya, aur ab 30 din ka rule bol ke incentive nahi mil raha. Road tax toh maaf hai, par ₹18,000 ke kareeb jo pehle milta woh gaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Abhi gaadi nahi hai meri, toh mujhe seedha koi farak nahi dikhta. Bas sunta hoon ki aage petrol bike ka registration band hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "Mera petrol car, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "I'm not buying an EV right now, so this policy doesn't change anything for me directly. Fine by me, though I'd like Delhi's air to actually improve.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "Gramin Sewa wale ko kya mila?",
+   "stance": "mixed",
+   "quote": "Abhi mere upar seedha koi asar nahi hai, gaadi badalni hoti toh dekhta. Scrap karke electric Gramin Sewa lene pe ₹15,000 sunke thoda lagta hai kam hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Mera kya, gaadi hai hi nahi",
+   "stance": "support",
+   "quote": "Meri koi gaadi nahi hai, toh mujhpe asar nahi. Agar delivery aur auto electric hon toh hawa thodi saaf hogi, wahi chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Mujhe seedha asar nahi dikhta",
+   "stance": "support",
+   "quote": "I don't own a vehicle at the moment, so nothing changes for me. Cleaner air in Chandni Chowk would be welcome, honestly.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s102": {
+   "id": "s102",
+   "bubble": "Ghar baithe, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Hum toh ghar pe rehte hain, gaadi ka koi chakkar nahi. Bachchon ke liye hawa saaf ho jaye toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Mera diesel truck abhi safe hai",
+   "stance": "mixed",
+   "quote": "My N2 diesel truck is already registered, so this doesn't hit me today. But if I add trucks for MCD work, they'll have to be electric, and that worries me on cost.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Humein toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh is policy se mujhe kuch nahi milta ya jaata. Bas kharche na badhein.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Gaadi hi nahi, kya farak",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, bus se aata-jaata hoon. Mujhe nahi lagta isse meri kamai pe kuch farak padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s24": {
+   "id": "s24",
+   "bubble": "Road tax maaf, incentive pehle bhi nahi",
+   "stance": "mixed",
+   "quote": "My scooter's model isn't empanelled, so no purchase subsidy, same as before. Road tax and registration waiver is still there, so honestly nothing changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Mujhe kya, gaadi hai hi nahi",
+   "stance": "mixed",
+   "quote": "Abhi mere paas koi gaadi nahi hai, toh is policy se mujhe seedha kuch farak nahi padta. Dukaan ke liye kabhi kuch lena hua toh dekhunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "Apne liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I don't own a vehicle right now, so this doesn't touch me directly. I'll read up if I ever buy a two-wheeler.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "Not buying now, just watching",
+   "stance": "mixed",
+   "quote": "I don't have a vehicle at the moment, so no direct impact. If I buy later I'll check the empanelled model list and the 30-day window first.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Hamare liye gaadi door ki baat",
+   "stance": "mixed",
+   "quote": "Meri tankhwah itni nahi ki gaadi lun, na license hai. Policy se mujhe kuch lena-dena nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Mera auto abhi chal raha hai",
+   "stance": "mixed",
+   "quote": "Mere paas abhi is policy mein kuch seedha nahi aata. Par naya petrol ya diesel auto register nahi hoga, toh aage electric lena padega, fikar hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "Abhi toh koi asar nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh abhi kuch nahi badla. Kabhi bike leni hui toh electric hi dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Charger queue mein, policy se alag",
+   "stance": "mixed",
+   "quote": "I don't own a vehicle yet, so this policy doesn't change anything for me today. My charger queue position is far down, so I'll just wait.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s149": {
+   "id": "s149",
+   "bubble": "Ghar mein mujhe kuch nahi pata",
+   "stance": "mixed",
+   "quote": "Main gaadi nahi chalati, toh mujhpe koi asar nahi. Ghar ke log dekh lenge jo bhi lena hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Haryana wali bike, Delhi ka kya",
+   "stance": "mixed",
+   "quote": "Meri bike Haryana mein registered hai, toh Delhi se koi subsidy milti hi nahi, na pehle na ab. Kuch badla nahi mere liye, bas kaam chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Mujhe kya, gaadi hai hi nahi",
+   "stance": "mixed",
+   "quote": "Main retired aadmi hoon, meri koi gaadi nahi hai. Ye policy mere kaam ki nahi lagti.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Apne ko koi farak nahi",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi, toh na faayda na nuksaan. Bas sadak pe thoda dhuan kam ho jaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "Licence bhi nahi, abhi door hai",
+   "stance": "mixed",
+   "quote": "Abhi mere paas na bike hai na licence, toh ye sab mujhe lagta nahi. Jab licence banega tab dekhungi EV ka kya hisaab hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "Gaadi nahi, mujhe asar nahi",
+   "stance": "mixed",
+   "quote": "Mere paas abhi koi naya vehicle lene ka plan nahi hai. Policy se meri duty ya jeb par kuch farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Petrol scooter ab bhi chalegi",
+   "stance": "mixed",
+   "quote": "Mere liye abhi kuch nahi badla, mere paas koi EV nahi hai. Agar 2028 se petrol two-wheeler register nahi hoga, toh tab tak EV sochna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Retired hoon, gaadi ka plan nahi",
+   "stance": "mixed",
+   "quote": "Mujhe is policy se seedha kuch lena-dena nahi. Gaadi lene ka mann hua toh tab dekhenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Abhi gaadi nahi, kya tension",
+   "stance": "mixed",
+   "quote": "Bank mein kaam karta hoon, gaadi abhi nahi hai. Policy padhi hai, par mujh par koi asar nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Dukaan chalani hai, policy alag",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi aur licence dono nahi hain, toh ye policy meri zindagi mein kuch nahi badalti. Dukaan ka kaam wahi rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s151": {
+   "id": "s151",
+   "bubble": "Road tax maaf, subsidy nahi mili",
+   "stance": "mixed",
+   "quote": "Road tax aur registration fee maaf hai, ye theek hai, par scrapping ka paisa mujhe nahi mila. Mere paas lead-acid battery wali gaadi hai aur CoD ke saat mahine ho gaye the.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main abhi petrol scooter hi chalata hoon, mera registration ya paisa kuch affect nahi hua. Bas suna hai 2028 se naya petrol two-wheeler register nahi hoga, to agli baar sochna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "Mera to kuch lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Abhi meri koi gaadi nahi hai, to policy se mujhe seedha kuch farak nahi padta. Future mein lunga to EV hi dekhna padega shayad.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Humein to koi fark nahi",
+   "stance": "mixed",
+   "quote": "Mere paas abhi apni gaadi nahi hai, to is policy ka mujhpe seedha asar nahi. Kabhi lene ka socha to dekhunga kya milta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Auto abhi wahi, kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Mera permit aur badge hai, par abhi mere liye kuch change nahi hua. Naya auto lene ka time aaya to electric hi lena padega, woh dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Gaadi hi nahi, tension nahi",
+   "stance": "mixed",
+   "quote": "Bhai mere paas gaadi nahi hai, to mujhe kuch farak nahi. Tankhwah mein hi guzara chal raha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Road tax gaya, subsidy phir bhi nahi",
+   "stance": "mixed",
+   "quote": "My scooter is above ₹2.25 lakh, so there's no purchase incentive, but the road tax and registration waiver still applies, which is fine. Nothing really changed for me, so I'm not complaining.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Diesel hai, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "My diesel car purchase isn't affected by this, no incentive or ban applies to me. If I ever go electric above ₹30 lakh, I'd get no tax waiver, which seems fair enough.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s120": {
+   "id": "s120",
+   "bubble": "Humari fleet abhi theek hai",
+   "stance": "support",
+   "quote": "We have 10 electric buses out of 36, so we're already around the 10% mark. I'll still need to plan for 20% and 30% as the deadlines come, which means budgeting for more e-buses.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s143": {
+   "id": "s143",
+   "bubble": "Meri umar mein kya farak",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, to mujhe is policy se kuch lena-dena nahi. Bas hawa saaf rahe, wahi kaafi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s157": {
+   "id": "s157",
+   "bubble": "Abhi to gaadi hi nahi",
+   "stance": "mixed",
+   "quote": "Mere paas na licence hai na gaadi, to mujhe abhi koi asar nahi. Agar kabhi scooter li to subsidy dekh lunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Mujhe toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Abhi mere paas petrol bike hai aur kuch nahi badla. Do saal baad 2028 mein nayi bike leni hui toh EV hi leni padegi, wo sochna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "Policy dekhi, mera kya lena-dena",
+   "stance": "mixed",
+   "quote": "I don't own a vehicle right now, so this doesn't touch me directly. If I buy later, the EV push seems fine, as long as charging is sorted.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Petrol bike ab bhi chalegi",
+   "stance": "mixed",
+   "quote": "My bike is already registered, so nothing changes for me today. But I know new non-electric two-wheelers won't be registered after April 2028, so my next one will be electric.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "30 din ka funda pata hi nahi",
+   "stance": "oppose",
+   "quote": "Bhai, 55 din baad apply kiya aur ab incentive ek paisa nahi mila. Road tax maaf hai, par 30,000 jo pehle milte, wo gaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "protest"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Mere liye kuch nahi hai isme",
+   "stance": "mixed",
+   "quote": "Mere paas gaadi nahi hai, toh mujhe is policy se kuch nahi milta. Bas umeed hai ki kabhi sasti gaadi ke liye madad mile.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "Meri scooty Haryana ki hai",
+   "stance": "mixed",
+   "quote": "Meri scooty Haryana mein registered hai, toh is policy ka mujhpe koi asar nahi hai. Delhi mein rehti hoon par abhi kuch badalna nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "E-auto lena hai ya nahi",
+   "stance": "mixed",
+   "quote": "Mere paas abhi auto nahi hai, toh mujhpe abhi koi asar nahi. Naya e-auto lunga toh 30 din ke andar apply karna yaad rakhna padega, warna paisa nahi milega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Incentive gaya, road tax maaf",
+   "stance": "mixed",
+   "quote": "Road tax toh maaf hai, par incentive nahi mila kyunki main 45 din baad apply kiya. Aur gaon transfer karna ho toh NOC wali rok bhi dekhni padegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Ghar pe gaadi nahi, fark nahi",
+   "stance": "mixed",
+   "quote": "Mere paas koi gaadi nahi hai, toh mujhe is policy se kuch lena-dena nahi. Bas pollution kam ho toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Dukaan ke liye abhi nahi",
+   "stance": "mixed",
+   "quote": "I don't have a vehicle at the moment, so this policy doesn't change anything for me. If I buy a scooter for the shop, I'll go electric anyway.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s136": {
+   "id": "s136",
+   "bubble": "Gaadi kharidne ki aukat nahi",
+   "stance": "mixed",
+   "quote": "Meri tankhwah mein abhi gaadi lena mushkil hai, toh policy se mujhe kuch nahi. Kabhi leni hui toh incentive ka dekhunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s145": {
+   "id": "s145",
+   "bubble": "Abhi gaadi nahi, dekhte hain",
+   "stance": "support",
+   "quote": "I don't own a vehicle now, so no immediate impact. If I buy a two-wheeler later, I'll check the empanelled models and apply within the 30 days.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "Charger grant gaya, ab apna kharcha",
+   "stance": "oppose",
+   "quote": "Pehle charger ke liye Rs 6000 mil rahe the, ab kuch nahi. RWA mein bhi log poochhenge, main kya bataun.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "Petrol bikes band, ab kya karun",
+   "stance": "oppose",
+   "quote": "Meri fleet mein purani petrol bike lene ki ab permission nahi hai, to naye riders kaise lagaunga? Delivery ka rate wahi hai, bike mehngi ho jayegi.",
+   "willComply": true,
+   "workaround": "Switch new inductions to electric two-wheelers or CNG-compliant vehicles, and ask riders to bring their own e-bikes.",
+   "workaroundType": "substitution"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "Mujhe kya, diesel hi chalega",
+   "stance": "mixed",
+   "quote": "Mera diesel car ka plan hai, usse is policy se koi farak nahi pad raha. Baaki log EV lein, mujhe dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Dukaan par koi asar nahi",
+   "stance": "mixed",
+   "quote": "Meri dukaan ya mujh par to is policy ka seedha asar nahi dikhta. Bas umeed hai hawa thodi saaf ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "Humein kya, bus se jaate hain",
+   "stance": "mixed",
+   "quote": "Hamare paas gaadi hi nahi hai, to hum par kuch nahi lagta. Kaam par to bus se hi jaati hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Mere liye koi badlav nahi",
+   "stance": "mixed",
+   "quote": "Meri koi gaadi nahi, na lene ka irada. Policy achhi hai ya buri, mujhe zyada farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Diesel LCV band, EV loan dekhni padegi",
+   "stance": "oppose",
+   "quote": "Ab fleet mein petrol-diesel chhota goods vehicle nahi daal sakte, to EV lena padega. Meri lender empanelled hai, to loan ka dekhti hoon, par upfront cost bhaari hai.",
+   "willComply": true,
+   "workaround": "Buy electric N1 vehicles on loan from the empanelled lender and apply for the purchase incentive within 30 days of RC; meanwhile hire CNG vehicles on contract.",
+   "workaroundType": "substitution"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Mera kaam alag, farak nahi",
+   "stance": "mixed",
+   "quote": "Medical store chalata hoon, gaadi ka koi plan nahi. Policy se mujhe seedha kuch nahi milta ya jaata.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s147": {
+   "id": "s147",
+   "bubble": "Gaadi nahi, bas duty chahiye",
+   "stance": "mixed",
+   "quote": "Meri tankhwah se gaadi kahan aati hai. Policy se mujhe koi fayda ya nuksan nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "Ek lakh mila, chalo achha hai",
+   "stance": "support",
+   "quote": "Scrapping ka ₹1,00,000 mil raha hai, that's a nice bonus on the e-car. Road tax waiver pehle bhi tha, so the real gain is only the scrapping money.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Charger grant gayi, afsos hai",
+   "stance": "oppose",
+   "quote": "Pehle private charger par ₹6,000 grant aur concessional tariff milta tha, ab mere liye kuch nahi bacha. As an RWA member, I'll ask why home charging support has been dropped.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s130": {
+   "id": "s130",
+   "bubble": "Mujhe to koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main retired hoon, gaadi kharidne ka koi plan nahi hai. Is policy se meri zindagi mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "Abhi mere liye kuch nahi",
+   "stance": "mixed",
+   "quote": "Abhi na gaadi hai na kharidne ka budget, so mujhe koi seedha farak nahi padta. Dekhte hain jab kabhi scooter loon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Meri dukaan pe kya farak",
+   "stance": "mixed",
+   "quote": "Mere paas koi gaadi ka lena-dena nahi hai is policy se, toh mujhe seedha kuch nahi milta ya jaata. Bas dekhta hoon ki Mahipalpur mein charging ki dukaanein khulein toh customers badhenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Humein toh kuch nahi milta",
+   "stance": "mixed",
+   "quote": "Bhai, humare paas gaadi hi nahi hai, toh policy se kya matlab. Site pe jaane ke liye bus aur paidal hi sahara hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Policy khatam, ab kuch nahi milega",
+   "stance": "oppose",
+   "quote": "My registration falls after March 2030, so the 2026 policy doesn't cover me, and under the old one all I got was the ₹6,000 charger grant. I'll keep the CMS-connected charger for the concessional tariff and just carry on.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Meri bike ka kya hoga",
+   "stance": "mixed",
+   "quote": "Abhi mere paas apni gaadi nahi hai, toh mujhe seedha koi fayda ya nuksan nahi. Par delivery wale petrol bikes pe rok lag rahi hai, yeh sunke thoda tension hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Mujhe toh kuch asar nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon aur meri koi gaadi nahi hai, toh mujh par seedha asar nahi. Hawa saaf ho toh achha hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "Mera case policy mein nahi aaya",
+   "stance": "mixed",
+   "quote": "My EV is registered in Haryana and my 2026 policy status shows nothing for me, so I'm not getting any incentive. I'll just drive it and not chase a subsidy that doesn't apply.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "Meri petrol bike pe asar nahi",
+   "stance": "mixed",
+   "quote": "I don't have an EV, so nothing changes for me right now. I know non-electric two-wheelers stop being registered from April 2028, so my next bike will probably be electric.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "Road tax maaf, incentive miss",
+   "stance": "mixed",
+   "quote": "I got the road tax and registration waiver, which is good, but I applied on day 33 and missed the 30-day window, so no purchase incentive. That's my own lapse, though the deadline is tight.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s148": {
+   "id": "s148",
+   "bubble": "Haryana registration, Delhi se kuch nahi",
+   "stance": "oppose",
+   "quote": "Meri e-auto Haryana mein registered hai, isliye Delhi se koi paisa nahi milta, aur maine bhi 59 din baad apply kiya tha. Jo hai usi se kaam chalaunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "Mera kya, gaadi hai hi nahi",
+   "stance": "mixed",
+   "quote": "Mere paas koi vehicle nahi hai, toh is policy se mujhe seedha kuch farak nahi padta. Delhi ki hawa thodi saaf ho jaye toh achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Humein toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main Gurugram mein rehta hoon aur meri koi gaadi nahi hai, toh mujhe isse kuch lena-dena nahi. Bas pollution kam ho jaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Delhi registration bina subsidy nahi milegi",
+   "stance": "oppose",
+   "quote": "Mera truck UP mein registered hai, toh Delhi ka incentive mujhe nahi milta, naye rules mein bhi nahi. Application 27 din mein kar diya tha, par Delhi resident aur Delhi registration chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Petrol wali hi theek hai",
+   "stance": "mixed",
+   "quote": "Meri scooter UP mein registered hai aur Delhi policy mujhpe lagu nahi hoti. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "Gaadi nahi, tension nahi",
+   "stance": "mixed",
+   "quote": "Main bank mein kaam karta hoon, mere paas gaadi nahi hai. Is policy ka mere upar koi asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "Noida wale ko Delhi subsidy nahi",
+   "stance": "oppose",
+   "quote": "Meri e-scooter UP mein registered hai, toh Delhi ka paisa mujhe nahi milta, na pehle na ab. Delhi resident wali shart se bahar hi rah gaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s155": {
+   "id": "s155",
+   "bubble": "Ghar ka kaam, policy se door",
+   "stance": "mixed",
+   "quote": "Hamare ghar mein is policy se kuch nahi badla, main gaadi nahi chalati. Humein to bas hawa saaf chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s160": {
+   "id": "s160",
+   "bubble": "Charger lagaya, ab bhi queue",
+   "stance": "mixed",
+   "quote": "Main Sonipat mein rehta hoon, toh Delhi ki policy mujh par lagu nahi hoti. RWA mein hum charging ki baat karte rahenge, par yeh Delhi ka scheme hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s163": {
+   "id": "s163",
+   "bubble": "Dukaan chalani hai, policy alag",
+   "stance": "mixed",
+   "quote": "Meri sirf grocery ki dukaan hai aur koi gaadi nahi. Delhi policy se mujhe kuch farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s166": {
+   "id": "s166",
+   "bubble": "Mera kaam, Delhi se bahar",
+   "stance": "mixed",
+   "quote": "Main Sonipat mein hoon aur abhi koi gaadi nahi li, toh naye rules mujh par nahi lagte. Aage kabhi gaadi leni hui toh dekhenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s12": {
+   "id": "s12",
+   "bubble": "Mera toh is par kuch lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Main Gurugram se hoon aur meri gaadi Haryana ki hai, Delhi ki policy se mujhe kuch nahi milta. Jo chal raha hai wahi chalega, bas roz ka kaam.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Delhi wali scheme apne liye nahi",
+   "stance": "mixed",
+   "quote": "Meri cart Haryana mein registered hai, toh Delhi ka incentive pehle bhi nahi tha, ab bhi nahi. Mere liye kuch nahi badla, bas kaam chalta rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "No-entry chhoot gayi, ab dikkat hogi",
+   "stance": "oppose",
+   "quote": "Pehle mere electric carrier ko no-entry mein chhoot thi, ab woh nahi mil rahi aur UP number hone se Delhi ka koi benefit bhi nahi. Delivery timing ab mushkil hogi, rate badhana padega.",
+   "willComply": true,
+   "workaround": "Deliveries ko no-entry ghanton ke bahar shift karega aur customers se thoda zyada charge karega.",
+   "workaroundType": "compliance"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Mujhe toh koi farak nahi pada",
+   "stance": "mixed",
+   "quote": "I live in Gurugram with a Haryana-registered vehicle, so this Delhi policy doesn't touch me either way. Good for Delhi's air, I guess.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "Delhi ka scheme mere kaam ka nahi",
+   "stance": "mixed",
+   "quote": "Meri bike Haryana ki hai, toh Delhi policy se mujhe kuch nahi milta. Padhai aur budget pe dhyan hai, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Humein toh kuch fark nahi",
+   "stance": "mixed",
+   "quote": "Meri gaadi hi nahi hai, toh is policy ka mujh par koi asar nahi. Guard ki naukri wahi, tankhwah wahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s154": {
+   "id": "s154",
+   "bubble": "Mere liye ismein kuch nahi hai",
+   "stance": "mixed",
+   "quote": "Mere paas na gaadi hai na licence, aur main Sonipat mein rehta hoon. Delhi ki EV policy se mujhe seedha kuch nahi milta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s159": {
+   "id": "s159",
+   "bubble": "Delhi rules hum par lagu nahi",
+   "stance": "mixed",
+   "quote": "Our school buses are in Sonipat, and the 10-20-30% electric target in Delhi's policy is not something we are bound by as per the outcome. We have 3 electric out of 11 anyway, so we'll keep going at our own pace.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s162": {
+   "id": "s162",
+   "bubble": "No-entry chhoot gayi, nuksan hua",
+   "stance": "oppose",
+   "quote": "Mera electric L5N Haryana registered hai, pehle no-entry chhoot thi, ab nahi. Wholesale ki Delhi deliveries ab timing mein phans jayengi.",
+   "willComply": true,
+   "workaround": "Delhi deliveries raat ya allowed timing mein karega, trips ko schedule mein bandhega.",
+   "workaroundType": "compliance"
+  },
+  "s165": {
+   "id": "s165",
+   "bubble": "Pehle bhi kuch nahi, ab bhi nahi",
+   "stance": "mixed",
+   "quote": "Meri truck UP mein registered hai, toh Delhi ka incentive pehle bhi nahi tha aur ab bhi nahi. Mere liye situation same hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "CNG wale hain, humein farak nahi",
+   "stance": "mixed",
+   "quote": "Hamari fleet mein CNG LCV hi aati hai, toh pure petrol-diesel wali pabandi se humein koi dikkat nahi. Bas aage chalke rules aur na badal jaayein, yahi dekhna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "Mera to is se lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Main Faridabad se aata hoon, gaadi abhi leni nahi hai. Mere liye toh kuch badla nahi, bas Delhi mein EV ki baat zyada ho rahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "Not buying, so nothing changes",
+   "stance": "mixed",
+   "quote": "I'm not buying a vehicle right now, so this doesn't touch me directly. Good for Delhi air, I guess, though I live in Ghaziabad.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "Subsidy band, sirf tax maafi bachi",
+   "stance": "oppose",
+   "quote": "Pehle mujhe 15000 ka incentive mila tha, ab sirf road tax aur registration maafi hai. Meri kamai 11500 hai, paisa kam mile toh battery badalna mushkil hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Mujhe to koi asar nahi",
+   "stance": "mixed",
+   "quote": "Meri bike Haryana mein registered hai aur petrol wali nahi, toh is policy se mujhe na fayda hai na nuksan. Main bas dekh raha hoon ki aage kya hota hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s152": {
+   "id": "s152",
+   "bubble": "Abhi gaadi ka koi plan nahi",
+   "stance": "mixed",
+   "quote": "Main student hoon, mere paas gaadi hi nahi hai. Mujhe is policy se abhi koi fark nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s158": {
+   "id": "s158",
+   "bubble": "UP registration, Delhi ka paisa nahi",
+   "stance": "mixed",
+   "quote": "Meri scooter UP mein registered hai, toh Delhi ka incentive mujhe waise bhi nahi milta tha. Na pehle kuch mila, na ab, bas wahi haal hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s161": {
+   "id": "s161",
+   "bubble": "Petrol bike induction band, ab kya?",
+   "stance": "oppose",
+   "quote": "31 December ke baad BS-VI petrol two-wheeler fleet mein daalna band ho gaya, jo humare delivery model ke liye dikkat hai. Ab hume electric bikes ya CNG options dekhne padenge, aur cost badhegi.",
+   "willComply": true,
+   "workaround": "Shift new two-wheeler purchases to electric models and buy the remaining petrol bikes before the 31.12.2026 cutoff if timing allows.",
+   "workaroundType": "substitution"
+  },
+  "s164": {
+   "id": "s164",
+   "bubble": "Noida mein hoon, mujhe nahi",
+   "stance": "mixed",
+   "quote": "Main Noida se hoon aur abhi koi naya vehicle nahi le raha. Delhi ki policy mujhe seedha nahi lagti.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "For Delhi residents the 2026 policy mostly comes down to the road-tax waiver, because many buyers lose the purchase incentive by applying after 30 days; meanwhile fleets dodge the electric-only mandates by using CNG, NCR registrations and stock bought before the cutoffs.",
+  "loopholes": [
+   {
+    "title": "CNG carve-out keeps fleets fossil-fuelled",
+    "mechanism": "Para 8.5.1 bans only 'pure petrol or diesel' vehicles, so aggregator and delivery fleets switch new inductions to CNG LCVs and CNG two-wheelers instead of electric ones. CNG two-wheelers can keep entering fleets until the 2028 registration ban.",
+    "personaIds": [
+     "s14",
+     "s15",
+     "s87",
+     "s161"
+    ],
+    "clauseGap": "B-FLEET-BAN, Para 8.5.1: 'pure petrol or diesel N1 LCVs/LGVs or two-wheelers'",
+    "severity": "high",
+    "patch": "In Para 8.5.1, replace 'pure petrol or diesel' with 'any vehicle other than a battery electric vehicle'."
+   },
+   {
+    "title": "NCR registration sidesteps Delhi-only registration bans",
+    "mechanism": "Paras 8.1–8.2 only stop a vehicle being 'newly registered in Delhi'. Fleets and operators register petrol, diesel or CNG autos, N1s and bikes in Haryana or UP and run them inside Delhi full-time.",
+    "personaIds": [
+     "s161",
+     "s14",
+     "s2",
+     "s6",
+     "s30",
+     "s0"
+    ],
+    "clauseGap": "B-MAND-L5 / B-MAND-N1 / B-MAND-2W, Paras 8.1.1, 8.1.2, 8.2.1: 'cannot be newly registered in Delhi'",
+    "severity": "high",
+    "patch": "Apply the induction duty in Para 8.5.1 to every vehicle deployed by an aggregator or delivery service operating in Delhi, wherever that vehicle is registered."
+   },
+   {
+    "title": "Pre-cutoff stockpiling and delayed induction",
+    "mechanism": "Fleets and traders buy or register non-electric N1s and BS-VI petrol bikes just before 31.12.2026 or 01.01.2027 and induct them into fleets later. Nothing in the proviso ties induction to the purchase or registration date.",
+    "personaIds": [
+     "s71",
+     "s161"
+    ],
+    "clauseGap": "B-FLEET-BS6, Para 8.5.1 proviso: 'may still be inducted … up to 31.12.2026'; B-MAND-N1, Para 8.1.2",
+    "severity": "medium",
+    "patch": "Treat a vehicle as inducted on the date it first logs a trip on the fleet platform, and allow no non-electric induction after 31.12.2026 whatever its purchase date."
+   },
+   {
+    "title": "Rider-owned and contract-hired vehicles fall outside 'induct'",
+    "mechanism": "Fleets ask riders to 'bring their own' bikes or hire CNG or petrol vehicles on contract. Those vehicles are never inducted by the fleet, so the ban does not reach them.",
+    "personaIds": [
+     "s15",
+     "s87",
+     "s117",
+     "s153"
+    ],
+    "clauseGap": "B-FLEET-BAN, Para 8.5.1: 'may not induct'",
+    "severity": "medium",
+    "patch": "Define 'induct' to include onboarding, attaching, leasing or hiring any vehicle, whether owned by the fleet, the rider or a third party."
+   },
+   {
+    "title": "GNCTD and MCD work done through contractors' diesel trucks",
+    "mechanism": "Para 8.6.3 covers only trucks that public bodies acquire themselves. Waste and transport contractors serving MCD keep using diesel trucks, including ones registered in Haryana or UP.",
+    "personaIds": [
+     "s105",
+     "s2",
+     "s165"
+    ],
+    "clauseGap": "B-GOVT, Para 8.6.3: 'trucks acquired for use by GNCTD departments, MCD …'",
+    "severity": "medium",
+    "patch": "Extend Para 8.6.3 to trucks newly deployed under any contract with those bodies awarded or renewed after notification."
+   }
+  ],
+  "amendmentText": "AMENDMENT TO PARA 8 AND PARA 4.1.3\n\n1. In Para 8.5.1, for the words \"pure petrol or diesel\", substitute \"any vehicle other than a battery electric vehicle\".\n\n2. After Para 8.5.1, insert:\n\"8.5.1A 'Induct' includes onboarding, attaching, leasing or hiring a vehicle on a fleet platform, whether the vehicle is owned by the fleet, the rider or a third party. A vehicle is deemed inducted on the date of its first trip on the platform.\n8.5.1B Para 8.5.1 applies to every vehicle deployed for aggregator or delivery services in NCT of Delhi, wherever it is registered.\"\n\n3. In the proviso to Para 8.5.1, after \"up to 31.12.2026\", insert \"where the first trip is made on or before that date\".\n\n4. In Para 8.6.3, after \"similar bodies\", insert \"and trucks newly deployed under any contract with such bodies awarded or renewed after the date of notification\".\n\n5. After Para 4.1.3, insert the proviso: \"Provided that the Transport Department may condone a delay of up to 30 further days on sufficient cause shown, if all other eligibility conditions are met.\"",
+  "townhall": {
+   "group": "NCR border",
+   "lines": [
+    {
+     "personaId": "s14",
+     "text": "Hamari fleet CNG LCV hi leti hai, pabandi sirf petrol-diesel pe hai. Humein koi dikkat nahi, rules aise hi rahein bas."
+    },
+    {
+     "personaId": "s161",
+     "text": "Aapko dikkat nahi kyunki CNG chhoot gaya. Mere BS-VI petrol bikes 31 December ke baad fleet mein band, cost meri badh rahi hai."
+    },
+    {
+     "personaId": "s27",
+     "text": "Tum dono fleet ki baat karo, mera electric carrier UP number ka hai. No-entry chhoot gayi, Delhi benefit zero, rate badhana pad raha hai."
+    },
+    {
+     "personaId": "s14",
+     "text": "Toh EV wale ko chhoot hi nahi, aur CNG wale ko rok nahi. Main kyun electric lun jab CNG se kaam chal raha hai?"
+    },
+    {
+     "personaId": "s161",
+     "text": "Isiliye main bhi cutoff se pehle petrol bikes khareed raha hoon, ya CNG dekhunga. Sab yahi karenge toh electric kaun lega?"
+    },
+    {
+     "personaId": "s27",
+     "text": "Main to pehle se electric hoon aur saza mujhe hi mil rahi hai. Chhoot UP-Haryana ke EV ko bhi mile, CNG ko nahi."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 82974,
+  "workers": 18,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 288210
+ }
+}

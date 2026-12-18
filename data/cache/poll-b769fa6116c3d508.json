@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-87c4f9b8e21d",
+ "ctxKey": "default",
+ "question": "Have prices in your shops actually come down?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti lagi, par lodge pe ab ITC nahi milta, kharcha badha."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Cold drink aur pan masala mehnge ho gaye, baaki mein khaas fark nahi dikha."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "yes",
+   "reason": "Doodh, saaman aur jooton ke daam thode kam hue hain dukaan par."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "yes",
+   "reason": "Packaged food aur personal care sasta hua, bas mehnge kapde thoda chubhte hain."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "yes",
+   "reason": "Haan, milk, bread, personal care sasta hua, but parlour mein ITC gaya, thoda mixed."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "yes",
+   "reason": "Groceries aur personal care sasta hua, TV bhi sasta; cold drink aur costly kapde mehnge."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "yes",
+   "reason": "Milk, footwear, cement thoda sasta hua, lekin pan masala mehnga ho gaya."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "yes",
+   "reason": "Ghar ka saman aur dawai sasta hua, insurance bhi free, cigarette mehngi hui."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "yes",
+   "reason": "Milk, biscuit, personal care, shoes sab sasta hua; bill kam aaya."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Dawai aur ghar ka saman sasta hua, lifesaving drug free; cigarette mehngi."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "Most groceries aur bike sasta hua, pan masala mehnga, overall kharcha kam."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "yes",
+   "reason": "Groceries, tractor parts, insurance sab sasta hua; cold drink thoda mehnga."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "yes",
+   "reason": "Dudh, biscuit, sabun sasta hua, but gutka aur cigarette ab mehenge ho gaye."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Groceries aur personal care thoda sasta hua, bas kapde mehenge hain."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "yes",
+   "reason": "Saaman thoda sasta laga, paratha-biscuit aur chappal mein fark dikha."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "yes",
+   "reason": "Grocery and daily items cheaper, though gaming and costly clothes cost more."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "yes",
+   "reason": "Paratha, sabun, chappal sasta hua hai, bas mehenge kapde pe tax badha."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "yes",
+   "reason": "Paratha, copy-kitab, sabun sasta laga, thoda fark padta hai paise mein."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "unsure",
+   "reason": "Saaman kuch sasta hua, par cigarette mehengi aur parlour pe ITC gayi."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "yes",
+   "reason": "Roti-paratha, sabun, chappal sasta hua, bas cold drink mehenga ho gaya."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "yes",
+   "reason": "Dudh, biscuit, personal care sasta hua hai, thoda fark dikhta hai. Bima bhi free."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "yes",
+   "reason": "Biscuit, paratha aur kapde thode saste hue, par cold drink mehenga ho gaya."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "unsure",
+   "reason": "Ghar ka saman thoda sasta hua, par gaadi, kapde aur flight mehenge hue."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "unsure",
+   "reason": "Thoda sasta hua kuch cheezon mein, par pan masala aur cold drink mehenge ho gaye."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "yes",
+   "reason": "Dukaan mein kai cheezon ke daam kam hue, stationery aur paratha bhi sasta."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui, par paan masala, tambaku aur betting mehenge hue."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "unsure",
+   "reason": "Khane aur chappal ke daam kam hue, par paan masala aur cigarette mehenge."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Ghar ke saman aur hotel sasta hua, bima free, thoda fark dikha."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "yes",
+   "reason": "Dairy, bread, personal care thoda sasta hua, bas cigarette aur cold drink mehnge."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "yes",
+   "reason": "Dawai, sabun, kapde thode sasta hue; bike par bhi tax kam hua."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "yes",
+   "reason": "Doodh, paneer, biscuit aur kapdon ke daam kuch kam hue hain."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui, par cold drink mehnga aur dukaan wale poora fayda nahi dete."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "unsure",
+   "reason": "Thoda fayda dikha, par gaming aur cold drink mehnge, farak bahut chhota hai."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "yes",
+   "reason": "Dawai, paratha, doodh aur kapde thode sasta hue, bill kam laga."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "yes",
+   "reason": "Biscuit, sabun, chappal sasti lagi, thoda bachat ho raha hai."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti, par pan masala mehnga; dukaandar daam kam nahi karte."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "yes",
+   "reason": "Copy-kitab, sabun, khana sab thoda sasta mila, kharcha kam hua."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "yes",
+   "reason": "Bima premium zero ho gaya, ghar ka saman bhi sasta hua."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "yes",
+   "reason": "Bima aur roz ka saman sasta hua, bas cigarette aur mehnge kapde chubhe."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti, par pan masala aur betting mehnga; dukaan pe farak kam dikhta."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "yes",
+   "reason": "Dudh, biscuit, sabun sab sasta hua, thoda fark dikh raha hai."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "yes",
+   "reason": "Paratha, dawai, insurance sab sasta hua, cigarette ke alawa fayda hai."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "yes",
+   "reason": "Dawai, stationery, premium sasta hua, bas cold drink aur bidi ka hisaab alag."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "unsure",
+   "reason": "Kirana sasta hua par delivery pe tax aur cold drink mehnga, pata nahi."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti, gaming aur cold drink mehnge, fark samajh nahi aata."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Dawai, khaad-dawai aur sabun sasta hua, thodi raahat mili."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "unsure",
+   "reason": "Thoda sasta hua par drinks aur gaming mehnge, zyada fark nahi."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "unsure",
+   "reason": "Roz ka saaman sasta, par kapde aur flight mehngi, overall pata nahi."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "yes",
+   "reason": "Dawai, medical device aur ration ke packets sasta hue, pension mein madad."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "yes",
+   "reason": "Copy-kitab, sabun, chappal sasti hui, dukaan par rate kam dikha."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "yes",
+   "reason": "Ghar ka saaman aur insurance sasta hua, bada bachat hai."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "yes",
+   "reason": "Dawai, ration aur insurance sasta hua, cement bhi kam hua."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "yes",
+   "reason": "Haan, packaged food aur dawai ke rate kam hue, thoda sasta mil raha hai."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui, par cigarette aur gaming mehengi. Farak samajh nahi aata."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "yes",
+   "reason": "Paratha, doodh, stationery sasta hua; bachat dikh rahi hai, bima bhi free."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "unsure",
+   "reason": "Thoda fark lagta hai, par dukaan wale poora faayda nahi dete shayad."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti lagi, par cold drink aur kapde mehngay; farak chhota hai."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "unsure",
+   "reason": "Thoda sasta hua hoga, par pension mein pata nahi chalta."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "unsure",
+   "reason": "Kuch items ke rate kam hue, par dukaan pe daam utne nahi ghate."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Gutka aur cigarette mehnge hue, baaki sasta kuch khaas nahi dikha."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Paratha, ghee, insurance sasta hua, thoda fark dikha hai."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti, cold drink mehngi; kamai kam hai, fark pata nahi."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "unsure",
+   "reason": "Packaged cheezein thodi sasti, par dukaan wale MRP wahi rakhte hain."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "unsure",
+   "reason": "Cigarette mehngi hui, baaki thoda sasta; ekdum clear nahi hai."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "unsure",
+   "reason": "Milk, bread thoda sasta nahi laga, par pan masala mehnga hua. Fark kam hi dikha."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "yes",
+   "reason": "Biscuit, personal care, stationery thode sasta hue; haan kuch fark dikh raha hai."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Grocery aur soap thoda sasta hua, bike bhi sasti hui, haan fark hai."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "yes",
+   "reason": "Dukaan mein saaman, stationery aur dawai thodi sasti lagi, par cigarette mehngi."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Most items cheaper lagte hain, insurance bhi free hua, bas cigarette aur gaming mehnge."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "yes",
+   "reason": "Paratha, milk, packaged food sab sasta hua, bill thoda kam aaya."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "unsure",
+   "reason": "Ghar ka saaman kuch sasta hai, par pan masala mehnga aur transport ka kharcha badha."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui, par pan masala aur cold drink mehnge ho gaye."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "yes",
+   "reason": "Dairy, paratha, personal care sasta hua; thoda fayda mila, par car aur gaming mehenge."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "yes",
+   "reason": "Medicines, personal care aur packaged items pe GST kam hua, dukaan mein rate gire hain."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "yes",
+   "reason": "Ghar ka saman, bread, insurance sasta hua; bas cold drinks aur kapde mehenge."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui, par cigarette aur coal mehenge hue, mixed lag raha hai."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "yes",
+   "reason": "Doodh, paratha, biscuit, soap ke daam kam hue hain, meri dukaan pe bhi dikhta hai."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "yes",
+   "reason": "Thoda sasta hua hai saaman, par cold drink mehenga ho gaya."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Ghar ka saaman, bima aur TV sab sasta hua, farak dikha hai."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Dukaan pe kuch cheezein sasti hui hain, khaad-dawai aur kapde bhi thode kam."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "unsure",
+   "reason": "Biscuit thoda sasta hai, par pan masala aur cigarette mehenge ho gaye."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "unsure",
+   "reason": "Dawai thodi sasti hui, par pan masala aur game mehenge, farak kam dikhta."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "yes",
+   "reason": "Roz ka khana sasta hua aur rickshaw bhi sasta, bas mehenge kapde chubhte hain."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "yes",
+   "reason": "Dawai aur bima premium kam hua, par tambaku mehenga ho gaya."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "unsure",
+   "reason": "Dukaan mein kuch cheezein sasti lagi, par bidi aur cold drink ka rate alag hai."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "unsure",
+   "reason": "Kuch saaman sasta hua, par pan masala aur drinks mehenge hain, pata nahi."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "yes",
+   "reason": "Packaged food, personal care aur TV ke rates kam hue, thoda fark dikha."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Dawai aur ghar ka saaman thoda sasta hua, jeevan-raksha dawai par tax gaya."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti lagi hain, par pan masala aur cold drink mehnge hue."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "yes",
+   "reason": "Ghee, biscuit, personal care ke daam thode kam hue hain, bill halka hai."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "unsure",
+   "reason": "Sabun, biscuit sasta hua, par pan masala aur cold drink pe zyada lagta hai."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "yes",
+   "reason": "Dukaan mein biscuit, sabun, chappal thode sasti mili, bidi bhi kam hui."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "yes",
+   "reason": "Dairy, biscuits, personal care sasta hue, thoda fark dikha; cold drink mehenga ho gaya."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "yes",
+   "reason": "Packaged food, insurance aur personal care sasta hua, bachat dikhti hai; soft drink mehenga."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "yes",
+   "reason": "Dawai, health insurance aur kapde saste hue, thoda fark mehsoos hota hai."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui, par cold drink aur mehenge kapde ka fark chhota hai."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "yes",
+   "reason": "Haan, dudh, biscuit, personal care sasta hua hai, bill thoda kam aaya."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "yes",
+   "reason": "Zyada saaman sasta hua, bas cold drink aur gaming mehenga hua hai."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "Dukaan mein kaafi cheezein sasti hui hain, bas cold drink ka rate badha."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui, par pan masala aur cold drink mehenge hain."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "yes",
+   "reason": "Dairy, personal care, insurance sasta hua, but coal and cold drink mehenge ho gaye."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "yes",
+   "reason": "Packaged food, personal care aur insurance sasta hua; bas kuch cheezein mehngi hui hain."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "unsure",
+   "reason": "Thoda fark dikha hai, par dukaan wale poora daam kam nahi karte."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "unsure",
+   "reason": "Kuch saamaan thoda sasta laga, par cold drink aur bidi ka hisaab alag hai."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "Dawai, biscuit, sabun sasta hua hai thoda, kuch cheezein fayda de rahi hain."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Dukaan mein khane, sabun aur kapde ke daam kuch kam hue hain."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "yes",
+   "reason": "Dudh, dawai aur sabun thoda sasta hua, par cigarette mehngi ho gayi."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "yes",
+   "reason": "Roz ka saman aur dawai sasta hua, bas cold drink mehngi hai."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "yes",
+   "reason": "Biscuit, sabun, chappal thode saste hue, cold drink ka rate badh gaya."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "yes",
+   "reason": "Paratha, dawai, tractor parts sab sasta hua, dukaan mein fark dikhta hai."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "yes",
+   "reason": "Khane-peene ka saman sasta hua, par pan masala aur drink mehnge."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "yes",
+   "reason": "Dawai, paratha, kapde sasta hua, bas cold drink ka daam badha."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "yes",
+   "reason": "Doodh, paratha, stationery, bima sasta hua; thoda fark dikha, bachat ho rahi hai."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "unsure",
+   "reason": "Kuch cheez sasti hui, par gutka-tambaku aur cold drink mehnge ho gaye."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "unsure",
+   "reason": "Doodh, copy sasti, par tambaku aur cold drink mehnge; kul mila kar pata nahi."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "yes",
+   "reason": "Dukaan mein packaged saman ke rate kam hue, grahak bhi bol rahe hain."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "yes",
+   "reason": "Dudh, biscuit, dawai sab thoda sasta hua hai, bill mein fark dikhta hai."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "yes",
+   "reason": "Sabun, biscuit, kapde thode saste hue, bima bhi free. Cold drink mehenga hua."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "yes",
+   "reason": "Dukaan mein saaman ke daam kam hue, bima aur kapde bhi sasta."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "yes",
+   "reason": "Rate kam hua to kuch cheezein sasti hui hain, bima premium bhi zero."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "yes",
+   "reason": "Haan, biscuit, saabun, dawai thoda sasta hua hai, par bahut fark nahi, kuch bachat hai."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "yes",
+   "reason": "Haan, ghee, biscuit, saabun sasta hua; cold drink mehngi hui, phir bhi kul bachat hai."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "yes",
+   "reason": "Haan, paratha, copy-kitab, biscuit sasta hua; cold drink mehngi, par overall kam kharcha."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "yes",
+   "reason": "Haan, rate kam hue aur insurance par GST hata, thoda fayda hua hai."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "yes",
+   "reason": "Milk, TV, insurance sab sasta hua, thoda fark dikha. Cigarette ka rate badh gaya though."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "yes",
+   "reason": "Ghar ke saaman aur kapde thode sasta hue hain, chhota sa fark dikhta hai."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "yes",
+   "reason": "Tractor parts aur ghar ka saaman sasta hua, par mehnga kapda aur flight costlier."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "unsure",
+   "reason": "Thoda sasta suna hai, par meri kamai mein fark kam dikhta hai."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui, par cigarette aur drinks mehenge. Dhaba pe farak mixed hai."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "yes",
+   "reason": "Dudh, bread, biscuit, soap sab sasta hua hai, dukaan pe bhi dikh raha hai."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "yes",
+   "reason": "Kirana, dawai aur bike sasti hui, bas pan masala mehenga. Overall thoda kam laga."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "yes",
+   "reason": "Ration, sabun, dawai sasta hua aur insurance bhi free. Bas cigarette mehengi hui."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "yes",
+   "reason": "Haan, doodh, biscuit, sabun sasta hua hai, thoda fark dikha. Bas tambaku mehnga."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "yes",
+   "reason": "Haan thoda sasta hua hai, sabun-masale par bachat dikhti hai. Cold drink mehnga hua."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "yes",
+   "reason": "Haan, paratha, doodh, stationery aur bima sasta hua. Ghar ka kharcha halka hua."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "unsure",
+   "reason": "Kuch cheezein sasti hui hain, par mere kharche mein bada fark mehsoos nahi hota."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 24569
+}

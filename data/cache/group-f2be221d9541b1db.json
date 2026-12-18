@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "id": "s10",
+   "text": "Honestly yaar, players will probably hunt for other ways to play, but I only know my side: our app runs from outside India and I'm still support staff, and the new Act says I face up to 3 years and Rs 1 crore fine. Non-bailable too, which scares me."
+  },
+  {
+   "id": "s15",
+   "text": "Same fear here, Aarav. I just do customer support and have no say in decisions, but section 5 still covers offering the game, so the same 3 years and Rs 1 crore apply to me. Maybe I can show I had no knowledge or did due diligence, that's the only hope."
+  },
+  {
+   "id": "s40",
+   "text": "Arjun, you at least can prove that. I can't prove no knowledge or due diligence, and I'm 43 on Rs 36,900 a month. Rs 1 crore is a joke for me, I'd lose everything."
+  },
+  {
+   "id": "s51",
+   "text": "Karthik, I have it worse, I'm the manager in charge and I was in the actual decisions. On top of the ban, I'm not following Authority directions, so there's up to Rs 10 lakh penalty and possible registration cancellation too."
+  },
+  {
+   "id": "s10",
+   "text": "Suresh, that's heavy. Our company says they comply with Authority directions, so at least that extra penalty isn't on me, but the ban itself is enough."
+  },
+  {
+   "id": "s15",
+   "text": "Compliance with directions doesn't save us from section 5, Aarav. Everyone talks about players moving to e-sports or social games, and I do play social games myself, but that won't fix our jobs."
+  },
+  {
+   "id": "s40",
+   "text": "Right, Arjun. Players will shift to social games, but where do we go? I'm not betting on any trick, I'm just looking for a new job."
+  },
+  {
+   "id": "s51",
+   "text": "Agreed, Karthik. Better to talk to a lawyer before anyone from the old team gets a notice, because the offence is cognizable."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-27596e3a76a6",
+ "ctxKey": "default",
+ "sector": "Omg platform staff",
+ "personaIds": [
+  "s10",
+  "s15",
+  "s40",
+  "s51"
+ ],
+ "question": "What will people do now that money gaming is banned?",
+ "at": "2026-12-17T22:29:31.844Z"
+}

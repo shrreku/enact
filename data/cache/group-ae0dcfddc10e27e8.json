@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s3",
+   "text": "Honestly, 125 days is better than 100 for me. My household already hit the 100-day cap this year, so the extra 25 days is real money. But 311 a day still isn't a life, yaar."
+  },
+  {
+   "id": "s17",
+   "text": "Same with me, Lakshmi. We got capped at 100 days, and now the new rule lifts it to 125. That helps, but wages come 8 days late, so the month in between is tough."
+  },
+  {
+   "id": "s4",
+   "text": "For me it's more days on paper, 125 instead of 100. My household has worked only 36 days so far, so the cap isn't my problem. I'd still say it's enough to stay if the work actually comes on time."
+  },
+  {
+   "id": "s15",
+   "text": "My household has already worked 134 days, so the 125 will be there for us. I haven't applied this year, though. Ek baat bolun, guarantee tabhi kaam aati hai jab aap apply karo."
+  },
+  {
+   "id": "s22",
+   "text": "I waited 74 days for work, so for me the allowance matters more than the days. The old rule gave me ₹2976. The new text doesn't say how much, and that worries me."
+  },
+  {
+   "id": "s23",
+   "text": "My application was for just 13 days, and under the old rule that was invalid. Under the new one I'm covered for 125 days. But only 20% of my wages come in cash, so what's the use?"
+  },
+  {
+   "id": "s22",
+   "text": "Right, Debashish, cash is the problem. I get only 25% in cash too. Work milna ek cheez hai, paisa haath mein aana doosri."
+  },
+  {
+   "id": "s3",
+   "text": "Arjun, you're lucky your household already got 134 days. Some of us wait weeks. Overall, more days helps, but staying in the village still needs timely pay."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "sector": "Rural agricultural labourer",
+ "personaIds": [
+  "s3",
+  "s4",
+  "s15",
+  "s17",
+  "s22",
+  "s23"
+ ],
+ "question": "Is guaranteed rural work enough to stay in the village?",
+ "at": "2026-12-18T06:23:21.130Z"
+}

@@ -9,11 +9,14 @@
     "web": "vite",
     "build": "vite build",
     "snapshot": "tsx server/snapshot.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build:static": "VITE_STATIC=1 vite build",
+    "preview:static": "VITE_STATIC=1 vite preview --port 5187"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.21.0",
     "express": "^5.3.0",
+    "pdfjs-dist": "^4.10.38",
     "three": "^0.187.0",
     "zod": "^4.6.7"
   },

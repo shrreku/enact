@@ -1,0 +1,1340 @@
+{
+ "key": "78a703f1f1b9d0bf",
+ "reactions": {
+  "s12": {
+   "id": "s12",
+   "bubble": "Ab deposit hi nahi hoga, yaar",
+   "stance": "oppose",
+   "quote": "Main to bas thoda sa, 850 rupaye mahine ka daalta tha, wo bhi ab nahi ho payega. Khelna jurm nahi hai, par app hi band ho gayi to kya karun.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "Mera khel to wahi rahega",
+   "stance": "support",
+   "quote": "Main to bas mobile pe simple games khelti hoon, paisa kuch lagta nahi. Mujhe is kanoon se koi farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "Mera 49 wala game safe hai",
+   "stance": "support",
+   "quote": "Main sirf social game khelta hoon, 49 rupaye wala, usme koi betting nahi. Mujhe nahi lagta mujhpe kuch asar padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "Job gayi, ab jail ka darr",
+   "stance": "oppose",
+   "quote": "I'm just support staff on a rummy app, and now my job itself falls under section 5, non-bailable. I'll resign right away and start looking for work in a non-stake company, and speak to a lawyer.",
+   "willComply": true,
+   "workaround": "Resign immediately, consult a lawyer about section 11(2) no-knowledge defence, and apply to non-stake social gaming or other support jobs.",
+   "workaroundType": "compliance"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main darzi ka kaam karti hoon, online game se mera koi lena-dena nahi. Kanoon aaya toh aaya, mujhe koi farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "Social games fine, no impact",
+   "stance": "mixed",
+   "quote": "I only play free social games, and nothing in my situation changes. Fine by me, though I'd want to see how 'social game' gets defined in practice.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "Kheti se fursat nahi, farak nahi",
+   "stance": "mixed",
+   "quote": "Main kisan hoon, mobile pe game-vame nahi khelta. Mujhe is kanoon se kuch nahi hota.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s19": {
+   "id": "s19",
+   "bubble": "Hume kya, humara kaam alag",
+   "stance": "mixed",
+   "quote": "Estate ka kaam karta hoon, game-vame se door hi hoon. Kanoon ka mujhpe koi asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Kapas ki fikar, game ki nahi",
+   "stance": "mixed",
+   "quote": "Mera in sab se kuch lena-dena nahi, bas fasal ka bhaav theek mile. Kanoon se mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Not my problem, carry on",
+   "stance": "mixed",
+   "quote": "I don't play money games or work in that space, so this doesn't touch me. Just another regulation I'll read about in the news.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Ghar ka kaam, game se kya",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, ye sab online game mujhe nahi pata. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Free games chalte rahenge, theek",
+   "stance": "support",
+   "quote": "Main bas free wale games khelta hoon, paise nahi lagata. Toh mere liye sab pehle jaisa hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "Chalo, e-sports ko support mila",
+   "stance": "support",
+   "quote": "Recognised e-sports ko government promote karegi, ye mere liye accha hai. Bas mera kaam bets ke bina hi chalta rahe, uspe dhyan rakhunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "Mujhe kya, auto chalana hai",
+   "stance": "mixed",
+   "quote": "Ye online game ka kanoon mere kaam ka nahi hai, main toh bas auto chalata hoon. Roz ki kamai pe koi farak nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "Ye ads ab jail ka risk",
+   "stance": "oppose",
+   "quote": "Section 6 ke under money game ads banana ab 2 saal tak jail aur 50 lakh fine ka risk hai, so I can't take these briefs anymore. I'll have to drop those clients and tell my agency to move us to non-stake campaigns.",
+   "willComply": true,
+   "workaround": "Stop making money-game ads, drop those clients and shift to non-stake or e-sports campaigns after talking to the agency's legal team.",
+   "workaroundType": "compliance"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "Mere liye kuch change nahi",
+   "stance": "mixed",
+   "quote": "Main toh ye sab khelta nahi, padhai pe focus hai. Mujhe isse zyada fark nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "Apna kaam, bijli ka kaam",
+   "stance": "mixed",
+   "quote": "Hum toh bijli ka kaam karte hain, ye game-wame se kya lena. Humpe asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Mera case alag, tension nahi",
+   "stance": "mixed",
+   "quote": "I don't promote money games, so this doesn't touch my work directly. I'll keep checking brand deals more carefully, though, and play my social games as usual.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Kheti pe dhyan, baaki chhodo",
+   "stance": "mixed",
+   "quote": "Mera in sab se koi lena-dena nahi, khet ka kaam hi bahut hai. Kanoon aaye ya jaye, mujhe farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "Social game chalta rahega, theek hai",
+   "stance": "mixed",
+   "quote": "Main sirf free wale social game khelta hoon, toh mujhe koi dikkat nahi. Auto ki kamai pe koi asar nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s24": {
+   "id": "s24",
+   "bubble": "Mera game toh free hai, fine",
+   "stance": "support",
+   "quote": "I only play free social games on my phone, so this law doesn't touch me. Nothing changes for me, honestly.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "Ithu enakku onnum illa, saami",
+   "stance": "mixed",
+   "quote": "Yeh sab game-vame se mera koi lena dena nahi hai, main kheti ke kaam mein hi busy hoon. Kaanoon aaya toh aaya, mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Free game hai, koi dikkat nahi",
+   "stance": "support",
+   "quote": "Main bas free wala game khelti hoon phone pe, paisa lagata nahi. Mere liye toh kuch change nahi hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "My students' parents may feel relieved",
+   "stance": "support",
+   "quote": "This doesn't affect me directly, I don't play or work around such games. If it keeps some of my students' families from losing money, I'm fine with it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "Humein toh kapas se fursat nahi",
+   "stance": "mixed",
+   "quote": "Mera in games se kuch lena-dena nahi, khet ka kaam hi bahut hai. Kaanoon se mujhe koi farak nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Ab mera chhota sa shauk gaya",
+   "stance": "oppose",
+   "quote": "Main mahine mein bas do hazaar ke aas-paas lagata tha, time pass ke liye, ab deposit hi nahi ho raha. Pension mein aur kya manoranjan hai, beta?",
+   "willComply": true,
+   "workaround": "Stop depositing and switch to free card games and TV serials; maybe ask grandson about free social games.",
+   "workaroundType": "substitution"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Mere pe 3 saal ka case?",
+   "stance": "oppose",
+   "quote": "I only do fraud monitoring, and now I'm told processing these payments is a non-bailable offence. I need to speak to our compliance head and a lawyer immediately, and I'm not touching any gaming-merchant transaction until it's clarified.",
+   "willComply": true,
+   "workaround": "Escalate in writing to compliance, stop approving or releasing gaming-merchant payments, get a lawyer, and document that I acted on bank instructions.",
+   "workaroundType": "compliance"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Mera 99 wala game safe hai",
+   "stance": "support",
+   "quote": "I only play a social game and pay 99 a month for extras, no betting. So it's not affected, and I can focus on my coaching prep.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Mujhe toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main toh bas time pass ke liye free games khelta hoon, paisa nahi lagata. Mere liye kuch change nahi hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s1": {
+   "id": "s1",
+   "bubble": "Not my problem, carry on",
+   "stance": "mixed",
+   "quote": "I don't play or work on any gaming platform, so this doesn't touch me directly. I'd only hope the enforcement is sensible and not arbitrary.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "Kheti ka kaam, yeh alag baat",
+   "stance": "mixed",
+   "quote": "Mera in games se koi lena dena nahi, kapas ki kheti mein hi time jaata hai. Sunta hoon bahut logon ka paisa doob gaya, toh shayad theek hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Sponsor deals gone, jail risk!",
+   "stance": "oppose",
+   "quote": "Mere channel pe money game ads hi main income hai, aur ab section 6 mein 2 saal tak ki jail aur 50 lakh tak ka fine ho sakta hai. Main ye promotions turant band karni padegi.",
+   "willComply": true,
+   "workaround": "Take down all money-game promo videos and sponsorship links, and pivot the channel to e-sports and free social game content with brand deals from non-stake games.",
+   "workaroundType": "substitution"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "Mere games toh free hain",
+   "stance": "support",
+   "quote": "Main sirf free games khelti hoon, toh mujhe koi dikkat nahi. Bachchon ke liye paise wale games band hon toh achha hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Free games chalte rahenge, theek hai",
+   "stance": "support",
+   "quote": "Main toh bas free games khelti hoon, mujhe koi farak nahi padta. Ghar mein paise ka nuksan na ho, wahi kaafi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Humein kya, par achha kiya",
+   "stance": "support",
+   "quote": "Main in sab mein nahi padta, par jo log paisa ganwa dete hain unke liye achha hai. Mujhe personally koi asar nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Finally e-sports ko recognition mila",
+   "stance": "support",
+   "quote": "Mera game registered hai aur fee sirf entry ki hai, toh mujhe government promotion ka fayda milega. Bas Authority ke codes ke baare mein clarity chahiye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Mera game toh free hai na",
+   "stance": "mixed",
+   "quote": "Main sirf free games khelta hoon, paisa wale nahi. Mummy papa bol rahe the ki ab ye sab band ho jayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Ghar pe koi asar nahi",
+   "stance": "support",
+   "quote": "Hum games nahi khelte, toh mujhe zyada fark nahi. Bas bachchon ko in apps se door rakhna aasan ho jaaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "Job gone, arrest ka darr hai",
+   "stance": "oppose",
+   "quote": "I only handle customer support for a rummy app, but now section 5 covers staff too, and it's non-bailable. I can't risk 3 years in jail just for taking calls, even if the company is run from abroad.",
+   "willComply": true,
+   "workaround": "Resign immediately and look for support jobs in non-stake social gaming or e-sports firms, which the government is promoting.",
+   "workaroundType": "substitution"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main sirf free games khelti hoon aur gaadi chalane se hi kamai hai. Mujhe is law se koi dikkat nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Job gaya, ab jail ka darr",
+   "stance": "oppose",
+   "quote": "Main toh sirf customer support karta hoon, phir bhi section 5 mein staff bhi aata hai, yeh sunke haath-pair thande ho gaye. Pehle resign karke vakeel se baat karunga.",
+   "willComply": true,
+   "workaround": "Resign from the rummy app job immediately, consult a lawyer, and look for customer-support work in a non-money-gaming company.",
+   "workaroundType": "compliance"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Mujhe kya, hum toh kheti-wale",
+   "stance": "mixed",
+   "quote": "Yeh online game-wame se mera koi lena-dena nahi hai. Bachche log jaane, mujhe pension aur khet se matlab hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Our screening must stay tight",
+   "stance": "support",
+   "quote": "Our gateway isn't processing money-gaming payments, so nothing changes for me directly. I'll still make sure merchant checks are tight so nothing slips through.",
+   "willComply": true,
+   "workaround": "Review merchant category screening with the compliance team as a precaution.",
+   "workaroundType": "compliance"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Non-bailable? Now I'm really worried",
+   "stance": "oppose",
+   "quote": "We were facilitating these payments and I was involved in the decisions, so I can't hide behind 'I didn't know'. Section 7 is non-bailable, and I'm genuinely scared.",
+   "willComply": true,
+   "workaround": "Stop authorising any payments to money-gaming merchants right away, escalate to legal, and take a lawyer's advice on exposure.",
+   "workaroundType": "compliance"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "Mera content toh safe hai",
+   "stance": "mixed",
+   "quote": "Main money games ka promotion nahi karti, toh mujhe dikkat nahi. Bas ab brand deals ko double-check karungi, kahin koi betting wala na nikle.",
+   "willComply": true,
+   "workaround": "Vet every brand deal for money-gaming links before accepting.",
+   "workaroundType": "compliance"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "Legally safe, but uneasy still",
+   "stance": "mixed",
+   "quote": "As a non-executive director with no role in decisions, I'm told I'm not liable, and I can show I had no knowledge. Still, I'll take legal advice and likely step down from the board.",
+   "willComply": true,
+   "workaround": "Get a formal legal opinion, document non-involvement, and consider resigning from the board.",
+   "workaroundType": "compliance"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Esports ko support mile, badhiya",
+   "stance": "support",
+   "quote": "Mera registered esports title bets-free hai, toh mujhe koi problem nahi. Ulta government promote kare toh accha hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Humein is sab se kya matlab",
+   "stance": "mixed",
+   "quote": "Mere paas toh phone pe aise game ke liye paisa hi nahi hai. Mazdoori mil jaaye, wahi kaafi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "Company band, aur jail ka khatra",
+   "stance": "oppose",
+   "quote": "Our core product is now a section 5 offence, and as an executive director involved in decisions I have no exemption. Non-bailable exposure is not something I can gamble on.",
+   "willComply": true,
+   "workaround": "Shut down or pivot the stake-based games to a non-stake social or e-sports format, and get criminal counsel immediately.",
+   "workaroundType": "substitution"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "Humein kuch farak nahi padta",
+   "stance": "mixed",
+   "quote": "Beta, humne kabhi aisa game khela hi nahi. Jo hai theek hai, bas bachche galat raste na jaayein.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "Deposit band, chalo koi nahi",
+   "stance": "mixed",
+   "quote": "Main bas Rs 250 ke deposit karta tha, ab woh platform nahi chalega. Khelna jurm nahi hai, par ab access hi nahi, toh chhod deta hoon.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "Ab fasa hoon, bahut bura",
+   "stance": "oppose",
+   "quote": "As manager in charge, I was part of the decisions, so I can't claim ignorance, and we weren't following Authority directions either. Staying means jail and fines, so I need to get out and speak to a lawyer.",
+   "willComply": true,
+   "workaround": "Resign, stop all operational involvement, and hire a criminal lawyer to discuss anticipatory bail.",
+   "workaroundType": "compliance"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "Jail aur crore fine, sab khatam",
+   "stance": "oppose",
+   "quote": "Mera pura real-money business ab section 5 ke andar aata hai, and as executive director involved in decisions I can't hide behind the director exemption. Non-bailable offence hai, so I need senior counsel immediately.",
+   "willComply": true,
+   "workaround": "Shut down the real-money offering in India and hire a criminal lawyer, then explore pivoting the company to non-stake social games or e-sports that the Act promotes.",
+   "workaroundType": "substitution"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Mere recharge shop pe asar nahi",
+   "stance": "mixed",
+   "quote": "Main to bas mobile recharge karta hoon, mujhe is kanoon se kuch farak nahi padta. Bacchon ko jua-type games se bachna ho to theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Mere games to chalte rahenge, na?",
+   "stance": "support",
+   "quote": "Main sirf free games khelta hoon, paise wale nahi. Mujhe lagta hai mere game pe koi problem nahi aayegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Khet-dairy se is ka lena-dena nahi",
+   "stance": "mixed",
+   "quote": "Mera to dairy ka kaam hai, mobile pe paisa wala game nahi khelta. Jo log isme barbaad hue unke liye shayad theek hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Mujhe koi farak nahi, theek hai",
+   "stance": "support",
+   "quote": "Main railway mein kaam karta hoon aur online money games nahi khelta, so no impact on me. Honestly, I've seen colleagues lose salary on these apps, so the ban seems fair.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Ghar mein sab theek, koi asar nahi",
+   "stance": "support",
+   "quote": "Mere liye kuch nahi badla, main ye sab khelti hi nahi. Agar bacchon ka paisa bachta hai to accha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Social games safe, no impact",
+   "stance": "mixed",
+   "quote": "I only play free social games, so I'm not affected directly. I do wonder about the enforcement on offshore apps, but personally it doesn't change my routine.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "Not my clients, no direct problem",
+   "stance": "mixed",
+   "quote": "My agency doesn't make any money-gaming ads, so I'm not directly hit. Still, I'll tell the team to vet every client brief carefully, since advertising carries real jail and fine risk.",
+   "willComply": true,
+   "workaround": "Add a compliance check to client onboarding so no real-money gaming campaigns get accepted.",
+   "workaroundType": "compliance"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "Not my problem, just stay careful",
+   "stance": "mixed",
+   "quote": "My agency doesn't touch real-money gaming ads, so this doesn't change my work directly. Still, I'll double-check every client brief so nothing slips in.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "My studio isn't gambling, why me?",
+   "stance": "oppose",
+   "quote": "Mere game mein stakes ka flag lag gaya hai, jabki hum educational game banate hain. Mujhe turant lawyer se milna padega aur Authority ke saamne apna game non-stake sabit karna hoga.",
+   "willComply": true,
+   "workaround": "Consult a lawyer, remove any stake or paid-winnings feature, and apply to the Authority for recognition as a non-stake social game.",
+   "workaroundType": "compliance"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "Ghar pe sab waise hi chalega",
+   "stance": "mixed",
+   "quote": "Mera isse seedha koi lena-dena nahi hai, main toh bas ghar sambhalti hoon. Bas umeed hai bachche aur parivar waale online paise ke chakkar mein na padein.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "Repeat offence, jail looms, need lawyers",
+   "stance": "oppose",
+   "quote": "This ban shuts my whole business, and with a prior conviction I'm looking at 3 to 5 years and a non-bailable case. I'm talking to my lawyers about challenging the Act in court, and I'll probably pivot the company to non-stake games.",
+   "willComply": false,
+   "workaround": "File a court challenge to the Act with counsel, shut the stake-based product, and pivot to a non-stake social or e-sports format.",
+   "workaroundType": "substitution"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Mere upar criminal case ban sakta hai",
+   "stance": "oppose",
+   "quote": "My job is UPI compliance, and now authorising payments to these gaming services is itself a non-bailable offence for me. I'll need to flag every such merchant to legal and our risk team immediately and stop clearing them.",
+   "willComply": true,
+   "workaround": "Escalate to the bank's legal team, block and stop authorising payments to money-gaming merchants, and get written instructions on record.",
+   "workaroundType": "compliance"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Mujhe toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "I don't play money games, so this doesn't touch me directly. I only play social games, and those are actually being promoted.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "Ghar pe kuch badla nahi",
+   "stance": "mixed",
+   "quote": "Mere liye toh kuch nahi badla, main ye games khelta hi nahi. Bas bachon ko online ki lat se bachana hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "Mera isse kya lena dena",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalta hoon, ye gaming wali baat mujhe affect nahi karti. Theek hi lagta hai agar logon ka paisa bachta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Ab deposit hi nahi hoga, yaar",
+   "stance": "oppose",
+   "quote": "Bhai, main mahine ka do-teen hazaar daalta tha, ab app mein deposit hi nahi ho raha. Khelna crime nahi hai, par platform band ho gaya to kya karun.",
+   "willComply": true,
+   "workaround": "Switch to free social games and keep the deposit money for auto EMI and household expenses.",
+   "workaroundType": "substitution"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Ad deal toh ab jail wali",
+   "stance": "oppose",
+   "quote": "Those betting-app endorsements are now a criminal risk for me, up to two years and Rs 50 lakh. I'll have my team terminate every such contract and pull the old ads down.",
+   "willComply": true,
+   "workaround": "Terminate money-game endorsement contracts, take down existing posts and ads, and shift to e-sports or non-stake brands.",
+   "workaroundType": "compliance"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "Mera game toh free wala hai",
+   "stance": "support",
+   "quote": "Main sirf free social games khelta hoon, toh mujhe koi dikkat nahi. Paise lagane wale games ka nuksaan toh hostel mein dekha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "Apna kaam, apni mazdoori bas",
+   "stance": "mixed",
+   "quote": "Main toh rang-rogan karta hoon, ye online game se mera koi lena-dena nahi. Jo log haar ke barbaad hote hain unke liye theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "Not my problem, carry on",
+   "stance": "mixed",
+   "quote": "I don't play any money games, so this doesn't change anything for me. College and exams are what I'm busy with.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Only free games, I'm fine",
+   "stance": "mixed",
+   "quote": "I only play free games on my phone, so I don't think it touches me. Nothing really changes for me.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Ab deposit nahi hoga, chalo",
+   "stance": "mixed",
+   "quote": "Main bas 180 rupaye month ka daalta tha, ab deposit hi nahi ho payega. Itna bada nuksaan nahi hai, free games khel lunga.",
+   "willComply": true,
+   "workaround": "Switch to free social games and stop depositing.",
+   "workaroundType": "substitution"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main to ye sab khelti hi nahi, mujhe kya farak padta hai. Bachchon ke liye theek hai agar nuksaan kam ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Mera ₹2000 ka shauk gaya",
+   "stance": "oppose",
+   "quote": "Mahine ka do hazaar ke aas-paas daalta tha, ab deposit band ho gaya. Bura laga, par jail ka risk koi nahi lega, free games pe aa jaunga.",
+   "willComply": true,
+   "workaround": "Move to free social games and use the saved money for household expenses.",
+   "workaroundType": "substitution"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Humein kya, kaam chalu hai",
+   "stance": "mixed",
+   "quote": "Hum to ye khelte hi nahi, mere kaam pe koi asar nahi. Phone pe bas WhatsApp chalta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Free games hain, no issue",
+   "stance": "support",
+   "quote": "I only play free social games, so nothing changes for me. If it keeps people from losing money on betting apps, fine.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Ee kalikal ente kaaryam alla",
+   "stance": "mixed",
+   "quote": "Ithokke enikku ariyilla, kheti-pani mathi. Ente jeevithathil oru maattavum illa.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Mere ghar pe koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, mera in games se koi lena-dena nahi hai. Is kanoon se mujhe kuch change nahi lagta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Finally e-sports ko recognition mil raha",
+   "stance": "support",
+   "quote": "Our title is recognised and registered, entry fee only, no betting, so we're on the right side of this. Government promotion should help our team get sponsors and legitimacy.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "Dukaan chalao, game se kya farak",
+   "stance": "mixed",
+   "quote": "Main bas free social games khelta hoon, aur woh sab chalta rahega. Mujhe is kanoon se koi dikkat nahi, apni dukaan pe dhyan hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Non-bailable... company, lawyers, abhi bulao",
+   "stance": "oppose",
+   "quote": "I'm an executive director and I took part in the decisions, so I can't hide behind the director exemption. With section 5 being cognizable and non-bailable, even being based in Ludhiana while the operation runs offshore doesn't protect me. I'll talk to counsel right away about what we can still do.",
+   "willComply": true,
+   "workaround": "Stop offering stake-based games to users in India immediately, get senior criminal counsel, and explore restructuring the company toward non-stake social games or e-sports that the Act allows.",
+   "workaroundType": "substitution"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "Kheti ka kaam, mujhe kya farak",
+   "stance": "mixed",
+   "quote": "Yeh online game ka kanoon hai, mera isse kuch lena-dena nahi. Main khet mein hi lagा rehta hoon, jaisa chal raha hai chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Delivery chalti rahegi, koi tension nahi",
+   "stance": "mixed",
+   "quote": "Main to bas delivery karta hoon, game-wame se mera koi lena dena nahi. Mere kaam pe is kanoon ka asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, online game nahi khelti. Is kanoon se mujhe koi fark nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "Social games to chalte rahenge, theek",
+   "stance": "support",
+   "quote": "Main sirf free wale social games khelta hoon, paisa nahi lagata. Toh mere liye kuch nahi badla, bas ghar wale khush honge ki paise wale games band ho rahe hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Hum to dairy wale hain, online game-vame se koi matlab nahi. Kanoon aaya hai suna hai, par mujhe to koi farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Humko isse kya lena-dena",
+   "stance": "mixed",
+   "quote": "Hum MGNREGA mein kaam karte hain, mobile pe game nahi khelte. Is kanoon se hamari zindagi mein kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "Khet ka kaam hi kaafi hai",
+   "stance": "mixed",
+   "quote": "Hum to kapas ugate hain, ye online game humare samajh se bahar hai. Humpe koi asar nahi, jo karte hain wo jaanein.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Ghar sambhalna hi kaam hai",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, online game se mera koi lena-dena nahi. Naya kanoon aaya to aaya, mujhe koi farak nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Mujhe kuch farak nahi padta",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, online game wagairah kuch nahi khelti. Is kanoon se mere roz ke kaam pe koi asar nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "Dukaan chal rahi hai, bas",
+   "stance": "mixed",
+   "quote": "Mera kirana ka kaam hai, online game se kuch lena-dena nahi. Jo kanoon bana hai, usse meri dukaan pe koi asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s102": {
+   "id": "s102",
+   "bubble": "Humein kya, hum nahi khelte",
+   "stance": "mixed",
+   "quote": "Main to ye sab khelti nahi hoon, na mere ghar mein koi khelta hai. Mujhe is par kuch kehna nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s103": {
+   "id": "s103",
+   "bubble": "Social games theek, ads mein dhyan",
+   "stance": "mixed",
+   "quote": "I'm not doing any money-game ads, so this doesn't change anything for me today. I'll just keep my endorsements clean and double-check every brand deal going forward.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "Deposit band, tournament toh chalega",
+   "stance": "mixed",
+   "quote": "Mere money game deposits ab nahi ja payenge, but ₹2,480 ke liye main zyada nahi rota. Mera tournament no-bet aur entry fee wala hai, toh ab Authority ke directions follow karke chalana hai, recognition ka fayda mil sakta hai.",
+   "willComply": true,
+   "workaround": "Keep running the no-bet tournament, follow Authority directions and codes, and look into getting the title recognised and registered; stop money-game deposits and stick to social games.",
+   "workaroundType": "compliance"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Mere ko kuch farak nahi padta",
+   "stance": "mixed",
+   "quote": "Main toh bas auto chalata hoon, ye online game wala kanoon mere liye kuch nahi badalta. Jo log isme paisa lagate the unka dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Esports safe hai, chill",
+   "stance": "support",
+   "quote": "My esports play is no-bet with only an entry fee, so it stays outside the ban. Fine by me, I don't see any change in my routine.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Humko kya, ghar ka kaam bahut",
+   "stance": "mixed",
+   "quote": "Main ye sab online game nahi khelti, toh mere liye koi badlav nahi hai. Bas bachchon pe nazar rakhungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Not my clients, carry on",
+   "stance": "mixed",
+   "quote": "I don't do any money-game ads, so this doesn't change my work. I'll just be careful that no client brief slips in a real-money promotion.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s109": {
+   "id": "s109",
+   "bubble": "Doesn't touch me, padhana hai",
+   "stance": "mixed",
+   "quote": "Mera in games se koi lena-dena nahi hai, toh mere liye kuch nahi badla. Bas tuition ke bachchon ko dhyan rakhne ko bolunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Mujhe kya, auto chalana hai",
+   "stance": "mixed",
+   "quote": "Main game-vame nahi khelta, bas auto chalata hoon. Mere liye sab waisa hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Humein is sab se kya",
+   "stance": "mixed",
+   "quote": "Main to pension pe guzara karti hoon, ye online game wagairah se mera kuch lena-dena nahi. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I don't play or run any money games, so this Act doesn't really touch my life. Bas students ke phone pe itna gaming dekhti hoon, wahi chinta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Apne ko kya, gaadi chalani hai",
+   "stance": "mixed",
+   "quote": "Bhai, main toh game-vame khelti nahi, poora din route pe rehti hoon. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "Mera game toh free hai, theek",
+   "stance": "support",
+   "quote": "Main sirf free wale games khelta hoon, paise wala nahi. Toh mujhe koi farak nahi pad raha.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "Kheti ke aage ye sab kya",
+   "stance": "mixed",
+   "quote": "Humko in mobile ke khel se kuch lena-dena nahi, kapas ka bhaav dekhte hain bas. Kanoon aaya hai toh aaya, hamara kaam waisa hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "Mujhpe koi asar nahi hai",
+   "stance": "mixed",
+   "quote": "I don't play money games, so honestly this doesn't change anything for me. Hostel mein kuch log khelte the, unka dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Meri rozi pe koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main cab chalati hoon, game se mera koi lena dena nahi. Mere liye sab pehle jaisa hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "Mazdoori karo, bas wahi kaafi",
+   "stance": "mixed",
+   "quote": "Hum khet mein mazdoori karte hain, ye online paisa-wala khel humne kabhi nahi khela. Humpe kuch asar nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Silai se fursat nahi, kya farak",
+   "stance": "mixed",
+   "quote": "Main toh dukaan pe silai karti hoon, online game se kuch lena nahi. Mere liye koi badlav nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main to games-wames kuch khelti nahi, mujhe to is kanoon se koi farak nahi padta. Ghar ka kaam hi bahut hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Delivery chalti rahe, bas yahi",
+   "stance": "mixed",
+   "quote": "Mera to din bhar order deliver karne mein nikal jaata hai, game se kya lena-dena. Is kanoon ka mujhpe koi asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Kheti-baari ke aage sab bekaar",
+   "stance": "mixed",
+   "quote": "Hum khet ka kaam dekhte hain, online game se hamara kya vasta. Kanoon aaya ya gaya, mujhe farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Mera free game to chalta rahega",
+   "stance": "mixed",
+   "quote": "Main bas free wale game timepass ke liye khelti hoon, paisa kuch lagta nahi. Mujhe to lagta hai mere liye sab waisa hi rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Yeh online game wala kanoon mujhse related nahi lagta, main MGNREGA ki mazdoori mein hi laga hoon. Mere liye koi farak nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Mera kaam same, koi tension nahi",
+   "stance": "mixed",
+   "quote": "Main toh bas delivery karta hoon, game-vame se mera lena dena nahi. Kanoon aaya hai toh aaye, mere roz ke kaam pe asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "Mujhe toh farak nahi padta",
+   "stance": "mixed",
+   "quote": "Main money games nahi khelti, toh mere liye kuch change nahi hua. Padhai aur exams pe hi dhyaan hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Social games ko support, theek hai",
+   "stance": "support",
+   "quote": "My games take no stakes, so I'm not hit by the ban, and government promotion of social games is a real plus for us. I'll just follow whatever codes and directions the Authority puts out.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "compliance"
+  },
+  "s120": {
+   "id": "s120",
+   "bubble": "Mere ghar pe koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, mera in games se koi lena-dena nahi hai. Is kanoon se mujhe koi fark nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Apna kaam, mujhe kya fark",
+   "stance": "mixed",
+   "quote": "Main to bas cab chalati hoon, games-wames se mera kuch lena nahi. Mujhpe is kanoon ka koi asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Humara kaam toh wahi rahega",
+   "stance": "mixed",
+   "quote": "Post office ki naukri pe iska koi asar nahi hai. Mera in games se koi connection nahi hai, to main normal kaam karti rahungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "Jail aur 50 lakh? Ad band",
+   "stance": "oppose",
+   "quote": "Mere kaam mein money game ads hain, aur ab section 6 ke under 2 saal tak ki jail aur 50 lakh tak ka fine ho sakta hai. Main ye campaigns turant rokunga aur apne boss se legal clarity maangunga.",
+   "willComply": true,
+   "workaround": "Stop working on money-game ad campaigns, tell the agency in writing, and ask to be moved to other clients like e-commerce or e-sports/social games.",
+   "workaroundType": "compliance"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "Mere kaam pe koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main delivery karti hoon, game-vame se mera kuch lena-dena nahi. Kanoon aaya hai toh aaya, mera roz ka kaam wahi rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Not my concern, carry on teaching",
+   "stance": "mixed",
+   "quote": "I teach at a private school here in Panaji and don't play or run any online games, so this doesn't touch my routine. I'll just carry on as before.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Mujhe toh koi asar nahi, bro",
+   "stance": "mixed",
+   "quote": "Yaar, main toh paisa lagake games khelta hi nahi, so mere liye kuch change nahi hai. College aur padhai pe focus karunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Post office ka kaam jaisa tha",
+   "stance": "mixed",
+   "quote": "I work at the post office and have nothing to do with online gaming, so this law doesn't change anything for me. Let the authorities handle it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Mujhe toh koi farak nahi padta",
+   "stance": "mixed",
+   "quote": "Main toh bas padhai kar rahi hoon, mere liye kuch nahi badla. Coaching aur exams pe hi dhyan hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Apna truck chalao, kaam se kaam",
+   "stance": "mixed",
+   "quote": "Hum toh gaadi chalate hain, ye game-vaame ka kanoon hum pe lagta nahi. Mera kaam jaisa tha waisa hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s130": {
+   "id": "s130",
+   "bubble": "Khet ka kaam hi apna kaam",
+   "stance": "mixed",
+   "quote": "Humein in sab online game ka kuch pata nahi, bas mazdoori se matlab hai. Humpe koi asar nahi dikhta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s131": {
+   "id": "s131",
+   "bubble": "Humein kya, kheti dekhni hai",
+   "stance": "mixed",
+   "quote": "Mera in online khel se koi lena-dena nahi, beta. Kheti-baadi chal rahi hai, wahi kaafi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Mere dukaan pe koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main sirf recharge karti hoon, mera is sab se kya lena dena. Bas dhyan rakhungi ki koi gaming wala payment idhar se na karwaye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "Ab deposit band, kya karun",
+   "stance": "oppose",
+   "quote": "Thoda thoda paisa lagati thi game mein, ab deposit hi nahi ho payega. Chalo, paisa bach jayega, mazdoori mein ghar ka kharcha waise hi tight hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Deposit band, kaam pe asar nahi",
+   "stance": "mixed",
+   "quote": "I work in payments, so I understand why the block is there, but my own deposits on these platforms will stop now. I'll just stop playing and keep our merchant onboarding checks tight.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "Mera free game chalta rahega",
+   "stance": "support",
+   "quote": "Main to bas phone pe free game khelta hoon, truck rukti hai tab. Mujhe koi dikkat nahi, paisa wala jua band hota hai to theek hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "Real-money gaming in India shuts down. Founders, product managers, rummy-app support staff and bank analysts all face cognizable, non-bailable charges, and small depositors lose access and move to free games. Meanwhile, operators and endorsers are already moving through the e-sports entry-fee exemption and through brand-only advertising.",
+  "loopholes": [
+   {
+    "title": "Entry-fee e-sports used as a new home for stake games",
+    "mechanism": "Money-game founders say they will rebuild as e-sports or social formats. Because the exemption counts any 'entry or administration' fee, a tournament can pool entry fees into a prize. That is a stake game in practice, and it can run before the title is recognised.",
+    "personaIds": [
+     "s48",
+     "s52",
+     "s79",
+     "s87",
+     "s104"
+    ],
+    "clauseGap": "R13, section 2(1)(g): the exemption covers any fee 'only for entry or administration' without barring entry-fee-funded prizes, and it does not require recognition under section 3 first.",
+    "severity": "high",
+    "patch": "The exemption should apply only to e-sports recognised and registered under section 3 where no part of the entry fee funds or is pooled into a prize."
+   },
+   {
+    "title": "Junior staff carry the criminal risk while people in charge use the due-diligence defence",
+    "mechanism": "Rummy-app support staff and bank fraud and compliance analysts face non-bailable section 5 and 7 charges for routine work. Their reaction is to resign or stop working. Managers in charge can argue the offence happened 'without knowledge or despite due diligence', so liability falls on the people with the least control.",
+    "personaIds": [
+     "s10",
+     "s15",
+     "s40",
+     "s30",
+     "s60",
+     "s51"
+    ],
+    "clauseGap": "R2, section 5 covers all 'staff' with no knowledge threshold. R10, section 11(2) lets those in charge escape on a no-knowledge claim, without requiring documented controls.",
+    "severity": "high",
+    "patch": "Exclude employees in clerical, support or compliance roles who stop the work within thirty days, and allow the section 11(2) defence only where written compliance controls existed."
+   },
+   {
+    "title": "Surrogate and brand-only advertising",
+    "mechanism": "Influencers, celebrities and marketers move to 'non-stake' brand deals. A money-game operator can sponsor them through a free-to-play twin app under the same brand. Section 6 offences alone are not cognizable, which leaves little reason to stop.",
+    "personaIds": [
+     "s3",
+     "s65",
+     "s34",
+     "s123",
+     "s44"
+    ],
+    "clauseGap": "R3, section 6 reaches only advertisements 'promoting online money games', not promotion of a shared brand or a free-to-play version. R9, section 10 leaves section 6 non-cognizable.",
+    "severity": "medium",
+    "patch": "Treat as an advertisement any promotion of a brand, trade name or free-to-play version that is identical or deceptively similar to an online money game."
+   },
+   {
+    "title": "Payment channels outside banks",
+    "mechanism": "Players are cut off only because bank and payment-firm workers are barred from processing deposits. Recharge shops, voucher and gift-card sellers, crypto services and cash agents are not covered, so offshore platforms can still collect deposits.",
+    "personaIds": [
+     "s132",
+     "s12",
+     "s64",
+     "s134",
+     "s42"
+    ],
+    "clauseGap": "R4, section 7 is limited to workers of a 'bank, payment firm or financial institution'.",
+    "severity": "medium",
+    "patch": "Extend section 7 to recharge agents, voucher and gift-card issuers, virtual digital asset service providers and any other intermediary that moves value."
+   },
+   {
+    "title": "Decision-makers labelled as non-executive directors",
+    "mechanism": "A fantasy-sports non-executive director is exempt even though the record shows committed prohibited conduct. Firms can give promoters or their nominees a non-executive title to put them outside section 11(3).",
+    "personaIds": [
+     "s45",
+     "s48",
+     "s87"
+    ],
+    "clauseGap": "R11, section 11(3) proviso exempts any independent or non-executive director 'not involved in actual decision-making' and does not define that involvement.",
+    "severity": "medium",
+    "patch": "Withhold the proviso from promoters, their nominees, and directors who received or approved board papers on the money-gaming offering."
+   }
+  ],
+  "amendmentText": "In the Promotion and Regulation of Online Gaming Act, 2025,—\n1. In section 2(1)(g), after \"administration\", insert \"where the e-sport is recognised and registered under section 3 and no part of such fee is used to fund or pooled into any prize\".\n2. In section 5, after \"staff\", insert \"who knowingly takes part in such offering, but not an employee performing only clerical, customer-support or compliance functions who ceases such work within thirty days from commencement\".\n3. In section 6, insert as an Explanation: \"Advertisement includes promotion of any brand, trade name or free-to-play version identical or deceptively similar to that of an online money game.\"\n4. In section 7, after \"financial institution\", insert \"or any recharge agent, voucher or gift-card issuer, virtual digital asset service provider or other intermediary\"; and no person shall be liable for declining, flagging or reporting a payment.\n5. In section 11(2), after \"due diligence\", insert \"evidenced by written compliance controls\".\n6. In the proviso to section 11(3), insert \"other than a promoter, a nominee of a promoter, or a director who received or approved board papers on such offering\".",
+  "townhall": {
+   "group": "Uttar Pradesh",
+   "lines": [
+    {
+     "personaId": "s40",
+     "text": "Main sirf rummy app pe calls leta tha. Section 5 mein 'staff' likha hai, toh mujhpe non-bailable case ban sakta hai. Maine resign kar diya, naukri gayi."
+    },
+    {
+     "personaId": "s45",
+     "text": "I sat on a fantasy firm's board as non-executive. The proviso says I'm not liable. I'm still taking legal advice and stepping down, but legally I'm clear."
+    },
+    {
+     "personaId": "s40",
+     "text": "Aap board pe the aur bach gaye, main phone uthata tha aur jail ka darr mujhe? Yeh kanoon ulta chal raha hai, sir."
+    },
+    {
+     "personaId": "s43",
+     "text": "I'm in a worse spot than both of you. I signed off on those payments, so section 7 hits me directly. I can't claim I didn't know."
+    },
+    {
+     "personaId": "s45",
+     "text": "I accept it looks unfair. But the people who made the decisions should be the ones who answer for it, not you and not me."
+    },
+    {
+     "personaId": "s43",
+     "text": "Then write that into the Act. Right now the law reaches support staff and analysts. Any board member who calls himself non-executive walks free."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 86267,
+  "workers": 23,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 222746
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "answer": "Meri nazar mein fair tab hoga jab 125 din ka kaam sach mein mile, sirf kagaz pe nahi. Is saal humare ghar ne 118 din kiya aur 100 ki limit lag gayi, toh baaki kaam ruk gaya, ab 125 se thoda aaram milega. Par worksite 12.7 km door hai aur 17 din bahar radius mein kaam kiya, toh woh extra paisa pakka milna chahiye, aur 12 din ki mazdoori ki deri bhi band honi chahiye, 100% cash mein bhi time pe aana chahiye. Aur agar kaam 15 din mein na mile toh bhatta ka rate saaf likha ho, rules mein gol-gol nahi chhoda jaye.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "personaId": "s3",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:23:13.852Z"
+}

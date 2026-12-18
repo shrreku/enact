@@ -1,0 +1,9 @@
+{
+ "answer": "Honestly, the big change is that my tax goes from ₹83,200 to zero, so roughly ₹6,900 a month stays with me instead of getting cut as TDS from my ₹1.05 lakh salary. I'll put about ₹5,000 of that into a SIP (finally, no more \"next month pakka\") and keep the rest for trips home and the odd weekend biryani without checking my balance first. And I'm not going to bother shifting to the old regime or hunting for 80C proofs, since new regime already gets me to nil.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "india-budget",
+ "ctxKey": "default",
+ "personaId": "t026",
+ "question": "What will you do differently now?",
+ "at": "2026-12-17T17:49:28.916Z"
+}

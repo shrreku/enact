@@ -1,4 +1,3 @@
-import vm from 'node:vm';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -6,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import type { Compiled, CompiledRule, Control, GoldenResult, Outcome } from '../shared/types';
 import type { ScenarioDef } from '../shared/scenarios/index';
 import { callText, LEAD } from './claude';
+import { runSandboxed } from './sandbox';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 export const DATA = path.join(here, '..', 'data');
@@ -83,70 +83,59 @@ export function combos(controls: Control[]): Record<string, string | number>[] {
 }
 export const keyOf = (controls: Control[], ctx: Record<string, string | number>) => controls.map((c) => `${c.key}=${ctx[c.key] ?? c.default}`).join('&') || 'default';
 
-/** Runs model-written code in a fresh V8 context with a time limit. */
-export function makeEvaluator(code: string): (p: unknown, ctx: unknown, version: string) => Outcome {
-  const context = vm.createContext({});
-  new vm.Script(`${code}\n;globalThis.__eval = evaluate;`).runInContext(context, { timeout: 1000 });
-  const run = new vm.Script(`JSON.stringify(__eval(JSON.parse(__p), JSON.parse(__c), __v))`);
-  return (p, ctx, version) => {
+/**
+ * Everything a compiled program is run on, in one sandbox call: the named residents and test cases (full outcomes)
+ * and the whole crowd (packed into strings) for every version and setting.
+ */
+const BUILD_DRIVER = `(a, fns) => {
+  const evaluate = fns[0];
+  if (typeof evaluate !== 'function') throw new Error('evaluate is not a function');
+  const full = (p, c, v) => {
     try {
-      context.__v = version;
-      context.__p = JSON.stringify(p);
-      context.__c = JSON.stringify(ctx);
-      const o = JSON.parse(run.runInContext(context, { timeout: 200 }) as string) as Outcome;
+      const o = JSON.parse(JSON.stringify(evaluate(JSON.parse(JSON.stringify(p)), JSON.parse(JSON.stringify(c)), v)));
       return { status: o.status ?? 'unaffected', flags: o.flags ?? {}, amounts: o.amounts ?? {}, effects: Array.isArray(o.effects) ? o.effects : [] };
     } catch (e) {
-      return { status: 'unaffected', flags: {}, amounts: {}, effects: [], error: String((e as Error).message).slice(0, 200) };
+      return { status: 'unaffected', flags: {}, amounts: {}, effects: [], error: String((e && e.message) || e).slice(0, 200) };
     }
   };
-}
-
-/**
- * Batched V8 sandbox evaluator: parses the resident array once inside the sandbox and runs every
- * (version, ctx) combo in-process inside V8, avoiding tens of thousands of JSON boundary crossings.
- */
-function makeBatchCrowdRunner(code: string, crowd: unknown[], flagKeys: string[], amountKeys: string[]) {
-  const context = vm.createContext({});
-  new vm.Script(`${code}\n;globalThis.__eval = evaluate;`).runInContext(context, { timeout: 1000 });
-  context.__crowdJson = JSON.stringify(crowd);
-  context.__flagKeys = flagKeys;
-  context.__amountKeys = amountKeys;
-  new vm.Script(`globalThis.__crowd = JSON.parse(__crowdJson); delete globalThis.__crowdJson;`).runInContext(context, { timeout: 5000 });
-  const runBatch = new vm.Script(`(() => {
-    const c = JSON.parse(__ctxJson);
-    const v = __ver;
-    const fks = __flagKeys;
-    const aks = __amountKeys;
-    const n = __crowd.length;
-    const st = new Array(n);
-    const fl = {};
-    for (let j = 0; j < fks.length; j++) fl[fks[j]] = new Array(n);
-    const am = {};
-    for (let j = 0; j < aks.length; j++) am[aks[j]] = new Array(n);
+  const packed = (c, v) => {
+    const n = a.crowd.length, fks = a.flagKeys, aks = a.amountKeys;
+    const st = new Array(n), fl = {}, am = {};
+    for (const k of fks) fl[k] = new Array(n);
+    for (const k of aks) am[k] = new Array(n);
     let errs = 0;
     for (let i = 0; i < n; i++) {
       let o;
-      try { o = __eval(__crowd[i], c, v) || {}; } catch { errs++; o = {}; }
+      try { o = evaluate(a.crowd[i], c, v) || {}; } catch { errs++; o = {}; }
       st[i] = (o.status || 'u')[0];
-      const ofl = o.flags || {};
-      for (let j = 0; j < fks.length; j++) fl[fks[j]][i] = ofl[fks[j]] ? '1' : '0';
-      const oam = o.amounts || {};
-      for (let j = 0; j < aks.length; j++) am[aks[j]][i] = Math.round(Number(oam[aks[j]]) || 0);
+      const ofl = o.flags || {}, oam = o.amounts || {};
+      for (const k of fks) fl[k][i] = ofl[k] ? '1' : '0';
+      for (const k of aks) am[k][i] = Math.round(Number(oam[k]) || 0);
     }
     const flags = {};
-    for (let j = 0; j < fks.length; j++) flags[fks[j]] = fl[fks[j]].join('');
-    return JSON.stringify({ status: st.join(''), flags, amounts: am, runtimeErrors: errs });
-  })()`);
-  return (ctx: unknown, version: string): { status: string; flags: Record<string, string>; amounts: Record<string, number[]>; runtimeErrors: number } => {
-    context.__ctxJson = JSON.stringify(ctx);
-    context.__ver = version;
-    return JSON.parse(runBatch.runInContext(context, { timeout: 10000 }) as string);
+    for (const k of fks) flags[k] = fl[k].join('');
+    return { status: st.join(''), flags, amounts: am, runtimeErrors: errs };
   };
-}
+  const out = {};
+  for (const v of a.versions) {
+    const outcomes = {}, crowd = {};
+    for (const x of a.combos) {
+      outcomes[x.key] = {};
+      for (const p of a.personas) outcomes[x.key][p.id] = full(p, x.ctx, v);
+      crowd[x.key] = packed(x.ctx, v);
+    }
+    const golden = a.golden.filter((g) => g.version === v).map((g) => full(Object.assign({ id: g.id }, g.persona), g.ctx, v));
+    out[v] = { outcomes, crowd, golden };
+  }
+  return out;
+}`;
+
+type Packed = { status: string; flags: Record<string, string>; amounts: Record<string, number[]>; runtimeErrors: number };
+type BuildRun = Record<string, { outcomes: Record<string, Record<string, Outcome>>; crowd: Record<string, Packed>; golden: Outcome[] }>;
 
 type Stats = { ms: number; inputTokens: number; outputTokens: number };
 
-function build(s: ScenarioDef, raw: string, versions: VersionText[], setKey: string, model: string, stats: Stats): Record<string, Compiled> {
+async function build(s: ScenarioDef, raw: string, versions: VersionText[], setKey: string, model: string, stats: Stats): Promise<Record<string, Compiled>> {
   let rules: CompiledRule[] = [];
   let parseError: string | undefined;
   try { rules = JSON.parse(block(raw, 'rules') ?? '[]'); } catch (e) { parseError = `rules JSON: ${(e as Error).message}`; }
@@ -169,40 +158,42 @@ function build(s: ScenarioDef, raw: string, versions: VersionText[], setKey: str
     r.quoteVerified = q.length > 12 && r.versions.some((v) => docs[v]?.includes(q));
   }
 
-  let ev: ReturnType<typeof makeEvaluator> | null = null;
-  let crowdRunner: ReturnType<typeof makeBatchCrowdRunner> | null = null;
   const flagKeys = Object.keys(s.flagLabels);
   const amountKeys = Object.keys(s.amountLabels);
-  try {
-    ev = makeEvaluator(code);
-    crowdRunner = makeBatchCrowdRunner(code, s.crowd, flagKeys, amountKeys);
-  } catch (e) {
-    parseError = (parseError ? parseError + '; ' : '') + `code did not load: ${(e as Error).message}`;
+  const ctxs = combos(s.controls).map((ctx) => ({ key: keyOf(s.controls, ctx), ctx }));
+  let ran: BuildRun | null = null;
+  if (code) {
+    try {
+      ran = await runSandboxed<BuildRun>([{ code, name: 'evaluate' }], BUILD_DRIVER, {
+        versions: versions.map((v) => v.id), combos: ctxs, personas: s.personas, crowd: s.crowd, golden: s.golden, flagKeys, amountKeys,
+      }, 60000);
+    } catch (e) {
+      parseError = (parseError ? parseError + '; ' : '') + `code did not load: ${(e as Error).message}`;
+    }
   }
+  const failed: Outcome = { status: 'unaffected', flags: {}, amounts: {}, effects: [], error: 'code did not load' };
 
   const out: Record<string, Compiled> = {};
   for (const v of versions) {
     const mine = rules.filter((r) => r.versions.includes(v.id));
+    const got = ran?.[v.id];
     const outcomes: Compiled['outcomes'] = {};
     let runtimeErrors = 0;
-    for (const ctx of combos(s.controls)) {
-      const k = keyOf(s.controls, ctx);
+    const crowd: NonNullable<Compiled['crowd']> = {};
+    for (const { key: k } of ctxs) {
       outcomes[k] = {};
       for (const p of s.personas) {
-        const o: Outcome = ev ? ev(p, ctx, v.id) : { status: 'unaffected', flags: {}, amounts: {}, effects: [], error: 'code did not load' };
+        const o = got?.outcomes[k]?.[p.id] ?? failed;
         if (o.error) runtimeErrors++;
         outcomes[k][p.id] = o;
       }
-    }
-    const crowd: NonNullable<Compiled['crowd']> = {};
-    for (const ctx of combos(s.controls)) {
-      if (crowdRunner) {
-        const res = crowdRunner(ctx, v.id);
+      const res = got?.crowd[k];
+      if (res) {
         runtimeErrors += res.runtimeErrors;
-        crowd[keyOf(s.controls, ctx)] = { status: res.status, flags: res.flags, amounts: res.amounts };
+        crowd[k] = { status: res.status, flags: res.flags, amounts: res.amounts };
       } else {
         const zeros = '0'.repeat(s.crowd.length);
-        crowd[keyOf(s.controls, ctx)] = {
+        crowd[k] = {
           status: 'u'.repeat(s.crowd.length),
           flags: Object.fromEntries(flagKeys.map((f) => [f, zeros])),
           amounts: Object.fromEntries(amountKeys.map((f) => [f, new Array<number>(s.crowd.length).fill(0)])),
@@ -212,8 +203,8 @@ function build(s: ScenarioDef, raw: string, versions: VersionText[], setKey: str
     let golden: Compiled['golden'];
     const cases = s.golden.filter((g) => g.version === v.id);
     if (cases.length) {
-      const results: GoldenResult[] = cases.map((g) => {
-        const o: Outcome = ev ? ev({ id: g.id, ...g.persona }, g.ctx, v.id) : { status: 'unaffected', flags: {}, amounts: {}, effects: [], error: 'code did not load' };
+      const results: GoldenResult[] = cases.map((g, gi) => {
+        const o: Outcome = got?.golden[gi] ?? failed;
         let pass = !o.error;
         if (g.expect.status && !g.expect.status.includes(o.status)) pass = false;
         for (const [f, want] of Object.entries(g.expect.flags ?? {})) if (!!o.flags[f] !== want) pass = false;
@@ -250,6 +241,13 @@ export function hasCachedCompile(s: ScenarioDef, model: string, effort: Effort =
   return fs.existsSync(path.join(CACHE, `compile-${cacheKeyFor(s, model, effort, extra)}.json`));
 }
 
+/** The model that actually wrote a saved program (a live fallback may have run on another model than the one asked for). */
+export function cachedCompileModel(s: ScenarioDef, model: string, effort: Effort = DEFAULT_EFFORT, extra?: VersionText[]): string | null {
+  const file = path.join(CACHE, `compile-${cacheKeyFor(s, model, effort, extra)}.json`);
+  if (!fs.existsSync(file)) return null;
+  try { return (JSON.parse(fs.readFileSync(file, 'utf8')) as { model?: string }).model ?? model; } catch { return model; }
+}
+
 /** One model call compiles every version together, so differences in outcome trace to differences in text. */
 export async function compile(req: CompileRequest): Promise<Record<string, Compiled>> {
   const s = req.scenario;
@@ -263,7 +261,7 @@ export async function compile(req: CompileRequest): Promise<Record<string, Compi
   if (!req.fresh && fs.existsSync(file)) {
     // Replay the saved model output through today's sandbox, residents and test cases.
     const saved = JSON.parse(fs.readFileSync(file, 'utf8')) as { raw: string; stats: Stats; model?: string };
-    const out = build(s, saved.raw, versions, setKey, saved.model ?? model, saved.stats);
+    const out = await build(s, saved.raw, versions, setKey, saved.model ?? model, saved.stats);
     for (const c of Object.values(out)) c.cached = true;
     return out;
   }
@@ -275,5 +273,5 @@ export async function compile(req: CompileRequest): Promise<Record<string, Compi
   if (!fs.existsSync(file) || r.model === model) {
     fs.writeFileSync(file, JSON.stringify({ raw: r.text, stats, model: r.model, effort, scenarioId: s.id, versions: versions.map((v) => v.id) }, null, 1));
   }
-  return build(s, r.text, versions, setKey, r.model, stats);
+  return await build(s, r.text, versions, setKey, r.model, stats);
 }

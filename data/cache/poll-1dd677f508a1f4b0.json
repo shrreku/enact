@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-934ea779730f",
+ "ctxKey": "default",
+ "question": "Will you switch from NPS to UPS?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "no",
+   "reason": "Main private sector se retire hui hoon, NPS ya UPS mere liye hai hi nahi."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Kheti karti hoon, sarkari NPS nahi hai, switch ka sawal hi nahi uthta."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "unsure",
+   "reason": "UPS mein ₹15142 pension aur lump sum milta hai, par retire ho chuki, switch allowed hai ya nahi pata nahi."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Main homemaker hoon, mera koi NPS nahi, to UPS mein switch nahi karunga."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Main private job karti hoon, NPS/UPS mere liye hai hi nahi."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "unsure",
+   "reason": "Abhi 52 mahine hi hue, UPS ke details dekhke baad decide karungi."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Kisan hoon, sarkari NPS nahi hai mera, switch ka sawal nahi."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Kheti karta hoon, mera koi NPS nahi, UPS mere liye nahi."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Khet mazdoor hoon, NPS ya UPS kuch nahi mera."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "Private bank mein hoon, sarkari NPS-UPS mujhe lagu nahi hota."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Apni dukaan hai, UPS sirf sarkari karmchariyon ke liye hai."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "yes",
+   "reason": "₹11,900 pension aur ₹1.94 lakh lump sum milta hai, toh switch karunga."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Main NPS mein nahi hoon, ghar sambhalti hoon; mere liye yeh sawaal lagu nahi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Meri apni dukaan hai, sarkari NPS nahi hai, switch ka sawaal hi nahi."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Private job hai, central government NPS mein nahi hoon, UPS mere liye nahi."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Factory private hai, UPS central employees ke liye hai, mera koi option nahi."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "State police mein hoon, UPS central employees ke liye hai, mujhe switch nahi karna."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Homemaker hoon, NPS mein nahi hoon, switch ka koi matlab nahi."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Purani pension scheme wala retiree hoon, NPS mein kabhi nahi tha."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "no",
+   "reason": "Main OPS pensioner hoon, NPS nahi hai, to UPS mein switch nahi."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Main sarkari naukri mein nahi hoon, mera NPS ya UPS se kuch lena-dena nahi."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Main purani pension (OPS) pe hoon, NPS mein tha hi nahi, switch ka sawal nahi."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Main OPS retiree hoon, NPS mein nahi hoon, mere liye ye lagu nahi hota."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Kirana dukaan chalata hoon, sarkari karmchari nahi, NPS-UPS mere liye nahi hai."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "no",
+   "reason": "Private dukaan hai meri, central govt employee nahi, switch ka sawal hi nahi."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "no",
+   "reason": "Private job se retire hua, UPS sirf central govt walon ke liye hai."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "yes",
+   "reason": "UPS se ₹37,942 pension aur lump sum mil raha hai, switch karna faydemand hai."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Kheti karta hoon, sarkari naukri nahi, NPS ya UPS mere liye nahi."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Main sarkari naukri mein nahi hoon, mere liye UPS ka sawal hi nahi."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "State govt mein hoon, central NPS nahi; UPS mujhe lagu nahi hota."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, meri koi NPS nahi, switch ka sawaal nahi."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "unsure",
+   "reason": "10 saal ki service hai, UPS ₹10,000 floor deta hai, par details dekhni padengi."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Chai stall hai, NPS nahi hai, switch karne ka koi matlab nahi."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "yes",
+   "reason": "Retire ho chuki, UPS se ₹10,000 pension aur lump sum milega, zaroor switch."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Auto chalata hoon, mera NPS nahi hai, UPS mere liye nahi."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "Apni dukaan hai, sarkari NPS nahi, UPS se kuch lena-dena nahi."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Kheti karta hoon, NPS nahi hai, switch ka sawal nahi uthta."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "no",
+   "reason": "Khet mazdoor hoon, mere paas NPS hi nahi hai."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Rajya sarkar ka karamchari hoon, central UPS mere liye nahi hai."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Private se retire hua, central NPS mein nahi tha, UPS nahi milega."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Main kisan hoon, sarkari NPS mein nahi hoon, mere liye switch ka sawal nahi."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "unsure",
+   "reason": "Retire ho chuka hoon; ₹10,000 pension achhi hai, par switch process samajhna padega."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Khet mazdoor hoon, mera koi NPS nahi hai, switch kaise karungi."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "unsure",
+   "reason": "Abhi sirf 50 mahine ki service hai, pehle hisaab samajhna padega."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "Pension ₹5741 se ₹10,000 ho rahi hai, lump sum bhi milega, switch karungi."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "unsure",
+   "reason": "Sirf lump sum milega, pension floor nahi; faayda kitna hai pata nahi."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Main homemaker hoon, NPS mein nahi, mere liye lagu nahi hota."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "unsure",
+   "reason": "CAPF mein hoon, 10 saal ki service hai; UPS ki details dekhkar sochungi."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "Delivery rider hoon, sarkari NPS nahi hai, mujhe isse matlab nahi."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Khet mazdoor hoon, NPS nahi hai, switch ka sawal hi nahi."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "yes",
+   "reason": "₹6857 se seedha ₹10,000 pension aur lump sum, zaroor switch karunga."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Main mazdoor hoon, sarkari naukri nahi thi, NPS ya UPS kuch nahi."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Private job hai, mera NPS-UPS se koi lena-dena nahi, switch ka sawal nahi."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Main homemaker hoon, sarkari karmchari nahi, mere liye UPS lagu nahi hota."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "no",
+   "reason": "Khet mazdoor hoon, sarkari naukri nahi, NPS ya UPS mere liye nahi hai."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "Private se retire hua hoon, UPS sirf sarkari employees ke liye hai, mera nahi."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "no",
+   "reason": "Main kisan hoon, sarkari NPS mein nahi hoon, switch ka sawal hi nahi."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "no",
+   "reason": "Main khet mein mazdoori karti hoon, NPS ya UPS se kuch lena-dena nahi."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "no",
+   "reason": "Khet mazdoor hoon, sarkari NPS mein nahi, to UPS mein switch nahi kar sakta."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, mera NPS nahi hai, UPS mere liye koi matlab nahi rakhta."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Main sarkari karmchari nahi hoon, mera NPS ya UPS se koi lena-dena nahi."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Student hoon, abhi koi NPS nahi hai, switch ka sawal hi nahi."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "Kheti karta hoon, sarkari naukri nahi, NPS ya UPS mere liye nahi."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Private factory mein hoon, central govt NPS nahi hai, UPS lagu nahi hota."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "no",
+   "reason": "Kisan hoon, mere paas NPS nahi hai to switch kaise karun."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "unsure",
+   "reason": "Retire ho chuki hoon, UPS se ₹18705 pension milti, par switch ki eligibility pata nahi."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "yes",
+   "reason": "Assured pension pakki hai, 14 saal service ho gayi, UPS NPS se zyada safe lagta hai."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "Kheti karta hoon, sarkari NPS nahi hai, mujhe switch nahi karna."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "unsure",
+   "reason": "Abhi 35 months service hai, UPS ka fayda samajhna padega, pehle details dekhungi."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "yes",
+   "reason": "Assured pension 50% milega, NPS market risk se better lagta hai, switch karunga."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "no",
+   "reason": "Main family pensioner hoon, NPS employee nahi, mere paas switch ka option nahi."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Main dukaan chalata hoon, sarkari NPS mein nahi hoon, mujhe lagu nahi."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "no",
+   "reason": "Ghar sambhalti hoon, mera NPS nahi hai, switch ka sawal hi nahi."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Carpenter hoon, mera NPS nahi hai, yeh mere liye nahi hai."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Kheti karti hoon, sarkari naukri nahi, NPS nahi hai mera."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Khet mazdoor hoon, NPS ya UPS kuch nahi hai mere paas."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Main central government employee nahi hoon, mere liye NPS ya UPS ka sawal hi nahi."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Meri apni dukaan hai, sarkari NPS mein nahi hoon, switch ka sawal nahi uthta."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Kheti karti hoon, central sarkari naukri nahi, to NPS se UPS mein jaana lagu nahi."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Private bank mein hoon, central government employee nahi, UPS mere liye nahi hai."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Main sarkari naukri mein nahi hoon, chai stall hai. Mere liye NPS-UPS ka sawal nahi."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "unsure",
+   "reason": "Abhi 46 mahine hi hue, 43 saal ka hoon. Pehle details aur calculation dekhunga."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Main NPS mein nahi hoon. Mujhe bas family pension milti hai, switch ka sawal nahi."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Safai ka kaam karti/karta hoon, sarkari employee nahi. NPS ya UPS mera nahi hai."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Main purani pension scheme wala retiree hoon, mere liye UPS ka sawal hi nahi."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Private software job hai, central govt NPS mein nahi hoon, switch ka sawaal nahi."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Main OPS pensioner hoon, UPS mere liye lagu nahi hota."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "unsure",
+   "reason": "Abhi sirf 41 mahine seva hui, UPS aur NPS ka fark samajhna padega."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Main sarkari employee nahi hoon, mere liye NPS ya UPS ka sawal hi nahi."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "unsure",
+   "reason": "Retire ho chuka hoon, 112 mahine service thi; switch kaise hoga, pata nahi."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Kheti karta hoon, sarkari naukri nahi, NPS mein hoon hi nahi."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "no",
+   "reason": "Main kisan hoon, central government employee nahi, mere liye UPS lagu nahi."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "no",
+   "reason": "Main sarkari naukri mein nahi hoon, mere liye NPS UPS ka sawal nahi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "unsure",
+   "reason": "Service 19 saal ho gayi, UPS ka 25 saal wala fayda dekhna padega, abhi soch rahi hoon."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Thela chalati hoon, sarkari karmchari nahi, mujhe NPS UPS se kuch lena nahi."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "unsure",
+   "reason": "Retire ho chuka hoon, lump sum mila par switch kaise hota hai pata nahi."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "Phal bechti hoon, mere paas NPS hai hi nahi, switch ka sawal nahi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Kheti karta/karti hoon, sarkari naukri nahi, UPS mere liye nahi hai."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Private bank mein hoon, UPS sirf central sarkari karmchariyon ke liye hai."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Phal bechti hoon, NPS nahi hai mera, to switch kaisa."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Main sarkari naukri mein nahi hoon, mera NPS ya UPS se koi lena-dena nahi."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Truck chalata hoon, sarkari karamchari nahi, NPS UPS mera nahi hai."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "no",
+   "reason": "Abhi naukri nahi hai, switch ka sawal hi nahi uthta, pehle exam nikalna hai."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "unsure",
+   "reason": "Retire ho chuka hoon, ₹13,764 pension mil rahi hai; switch eligibility pata nahi, check karunga."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Main private bank mein hoon, central govt NPS mein nahi, mere liye switch ka sawal nahi."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Abhi student hoon, koi NPS nahi hai, toh switch karne ka sawal hi nahi."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "Main cook hoon, sarkari NPS nahi hai mera, UPS mujhe lagta nahi."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Private se retire hua, NPS central employee nahi tha, switch nahi kar sakta."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Main sarkari karamchari nahi hoon, mera NPS ya UPS se koi lena-dena nahi."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Main NPS mein nahi hoon, family pension mil rahi hai, switch ka sawal nahi."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Kheti karta hoon, sarkari naukri nahi, NPS se UPS mera case nahi."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Private se retire hua hoon, central NPS mein nahi tha, switch nahi kar sakta."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "unsure",
+   "reason": "Main retire ho chuki hoon, 111 mahine service thi; switch mere liye clear nahi lagta."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Main private job se retire hui hoon, mere liye UPS ka sawal hi nahi."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Main homemaker hoon, sarkari NPS mein nahi hoon, switch ka sawal nahi."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Private bank mein hoon, central government NPS nahi hai, UPS lagu nahi hota."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Main sarkari naukri mein nahi hoon, mere liye NPS ya UPS ka sawal hi nahi."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Private job hai, central government employee nahi, to UPS mere liye lagu nahi hota."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "Main phal bechti hoon, sarkari NPS mein nahi hoon, switch ka sawal nahi uthta."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "yes",
+   "reason": "Retire ho chuki hoon, UPS se ₹11,850 pension aur lump sum milega, to haan switch karungi."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Main sarkari naukri mein nahi hoon, NPS ya UPS mujhse koi lena-dena nahi."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Private job se retire hui hoon, mere liye NPS-UPS ka switch lagu nahi hota."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Chai ki dukaan hai, sarkari karmchari nahi, to UPS mujhe nahi milega."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Mazdoori karta hoon, central government employee nahi, switch ka sawal hi nahi."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "unsure",
+   "reason": "Abhi 5 saal service hui hai, UPS ke liye 25 saal chahiye; soch-samajh ke decide karungi."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Main kisaan hoon, sarkari NPS mein nahi hoon, mere liye switch ka sawal nahi."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Truck driver hoon, mera NPS ya UPS se koi lena-dena nahi hai."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Private IT job hai, central government NPS mein nahi hoon, switch apply nahi hota."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Main sarkari naukri mein nahi hoon, kheti karti hoon. NPS ya UPS mujhe lagta hi nahi."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Main snack bechta hoon, central government employee nahi. UPS mere liye nahi hai."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Khet mazdoor hoon, sarkari NPS mein nahi hoon, toh switch ka sawal hi nahi."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Ghar sambhalta hoon, koi sarkari job ya NPS nahi, switch nahi karna."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "unsure",
+   "reason": "Abhi 26 mahine hi hue hain, UPS ke details dekhke baad mein decide karungi."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Main khet mazdoor hoon, mera NPS ya sarkari naukri se koi lena-dena nahi."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "yes",
+   "reason": "Family pension ₹10,830 milti hai, toh UPS mera liye bahut madad hai."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Main carpenter hoon, sarkari karamchari nahi, mere liye NPS-UPS ka sawal nahi."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 26906
+}

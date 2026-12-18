@@ -1,0 +1,9 @@
+{
+ "answer": "Purane niyam mein hamare ghar ke 100 din poore ho chuke the, to aage kaam ki koi guarantee nahi thi, aur mujhe 248 rupaye daily par hi chalna padta. Naye niyam mein 125 din ho gaye, to ghar ka kaam thoda aur khulta hai, par 122 din ho chuke hain, to bachte sirf 3 din hain. Maine likhkar 16 din ka kaam maanga tha aur 21 din ruka, 15 din se zyada, to ab beroozgari bhatta banta hai. Bas kitna milega ye abhi rules mein tay nahi hua, to uska hisaab lagane se pehle main intezaar karungi. Mahine ka kharcha abhi bhi 2,500 ke aas-paas ki kamai par chalta hai, aur 9 din late payment ka dard wahi rahega.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-4a83ab70993e",
+ "ctxKey": "default",
+ "personaId": "s123",
+ "question": "How does this change your month?",
+ "at": "2026-12-18T06:22:48.465Z"
+}

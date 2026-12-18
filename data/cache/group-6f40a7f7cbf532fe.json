@@ -1,0 +1,50 @@
+{
+ "lines": [
+  {
+   "id": "s76",
+   "text": "Haan, mere liye toh theek hai. Meri purani BS-II car scrap karke Rs 1 lakh milega, aur ₹30 lakh tak ki e-car pe road tax aur registration fee bhi maaf rahegi."
+  },
+  {
+   "id": "s137",
+   "text": "Mere saath ulta hua yaar. Meri e-car ₹30 lakh se upar hai, toh nayi policy mein road tax ya registration waiver kuch nahi milega. Purani policy mein waiver tha, ab gaya."
+  },
+  {
+   "id": "s76",
+   "text": "Lokesh, ye toh bura laga. Mera model ₹30 lakh ke neeche rakhna padega, warna mujhe bhi wahi dikkat hoti."
+  },
+  {
+   "id": "s32",
+   "text": "Mere liye kuch nahi badalta. Meri petrol car ₹1.48 crore ki hai aur mere paas koi scrapping ya EV wala case nahi hai, toh policy se koi fark nahi pad raha."
+  },
+  {
+   "id": "s33",
+   "text": "Same here, meri diesel hai aur meri taraf se kuch change nahi hua. Abhi switch karne ka koi pressure nahi lagta, toh sochunga."
+  },
+  {
+   "id": "s115",
+   "text": "Mera bhi wahi hai, diesel car hai aur policy mein mere liye kuch nahi hai. Ghar pe charger ka plan hai, par abhi toh wait karunga."
+  },
+  {
+   "id": "s125",
+   "text": "Mujhe bhi koi direct asar nahi hai. Rohit Dagar ko phir bhi scrapping ka paisa mil raha hai, uski toh lottery lag gayi."
+  },
+  {
+   "id": "s76",
+   "text": "Lottery nahi hai bhai, mere paas Delhi ki registered purani car thi aur CoD wala saara kaam bhi kiya tha. Application bhi time pe daalni padegi."
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-7f3718fd51af",
+ "ctxKey": "default",
+ "sector": "Luxury car buyer",
+ "personaIds": [
+  "s76",
+  "s137",
+  "s32",
+  "s33",
+  "s115",
+  "s125"
+ ],
+ "question": "Would you switch to an electric vehicle under the new policy?",
+ "at": "2026-12-18T06:10:36.929Z"
+}

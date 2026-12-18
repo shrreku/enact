@@ -1,0 +1,839 @@
+{
+ "scenarioId": "studio-ec369cdd90ad",
+ "ctxKey": "default",
+ "question": "Would you take the Metro on your restricted days?",
+ "answers": {
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Sunday hai, restriction lagta hi nahi, car hi chalaunga, Metro ki zaroorat nahi."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Sunday ko gaadi allowed hai, aur meri plate bhi theek hai, Metro kyun?"
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "CNG sticker aur bachche ki wajah se exempt hoon, car se hi school chhodunga."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Police vehicle exempt hai, duty ke liye gaadi chahiye, Metro nahi lunga."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "yes",
+   "reason": "Rs 2000 fine se bachne ke liye us din Metro le lungi."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Main aur bachcha hi hain, women exemption hai, car se hi jaungi."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Election commission ki gaadi exempt hai, duty pe driving karni padti hai."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Meri bike pe rule lagta nahi, dukaan ke saman ke liye bike hi chalegi."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "no",
+   "reason": "Two-wheeler pe ban nahi hai, bike se hi lab jaunga."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "yes",
+   "reason": "Main roz Metro-bus se hi jaata hoon, mere liye kuch nahi badla."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "yes",
+   "reason": "Car banned that day, fine Rs 2000 hai, toh Metro le lunga."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "yes",
+   "reason": "Main already Metro aur bus se jaata hoon, mere liye kuch nahi badla."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "yes",
+   "reason": "Gaadi hai hi nahi, roz Metro-bus se hi jaati hoon."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "no",
+   "reason": "Mujhe ban nahi lagta, women-only car exempt hai; apni car se jaungi."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "yes",
+   "reason": "Car chalane pe fine hai, toh us din Metro se meeting jaunga."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Meri bike pe rule nahi lagta, dukaan ke liye bike hi chalaunga."
+  },
+  "s141": {
+   "id": "s141",
+   "answer": "no",
+   "reason": "Saturday ko meri car chal sakti hai, Metro ki zaroorat nahi."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Auto chalana meri roji hai, Metro se kaam nahi chalega; rule mujhpe lagta nahi."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "yes",
+   "reason": "Main roz Metro se hi jata hoon, mujhe koi farak nahi padta."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "no",
+   "reason": "Bike pe rule nahi hai, Metro kyun lunga? Bike se jaldi pahunchta hoon."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "no",
+   "reason": "Mera scooter chalta rahega, Metro lene ki zaroorat nahi."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "yes",
+   "reason": "Car ban hai us din, college ke liye Metro le lunga, fine nahi bharna."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Subah 7 baje ban nahi hota, main apni car se hospital jaungi."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Meri car ki baari allowed hai, Metro ki zaroorat nahi."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "yes",
+   "reason": "Ban wale din Metro le lunga, Rs 2000 fine se sasta hai."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "yes",
+   "reason": "Main waise bhi Metro se aati-jaati hoon, raat 8 baje bhi."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "no",
+   "reason": "Gaadi mein disabled family member hai, exempt hai, car hi lunga."
+  },
+  "s139": {
+   "id": "s139",
+   "answer": "no",
+   "reason": "Bachche school uniform mein hain, exempt hai, car se hi jaungi."
+  },
+  "s146": {
+   "id": "s146",
+   "answer": "yes",
+   "reason": "Ban wale din Metro lunga, fine nahi chahiye, shayad pharmacy tak chal jaaye."
+  },
+  "s150": {
+   "id": "s150",
+   "answer": "no",
+   "reason": "Delivery bike se hoti hai, Metro mein kaam nahi hoga."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "unsure",
+   "reason": "Uttam Nagar se Metro hai, par daftar aur gaadi ka sochna padega."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "yes",
+   "reason": "Main roz Metro leta hoon, mujhe koi farak nahi padta."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Cab chalata hoon, mera kaam gaadi se hai, Metro kyun lunga."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "yes",
+   "reason": "Car hai hi nahi, Metro se hi jaata hoon roz."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "no",
+   "reason": "Auto chalana mera kaam hai, Metro se kamai nahi hogi."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "yes",
+   "reason": "Janakpuri mein Metro paas hai, us din Metro le lunga."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Gaadi nahi hai, Metro hi mera sahara hai."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Scooter par rule nahi lagta, dukaan scooter se hi jaunga."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "yes",
+   "reason": "Meri gaadi us din chal sakti hai, par restricted din Metro le lunga."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Sunday raat ko rule nahi hai, gaadi hi chalaunga."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "yes",
+   "reason": "Restricted din Metro le lunga, Rs 2000 ka challan nahi bharna."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "yes",
+   "reason": "Mundka mein Metro hai, us din Metro se chala jaunga."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "yes",
+   "reason": "Student hoon, Metro se hi jaati hoon, gaadi nahi hai."
+  },
+  "s137": {
+   "id": "s137",
+   "answer": "no",
+   "reason": "Mahila gaadi ko chhoot hai, apni car hi chalaungi."
+  },
+  "s144": {
+   "id": "s144",
+   "answer": "no",
+   "reason": "School uniform wale bachche ke saath chhoot hai, car se hi jaungi."
+  },
+  "s156": {
+   "id": "s156",
+   "answer": "no",
+   "reason": "Bike par rule nahi hai, bike se hi jaunga."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Meri gaadi ki baari hai aur 8 se pehle nikalta hoon, car hi chalegi."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Judge hoon, gaadi exempt hai, Metro lene ki zaroorat nahi."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Meri trip Delhi ke bahar hai, Metro ka sawaal hi nahi."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Gaadi ban hai us din, Rs 2000 fine se bachne ko Metro le lunga."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "no",
+   "reason": "Bike chalata hoon, delivery ke liye Metro se kaam nahi chalta."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "no",
+   "reason": "Cab meri roji hai, Metro se kamai nahi hogi."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "no",
+   "reason": "Gaadi mein sirf aurat hain, exempt hai, car hi lungi."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "no",
+   "reason": "Mere plate ki baari hai us din, car le sakti hoon."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi lagta, car se hi jaungi."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "yes",
+   "reason": "Gaadi hai hi nahi, Metro se hi aata-jaata hoon."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "yes",
+   "reason": "Main roz Metro-bus se hi school jaata hoon."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "yes",
+   "reason": "Gaadi nahi hai, college Metro se hi jaata hoon."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "yes",
+   "reason": "Metro meri roz ki sawari hai, koi dikkat nahi."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "yes",
+   "reason": "Metro se hi office jaati hoon, sasta aur aasaan hai."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Scooter pe dukaan jaati hoon, Metro ki zaroorat nahi."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "yes",
+   "reason": "Main already Metro se hi office jaata hoon."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Gaadi mein sirf mahila hoon, exempt hai, car se hi aaungi."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "yes",
+   "reason": "Gaadi nahi hai, Metro se hi kaam par jaata hoon."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Meri baari hai aur subah 8 se pehle nikalta hoon, car chalegi."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Sirf mahila gaadi mein hain, exempt hai, car hi lungi."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "Diplomatic plate hai, exempt hoon, Metro ki zaroorat nahi."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "no",
+   "reason": "Gaadi mein divyang hain, exempt hai, car hi use karenge."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Exempt hoon, pilot escort ke saath gaadi se hi jaunga."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Hybrid gaadi exempt hai, Metro kyun lun."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi hai, car se hi jaunga."
+  },
+  "s149": {
+   "id": "s149",
+   "answer": "no",
+   "reason": "Meri baari hai aur 8 se pehle nikalta hoon, car le lunga."
+  },
+  "s151": {
+   "id": "s151",
+   "answer": "no",
+   "reason": "Medical emergency aur mahila, exempt hoon, car se hi jaungi."
+  },
+  "s157": {
+   "id": "s157",
+   "answer": "no",
+   "reason": "Meri baari hai aur subah jaldi nikalti hoon, car chalegi."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "no",
+   "reason": "Meri plate aaj allowed hai aur subah 7:30 hai, Metro kyun lun?"
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Bacche school uniform mein hain, car exempt hai. Metro nahi lunga."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Sirf mahilayen car mein hain, exempt hoon. Metro ki zaroorat nahi."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Women-only car exempt hai, raat ko apni car se hi jaungi."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Bike pe hoon, rule mujhe lagta nahi. Bike sasti aur jaldi hai."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Meri plate aaj allowed hai aur subah jaldi hai, car hi lunga."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Aaj meri plate chalti hai, Metro ki koi zaroorat nahi."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "no",
+   "reason": "Rule laagu hi nahi mujhe, car se hi jaunga."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Sunday hai, koi restriction nahi. Car se hi jaungi."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Defence vehicle exempt hai, Metro nahi lunga."
+  },
+  "s136": {
+   "id": "s136",
+   "answer": "no",
+   "reason": "Bachche ke saath women-only car exempt hai, apni car se jaungi."
+  },
+  "s145": {
+   "id": "s145",
+   "answer": "no",
+   "reason": "Car mein sirf main aur beta hai, exempt hai. Car hi theek."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "yes",
+   "reason": "Main to roz Metro hi leta hoon, car hai hi nahi."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "no",
+   "reason": "Cab chalana meri rozi hai, Metro se kaam nahi chalega."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "yes",
+   "reason": "Student hoon, Metro sasta hai aur pehle se use karta hoon."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "no",
+   "reason": "Meri CNG car sticker wali hai, exempt hai, Metro kyun lun."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "yes",
+   "reason": "Sticker nahi hai, to ban wale din Metro lena padega."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "Beemar parent ke liye car chahiye, medical emergency hai."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "yes",
+   "reason": "Student hoon, Metro mera normal saadhan hai."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "no",
+   "reason": "Mahila driver exempt hoon, car se hi jaungi."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Gaadi mein disabled person hai, exempt hai, car hi lungi."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "CNG sticker aur akeli mahila, exempt hoon, Metro zaroori nahi."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Delhi ke bahar trip hai, par ban wale din Metro try karunga."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "yes",
+   "reason": "Do hazaar ka fine nahi bharna, us din Metro le lungi."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Bacche school uniform mein hain, exempt hai, car se jaunga."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "yes",
+   "reason": "Punjab plate par bhi rule lagta hai, ban din Metro lunga."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "no",
+   "reason": "CNG sticker aur mahila, exempt hai, car hi use karungi."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Cab meri kamai hai, Metro se savari nahi milti."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Electric car exempt hai, Metro ki zaroorat nahi."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "no",
+   "reason": "Hearse van exempt hai, kaam ke liye gaadi chahiye."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Medical emergency hai, car se hi jaunga."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "yes",
+   "reason": "Main roz Metro se duty jata hoon."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "no",
+   "reason": "LG ki gaadi exempt hai, pilot ke saath chalti hai."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Auto chalana kaam hai, Metro nahi le sakta."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "yes",
+   "reason": "Teacher hoon, Metro se hi aata jaata hoon."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Cab driver hoon, savari chalani hai, Metro nahi."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Auto meri roji hai, Metro nahi lunga."
+  },
+  "s138": {
+   "id": "s138",
+   "answer": "no",
+   "reason": "Judge ki gaadi exempt hai, car se hi jayenge."
+  },
+  "s140": {
+   "id": "s140",
+   "answer": "no",
+   "reason": "Bacche school uniform mein hain, exempt hoon, car lungi."
+  },
+  "s142": {
+   "id": "s142",
+   "answer": "no",
+   "reason": "Mahila aur bachche ke saath exempt hoon, car se jaungi."
+  },
+  "s153": {
+   "id": "s153",
+   "answer": "yes",
+   "reason": "Fine se bachne ke liye ban wale din Metro lunga."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "yes",
+   "reason": "Meri gaadi hi nahi hai, Metro se hi jaati hoon, roz ka hai."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Meri car exempt hai, disabled family member aur bachche ke saath Metro mushkil, car hi lunga."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Mere paas scooter hai, two-wheeler pe rok nahi, Metro kyun lun?"
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Gaadi mein sirf main hoon, mahila ke liye chhoot hai, car se hi jaungi."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "no",
+   "reason": "Meri plate odd hai, 19 ko allowed hai. Car hi chalaunga, Metro ki zarurat nahi."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Main bike pe jaati hoon, mujhpe rule lagta hi nahi. Bike hi chalegi."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "no",
+   "reason": "Auto mera kaam hai, CNG auto pe rule nahi. Metro kyun lunga, sawari chalani hai."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Taxi CNG hai, roz chalani padti hai. Metro se kamai nahi hogi."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Bacche school uniform mein hain, gaadi exempt hai. Car se hi jaunga."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "yes",
+   "reason": "Saturday ko meri gaadi banned hai, fine Rs 2000 nahi bharna, Metro le lunga."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Sunday ko rule hai hi nahi, car se jaunga."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "yes",
+   "reason": "Gaadi nahi hai, waise bhi Metro se hi aata-jaata hoon."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "no",
+   "reason": "CNG sticker aur disabled member, gaadi exempt hai. Car hi use karunga."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "yes",
+   "reason": "Main roz Metro-bus se jaata hoon, gaadi hai hi nahi."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Hybrid car exempt hai, toh Metro lene ki zarurat nahi."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "no",
+   "reason": "Date pe meri plate allowed hai, car se jaunga. Papa bhi saath hain."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "no",
+   "reason": "Sunday hai, restriction nahi. Diesel car se hi jaunga."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Sirf mahilayen hain gaadi mein, exempt hun. Car se bacchon ko le jaungi."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Medical emergency hai, exempt hun. Hospital car se jaldi pahunchna hai."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "no",
+   "reason": "Us din meri plate allowed hai, car se hi jaunga."
+  },
+  "s147": {
+   "id": "s147",
+   "answer": "yes",
+   "reason": "Gaadi nahi hai, school Metro se hi jaati hoon."
+  },
+  "s148": {
+   "id": "s148",
+   "answer": "no",
+   "reason": "CNG cab hai, rule nahi lagta. Metro se kamai nahi hogi."
+  },
+  "s12": {
+   "id": "s12",
+   "answer": "yes",
+   "reason": "Main already Metro aur bus se hi jaata hoon, car hai hi nahi."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "yes",
+   "reason": "Odd plate, 13 ko banned din nahi hai, par zarurat padi to Metro le lunga."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "no",
+   "reason": "Bike se jaata hoon, rule mujhpe nahi hai, Metro kyun lun."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "yes",
+   "reason": "Car banned hai us din, Rs 2000 fine se acha Metro le lungi."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "yes",
+   "reason": "Banned din pe Metro lena padega, car chalane ka option nahi."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Meri car exempt hai aur Delhi nahi ja rahi, Metro ki zarurat nahi."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Main cab chalata hoon, Metro se kamai nahi hoti, CNG cab chalegi."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "no",
+   "reason": "Sunday subah hai, rule lagta nahi, car se hi jaunga."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "unsure",
+   "reason": "Delhi jaana nahi hai, zarurat pade to dekhunga Metro."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "no",
+   "reason": "Delhi nahi ja rahi aur school child ke saath exempt hoon, car hi theek."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "yes",
+   "reason": "Roz Metro se hi aati hoon, mere liye kuch nahi badla."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "yes",
+   "reason": "Car banned hai, fine nahi bharna, Metro se meeting pe chala jaunga."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "yes",
+   "reason": "Student hoon, Metro hi sabse sasta aur seedha saadhan hai."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "no",
+   "reason": "Cab chalana mera kaam hai, Metro lunga to kamai kaise hogi."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "yes",
+   "reason": "Car nahi hai, college Metro se hi jaati hoon."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "yes",
+   "reason": "Roz Metro aur bus se jaata hoon, aadat hai."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "unsure",
+   "reason": "Delhi trip nahi hai, CNG car hai, zarurat hui to sochunga."
+  },
+  "s152": {
+   "id": "s152",
+   "answer": "no",
+   "reason": "Delhi nahi ja rahi aur women exemption hai, car se hi jaungi."
+  },
+  "s154": {
+   "id": "s154",
+   "answer": "no",
+   "reason": "Auto chalana mera rozgaar hai, Metro nahi lunga."
+  },
+  "s155": {
+   "id": "s155",
+   "answer": "no",
+   "reason": "Bachche school uniform mein hain, car exempt hai, Metro ki zarurat nahi."
+  },
+  "s158": {
+   "id": "s158",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi lagta, car se hi jaunga."
+  },
+  "s159": {
+   "id": "s159",
+   "answer": "no",
+   "reason": "Meri electric car exempt hai aur Delhi nahi ja raha."
+  },
+  "s160": {
+   "id": "s160",
+   "answer": "no",
+   "reason": "Even plate allowed hai us din, car se hi jaunga."
+  },
+  "s161": {
+   "id": "s161",
+   "answer": "yes",
+   "reason": "Car nahi hai, Metro se hi duty jaata hoon."
+  },
+  "s162": {
+   "id": "s162",
+   "answer": "no",
+   "reason": "Date rule period ke baad hai, car se hi aaunga."
+  },
+  "s163": {
+   "id": "s163",
+   "answer": "no",
+   "reason": "Bachcha uniform mein saath hai, car exempt hai, Metro kyun."
+  },
+  "s164": {
+   "id": "s164",
+   "answer": "no",
+   "reason": "Sunday ko rule nahi hai, car se hi jaungi."
+  },
+  "s165": {
+   "id": "s165",
+   "answer": "yes",
+   "reason": "Student hoon, Metro hi mera normal rasta hai."
+  },
+  "s166": {
+   "id": "s166",
+   "answer": "no",
+   "reason": "Sarkari duty gaadi CNG sticker se exempt hai, Metro nahi lunga."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 23518
+}

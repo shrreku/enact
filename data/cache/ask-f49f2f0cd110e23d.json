@@ -1,0 +1,9 @@
+{
+ "answer": "Mere liye toh ye kaafi theek hai, kyunki UPS ke hisaab se mujhe ₹18,705 mahine ka pakka pension mil raha hai, upar se Dearness Relief bhi lagti hai, aur ₹2,97,682 ka lump sum alag se gratuity ke saath aaya. 290 mahine ki naukri ke baad ye ghar chalane ke liye kaafi hai, warna pehle ₹1,800 ki income pe Surat mein guzara mushkil hota.\n\nMere hisaab se fair tab rahega jab mehngai ke saath Dearness Relief time pe aur poori milti rahe, aur pension ka hisaab saaf likha ho taaki hum jaise retired log khud check kar saken. Jinki service 25 saal se kam thi ya jinki pension kam hai, unko bhi ₹10,000 ka floor sach mein mile, kyunki unka kharcha bhi utna hi hota hai jitna mera.",
+ "model": "claude-sonnet-5-5",
+ "scenarioId": "studio-934ea779730f",
+ "ctxKey": "default",
+ "personaId": "s57",
+ "question": "What would make this rule fair to you?",
+ "at": "2026-12-18T06:30:28.805Z"
+}

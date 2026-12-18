@@ -1,0 +1,1330 @@
+{
+ "key": "5f329dd3fae98fc2",
+ "reactions": {
+  "s12": {
+   "id": "s12",
+   "bubble": "Private job tha, mujhe kya milega",
+   "stance": "mixed",
+   "quote": "I worked in a private firm, so this UPS doesn't touch me at all. Good for govt people, but nothing changes in my ₹12,000 a month.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s13": {
+   "id": "s13",
+   "bubble": "Humare liye kuch nahi, kheti chalegi",
+   "stance": "mixed",
+   "quote": "Ye sab sarkari naukri walon ki pension ki baat hai, humein kya. Apni kheti ka hi bharosa hai, wahi chalegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s14": {
+   "id": "s14",
+   "bubble": "Finally pension pakki, lump sum bhi",
+   "stance": "support",
+   "quote": "₹15,142 a month assured, with Dearness Relief on top, is a real relief after my ₹5,400 income. The ₹2,31,880 lump sum over and above gratuity will help a lot too.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s15": {
+   "id": "s15",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, mera koi sarkari service record nahi hai, toh is scheme se mujhe kuch nahi milta. Ghar ka kharcha pehle jaisa hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s32": {
+   "id": "s32",
+   "bubble": "Mujhe toh koi farak nahi",
+   "stance": "mixed",
+   "quote": "Main ghar sambhalti hoon, ye UPS ka mere liye kuch matlab nahi hai. Humare ghar pe isse kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s33": {
+   "id": "s33",
+   "bubble": "Meri dukaan, mera hisaab, same",
+   "stance": "mixed",
+   "quote": "Ye sarkari naukri wale logon ki scheme hai, mera mobile shop toh waisa hi chalega. Mere liye kuch change nahi hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s34": {
+   "id": "s34",
+   "bubble": "Private job, isme mera kya?",
+   "stance": "mixed",
+   "quote": "This UPS is only for central government employees, so it doesn't touch me. I'll keep doing my own savings and PF as before.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s35": {
+   "id": "s35",
+   "bubble": "Not for us private wallahs",
+   "stance": "mixed",
+   "quote": "Ye scheme central government wallon ke liye hai, factory job mein humein kuch nahi milta. Apna PF and savings dekhna padega, wahi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s36": {
+   "id": "s36",
+   "bubble": "State wale ko kuch nahi mila",
+   "stance": "mixed",
+   "quote": "Main West Bengal police mein hoon, central employee nahi, toh UPS mujhpe lagu nahi hota. Hamare liye state ka rule hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s37": {
+   "id": "s37",
+   "bubble": "Ghar ka kaam, koi asar nahi",
+   "stance": "mixed",
+   "quote": "Main homemaker hoon, mujhe is scheme se kuch lena-dena nahi. Kuch badla nahi hai mere liye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s38": {
+   "id": "s38",
+   "bubble": "Meri purani pension waisi hi",
+   "stance": "mixed",
+   "quote": "I'm already on the old pension scheme, so UPS doesn't change anything for me. Good for the younger staff, I suppose.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s39": {
+   "id": "s39",
+   "bubble": "Mera OPS pension untouched hai",
+   "stance": "mixed",
+   "quote": "I retired under the old pension scheme, so UPS has no bearing on my pension. I hope the newer employees benefit from it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s16": {
+   "id": "s16",
+   "bubble": "Sarkari scheme hai, mujhe kya",
+   "stance": "mixed",
+   "quote": "This UPS is only for central government employees, so it doesn't change anything for me directly. I still have to plan my own retirement through private savings.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s17": {
+   "id": "s17",
+   "bubble": "Pension assured, but retirement abhi door",
+   "stance": "support",
+   "quote": "I'm a serving central govt clerk with only about 4 years of service, so nothing changes for me right now. Good to know an assured pension framework exists for when I retire.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s18": {
+   "id": "s18",
+   "bubble": "Humein toh kuch nahi milega",
+   "stance": "mixed",
+   "quote": "Ye pension sarkari naukri walon ke liye hai, hum kisan ke liye kuch nahi badla. Kheti chalti rahegi jaise chal rahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s19": {
+   "id": "s19",
+   "bubble": "Sarkari logon ki pension, humari nahi",
+   "stance": "mixed",
+   "quote": "Ye scheme mere liye nahi hai, main toh kapaas ugaata hoon. Mere liye kuch change nahi hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s20": {
+   "id": "s20",
+   "bubble": "Mazdoor ke liye kuch nahi hai",
+   "stance": "mixed",
+   "quote": "Hum mazdoori karne walon ko isse kuch nahi milta. Bas kaam chalta rahe, wahi kaafi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s21": {
+   "id": "s21",
+   "bubble": "Central staff ko mila, mujhe nahi",
+   "stance": "mixed",
+   "quote": "As a private bank clerk, UPS doesn't apply to me. I'll keep relying on my NPS and PF contributions.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s22": {
+   "id": "s22",
+   "bubble": "Apna retirement khud banana padega",
+   "stance": "mixed",
+   "quote": "Ye sirf central government walon ke liye hai, dukaan wale ko kuch nahi. Mujhe apni SIP aur savings hi badhani padegi.",
+   "willComply": true,
+   "workaround": "Keep investing in SIPs and a personal pension plan for retirement.",
+   "workaroundType": "substitution"
+  },
+  "s23": {
+   "id": "s23",
+   "bubble": "Finally ₹11,900 pension plus lump sum",
+   "stance": "support",
+   "quote": "I get an assured pension of ₹11,900 a month, with Dearness Relief on top, and a lump sum of ₹1,94,796 as well. After 26 years of service, this gives me real security.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s24": {
+   "id": "s24",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Yeh sarkari naukri waalon ki baat hai, mera toh sabzi ka thela hai. Mere liye kuch change nahi hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s25": {
+   "id": "s25",
+   "bubble": "Meri purani pension, same chalegi",
+   "stance": "mixed",
+   "quote": "I'm already on the old pension scheme, so UPS doesn't touch me. Good for the younger staff, I suppose.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s26": {
+   "id": "s26",
+   "bubble": "Hum toh purane pensioner hain",
+   "stance": "mixed",
+   "quote": "Mera ab isse koi lena-dena nahi hai, I retired ages ago. Bas pension time pe aati rahe.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s27": {
+   "id": "s27",
+   "bubble": "Dukaan waalon ke liye kuch nahi",
+   "stance": "mixed",
+   "quote": "Sarkari logon ko pension mil rahi hai, humare liye kuch nahi. Main apni savings aur LIC pe hi chalunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s28": {
+   "id": "s28",
+   "bubble": "Apna retirement khud sambhalna padega",
+   "stance": "mixed",
+   "quote": "UPS doesn't apply to me, so nothing changes. I'll keep putting money into my own SIP and PPF.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s29": {
+   "id": "s29",
+   "bubble": "Private waalon ko kya milega?",
+   "stance": "mixed",
+   "quote": "Meri toh private pension hai, bahut kam. UPS se mujhe kuch nahi milta, bas sunke rah gaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s30": {
+   "id": "s30",
+   "bubble": "Pension pakki, bahut raahat mili",
+   "stance": "support",
+   "quote": "₹37,942 a month assured, plus Dearness Relief, and a lump sum of ₹5,60,285 on top of gratuity. After 290 months of service, this gives me real security.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s31": {
+   "id": "s31",
+   "bubble": "Kheti ka koi pension nahi",
+   "stance": "mixed",
+   "quote": "Yeh sab sarkari naukri waalon ke liye hai. Hum kisaan ke liye toh kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s0": {
+   "id": "s0",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Ye UPS-wUPS sarkari naukri walon ke liye hai, mere liye kuch nahi badla. Kaam pe jaana hai, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s1": {
+   "id": "s1",
+   "bubble": "State employee hoon, ye mujhe nahi",
+   "stance": "mixed",
+   "quote": "This UPS is for central government employees, so it doesn't change anything for me as a state clerk. I'll just see what the state does.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s2": {
+   "id": "s2",
+   "bubble": "Humein kya, kuch farak nahi",
+   "stance": "mixed",
+   "quote": "Ye sab pension ki baatein mere liye nahi hain, beta. Ghar ka kaam waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s3": {
+   "id": "s3",
+   "bubble": "Mere liye abhi kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I have 119 months of service, so I'm just under 10 years and nothing applies to me yet. I'll have to check how the qualifying service gets counted.",
+   "willComply": true,
+   "workaround": "Check with the department's pension cell whether the service counts as 10 years once I complete one more month.",
+   "workaroundType": "compliance"
+  },
+  "s4": {
+   "id": "s4",
+   "bubble": "Chai bechte raho, pension nahi",
+   "stance": "mixed",
+   "quote": "Mera is scheme se kuch lena dena nahi, chai ka stall hi mera sahara hai. Thoda thoda bachat karti rahungi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s5": {
+   "id": "s5",
+   "bubble": "Dus hazaar pakka, badi rahat",
+   "stance": "support",
+   "quote": "My formula pension was only ₹4,113, but now I get the ₹10,000 minimum with Dearness Relief on top, and a lump sum of ₹63,224 as well. Ye mere liye badi rahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s6": {
+   "id": "s6",
+   "bubble": "Rickshaw chalao, bas wahi pension",
+   "stance": "mixed",
+   "quote": "Sarkari logon ko pension milti hai, humein kuch nahi. Rickshaw chalate rahenge jab tak haath-pair chalte hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s7": {
+   "id": "s7",
+   "bubble": "Dukaan hi meri pension hai",
+   "stance": "mixed",
+   "quote": "Ye scheme mujhe cover nahi karti, toh mujhe kuch farak nahi padta. Apni dukaan aur investment pe hi dhyan dunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s8": {
+   "id": "s8",
+   "bubble": "Kisan ko kab milegi pension?",
+   "stance": "mixed",
+   "quote": "Sarkari karamchariyon ke liye pension hai, kisan ke liye kuch nahi. Kheti pe hi bharosa hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s9": {
+   "id": "s9",
+   "bubble": "Humare liye kuch nahi aaya",
+   "stance": "mixed",
+   "quote": "Majdoori karte hain, humein kaun pension dega. Jab tak kaam kar sakte hain, karte rahenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s10": {
+   "id": "s10",
+   "bubble": "Centre ki scheme, mere liye nahi",
+   "stance": "mixed",
+   "quote": "UPS is only for central NPS employees, so there's no change in my position as a state health worker. I'll wait and see if the state follows.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s11": {
+   "id": "s11",
+   "bubble": "Mera kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Main private job se retire hui hoon, ye scheme mere liye nahi hai. Meri jo thodi pension hai, wahi chalegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s40": {
+   "id": "s40",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Ye UPS sarkari naukri walon ke liye hai, hum kisan ko isse kya. Kapaas ka bhaav theek mil jaye bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s41": {
+   "id": "s41",
+   "bubble": "Ab ₹10,000 pakka, rahat mili",
+   "stance": "support",
+   "quote": "Meri calculation se ₹5,925 hi banta tha, par ₹10,000 minimum mil raha hai aur upar se Dearness Relief bhi. Ek lump sum ₹90,933 ka bhi milega, ghar ke kaam aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s42": {
+   "id": "s42",
+   "bubble": "Humein to koi pension nahi",
+   "stance": "mixed",
+   "quote": "Sarkari logon ko pension badh rahi hai, humein kuch nahi milta. Khet mein kaam karte hain jab tak haath chalte hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s43": {
+   "id": "s43",
+   "bubble": "Abhi retire nahi, dekhna padega",
+   "stance": "mixed",
+   "quote": "Mere 50 mahine hi hue hain, abhi koi seedha fayda nahi dikh raha. Retirement pe kya milega, tab dekhenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s44": {
+   "id": "s44",
+   "bubble": "Minimum ₹10,000 se sahara mila",
+   "stance": "support",
+   "quote": "Hisaab se ₹5,741 banta tha, par ₹10,000 minimum mil raha hai, ye bahut badi baat hai. ₹88,017 ka lump sum bhi milega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s45": {
+   "id": "s45",
+   "bubble": "Lump sum mila, pension nahi",
+   "stance": "mixed",
+   "quote": "I get the ₹75,744 lump sum, which is welcome, but with only 96 months of service I don't get the assured pension. It feels incomplete after serving so many years.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s46": {
+   "id": "s46",
+   "bubble": "Mujhe seedha kuch nahi milta",
+   "stance": "mixed",
+   "quote": "Ye sab naukri wale logon ke liye hai, ghar sambhalne wali ko kya. Dekhte hain parivar ko kuch fayda hota hai ya nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s47": {
+   "id": "s47",
+   "bubble": "Abhi toh door hai, dekhenge",
+   "stance": "mixed",
+   "quote": "I'm in CAPF with 126 months of service, but nothing changes for me right now. Pension is far off, so I'll wait and see the details.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s48": {
+   "id": "s48",
+   "bubble": "Rider ke liye kuch nahi hai",
+   "stance": "oppose",
+   "quote": "Humare liye koi pension nahi, bas daily kamai pe chalte hain. Ye sab sarkari naukri walon ka hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s49": {
+   "id": "s49",
+   "bubble": "Mazdoor ka kya, kuch nahi",
+   "stance": "mixed",
+   "quote": "Hum khet mazdoor hain, humein koi pension scheme nahi chhoti hai. Bas mazdoori mil jaye roz.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s50": {
+   "id": "s50",
+   "bubble": "₹10,000 aur lump sum, badhiya",
+   "stance": "support",
+   "quote": "Mera hisaab ₹6,857 ka tha, par ₹10,000 minimum lagega, Dearness Relief ke saath. ₹1,03,407 ka lump sum bhi mil jayega, bahut madad hogi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s51": {
+   "id": "s51",
+   "bubble": "Budhape mein koi sahara nahi",
+   "stance": "mixed",
+   "quote": "Umar 61 ho gayi, mazdoori hi sahara hai. Sarkari pension sunke accha lagta hai, par humein kuch nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s76": {
+   "id": "s76",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "UPS toh central government employees ke liye hai, mera isse kuch lena-dena nahi. Ghar mein koi sarkari naukri mein nahi hai, toh hum waise hi chalenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s77": {
+   "id": "s77",
+   "bubble": "Sarkari logon ka hai, apna dekhna",
+   "stance": "mixed",
+   "quote": "Ye UPS sirf sarkari naukri wale NPS employees ke liye hai, meri dukaan pe iska koi asar nahi. Mujhe apne budhape ke liye khud hi bachat karni padegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s78": {
+   "id": "s78",
+   "bubble": "Kisan ke liye kuch nahi, bas",
+   "stance": "mixed",
+   "quote": "Ye pension scheme sarkari naukri walon ki hai, hum kisanon ko isme kuch nahi milta. Kheti pe hi bharosa hai, wahi karte rahenge.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s79": {
+   "id": "s79",
+   "bubble": "Private job, mujhe koi fayda nahi",
+   "stance": "mixed",
+   "quote": "UPS central government employees ke liye hai, so it doesn't change anything for me as a private bank clerk. I'll keep relying on my own NPS and savings.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s52": {
+   "id": "s52",
+   "bubble": "Sarkari scheme hai, mera nahi",
+   "stance": "mixed",
+   "quote": "Ye UPS to sarkari naukri walon ke liye hai, apna kuch lena-dena nahi. Mera dhandha waise hi chalega, bas apni bachat khud dekhni padegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s53": {
+   "id": "s53",
+   "bubble": "Not relevant to me yet",
+   "stance": "mixed",
+   "quote": "I'm still a student, so this doesn't change anything for me right now. Maybe if I ever join a central government job, I'll look at it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s54": {
+   "id": "s54",
+   "bubble": "Kheti walon ke liye kuch nahi",
+   "stance": "mixed",
+   "quote": "Ye pension sirf central sarkar ke karmchariyon ke liye hai, hum kisano ko isse kya. Apni sabzi bechke hi budhape ka intezaam karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s55": {
+   "id": "s55",
+   "bubble": "Private job, mujhe farak nahi",
+   "stance": "mixed",
+   "quote": "Mera is scheme se koi connection nahi hai, private factory mein hoon. EPF ka hi dekhna padega apne liye.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s56": {
+   "id": "s56",
+   "bubble": "Apne liye kuch nahi isme",
+   "stance": "mixed",
+   "quote": "Ye UPS-wups sarkari naukri wale ke liye hai. Humari income to season pe depend karti hai, pension ka koi bharosa nahi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s57": {
+   "id": "s57",
+   "bubble": "Assured pension, bada sahara mila",
+   "stance": "support",
+   "quote": "Retirement ke baad ₹18,705 monthly pension aur ₹2.97 lakh lump sum milna is a real relief, plus Dearness Relief on top. I'm glad the assurance is there after 290 months of service.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s58": {
+   "id": "s58",
+   "bubble": "Mere liye abhi kuch nahi badla",
+   "stance": "mixed",
+   "quote": "I have around 14 years of service but haven't superannuated, so nothing changes for me today. I'll wait and see what I get when I retire.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s59": {
+   "id": "s59",
+   "bubble": "Kheti mein pension kahan hai",
+   "stance": "mixed",
+   "quote": "Ye scheme sarkari karmchari ke liye hai, mere jaise kisan ke liye nahi. Hum to khet pe hi bharosa karte hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s80": {
+   "id": "s80",
+   "bubble": "Sarkari pension meri nahi, chai chalao",
+   "stance": "mixed",
+   "quote": "Ye UPS sarkari naukri walon ke liye hai, mere liye kuch nahi badla. Main toh stall se hi apna dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s81": {
+   "id": "s81",
+   "bubble": "Pension pakki hogi, par abhi door",
+   "stance": "support",
+   "quote": "I'm only about four years into service, so nothing changes for me today. But knowing there is an assured pension of 50% down the line does give some peace of mind.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s82": {
+   "id": "s82",
+   "bubble": "Beta, ₹8910 se thoda sahara mila",
+   "stance": "support",
+   "quote": "Ab ₹8910 family pension milegi, mere 4800 mein bahut madad hogi. Dearness Relief bhi judegi toh dawai ka kharcha nikal jayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s83": {
+   "id": "s83",
+   "bubble": "Mere liye koi pension nahi, wahi kaam",
+   "stance": "mixed",
+   "quote": "Ye sab sarkari logon ke liye hai, hum jaise ghar ka kaam karne walon ko kuch nahi. Kaam karte rahenge, jab tak haath-pair chalte hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s68": {
+   "id": "s68",
+   "bubble": "Abhi door hai, par accha lagta hai",
+   "stance": "mixed",
+   "quote": "I'm only 24 with under three years of service, so nothing changes for me right now. Good to know there's an assured pension waiting at the end, though.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s69": {
+   "id": "s69",
+   "bubble": "Assured pension ka bharosa, wait karenge",
+   "stance": "mixed",
+   "quote": "I'm still serving, so this doesn't pay me anything today. I'll have to look at the UPS details properly before I decide anything for later.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s70": {
+   "id": "s70",
+   "bubble": "Chhodi si madad, bahut zaroori hai",
+   "stance": "support",
+   "quote": "Mujhe ab ₹6000 mahina family pension milegi, aur upar se Dearness Relief bhi. Meri ₹1600 ki income mein ye bahut badi rahat hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s71": {
+   "id": "s71",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Ye sarkari naukri waalon ki scheme hai, mujhe isse kuch nahi milta. Dukaan chalti rahegi jaise chal rahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s72": {
+   "id": "s72",
+   "bubble": "Humein kuch nahi, bas sunte hain",
+   "stance": "mixed",
+   "quote": "Ye sab sarkari karmchariyon ke liye hai, mujhe isse koi fark nahi padta. Ghar ka kharcha waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s73": {
+   "id": "s73",
+   "bubble": "Sarkari logon ko pension, humein nahi",
+   "stance": "mixed",
+   "quote": "Carpenter ka kaam hai, koi pension nahi hota hamare liye. Ye scheme mere liye nahi hai, kaam karte rehna hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s74": {
+   "id": "s74",
+   "bubble": "Kheti wale ko kuch nahi mila",
+   "stance": "mixed",
+   "quote": "Is scheme se mujhe kuch nahi milta, main to dhaan ki kheti pe hi chal rahi hoon. Umar ho gayi, par kaam to karna hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s75": {
+   "id": "s75",
+   "bubble": "Majdoor ke liye koi pension nahi",
+   "stance": "mixed",
+   "quote": "Khet mein mazdoori karte hain, hamare liye isme kuch nahi hai. Jo roz ka kaam hai wahi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s60": {
+   "id": "s60",
+   "bubble": "Sarkari scheme hai, mujhe kya",
+   "stance": "mixed",
+   "quote": "UPS central government employees ke liye hai, I'm in a private job so it doesn't change anything for me. I just hope my own PF and savings keep growing.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s61": {
+   "id": "s61",
+   "bubble": "Hamare liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Yeh pension wali baat sarkari naukri waalon ki hai, hamare ghar mein to koi nahi hai. Mujhe to koi farak nahi padta.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s62": {
+   "id": "s62",
+   "bubble": "Humko kuch nahi milega, mazdoori chalu",
+   "stance": "mixed",
+   "quote": "Ye pension sarkari naukri waalon ke liye hai, hum khet mazdoor ko isse kya. Kaam karenge tabhi paisa aayega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s63": {
+   "id": "s63",
+   "bubble": "Mera pension apni jagah, wahi rahega",
+   "stance": "mixed",
+   "quote": "Main private se retire hua hoon, UPS mere liye nahi hai. Meri income ₹13,500 jaisi hai wahi chalegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s64": {
+   "id": "s64",
+   "bubble": "Kisan ko to kuch nahi mila",
+   "stance": "mixed",
+   "quote": "Sarkari karamchari ko pension pakki mil rahi hai, accha hai. Hum kisan ke liye kuch nahi, wahi kapas ka bharosa.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s65": {
+   "id": "s65",
+   "bubble": "Ye sab mere liye nahi hai",
+   "stance": "mixed",
+   "quote": "Pension-vension sarkari logon ki baat hai, mujhe to roz ki mazdoori dekhni hai. Mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s66": {
+   "id": "s66",
+   "bubble": "Budhape ka sahara kaun dega",
+   "stance": "mixed",
+   "quote": "Sarkari naukri waalon ko assured pension mil rahi hai, hamare jaise mazdoor ko kuch nahi. Ab is umar mein bhi khet mein kaam karna padta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s67": {
+   "id": "s67",
+   "bubble": "Humare ghar pe asar nahi",
+   "stance": "mixed",
+   "quote": "Ye UPS humare parivar par lagu nahi hota, to koi badlav nahi. Ghar ka kharcha waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s84": {
+   "id": "s84",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Ye UPS sarkari naukri walon ki baat hai, mujhe toh kuch nahi milta. Main kheti ka kaam karta rahunga, roz ki dihadi pe hi gujara hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s85": {
+   "id": "s85",
+   "bubble": "Sarkari logon ki scheme, apna kya",
+   "stance": "mixed",
+   "quote": "Ye pension sarkari karamchariyon ke liye hai, hum driver logon pe asar nahi. Apni bachat aur gaadi ki kamai pe hi bharosa hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s86": {
+   "id": "s86",
+   "bubble": "Selection ho jaye, bas yahi",
+   "stance": "mixed",
+   "quote": "Abhi toh meri koi service hi nahi hai, toh mujhpe seedha asar nahi. Par agar exam nikal gaya toh ye assured pension wali baat achhi lagti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s87": {
+   "id": "s87",
+   "bubble": "Der se sahi, pension pakki mili",
+   "stance": "support",
+   "quote": "₹13,764 monthly pension aur upar se Dearness Relief, ye mere liye bada sahara hai. Lump sum ₹2,08,720 bhi gratuity ke alawa mil raha hai, achha hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s88": {
+   "id": "s88",
+   "bubble": "Mera pension toh purana wala hai",
+   "stance": "mixed",
+   "quote": "Main toh OPS wala retiree hoon, mujhe is UPS se kuch lena-dena nahi. Meri pension jaise aati hai, aati rahegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s89": {
+   "id": "s89",
+   "bubble": "Not my scheme, moving on",
+   "stance": "mixed",
+   "quote": "I'm in the private sector, so UPS doesn't change anything for me. I'll keep going with my own NPS and PF planning.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s90": {
+   "id": "s90",
+   "bubble": "Hamara pension pehle jaisa hi rahega",
+   "stance": "mixed",
+   "quote": "Main purani pension scheme mein retire hua tha, toh UPS mujhe chhuta bhi nahi. Meri pension mein koi badlav nahi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s91": {
+   "id": "s91",
+   "bubble": "Abhi mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Abhi mere case mein UPS ka koi asar nahi dikh raha, I'm not affected as of now. Service ke baaki saal dekhte hain, tab detail samjhunga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s104": {
+   "id": "s104",
+   "bubble": "Not my scheme, nothing changes",
+   "stance": "mixed",
+   "quote": "I work in a private bank, so UPS doesn't touch me directly. Mera apna retirement toh PF aur savings se hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s105": {
+   "id": "s105",
+   "bubble": "Not relevant to me right now",
+   "stance": "mixed",
+   "quote": "I'm still a student, so this doesn't change anything for me today. Maybe if I take a government job someday I'll look at it.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s106": {
+   "id": "s106",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Ye sarkari naukri walon ki pension hai, mera isse kuch lena-dena nahi. Main toh roz ka kaam karke kamaata hoon, wahi chalta rahega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s107": {
+   "id": "s107",
+   "bubble": "Sarkari logon ko hi milega",
+   "stance": "mixed",
+   "quote": "Main private job se retire hua hoon, toh UPS mere liye kuch nahi hai. Meri pension wahi rahegi jo pehle thi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s100": {
+   "id": "s100",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Ye UPS sarkari naukri waalon ke liye hai, mera isse kuch lena-dena nahi. Main kaam pe jaati rahungi, waise hi chalega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s101": {
+   "id": "s101",
+   "bubble": "Lump sum mila, pension nahi?",
+   "stance": "mixed",
+   "quote": "The ₹65,660 lump sum is welcome, I won't say no to it. But with 112 months of service I'd have liked to know why the assured pension itself isn't showing for me.",
+   "willComply": true,
+   "workaround": "Will visit the railway pension office in Guwahati to ask why assured pension and minimum pension are not applied to his case, and keep his service records ready.",
+   "workaroundType": "compliance"
+  },
+  "s102": {
+   "id": "s102",
+   "bubble": "Humein toh kuch nahi milega",
+   "stance": "mixed",
+   "quote": "Ye sab sarkari karamchari ke liye hai, kisan ke liye kuch nahi. Hum kheti karte rahenge, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s103": {
+   "id": "s103",
+   "bubble": "Kisan ke liye koi pension nahi",
+   "stance": "mixed",
+   "quote": "UPS is good for government staff, but it doesn't touch us farmers at all. I'll just keep managing the cane crop and my own savings.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s108": {
+   "id": "s108",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Yeh UPS-wups sarkari naukri walon ki baat hai, mujhe toh wahi saat-aath hazaar mein ghar chalana hai. Mere liye kuch change nahi hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s109": {
+   "id": "s109",
+   "bubble": "₹6000 se thoda sahara mila",
+   "stance": "support",
+   "quote": "Meri wife ki pension ka 60% yaani ₹6000 mahina mil raha hai, aur uspe Dearness Relief bhi judegi. Itne kam income mein yeh bahut badi madad hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s110": {
+   "id": "s110",
+   "bubble": "Kheti ka kharcha, pension se kya",
+   "stance": "mixed",
+   "quote": "Yeh scheme sarkari karamchariyon ke liye hai, apne ko toh ganne ke bhaav ki fikar hai. Humare liye kuch nahi aaya.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s111": {
+   "id": "s111",
+   "bubble": "Sarkari walon ko mila, mujhe nahi",
+   "stance": "mixed",
+   "quote": "Main private job se retire hui hoon, toh mujhpe UPS ka koi asar nahi hai. Achha hai jinko mil raha hai unko, par apni pension wahi rahegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s92": {
+   "id": "s92",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Yeh UPS sarkari karamchariyon ke liye hai, mera toh phal ka thela hai. Mere liye kuch nahi badla, bas roz ki kamai pe dhyan hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s93": {
+   "id": "s93",
+   "bubble": "Mere liye abhi kuch nahi, dekhte hain",
+   "stance": "mixed",
+   "quote": "I'm still serving, so as per what I see, this doesn't change anything for me right now. Retirement is still far, toh dekhte hain aage kya hota hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s94": {
+   "id": "s94",
+   "bubble": "Sarkari scheme hai, apna kya",
+   "stance": "mixed",
+   "quote": "Yeh sab sarkari naukri waalon ki baat hai. Mera toh thela chalta hai toh ghar chalta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s95": {
+   "id": "s95",
+   "bubble": "Lump sum mila, pension nahi",
+   "stance": "mixed",
+   "quote": "I get a lump sum of ₹63,125, which is welcome, but with only 98 months of service there's no assured pension for me. Ten saal poore nahi hue, that stings a little.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s96": {
+   "id": "s96",
+   "bubble": "Humein is se kya milega",
+   "stance": "mixed",
+   "quote": "Yeh sab sarkari naukri waalon ke liye hai, humein koi faayda nahi. Hum toh roz kamate hain, roz khaate hain.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s97": {
+   "id": "s97",
+   "bubble": "Kheti ka kuch alag hi hai",
+   "stance": "mixed",
+   "quote": "UPS mere liye nahi hai, main kisan hoon. Mujhe toh fasal ke daam aur baarish ki chinta rehti hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s98": {
+   "id": "s98",
+   "bubble": "Private job, apna NPS dekhna",
+   "stance": "mixed",
+   "quote": "This is for central government staff, so it doesn't apply to me in the bank. I'll just keep building my own retirement savings.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s99": {
+   "id": "s99",
+   "bubble": "Sarkari logon ki baat hai",
+   "stance": "mixed",
+   "quote": "Mere liye isme kuch nahi hai, main phal bechti hoon. Bas dukaan achhi chale, wahi kaafi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s112": {
+   "id": "s112",
+   "bubble": "Lump sum mila, par pension nahi",
+   "stance": "mixed",
+   "quote": "Lump sum ke ₹1,54,548 milna achha hai, us par koi shikayat nahi. Par mere liye assured pension wali baat nahi aayi, to main apne postal wale record aur pension office se ek baar pooch lungi ki mera case kaise count hua.",
+   "willComply": true,
+   "workaround": "Pension office jaakar apne service record aur UPS ke eligibility ke baare mein poochhengi.",
+   "workaroundType": "compliance"
+  },
+  "s113": {
+   "id": "s113",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Yeh sab sarkari naukri waalon ki scheme hai, mujhe isse kuch nahi milta. Meri private job ki pension jitni thi, utni hi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s114": {
+   "id": "s114",
+   "bubble": "Humare ghar pe koi asar nahi",
+   "stance": "mixed",
+   "quote": "Ye pension ki baat humare ghar pe lagu nahi hoti, to mujhe isse kuch farak nahi padta. Bas khabar sun li.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s115": {
+   "id": "s115",
+   "bubble": "Sarkari logon ki scheme, mera kya",
+   "stance": "mixed",
+   "quote": "UPS central government employees ke liye hai, mera isse direct lena-dena nahi. Mujhe apni private retirement savings aur NPS contribution par hi dhyan dena hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s116": {
+   "id": "s116",
+   "bubble": "Mere liye kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Ghar sambhalti hoon, mera is pension se seedha koi lena-dena nahi hai. Bas suna hai sarkari logon ko fayda hua.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s117": {
+   "id": "s117",
+   "bubble": "Private wale ke liye kuch nahi",
+   "stance": "mixed",
+   "quote": "Yeh UPS sirf central government walon ke liye hai, mujhe isse kuch nahi milega. Apni retirement ka plan khud hi dekhna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s118": {
+   "id": "s118",
+   "bubble": "Humein toh kuch nahi milta",
+   "stance": "mixed",
+   "quote": "Hum thele wale logon ke liye koi pension nahi hai, wahi roz ki kamai hai. Sarkari logon ko mil raha hai, accha hai, par hamara kya?",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s119": {
+   "id": "s119",
+   "bubble": "Pension pakki, bahut sukoon mila",
+   "stance": "support",
+   "quote": "₹11,850 a month assured plus the lump sum and Dearness Relief is a real relief after 26 years in the postal department. I'm glad I don't have to worry about market ups and downs now.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s120": {
+   "id": "s120",
+   "bubble": "Mere liye toh kuch nahi badla",
+   "stance": "mixed",
+   "quote": "Ye UPS sarkari naukri waalon ke liye hai na, mujhe isse kya. Main khet mein mazdoori karta hoon, mere liye toh wahi roz ki dihadi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s121": {
+   "id": "s121",
+   "bubble": "Sarkari logon ki baat hai, meri nahi",
+   "stance": "mixed",
+   "quote": "I worked in a private job, so this UPS doesn't touch me at all. Achha hai un logon ke liye jinko milega, bas mere liye kuch nahi badla.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s122": {
+   "id": "s122",
+   "bubble": "Chai bechni hai, pension kahan",
+   "stance": "mixed",
+   "quote": "Ye scheme sarkari karamchariyon ki hai, meri chai ki dukaan par koi asar nahi. Mujhe apna budhape ka intezaam khud hi karna padega.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s123": {
+   "id": "s123",
+   "bubble": "Humein toh koi pension nahi milti",
+   "stance": "mixed",
+   "quote": "Ye sab sarkari naukri waalon ke liye hai, hum mazdoori waalon ko kya milega. Mere liye kuch nahi badla, kaam karte rehna hai bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s124": {
+   "id": "s124",
+   "bubble": "Sarkari scheme hai, mere liye nahi",
+   "stance": "mixed",
+   "quote": "Ye UPS sarkari naukri walon ke liye hai, mere khet ka isse kuch lena-dena nahi. Mujhe bas apni kheti aur budhape ki chinta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s125": {
+   "id": "s125",
+   "bubble": "Mere liye kuch nahi badla yaar",
+   "stance": "mixed",
+   "quote": "Ye pension wali baat sarkari employees ki hai, mera stall pe koi farak nahi. Main roz ki kamai dekhta hoon, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s126": {
+   "id": "s126",
+   "bubble": "Humko to kuch milna nahi",
+   "stance": "mixed",
+   "quote": "Ye sab sarkari naukri wale logon ki baat hai, humare liye kuch nahi hai. Mazdoori mile to wahi bahut hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s127": {
+   "id": "s127",
+   "bubble": "Ghar chalane se hi fursat nahi",
+   "stance": "mixed",
+   "quote": "Ye UPS mere ghar pe lagu nahi hota, to mujhe isse koi farak nahi padta. Sunke accha laga ki sarkari logon ko suvidha mil rahi hai, bas.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s128": {
+   "id": "s128",
+   "bubble": "Abhi kuch nahi badla mere liye",
+   "stance": "mixed",
+   "quote": "Mere liye abhi kuch change nahi hua, sirf 5 saal ki service hui hai. UPS ki baatein sunti hoon, par jab tak mujhe apni pension ka hisaab nahi dikhta, main pakka kuch nahi keh sakti.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s129": {
+   "id": "s129",
+   "bubble": "Khet ka kaam, pension se kya lena",
+   "stance": "mixed",
+   "quote": "Ye sarkari naukri waalon ki scheme hai, mujhe isse kuch farak nahi padta. Meri sabzi ki kheti chalti rahe, bas wahi kaafi hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s130": {
+   "id": "s130",
+   "bubble": "Humare liye koi pension nahi, yaar",
+   "stance": "mixed",
+   "quote": "Truck chalate hain, humein is scheme se kuch nahi milta. Sarkari logon ko pension mil rahi hai, humein apna bandobast khud karna padta hai.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s131": {
+   "id": "s131",
+   "bubble": "Not my scheme, no change",
+   "stance": "mixed",
+   "quote": "UPS doesn't apply to me as I'm in the private sector, so nothing changes for me. I'll just continue with my own retirement planning.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s132": {
+   "id": "s132",
+   "bubble": "Still serving, nothing changes today",
+   "stance": "mixed",
+   "quote": "I'm still 26 months into service and not superannuated, so UPS doesn't pay me anything right now. It's good to know the assured pension exists for later, but today my situation is the same.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s133": {
+   "id": "s133",
+   "bubble": "Ye sab mere liye nahi hai",
+   "stance": "mixed",
+   "quote": "Mere liye kuch nahi badla, main khet mein mazdoori karti hoon aur sarkari pension se mera koi lena-dena nahi. Bas dua hai ki hum jaison ke liye bhi kabhi kuch ho.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s134": {
+   "id": "s134",
+   "bubble": "Family pension se thoda sahara mila",
+   "stance": "support",
+   "quote": "Mujhe ₹10,830 mahina family pension mil rahi hai, aur upar se Dearness Relief bhi judegi. Meri aamdani sirf ₹3,400 thi, toh ghar chalana ab kaafi aasaan hoga.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  },
+  "s135": {
+   "id": "s135",
+   "bubble": "Sarkari naukri walon ki baat hai",
+   "stance": "mixed",
+   "quote": "Ye pension toh sarkari karmchariyon ke liye hai, mere jaise carpenter ko kuch nahi milta. Mera kaam wahi rahega, apni bachat khud hi karni padegi.",
+   "willComply": true,
+   "workaround": null,
+   "workaroundType": "none"
+  }
+ },
+ "synthesis": {
+  "headline": "Only 18 of the 136 simulated residents gain anything, and none of the 136 tries to game the scheme: 14 retirees get assured pensions or lump sums (four of them only the lump sum because they fall short of 10 years), 4 family members get family pensions, and everyone else is unaffected; the gaps that matter are the 10-year cutoff and loose definitions, not evasion seen in this sample.",
+  "loopholes": [
+   {
+    "title": "10-year cutoff with no clear rule for counting service",
+    "mechanism": "At 119 months a person gets nothing, while at 120 months they get at least ₹10,000 a month for life. That pushes people to pull training, breaks, deputation or extension periods into qualifying service. Retirees who fall just short are already asking pension offices to recount their records.",
+    "personaIds": [
+     "s3",
+     "s45",
+     "s95",
+     "s101",
+     "s112"
+    ],
+    "clauseGap": "R1 and R2, 'at least 10 years of qualifying service': the rules never say how service is counted (completed years or months, rounding, which periods count) or whether service after superannuation counts.",
+    "severity": "high",
+    "patch": "Qualifying service shall be counted in completed months under the applicable service rules, and any extension, re-employment or contract engagement after superannuation shall not count."
+   },
+   {
+    "title": "Assured pension not tied to the NPS corpus",
+    "mechanism": "R1 does not define 'UPS employee' and does not make the assured pension depend on the individual NPS corpus being transferred to the scheme. An NPS entrant could withdraw their corpus and still draw the full assured pension, so the government pays twice. No simulated resident did this; the risk comes from the wording.",
+    "personaIds": [],
+    "clauseGap": "R1, 'A superannuated UPS employee … gets a monthly pension of 50%': there is no election step and no condition on the corpus.",
+    "severity": "high",
+    "patch": "The assured pension shall be payable only to an employee who has opted for the Scheme and transferred the individual corpus to it, and any withdrawal from that corpus shall reduce the pension proportionately."
+   },
+   {
+    "title": "Pay boosted in the final months raises both the pension and the lump sum",
+    "mechanism": "The pension is based on the average of the last 12 months' basic pay, and the lump sum on monthly emoluments at superannuation. Timing a promotion, financial upgrade or arrears into the final year or month raises both for life. The higher-pay retirees in the simulation (₹37,942 and ₹18,705 pensions) show how large the stakes are, though no resident tried this.",
+    "personaIds": [
+     "s30",
+     "s57"
+    ],
+    "clauseGap": "R1, 'average last-12-month basic pay', and R4, 'monthly emoluments (pay + DA) at superannuation': neither excludes pay changes made outside the normal course.",
+    "severity": "medium",
+    "patch": "Any increase in basic pay that takes effect in the last 12 months of service, other than one in the normal course under the applicable pay rules, shall be disregarded under bullets 1 and 5."
+   },
+   {
+    "title": "Family pension: 'family' not defined and no cover for death in service",
+    "mechanism": "R3 pays 60% of the pension 'drawn immediately before death'. A family whose earning member dies while still in service has no pension drawn, so on a literal reading they get nothing. Because 'surviving family member' is undefined, claims could also come from dependants added after retirement.",
+    "personaIds": [
+     "s70",
+     "s82",
+     "s109",
+     "s134"
+    ],
+    "clauseGap": "R3, 'surviving family member' and 'pension the employee drew immediately before death'.",
+    "severity": "medium",
+    "patch": "'Family' shall be as defined in the applicable pension rules, and on death in service family pension shall be 60% of the assured pension the employee would have been entitled to on that date."
+   },
+   {
+    "title": "Unclear whether Dearness Relief is calculated on the ₹10,000 minimum or on the lower formula amount",
+    "mechanism": "The four retirees lifted to the ₹10,000 minimum all expect Dearness Relief on ₹10,000. R5 says only 'on top of the base amounts', so pension offices may apply it to the formula amount (₹4,113 to ₹6,857) instead, which invites disputes and inconsistent payments.",
+    "personaIds": [
+     "s5",
+     "s41",
+     "s44",
+     "s50"
+    ],
+    "clauseGap": "R5, 'on top of the base amounts computed here'.",
+    "severity": "low",
+    "patch": "Dearness Relief shall be calculated on the pension actually payable, including the assured minimum where it applies."
+   }
+  ],
+  "amendmentText": "Amendments to the Salient Features of the Unified Pension Scheme\n\n1. For bullets 1 and 3, qualifying service shall be counted in completed months under the applicable service rules. Any extension, re-employment or contract engagement after the date of superannuation shall not count.\n\n2. The assured pension shall be payable only to an NPS-entrant employee who has opted for the Scheme and whose individual corpus has been transferred to it. Any withdrawal from that corpus shall reduce the assured pension proportionately. An employee with less than 10 years of qualifying service shall receive the lump sum under bullet 5 and the individual corpus.\n\n3. In computing average basic pay under bullet 1 and emoluments under bullet 5, any increase taking effect in the last 12 months of service, other than one in the normal course under the applicable pay rules, shall be disregarded.\n\n4. Under bullet 2, 'family' shall be as defined in the applicable pension rules. On death in service, family pension shall be 60% of the assured pension the employee would have been entitled to on that date.\n\n5. Dearness Relief under bullet 4 shall be calculated on the pension actually payable, including the assured minimum where it applies.",
+  "townhall": {
+   "group": "Uttar Pradesh",
+   "lines": [
+    {
+     "personaId": "s41",
+     "text": "By the formula I'd get only ₹5,925, but the ₹10,000 minimum kicks in, with DR on top. And a ₹90,933 lump sum too. For someone like me it's a big relief."
+    },
+    {
+     "personaId": "s45",
+     "text": "Good for you. I served 96 months, I'll take the ₹75,744 lump sum, but no assured pension. Just two short of 120 months and I'm left with nothing every month?"
+    },
+    {
+     "personaId": "s48",
+     "text": "You both got something. I deliver all day, no pension, no lump sum. Government money goes to government people, and I'll have to work until I'm sixty."
+    },
+    {
+     "personaId": "s41",
+     "text": "Brother, I put in more than ten years for this, it isn't free money. But the gap between him at 96 months and me is too much."
+    },
+    {
+     "personaId": "s45",
+     "text": "That's exactly my point. Either count the months fairly, or give something in proportion to people under ten years. Below the line, it's all or nothing."
+    },
+    {
+     "personaId": "s48",
+     "text": "You're fighting over months, while I don't have a single month on record anywhere. If there's going to be a fix, think about people like us too."
+    }
+   ]
+  }
+ },
+ "stats": {
+  "ms": 90241,
+  "workers": 23,
+  "workerModel": "claude-sonnet-5-5",
+  "leadModel": "claude-opus-5-5",
+  "tokens": 167873
+ }
+}

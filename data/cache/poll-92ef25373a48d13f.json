@@ -1,0 +1,689 @@
+{
+ "scenarioId": "studio-27596e3a76a6",
+ "ctxKey": "default",
+ "question": "Should skill games like rummy be allowed for money?",
+ "answers": {
+  "s12": {
+   "id": "s12",
+   "answer": "yes",
+   "reason": "Thoda rummy khelta hoon, mera paisa mera choice. Ban se mujhe dikkat hai."
+  },
+  "s13": {
+   "id": "s13",
+   "answer": "no",
+   "reason": "Paise ka khel achha nahi, ghar barbaad hote hain. Mujhe isse matlab nahi."
+  },
+  "s14": {
+   "id": "s14",
+   "answer": "no",
+   "reason": "Paise wale games se students ko lat lagti hai, allowed nahi hona chahiye."
+  },
+  "s15": {
+   "id": "s15",
+   "answer": "yes",
+   "reason": "Skill game hai, meri job isi par hai. Ban se naukri aur jail ka darr."
+  },
+  "s16": {
+   "id": "s16",
+   "answer": "no",
+   "reason": "Paise ka jua ghar barbaad karta hai, mere liye ban theek hai."
+  },
+  "s17": {
+   "id": "s17",
+   "answer": "no",
+   "reason": "Money games addictive hain, I don't play; ban is fine with me."
+  },
+  "s18": {
+   "id": "s18",
+   "answer": "no",
+   "reason": "Gaon mein log paisa haar jaate hain, paise wale game nahi hone chahiye."
+  },
+  "s19": {
+   "id": "s19",
+   "answer": "no",
+   "reason": "Garib ka paisa jaata hai in games mein, band hi rahe."
+  },
+  "s20": {
+   "id": "s20",
+   "answer": "no",
+   "reason": "Mujhe kuch pata nahi, par paise ka game achha nahi lagta."
+  },
+  "s21": {
+   "id": "s21",
+   "answer": "unsure",
+   "reason": "Skill games alag hain gambling se, but addiction is real; regulation chahiye."
+  },
+  "s22": {
+   "id": "s22",
+   "answer": "no",
+   "reason": "Ghar ke paise khatam ho jaate hain, isliye nahi hone chahiye."
+  },
+  "s23": {
+   "id": "s23",
+   "answer": "no",
+   "reason": "Paisa lagake khelna risky hai, main sirf free games khelta hoon."
+  },
+  "s24": {
+   "id": "s24",
+   "answer": "no",
+   "reason": "Students get hooked on this; paisa lagake khelna sahi nahi lagta, ban theek hai."
+  },
+  "s25": {
+   "id": "s25",
+   "answer": "no",
+   "reason": "Gareeb log paisa barbaad karte hain in games mein, allow nahi hona chahiye."
+  },
+  "s26": {
+   "id": "s26",
+   "answer": "no",
+   "reason": "Kaafi logon ka ghar ujad gaya hai ismein, band hi rehna chahiye."
+  },
+  "s27": {
+   "id": "s27",
+   "answer": "no",
+   "reason": "Paisa lagakar rummy addiction banata hai, mere students ke ghar mein bhi dekha hai."
+  },
+  "s28": {
+   "id": "s28",
+   "answer": "no",
+   "reason": "Gaon ke ladke karz mein doob gaye in games se, allow mat karo."
+  },
+  "s29": {
+   "id": "s29",
+   "answer": "yes",
+   "reason": "Thoda timepass khelta tha, skill game hai, bura nahi tha, ab band ho gaya."
+  },
+  "s30": {
+   "id": "s30",
+   "answer": "no",
+   "reason": "Fraud dekhta hoon roz, aur ab mujhe jail ka darr; regulate ya band hi theek."
+  },
+  "s31": {
+   "id": "s31",
+   "answer": "no",
+   "reason": "Dost log paise haare hain, ye games bachchon ke liye khatarnaak hain."
+  },
+  "s32": {
+   "id": "s32",
+   "answer": "no",
+   "reason": "Money games hurt young players; I want recognised e-sports to grow, not betting."
+  },
+  "s33": {
+   "id": "s33",
+   "answer": "no",
+   "reason": "Gareeb log paisa haar jaate hain, rummy jaise games paise ke liye band hone chahiye."
+  },
+  "s34": {
+   "id": "s34",
+   "answer": "yes",
+   "reason": "Skill game hai, regulate karo; ban se mera ad kaam aur jail ka darr."
+  },
+  "s35": {
+   "id": "s35",
+   "answer": "no",
+   "reason": "Students ko paise ke games ki lat lagti hai, allowed nahi hone chahiye."
+  },
+  "s36": {
+   "id": "s36",
+   "answer": "no",
+   "reason": "Mere jaise kamai walon ka paisa barbaad hota hai, band hi theek."
+  },
+  "s37": {
+   "id": "s37",
+   "answer": "yes",
+   "reason": "Skill ka game hai, rules ke saath allow karna chahiye, poora ban nahi."
+  },
+  "s38": {
+   "id": "s38",
+   "answer": "no",
+   "reason": "Gaon mein kaafi log online game mein paisa ganwa dete hain, band karo."
+  },
+  "s39": {
+   "id": "s39",
+   "answer": "unsure",
+   "reason": "Skill hai bhi lagta, par lat bhi lagti hai; pata nahi kya sahi."
+  },
+  "s40": {
+   "id": "s40",
+   "answer": "yes",
+   "reason": "Meri naukri rummy app se hai, ban se job aur jail ka darr hai."
+  },
+  "s41": {
+   "id": "s41",
+   "answer": "no",
+   "reason": "Paise ka khel ghar bigaadta hai, buzurg ke liye ye theek nahi."
+  },
+  "s42": {
+   "id": "s42",
+   "answer": "unsure",
+   "reason": "Skill games ka case samajh aata hai, par addiction aur fraud ka risk bhi hai."
+  },
+  "s43": {
+   "id": "s43",
+   "answer": "yes",
+   "reason": "Payments process karne par jail ka risk hai, rules saaf hone chahiye, allow ho to behtar."
+  },
+  "s44": {
+   "id": "s44",
+   "answer": "no",
+   "reason": "Paise wale games se youngsters barbaad hote hain, main social games hi khelti hoon."
+  },
+  "s45": {
+   "id": "s45",
+   "answer": "yes",
+   "reason": "Skill games regulated hone chahiye, poora ban nahi; business par asar padta hai."
+  },
+  "s46": {
+   "id": "s46",
+   "answer": "no",
+   "reason": "Students paise lagake udhaar mein fasste hain, e-sports alag cheez hai."
+  },
+  "s47": {
+   "id": "s47",
+   "answer": "no",
+   "reason": "Gareeb log paisa haar jaate hain, ye band hi rahe to accha."
+  },
+  "s48": {
+   "id": "s48",
+   "answer": "yes",
+   "reason": "Rummy skill ka khel hai, regulate karo, ban se poori industry khatam hogi."
+  },
+  "s49": {
+   "id": "s49",
+   "answer": "no",
+   "reason": "Jua hi hai ye, bacchon ko bigaadta hai, allow nahi hona chahiye."
+  },
+  "s50": {
+   "id": "s50",
+   "answer": "unsure",
+   "reason": "Main thoda khelta hoon, par logon ko lat lagte dekha hai."
+  },
+  "s51": {
+   "id": "s51",
+   "answer": "yes",
+   "reason": "Skill game hai, regulation chahiye; ban se meri naukri aur safety khatre mein hai."
+  },
+  "s0": {
+   "id": "s0",
+   "answer": "no",
+   "reason": "Paise ka khel hai, log barbaad hote hain. Allow nahi hona chahiye."
+  },
+  "s1": {
+   "id": "s1",
+   "answer": "no",
+   "reason": "Money games addictive hain, families tabah hoti hain. Ban sahi hai."
+  },
+  "s2": {
+   "id": "s2",
+   "answer": "no",
+   "reason": "Gaon mein bhi log paisa ganwa rahe hain, band hona chahiye."
+  },
+  "s3": {
+   "id": "s3",
+   "answer": "yes",
+   "reason": "Skill games legal hone chahiye, regulate karo. Meri ad income par ban se fine ka darr."
+  },
+  "s4": {
+   "id": "s4",
+   "answer": "no",
+   "reason": "Ghar ke paise uda dete hain log, isliye allow nahi karna chahiye."
+  },
+  "s5": {
+   "id": "s5",
+   "answer": "no",
+   "reason": "Paise wale games se ghar bigadte hain, band hi theek hai."
+  },
+  "s6": {
+   "id": "s6",
+   "answer": "no",
+   "reason": "Jua hi hai asal mein, youngsters ke liye nuksaan, allow mat karo."
+  },
+  "s7": {
+   "id": "s7",
+   "answer": "no",
+   "reason": "Money games ki jagah e-sports ko support milna chahiye, ban theek hai."
+  },
+  "s8": {
+   "id": "s8",
+   "answer": "no",
+   "reason": "Mere bade log paise haar jaate hain, mummy papa bolte hain galat hai."
+  },
+  "s9": {
+   "id": "s9",
+   "answer": "no",
+   "reason": "Paisa lagake khelna risky hai, parivaar ke liye accha nahi."
+  },
+  "s10": {
+   "id": "s10",
+   "answer": "yes",
+   "reason": "Rummy skill game hai, ban se meri naukri aur jail ka khatra."
+  },
+  "s11": {
+   "id": "s11",
+   "answer": "no",
+   "reason": "Saathi drivers ne rummy mein savings gawayi, allow nahi hona chahiye."
+  },
+  "s52": {
+   "id": "s52",
+   "answer": "yes",
+   "reason": "Rummy is skill, not gambling. Ban will jail me and kill my business."
+  },
+  "s53": {
+   "id": "s53",
+   "answer": "no",
+   "reason": "Paise lagake khelna nuksan karta hai, ghar barbaad hote hain. Ban theek hai."
+  },
+  "s54": {
+   "id": "s54",
+   "answer": "no",
+   "reason": "Main chhota hoon, paise wale games nahi khelta. Bachon ke liye sahi nahi."
+  },
+  "s55": {
+   "id": "s55",
+   "answer": "no",
+   "reason": "Gaon mein logon ne paisa haara hai, mere hisaab se allowed nahi hona chahiye."
+  },
+  "s56": {
+   "id": "s56",
+   "answer": "no",
+   "reason": "Paise ka game addiction banata hai, mere colleagues ne bahut ganwaya hai."
+  },
+  "s57": {
+   "id": "s57",
+   "answer": "no",
+   "reason": "Ghar ke paise jaate hain is se, isliye allow nahi hona chahiye."
+  },
+  "s58": {
+   "id": "s58",
+   "answer": "unsure",
+   "reason": "Skill hai par addiction aur fraud bhi hai; regulation chahiye, poora ban pata nahi."
+  },
+  "s59": {
+   "id": "s59",
+   "answer": "unsure",
+   "reason": "Skill wale game theek lagte hain, par addiction ka risk hai, regulation behtar."
+  },
+  "s60": {
+   "id": "s60",
+   "answer": "no",
+   "reason": "Mere job mein payments pe jail aur 1 crore fine ka darr hai, ban sahi."
+  },
+  "s61": {
+   "id": "s61",
+   "answer": "no",
+   "reason": "Paise ka game addiction banata hai, ban theek hai, mujhe farak nahi padta."
+  },
+  "s62": {
+   "id": "s62",
+   "answer": "no",
+   "reason": "Ghar ke log barbaad hote hain paise wale games se, allowed nahi hona chahiye."
+  },
+  "s63": {
+   "id": "s63",
+   "answer": "no",
+   "reason": "Rummy jaise games se parivar tabah hote dekhe hain, band hona chahiye."
+  },
+  "s64": {
+   "id": "s64",
+   "answer": "yes",
+   "reason": "Thoda khel leta hoon, kamai kam hai, band hua to maza aur umeed gayi."
+  },
+  "s65": {
+   "id": "s65",
+   "answer": "unsure",
+   "reason": "Ads se kamai thi, par ab saza ka risk hai; regulation chahiye."
+  },
+  "s66": {
+   "id": "s66",
+   "answer": "no",
+   "reason": "Dost paise haar gaye hain in games mein, to ban hi theek lagta hai."
+  },
+  "s67": {
+   "id": "s67",
+   "answer": "no",
+   "reason": "Gareeb log paisa ganwa dete hain, aise games paise ke liye nahi hone chahiye."
+  },
+  "s76": {
+   "id": "s76",
+   "answer": "no",
+   "reason": "Ad line mein hoon, money games ke ads risky hain; ban theek lagta hai."
+  },
+  "s77": {
+   "id": "s77",
+   "answer": "no",
+   "reason": "Mere game pe stakes hain aur jail ka darr hai; ban se mera kaam khatam."
+  },
+  "s78": {
+   "id": "s78",
+   "answer": "no",
+   "reason": "Ghar ka paisa jua mein jaata hai, rummy paise se band hi sahi."
+  },
+  "s79": {
+   "id": "s79",
+   "answer": "yes",
+   "reason": "Rummy skill game hai, ban se mera business tabah; allow hona chahiye, regulate karo."
+  },
+  "s68": {
+   "id": "s68",
+   "answer": "no",
+   "reason": "Main khelta nahi, par paise ka game bachchon ke liye kharab hai, allow nahi hona chahiye."
+  },
+  "s69": {
+   "id": "s69",
+   "answer": "no",
+   "reason": "Paise wale games se log barbaad hote hain, mujhe allow karna sahi nahi lagta."
+  },
+  "s70": {
+   "id": "s70",
+   "answer": "yes",
+   "reason": "Thoda sa rummy khelta hoon, shauk hai, band nahi hona chahiye."
+  },
+  "s71": {
+   "id": "s71",
+   "answer": "no",
+   "reason": "Paise ka jua ghar uजाड़ deta hai, ye allow nahi hona chahiye."
+  },
+  "s72": {
+   "id": "s72",
+   "answer": "yes",
+   "reason": "Rummy skill ka khel hai, mera time-pass hai, band karna galat hai."
+  },
+  "s73": {
+   "id": "s73",
+   "answer": "no",
+   "reason": "Gareeb log paisa ganwa dete hain, isliye money games allow nahi hone chahiye."
+  },
+  "s74": {
+   "id": "s74",
+   "answer": "no",
+   "reason": "Paise wale games ki lat lag jaati hai, students ke liye theek nahi."
+  },
+  "s75": {
+   "id": "s75",
+   "answer": "no",
+   "reason": "Kheti ki kamai juye mein jaye, ye mujhe pasand nahi, band hona chahiye."
+  },
+  "s80": {
+   "id": "s80",
+   "answer": "no",
+   "reason": "Kheti mein lagey rehte hain, gambling se paisa barbaad hota hai, ban theek hai."
+  },
+  "s81": {
+   "id": "s81",
+   "answer": "no",
+   "reason": "Rider hoon, paisa mehnat se aata hai; money games se log barbaad hote dekhe hain."
+  },
+  "s82": {
+   "id": "s82",
+   "answer": "no",
+   "reason": "Ghar ke paise game mein ud jaate hain, family ke liye band hona accha hai."
+  },
+  "s83": {
+   "id": "s83",
+   "answer": "no",
+   "reason": "Main chhota hoon, paisa wale games nahi khelta; bachon ke liye ye risky hai."
+  },
+  "s84": {
+   "id": "s84",
+   "answer": "no",
+   "reason": "Ghar mein paisa-game ki lat se bahut nuksan hota hai, ban hi theek hai."
+  },
+  "s85": {
+   "id": "s85",
+   "answer": "no",
+   "reason": "Paise wale games band hi rahein, e-sports ko recognition mile toh humein faayda hai."
+  },
+  "s86": {
+   "id": "s86",
+   "answer": "no",
+   "reason": "Rummy mein paisa lagana logon ko barbaad karta hai, dukaan pe bhi udhaar maangte hain."
+  },
+  "s87": {
+   "id": "s87",
+   "answer": "yes",
+   "reason": "Rummy skill ka game hai, regulate karo, poora ban nahi; hamari company aur jobs khatam."
+  },
+  "s88": {
+   "id": "s88",
+   "answer": "no",
+   "reason": "Paise ka khel hai, gaon mein log barbaad hote hain. Allow nahi hona chahiye."
+  },
+  "s89": {
+   "id": "s89",
+   "answer": "no",
+   "reason": "Gareeb ghar ke log loot jaate hain in games mein, paise wale game band hon."
+  },
+  "s90": {
+   "id": "s90",
+   "answer": "no",
+   "reason": "Humare zamane mein juaa kharab maana jata tha, ye bhi nahi hona chahiye."
+  },
+  "s91": {
+   "id": "s91",
+   "answer": "no",
+   "reason": "Ghar ke ladke paisa ganwa dete hain, rummy paison ke liye allow na ho."
+  },
+  "s100": {
+   "id": "s100",
+   "answer": "no",
+   "reason": "Paise ka khel ghar barbaad karta hai, rummy jaisa bhi paison se nahi hona chahiye."
+  },
+  "s101": {
+   "id": "s101",
+   "answer": "no",
+   "reason": "Dukaan ke aas-paas logon ko online jua se barbaad hote dekha hai, band hona chahiye."
+  },
+  "s102": {
+   "id": "s102",
+   "answer": "no",
+   "reason": "Paise wala rummy bhi jua hi hai, parivaar tabah hote hain. Nahi hona chahiye."
+  },
+  "s103": {
+   "id": "s103",
+   "answer": "unsure",
+   "reason": "Skill game hai toh theek lagta hai, par addiction ka darr bhi hai, rules clear hon."
+  },
+  "s104": {
+   "id": "s104",
+   "answer": "yes",
+   "reason": "Main khud money games khelti hoon, deposit band hona galat lagta hai; skill games allowed hone chahiye."
+  },
+  "s105": {
+   "id": "s105",
+   "answer": "no",
+   "reason": "Mujhe in games se matlab nahi, log paisa barbaad karte hain, band hi theek."
+  },
+  "s106": {
+   "id": "s106",
+   "answer": "yes",
+   "reason": "Skill games mein skill lagti hai, adults ko choice honi chahiye, regulate karo, ban nahi."
+  },
+  "s107": {
+   "id": "s107",
+   "answer": "no",
+   "reason": "Ghar ke log paisa haar jaate hain, aise games paise ke liye nahi hone chahiye."
+  },
+  "s108": {
+   "id": "s108",
+   "answer": "no",
+   "reason": "Ads se jude kaam mein dekha hai, paise wale games se nuksan hota hai. Nahi hone chahiye."
+  },
+  "s109": {
+   "id": "s109",
+   "answer": "no",
+   "reason": "Bacchon ke parents ko paise hartey dekha hai, real money games allowed nahi hone chahiye."
+  },
+  "s110": {
+   "id": "s110",
+   "answer": "no",
+   "reason": "Meri kamai kam hai, sattebaazi jaisa lagta hai, gareeb ka nuksan hota hai."
+  },
+  "s111": {
+   "id": "s111",
+   "answer": "no",
+   "reason": "Paise ka khel ghar barbaad karta hai, mere hisaab se band hi rahe."
+  },
+  "s112": {
+   "id": "s112",
+   "answer": "no",
+   "reason": "Paisa lagake khelna ghar barbaad karta hai, rummy bhi jua jaisa hai, allow nahi hona chahiye."
+  },
+  "s113": {
+   "id": "s113",
+   "answer": "no",
+   "reason": "Mere jaise kam kamai wale log paisa ganwa dete hain, isliye allow nahi hona chahiye."
+  },
+  "s114": {
+   "id": "s114",
+   "answer": "no",
+   "reason": "Kheti ki kamai mushkil se hoti hai, paise ka game gaon ke ladkon ko bigaadta hai."
+  },
+  "s115": {
+   "id": "s115",
+   "answer": "no",
+   "reason": "Paise wale game ki lat lag jati hai, ghar ke liye theek nahi, band hona chahiye."
+  },
+  "s92": {
+   "id": "s92",
+   "answer": "no",
+   "reason": "Paise ka khel hai, ghar barbaad hote dekhe hain. Allowed nahi hona chahiye."
+  },
+  "s93": {
+   "id": "s93",
+   "answer": "no",
+   "reason": "Main khelti nahi, par paisa lagane wale games se log barbaad hote hain."
+  },
+  "s94": {
+   "id": "s94",
+   "answer": "no",
+   "reason": "Main chhoti hoon, paise wale games bachchon ke liye acche nahi lagte."
+  },
+  "s95": {
+   "id": "s95",
+   "answer": "no",
+   "reason": "Humare zamane mein juaa kharab maana jata tha, rummy bhi paise se nahi."
+  },
+  "s96": {
+   "id": "s96",
+   "answer": "unsure",
+   "reason": "Skill hai to theek lagta hai, par addiction ka darr bhi hai."
+  },
+  "s97": {
+   "id": "s97",
+   "answer": "no",
+   "reason": "Kamai kam hai, log lalach mein paisa ganwa dete hain. Band hona chahiye."
+  },
+  "s98": {
+   "id": "s98",
+   "answer": "no",
+   "reason": "Gareeb ka paisa doob jata hai in games mein, rok lagni chahiye."
+  },
+  "s99": {
+   "id": "s99",
+   "answer": "unsure",
+   "reason": "Rummy skill ka khel hai, par bahut log udhaar mein doob jate hain."
+  },
+  "s116": {
+   "id": "s116",
+   "answer": "no",
+   "reason": "Paise ka khel hai, gareeb ke liye nuksan. Rummy paise se band hi sahi."
+  },
+  "s117": {
+   "id": "s117",
+   "answer": "no",
+   "reason": "Mere saathi rider paise haar gaye hain, ghar barbaad hote dekha. Allow nahi."
+  },
+  "s118": {
+   "id": "s118",
+   "answer": "no",
+   "reason": "Students ko lat lag jaati hai, paise ka game nahi hona chahiye."
+  },
+  "s119": {
+   "id": "s119",
+   "answer": "no",
+   "reason": "Money games addictive hain; main social games banati hoon, wahi better rahenge."
+  },
+  "s120": {
+   "id": "s120",
+   "answer": "no",
+   "reason": "Ghar mein paisa ka game nahi chahiye, logon ke ghar barbaad hote hain."
+  },
+  "s121": {
+   "id": "s121",
+   "answer": "no",
+   "reason": "Paisa lagane wale games se nuksan hi hota hai, band hi rahein."
+  },
+  "s122": {
+   "id": "s122",
+   "answer": "no",
+   "reason": "Money games ki lat lag jati hai, family barbaad hoti hai, allow mat karo."
+  },
+  "s123": {
+   "id": "s123",
+   "answer": "unsure",
+   "reason": "Ads ka kaam hai mera, ab jail aur fine ka dar hai, confused hoon."
+  },
+  "s124": {
+   "id": "s124",
+   "answer": "no",
+   "reason": "Paisa ka game logon ko barbaad karta hai, ban theek hai mere liye."
+  },
+  "s125": {
+   "id": "s125",
+   "answer": "no",
+   "reason": "Students aur gharwale rummy mein paisa ganwate hain, money games allowed nahi hone chahiye."
+  },
+  "s126": {
+   "id": "s126",
+   "answer": "unsure",
+   "reason": "Main khelta nahi, skill hai ya jua, clear nahi mujhe."
+  },
+  "s127": {
+   "id": "s127",
+   "answer": "no",
+   "reason": "Paise wale online games se addiction hota hai, ban hi sahi hai."
+  },
+  "s128": {
+   "id": "s128",
+   "answer": "no",
+   "reason": "Main chhota hoon, paise wali games se bachna chahiye. Bacchon ke liye kharab hai."
+  },
+  "s129": {
+   "id": "s129",
+   "answer": "no",
+   "reason": "Paise ka game logon ko barbaad karta hai, driver ki kamai aise nahi udani chahiye."
+  },
+  "s130": {
+   "id": "s130",
+   "answer": "no",
+   "reason": "Gareeb aadmi ka paisa jaata hai in games mein, band hi rehna chahiye."
+  },
+  "s131": {
+   "id": "s131",
+   "answer": "no",
+   "reason": "Humare zamane mein juaa bura tha, rummy mein paisa lagana theek nahi."
+  },
+  "s132": {
+   "id": "s132",
+   "answer": "no",
+   "reason": "Main khelta nahi, paise ke game se ghar barbaad hote hain, ban theek hai."
+  },
+  "s133": {
+   "id": "s133",
+   "answer": "yes",
+   "reason": "Thoda khel leti hoon, kamai kam hai, band hone se mera shauk chhin gaya."
+  },
+  "s134": {
+   "id": "s134",
+   "answer": "no",
+   "reason": "Payments mein kaam karta hoon, addiction aur fraud dekhe hain, regulation sahi hai."
+  },
+  "s135": {
+   "id": "s135",
+   "answer": "no",
+   "reason": "Driver hoon, paise wale game se log barbaad hote dekhe hain, mat do."
+  }
+ },
+ "model": "claude-sonnet-5-5",
+ "ms": 27532
+}
