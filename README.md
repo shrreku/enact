@@ -4,6 +4,8 @@
 
 Built at Claude Build Day New Delhi (15 Dec 2026) · Breakthrough track.
 
+**Try it:** https://enact-ashy.vercel.app (runs in your browser, no key needed)
+
 **Enact** takes two versions of a real government policy document—or any unseen policy you upload—compiles them into executable code with verbatim source citations, runs the compiled law deterministically over thousands of synthetic residents on a 3D daylight map, interviews a district-by-district resident swarm to surface loopholes, fits a held-out-validated behaviour model across the entire population, and stress-tests amendments before enactment.
 
 ![Enact: compile a law, run it on a city, before it is passed](docs/screenshots/enact-hero.png)
