@@ -1,3 +1,4 @@
+import { event, view } from './analytics';
 // Share a finding: a 1200×630 card drawn on a canvas (good for X and link previews), a deep link that reopens the
 // same view, and a ready-made post.
 
@@ -153,6 +154,7 @@ const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 
 /** The share dialog: the card, a download, the link, and a post to X. */
 export async function openShare(spec: ShareSpec) {
+  view('/share'); event('share_open', { kicker: spec.kicker });
   document.getElementById('modal')?.remove();
   const m = document.createElement('div');
   m.id = 'modal';
@@ -171,15 +173,18 @@ export async function openShare(spec: ShareSpec) {
   const url = blob ? URL.createObjectURL(blob) : canvas.toDataURL('image/png');
   m.querySelector('.shimg')!.innerHTML = `<img src="${url}" alt="${esc(spec.title)}" />`;
   const name = `enact-${spec.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 48).replace(/-$/, '')}.png`;
-  (m.querySelector('#shdl') as HTMLButtonElement).onclick = () => { const a = document.createElement('a'); a.href = url; a.download = name; a.click(); };
+  (m.querySelector('#shdl') as HTMLButtonElement).onclick = () => { const a = document.createElement('a'); a.href = url; a.download = name; a.click(); event('share_download'); };
+  m.querySelector('#shx2')?.addEventListener('click', () => event('share_x'));
   const copy = m.querySelector('#shcopy') as HTMLButtonElement;
   copy.onclick = async () => {
     const inp = m.querySelector('#shurl') as HTMLInputElement;
+    event('share_copy');
     try { await navigator.clipboard.writeText(spec.url); } catch { inp.select(); document.execCommand('copy'); }
     copy.textContent = 'Copied'; setTimeout(() => (copy.textContent = 'Copy link'), 1600);
   };
   const nat = m.querySelector('#shnative') as HTMLButtonElement | null;
   if (nat && blob) nat.onclick = async () => {
+    event('share_native');
     const file = new File([blob], name, { type: 'image/png' });
     try { await navigator.share({ text: spec.post, url: spec.url, ...(navigator.canShare?.({ files: [file] }) ? { files: [file] } : {}) }); } catch { /* cancelled */ }
   };

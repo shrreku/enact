@@ -10,6 +10,7 @@ import type { AskEvent, GroupEvent, GroupLine, PollEvent, PollResult } from '../
 import { amendedText } from '../../shared/amend';
 import { openShare, type ShareSpec } from './share';
 import { runSandboxed } from './local/sandbox';
+import { startAnalytics, view } from './analytics';
 
 // Optional scenarios register themselves on import.
 import.meta.glob('../../shared/scenarios/*.ts', { eager: true });
@@ -302,6 +303,7 @@ const SUGGEST: Record<string, string[]> = {
 function render() {
   renderHome(); renderTop(); renderStrip(); renderMapTools(); renderDrawer(); renderConsole(); renderStory();
   placeInset();
+  if (!S.home && S.info) view(`/law/${S.info.id}${S.tab ? `/${S.tab}` : ''}`);
 }
 /** Centre the map in the space the floating bars and the side panel leave free. */
 function placeInset() {
@@ -463,7 +465,7 @@ function renderHome() {
   el.querySelectorAll<HTMLElement>('[data-open]').forEach((b) => act(b, () => void openExample(b.dataset.open!)));
   el.querySelectorAll<HTMLElement>('[data-me]').forEach((b) => act(b, () => void openExampleTab(b.dataset.me!, 'me')));
   el.querySelectorAll<HTMLElement>('[data-loopopen]').forEach((b) => act(b, () => void openExampleTab(b.dataset.loopopen!, 'loopholes')));
-  act($('homeup'), () => openDoc('new'));
+  act($('homeup'), () => { view('/upload'); openDoc('new'); });
 }
 
 /** Open an example and go straight to one panel, running whatever that panel needs first. */
@@ -2599,6 +2601,7 @@ window.addEventListener('keydown', (e) => {
 
 const TAB_OK: Partial<Record<Tab, true>> = { me: true, law: true, impact: true, sectors: true, income: true, places: true, flow: true, spread: true, voices: true, behaviour: true, loopholes: true, townhall: true, answers: true, change: true, trust: true };
 async function boot() {
+  startAnalytics();
   if (STATIC) { localApi = await import('./local/index'); await localApi.installLocalApi(); }
   const r = await (await fetch('/api/scenarios')).json();
   S.scenarios = r.scenarios; S.models = r.models; S.noLive = !!r.noLive;
